@@ -290,7 +290,7 @@ Two levels follow from these.
 - The globality of $`R_2`$'s minimum, Proposition C2.
   - **Note (2026-11-07), on the name.** Proposition C2 is item 2 of [The Slot Ground States](slot-ground-states.md)' Proposition C (§IV), whose open question is whether $`R_2`$'s lowest eigenspace contains a section of constant norm, a unit vector of the block with $`(ww^{\dagger})_6 = 0`$, where $`Q = 1`$. The weight-7/2 orbit's $`Q`$, 144/143, is the smallest found numerically, and its global minimality would settle the question, since $`Q`$ would then exceed 1 on the whole block; that globality is not proved. "The globality of $`R_2`$'s minimum", here and in §III, names that route to Proposition C2, not the proposition.
 - Whether the coherent branch is the ground-state set beyond small charge in $`R_4`$ and $`R_5`$.
-- Orbital stability at the maxima and saddles, beyond the spectral stability Theorems R and R′ give.
+- Orbital stability at the maxima and at the saddles where Theorems R and R′ give spectral stability only.
 - The type at every item that closes as instrument-limited under S6, and persistence on T1's and T4's Elliptic stretches, which end untested under S5 (§V, step 5).
 - How the census counts the coherent row's types in $`R_5`$ above $`\varepsilon = 2`$, which no ruling has settled (§V, step 5).
 - The finite-amplitude fate of the two degenerate rows, outside S4 (§V).

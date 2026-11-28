@@ -52,7 +52,7 @@ Check it yourself. Nothing below is a demonstration: each page runs the framewor
 
 | Page | Paper | Date | Concept DOI | TOE-Share | OpenWave |
 |---|---|---|---|---|---|
-| [↗](/files/cosmos/files/cosmological-constant.md) Cosmological constant | Λ Ground Mode of the Cosmic Boundary | 2026 Jan | [zenodo.18307314](https://doi.org/10.5281/zenodo.18307314) | [4.5/5](https://theoryofeverything.ai/review-profile/paper/5c76b5d8-ce9e-47df-b05e-fabca2e94785) |  |
+| [↗](/files/cosmos/files/cosmological-constant.md) Cosmological constant | Λ: Ground Mode of the Cosmic Boundary | 2026 Jan | [zenodo.18307314](https://doi.org/10.5281/zenodo.18307314) | [4.5/5](https://theoryofeverything.ai/review-profile/paper/5c76b5d8-ce9e-47df-b05e-fabca2e94785) |  |
 | [↗](/files/cosmos/files/dark-energy.md) Dark energy | Apparent Phantom Crossing as Template Bias: A Bounded-Clock Deformation of ΛCDM | 2026 May | [SSRN 6804058](https://ssrn.com/abstract=6804058) | [4.2/5](https://theoryofeverything.ai/review-profile/paper/f93b1584-bb4d-4dfa-b08d-d9e07af17d27) |  |
 | [↗](/files/cosmos/files/hubble-tension.md) Hubble tension | Λ Stationary, H₀ Local: A Phase-Lattice Correspondence for the Hubble Tension | 2026 Jan | [zenodo.18363693](https://doi.org/10.5281/zenodo.18363693) | [4.5/5](https://theoryofeverything.ai/review-profile/paper/a48e57e3-a79d-4a7d-b460-23d02699f7aa) |  |
 | [↗](/files/cosmos/files/cmb-anomalies.md) CMB anomalies | Λ Constant, Axis Aligned: CMB Anomalies from Topology | 2025 Dec | [zenodo.18092169](https://doi.org/10.5281/zenodo.18092169) | [4.2/5](https://theoryofeverything.ai/review-profile/paper/d6be7496-415a-4c11-9fcf-0a307129e13f) |  |
@@ -65,10 +65,10 @@ Check it yourself. Nothing below is a demonstration: each page runs the framewor
 | Page | Paper | Date | Concept DOI | TOE-Share | OpenWave |
 |---|---|---|---|---|---|
 | [↗](/files/spectrum/files/yang-mills.md) Yang-Mills | Yang–Mills Mass Gap on the Poincaré Homology Sphere | 2026 Feb | [zenodo.18463584](https://doi.org/10.5281/zenodo.18463584) | [4.3/5](https://theoryofeverything.ai/review-profile/paper/a5968314-04e9-40e5-9b7a-264ac2423baf) |  |
-| [↗](/files/spectrum/files/mass-spectrum.md) Mass spectrum | The Spectrum: Particle Mass Generation from Spectral Geometry on S³/2I | 2026 Feb | [zenodo.18603975](https://doi.org/10.5281/zenodo.18603975) | [4.3/5](https://theoryofeverything.ai/review-profile/paper/5c4c39f7-e0a7-4233-93d6-1f76b67a4e70) | [M8.8](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/findings/m8_8_adjudication_record.md) |
-| [↗](/files/spectrum/files/fine-structure.md) Fine structure | α Fine Structure: Λ Minimum Step to Mode Identity | 2026 Feb | [zenodo.18484780](https://doi.org/10.5281/zenodo.18484780) | [4.3/5](https://theoryofeverything.ai/review-profile/paper/3a72185e-ab43-4fa0-a89e-5250b6f96e0c) |  |
+| [↗](/files/spectrum/files/mass-spectrum.md) Mass spectrum | The Spectrum: Fermion-Mass Hierarchy from McKay Spectral Geometry on S³/2I | 2026 Feb | [zenodo.18603975](https://doi.org/10.5281/zenodo.18603975) | [4.3/5](https://theoryofeverything.ai/review-profile/paper/5c4c39f7-e0a7-4233-93d6-1f76b67a4e70) | [M8.8](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/findings/m8_8_adjudication_record.md) |
+| [↗](/files/spectrum/files/fine-structure.md) Fine structure | α fine structure: Λ Minimum Step to Mode Identity | 2026 Feb | [zenodo.18484780](https://doi.org/10.5281/zenodo.18484780) | [4.3/5](https://theoryofeverything.ai/review-profile/paper/3a72185e-ab43-4fa0-a89e-5250b6f96e0c) |  |
 | [↗](/files/spectrum/files/the-mirror.md) The mirror | The Mirror: Spectral Isolation on S³/2I | 2026 Mar | [SSRN 6850939](https://ssrn.com/abstract=6850939) | [4.3/5](https://theoryofeverything.ai/review-profile/paper/8a627c91-caf4-4b17-b438-3c435c55db16) |  |
-| [↗](/files/spectrum/files/the-waltz.md) The waltz | The Waltz: Λ *Note* to Einstein's Field Equations | 2026 Jan | [zenodo.18176445](https://doi.org/10.5281/zenodo.18176445) | [4.3/5](https://theoryofeverything.ai/review-profile/paper/2c715e88-b327-4705-8b08-a376d13a89c9) |  |
+| [↗](/files/spectrum/files/the-waltz.md) The waltz | The Waltz: Λ Supplement to Mode Identity | 2026 Jan | [zenodo.18176445](https://doi.org/10.5281/zenodo.18176445) | [4.3/5](https://theoryofeverything.ai/review-profile/paper/2c715e88-b327-4705-8b08-a376d13a89c9) |  |
 
 ---
 

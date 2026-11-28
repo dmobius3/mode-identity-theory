@@ -48,7 +48,12 @@ table that the group does not support fails here. It certifies:
      lists, and the retired eta sign gate fails exactly at the ranks its note
      names, where an up-type channel (T3 = +1/2, colored) carries positive eta.
      Section IV.5's (5/2)(eta_std - eta_gal) is an integer for every irrep and
-     zero at R7 alone.
+     zero at R7 alone;
+  7. the eta summand at the face classes in section IV.1. Donnelly's
+     per-element summand chi_sigma(g) / (1 - Re g), before the group average,
+     is 2 in all three vacua at the order-6 class and 2/3, -2/3, -2/3 at the
+     order-3 class, whose elements generate the face stabilizer Z3, so the
+     equality is the order-6 class's alone, as the section says.
 
 Run: python3 mass-identity.test.py   (standard library only)
 """
@@ -335,5 +340,29 @@ v5 = {r: Fraction(5, 2) * (eta(lambda a, r=r: CH[r](a) * CH['R1'](a)) - eta(lamb
 check("section IV.5: (5/2)(eta_std - eta_gal) is an integer for every irrep and zero at R7 alone",
       'uniquely zero at $`R_7`$' in p5 and all(v.denominator == 1 for v in v5.values())
       and [r for r in IRR if v5[r] == 0] == ['R7'], ', '.join(fmt(v5[r]) for r in IRR))
+
+# ======================================= 7. the eta summand at the face classes
+print("\nCHECK 7  section IV.1's eta summand at the face classes, from the 120 elements")
+p1 = section('### 1. Color from Faces', '### 2. Domain from Edges')
+
+
+def summand(s, a):
+    x = CH[SIGMA[s]](a) / (1 - math.cos(a))
+    q = Fraction(x).limit_denominator(12)
+    if abs(x - q) > 1e-9:
+        raise AssertionError(f"a summand is not a fraction over 12: {x}")
+    return q
+
+
+o6 = [a for a in ANG if abs(math.cos(a) - 0.5) < 1e-9]
+o3 = [a for a in ANG if abs(math.cos(a) + 0.5) < 1e-9]
+s6 = [{summand(s, a) for a in o6} for s in VAC]
+s3 = [{summand(s, a) for a in o3} for s in VAC]
+check("the summand is 2 in all three vacua at each of the 20 elements of the order-6 class",
+      len(o6) == 20 and s6 == [{2}, {2}, {2}] and 'equals 2 in all three vacua at the order-six class' in p1,
+      ', '.join(fmt(min(v)) for v in s6))
+check("and not at the 20 of the order-3 class, whose elements generate the face stabilizer",
+      len(o3) == 20 and s3 == [{Fraction(2, 3)}, {Fraction(-2, 3)}, {Fraction(-2, 3)}]
+      and 'does not extend to the order-three class' in p1, ', '.join(fmt(min(v)) for v in s3))
 
 print("\nALL CHECKS PASSED\n")

@@ -50,7 +50,7 @@ m(\rho, \sigma) = \mu_\Lambda \times C_{\text{geom}}(\rho) \times (\sqrt{\Omega_
 Three of the four factors are dimensionless ratios:
 - C_geom(ρ): geometric mean of C(e/D) over Kostant exponents of irrep ρ
 - (√Ω_Λ)^(dist/30): McKay graph distance dilution, h(E₈) = 30
-- T²(ρ⊗σ): Reidemeister torsion
+- T²(ρ⊗σ): the squared Reidemeister torsion
 
 All physical dimensions live in the vacuum energy floor:
 

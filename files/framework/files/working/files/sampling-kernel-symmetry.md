@@ -59,11 +59,12 @@ Proof obligations, posted with the question so the chase cannot drift into "Herm
 
 ## III. What Blocks DERIVED
 
-Three blocks, each named rather than papered over.
+Two blocks, each named rather than papered over, and one boundary on the argument.
 
 1. **The space's own label.** The budget page calls the complex form "a bookkeeping representation of the two real budget components, not an additional complex field," a caveat that exists deliberately. The construction above inherits that status: the projector is a kernel on the bookkeeping of a structure. Promoting the line from bookkeeping to structure is a framework decision with costs elsewhere, not a move this note can make in passing.
 2. **R2 is a premise.** Precisely located now (the rule is state-free), and supported by inventory: every rule the framework has exhibited is structural (the anti-periodic BC, the gates, the measurement rule), and a state-oriented rate rule would be a novel object class appearing nowhere else. Support is not proof.
-3. **No descent map.** The [first-eigenvalue pillar](../../bedrock/files/first-eigenvalue.md)'s self-adjoint realizations are spatial operators on $`M(W)`$; nothing here descends from them, and the fence of §I stands: they model the discipline, they do not supply this kernel.
+
+**The boundary: no descent map.** The [first-eigenvalue pillar](../../bedrock/files/first-eigenvalue.md)'s self-adjoint realizations are spatial operators on $`M(W)`$; nothing here descends from them, and the fence of §I stands: they model the discipline, they do not supply this kernel.
 
 ---
 

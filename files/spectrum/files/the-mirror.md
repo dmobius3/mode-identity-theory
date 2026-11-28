@@ -423,7 +423,7 @@ The Riemann zeros encode the distribution of primes. The primes build the intege
 
 MIT reads both $`\varphi`$ and the zeros as stability results: $`\varphi`$ attains Hurwitz's bound; the zeros are read by this manifold's spectra, once in isolation, and not located by them, which is consistent with their role as the foundation of arithmetic structure. Whether that is itself a stability requirement, a theorem rather than an observation, is an open question not addressed by the proof above.
 
-Lemma 8 has a direct consequence for the MIT mass formula. The spectral zeta cannot recover a distinguished phase position $`\Theta`$, so this route cannot fix the phase-dependent part of the mass formula or supply an additional factor: the formula separates shells by the McKay distance and sets the fine structure within each shell by the torsion $`T^2(\rho \otimes \sigma)`$, each defined without reference to the spectral parameter.
+Lemma 8 has a direct consequence for the MIT mass formula. The spectral zeta cannot recover a distinguished phase position $`\Theta`$, so this route cannot fix the phase-dependent part of the mass formula or supply an additional factor: the formula separates shells by the McKay distance and sets the fine structure within each shell by the torsion factor $`T^2(\rho \otimes \sigma)`$, each defined without reference to the spectral parameter.
 
 ### The Mirror
 

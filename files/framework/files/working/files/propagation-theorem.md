@@ -7,7 +7,7 @@
 
 **Type:** Result
 **State:** Closed
-**Status (2026-10-09):** Derived, checked by one script. If the declared carrier of light and standard rulers lies in the class below, and the effective metric is required to metricize its cone with the domain's symmetry, light sees closed, round slices. On $`S^3/2I`$, every real characteristic sheet of a linear differential operator in the class (order at most five, equivariant under the domain's transitive symmetry, with a real scalar principal symbol) is a round cone, apart from the sheet $`\xi_0 = 0`$ that odd orders carry. At order two a hyperbolic operator's cone fixes the conformal class of $`-c(t)\,dt^2 + h`$, with $`h`$ the round metric, and the scale of a metric representative needs a declared standard. The second-order statement needs only an isotropy that acts irreducibly on the tangent space, so it holds on $`S^3/2T`$ and $`S^3/2O`$ too; under the right action it fails on lens and prism spaces. Matrix symbols, order six and above, nonlocal, nonlinear or non-homogeneous laws, and a separate effective manifold lie outside it.
+**Status (2026-10-09):** Derived, checked by one script. If the declared carrier of light and standard rulers lies in the class below, and the effective metric is required to metricize its cone with the domain's symmetry, light sees closed, round slices. On $`S^3/2I`$, every real characteristic covector with $`\xi \neq 0`$ of a linear differential operator in the class (order at most five, equivariant under the domain's transitive symmetry, with a real scalar principal symbol) lies on a round cone or on the sheet $`\xi_0 = 0`$, which every odd order carries, at every time where its principal symbol is not identically zero. At order two a strictly hyperbolic operator's cone fixes the conformal class of $`-c(t)\,dt^2 + h`$, with $`h`$ the round metric, and the scale of a metric representative needs a declared standard. The second-order statement needs only an isotropy that acts irreducibly on the tangent space, so it holds on $`S^3/2T`$ and $`S^3/2O`$ too; under the right action it fails on lens and prism spaces. Matrix symbols, order six and above, nonlocal, nonlinear or non-homogeneous laws, and a separate effective manifold lie outside it.
 **Summary:** What a linear, local light carrier on the static domain, of order at most five, equivariant under its transitive symmetry and with a real scalar principal symbol, lets light see: round characteristic cones, and so closed, round slices for any metric representative with the domain's symmetry. The first target the stress-tensor bridge named in its §X.
 **Inputs:** `stress-tensor-bridge.md` (§III, §VI, §X), `molien-p1-bridge.md` §II, `missing-spatial-projection.md` §III, `scripts/propagation-theorem/propagation_check.py`
 **Parent:** `stress-tensor-bridge.md`
@@ -46,11 +46,13 @@ Where rays are needed (§III), $`P`$ is also strictly hyperbolic in $`t`$: for $
 q(t, x; \xi_0, \xi) = \sum_{0 \le 2k \le m} a_k(t)\, \xi_0^{\,m-2k}\, \lvert\xi\rvert_h^{2k},
 ```
 
-independent of $`x`$. Every real characteristic sheet is one of two kinds:
+independent of $`x`$. At a time where $`q`$ is not identically zero, every real characteristic covector with $`\xi \neq 0`$ lies on one of two kinds of sheet:
 - a round conic sheet $`\xi_0^2 = c(t)\,\lvert\xi\rvert_h^2`$ with $`c(t) > 0`$;
 - or the sheet $`\xi_0 = 0`$, which every odd order carries.
 
-If $`m = 2`$ and $`P`$ is hyperbolic, then up to an overall sign $`q = -A(t)\,\xi_0^2 + B(t)\,\lvert\xi\rvert_h^2`$ with $`A, B > 0`$. The characteristic cone is then the null cone of every metric in the conformal class
+If the leading coefficient $`a_0`$ vanishes there, the nonzero covectors with $`\xi = 0`$ are characteristic too. At a time where $`q`$ is identically zero, every nonzero covector is characteristic.
+
+If $`m = 2`$ and $`P`$ is strictly hyperbolic in $`t`$, then up to an overall sign $`q = -A(t)\,\xi_0^2 + B(t)\,\lvert\xi\rvert_h^2`$ with $`A, B > 0`$. The characteristic cone is then the null cone of every metric in the conformal class
 
 ```math
 \big[\, -c(t)\,dt^2 + h \,\big], \qquad c = B/A .
@@ -66,11 +68,11 @@ If $`m = 2`$ and $`P`$ is hyperbolic, then up to an overall sign $`q = -A(t)\,\x
 - So below degree 6 they are spanned by 1, $`\lvert\xi\rvert_h^2`$ and $`\lvert\xi\rvert_h^4`$, as for $`SO(3)`$.
 - Hence $`P_j`$ is a multiple of $`\lvert\xi\rvert_h^j`$ for even $`j \le 5`$, and $`P_j = 0`$ for odd $`j`$.
 
-*Sheets.* $`q`$ is homogeneous in $`\xi_0`$ and $`\lvert\xi\rvert_h`$, with only even powers of $`\lvert\xi\rvert_h`$. So it factors over $`\mathbb{C}`$ as $`a\,\xi_0^{\varepsilon}\,\lvert\xi\rvert_h^{2\delta} \prod_r (\xi_0^2 - c_r\,\lvert\xi\rvert_h^2)`$, with $`a \neq 0`$ and every $`c_r \neq 0`$.
+*Sheets.* $`q`$ is homogeneous in $`\xi_0`$ and $`\lvert\xi\rvert_h`$, with only even powers of $`\lvert\xi\rvert_h`$. At a time where $`q`$ vanishes identically, every nonzero covector is characteristic. At any other time it factors over $`\mathbb{C}`$ as $`a\,\xi_0^{\varepsilon}\,\lvert\xi\rvert_h^{2\delta} \prod_r (\xi_0^2 - c_r\,\lvert\xi\rvert_h^2)`$, with $`a \neq 0`$ and every $`c_r \neq 0`$.
 - $`\varepsilon`$ is odd exactly at odd orders, since $`m = \varepsilon + 2\delta + 2n`$, with $`n`$ the number of factors in the product.
 - The factor $`\lvert\xi\rvert_h^{2\delta}`$, present only when the leading coefficient $`a_0`$ vanishes, is zero only at $`\xi = 0`$.
-- So a real root with $`\xi \neq 0`$ is $`\xi_0 = 0`$, or $`\xi_0 = \pm\sqrt{c_r}\,\lvert\xi\rvert_h`$ with $`c_r`$ real and positive. Each real sheet is round, or is $`\xi_0 = 0`$, and no hyperbolicity has been used.
-- If $`m = 2`$ and $`P`$ is hyperbolic, the single factor has $`c = B/A > 0`$. The Lorentzian metrics with this null cone are exactly the conformal multiples of $`-c\,dt^2 + h`$. ∎
+- So a real root with $`\xi \neq 0`$ is $`\xi_0 = 0`$, or $`\xi_0 = \pm\sqrt{c_r}\,\lvert\xi\rvert_h`$ with $`c_r`$ real and positive. Every real characteristic covector with $`\xi \neq 0`$ therefore lies on a round sheet or on $`\xi_0 = 0`$, and where $`a_0`$ vanishes the factor $`\lvert\xi\rvert_h^{2\delta}`$ makes those with $`\xi = 0`$ characteristic too. No hyperbolicity has been used.
+- If $`m = 2`$ and $`P`$ is strictly hyperbolic in $`t`$, the single factor has $`c = B/A > 0`$. The Lorentzian metrics with this null cone are exactly the conformal multiples of $`-c\,dt^2 + h`$. ∎
 
 **What the proof uses.** At $`m = 2`$ it uses only that the isotropy acts irreducibly on the tangent space. Then no covector is invariant, so there is no $`\xi_0\,\xi`$ term, and by Schur's lemma only one quadratic form is, so the spatial part is round.
 - **Where else it holds.** It holds on $`S^3/2T`$ and $`S^3/2O`$ as well. On $`S^3`$ and $`\mathbb{RP}^3`$, under the full isometry group, whose isotropy is $`SO(3)`$, it holds at every order: the standard representation of $`SO(3)`$ is irreducible, and its invariants are the powers of $`\lvert\xi\rvert^2`$ in every degree.
@@ -116,8 +118,8 @@ The theorem closes its class and nothing beyond it. Outside lie:
 ## V. Bearing on the bridge
 
 The theorem establishes two things for a carrier in the class:
-- every real characteristic sheet, apart from $`\xi_0 = 0`$ at odd orders, is a round cone over the closed domain;
-- at second order, the cone fixes the conformal class of $`-c(t)\,dt^2 + h`$.
+- at every time where its principal symbol is not identically zero, every real characteristic covector with $`\xi \neq 0`$ lies on a round cone over the closed domain or on the sheet $`\xi_0 = 0`$, which every odd order carries;
+- at second order, for a strictly hyperbolic carrier, the cone fixes the conformal class of $`-c(t)\,dt^2 + h`$.
 
 [The stress-tensor bridge](stress-tensor-bridge.md) adopts flat effective slices (§VI), and types branch (b) as needing an effective propagation that admits a metric (§III). It also records that the closed domain carries no flat metric at all.
 

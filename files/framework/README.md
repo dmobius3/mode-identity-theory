@@ -537,7 +537,7 @@ A resolved particle address is the pair $`(\rho, \sigma)`$, with $`\rho`$ an irr
 
 ### Faces sort color
 
-Restrict the propagating mode $`\rho \otimes \sigma`$ to the three-fold face stabilizer $`Z_3`$, and it decomposes into trivial characters and conjugate nontrivial character pairs. The trivial channels are the color singlets and the nontrivial pairs the color triplet and anti-triplet channels. The decomposition determines which color channels are available; the full $`(\rho, \sigma)`$ address determines which one a particle occupies. The face structure is vacuum-independent, so color is generation-independent.
+Restrict the propagating mode $`\rho \otimes \sigma`$ to the three-fold face stabilizer $`Z_3`$, and it decomposes into trivial characters and conjugate nontrivial character pairs. The trivial channels are the color singlets and the nontrivial pairs the color triplet and anti-triplet channels. The decomposition determines which color channels are available; the full $`(\rho, \sigma)`$ address determines which one a particle occupies. The framework reads color as generation-independent, applying the same channel rule to the full address in each vacuum.
 
 ### Edges sort spin
 
@@ -545,7 +545,7 @@ The four-fold edge stabilizer $`Z_4`$ contains the central element $`-I`$, which
 
 ### Vertices set the electroweak address
 
-The five-fold vertex decomposition makes the Galois distinction explicit: $`R_1`$ and $`R_2`$ occupy complementary fifth-root sectors exchanged by $`\sqrt5 \mapsto -\sqrt5`$, writing $`R_n`$ for the eight nontrivial irreps of $`2I`$ in their McKay ordering. That distinction is the framework's electroweak address, and it feeds the Coxeter-Galois gate: the weak isospin $`T_3`$ of a left-handed doublet component is assigned by that gate from spectral parity, whether $`j_\text{first}(\rho, \sigma)`$ is an integer (on the tabulated addresses, the sign the central $`-I`$ carries on the seat), together with the Galois structure, so the isospin is the gate's output and not furnished by $`Z_5`$ alone. This is the same $`T_3`$ gate One Formula's mass table leans on, and it is the identification doing the most work in the section: representation theory distinguishes the pair, and the framework's dictionary gives the distinction its electroweak meaning.
+The five-fold vertex decomposition makes the Galois distinction explicit: $`R_1`$ and $`R_2`$ occupy complementary fifth-root sectors exchanged by $`\sqrt5 \mapsto -\sqrt5`$, writing $`R_n`$ for the eight nontrivial irreps of $`2I`$, numbered by dimension as [the slot page](files/working/files/slot-relation.md#ii-the-slots) numbers them. That distinction is the framework's electroweak address, and it feeds the Coxeter-Galois gate: the weak isospin $`T_3`$ of a left-handed doublet component is assigned by that gate from spectral parity, whether $`j_\text{first}(\rho, \sigma)`$ is an integer (on the tabulated addresses, the sign the central $`-I`$ carries on the seat), together with the Galois structure, so the isospin is the gate's output and not furnished by $`Z_5`$ alone. This is the same $`T_3`$ gate One Formula's mass table leans on, and it is the identification doing the most work in the section: representation theory distinguishes the pair, and the framework's dictionary gives the distinction its electroweak meaning.
 
 The same stabilizers give two further entries that are not primes but corrections, each tying back to a section of its own.
 

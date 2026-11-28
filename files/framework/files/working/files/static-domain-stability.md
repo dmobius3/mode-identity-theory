@@ -14,7 +14,7 @@
 
 ---
 
-RESULT, a derivation with no pre-committed pass condition. [The Λ page](../../../../cosmos/files/cosmological-constant.md) leaves "the dynamical stability of the cosmology" open (§VI), and in general relativity the conventional perfect-fluid Einstein static universe is the classic unstable case: Eddington showed it unstable to homogeneous isotropic perturbations. This page asks what classical general relativity says about the static domain's linear stability on each branch of [the stress-tensor bridge](stress-tensor-bridge.md)'s placement fork, sector by sector, and what a candidate source must declare as a result. It selects no branch and no source.
+RESULT, a derivation with no pre-committed pass condition. [The Λ page](../../../../cosmos/files/cosmological-constant.md) left "the dynamical stability of the cosmology" open (§VI), and in general relativity the conventional perfect-fluid Einstein static universe is the classic unstable case: Eddington showed it unstable to homogeneous isotropic perturbations. This page asks what classical general relativity says about the static domain's linear stability on each branch of [the stress-tensor bridge](stress-tensor-bridge.md)'s placement fork, sector by sector, and what a candidate source must declare as a result. It selects no branch and no source.
 
 **Related:** [The Stress-Tensor Bridge](stress-tensor-bridge.md), [Cosmological Constant](../../../../cosmos/files/cosmological-constant.md), [The Missing Spatial Projection](missing-spatial-projection.md), [The Effective-Metric Floors](effective-metric-floors.md).
 

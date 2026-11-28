@@ -111,10 +111,10 @@ In the trivial vacuum, $`j_\text{first}`$ follows from the McKay multiplicity st
 
 ### 4. Torsion Factors  $`T^2(\rho \otimes \sigma)`$
 
-Three flat SU(2) connections on $`S^3/2I`$ label the three vacuum sectors. Each connection has $`H^1 = 0`$, so the flat vacua are infinitesimally rigid, with no continuous moduli. The factor $`T^2(\rho\otimes\sigma)`$ is the torsion of the flat bundle $`E_{\rho\otimes\sigma}`$:
+Three flat SU(2) connections on $`S^3/2I`$ label the three vacuum sectors. Each connection has $`H^1 = 0`$, so the flat vacua are infinitesimally rigid, with no continuous moduli. The factor $`T^2(\rho\otimes\sigma)`$ is the square of the torsion of the flat bundle $`E_{\rho\otimes\sigma}`$:
 
 - **$`\rho \neq \sigma`$ (22 of the 24 products): acyclic.** The torsion is an ordinary Ray-Singer scalar, equal to the metric-independent Reidemeister invariant: the fine structure within each mass shell.
-- **$`\rho = \sigma`$ (the 2 diagonal products, a particle in its own vacuum): non-acyclic.** The trivial representation appears, $`H^0 = H^3 = \mathbb{C}`$, and the ledger uses the canonical integral-cohomology value $`T^2(R_0) = 1`$. The unit-radius analytic torsion $`\pi^4/3600 = \mathrm{Vol}(S^3/2I)^2`$ is a harmonic zero-mode normalization, metric-dependent, not a topological invariant, and is not used.
+- **$`\rho = \sigma`$ (the 2 diagonal products, a particle in its own vacuum): non-acyclic.** The trivial representation appears, $`H^0 = H^3 = \mathbb{C}`$, and the ledger uses the canonical integral-cohomology value $`T^2(R_0) = 1`$. The square of the unit-radius analytic torsion, $`\pi^4/3600 = \mathrm{Vol}(S^3/2I)^2`$, is a harmonic zero-mode normalization, metric-dependent, not a topological invariant, and is not used.
 
 A standing check follows, one a reader can apply to the table directly: a genuine topological torsion on this space form is an algebraic (cyclotomic) number, and every elementary value below is algebraic. A transcendental factor would be the fingerprint of a zero mode carrying geometry.
 
@@ -242,9 +242,11 @@ The three counts answer progressively stricter questions: raw mass density cover
 
 ## IV. Particle Identity
 
-The mass formula assigns each Standard Model fermion to a pair $`(\rho, \sigma)`$. The mass-formula factor is the torsion; the identity comes from the stabilizer structure of the icosahedron.
+The mass formula assigns each Standard Model fermion to a pair $`(\rho, \sigma)`$. The mass-formula factor is the squared torsion; the identity comes from the stabilizer structure of the icosahedron.
 
 The binary icosahedral group $`2I`$ inherits three stabilizer subgroups from the icosahedron: face ($`Z_3`$, order 3), edge ($`Z_2`$, lifting to $`Z_4`$ in the double cover), and vertex ($`Z_5`$, order 5). Each irrep of $`2I`$ restricts to these subgroups, producing three independent decompositions; [mass-identity.test.py](scripts/mass-identity.test.py) recomputes them from the 120 elements of $`2I`$, together with the gate's featured evaluations (§IV.4). MIT reads the face and edge decompositions as color and domain/spin structure; the vertex decomposition supplies the Galois distinction the Coxeter-Galois gate uses. The Plato twist enters separately, as the weak-coupling correction ansatz of §IV.5; its halving is the spin double cover, not the Möbius orientation $`Z_2`$.
+
+Icosahedral groups have served particle models before, as flavor symmetries: $`A_5`$ as the family symmetry of the lepton sector, with a golden-ratio prediction for the solar mixing angle ([Everett and Stuart 2009](https://arxiv.org/abs/0812.1057)), the binary icosahedral group $`I'`$ as the family symmetry of the quark sector ([Everett and Stuart 2011](https://arxiv.org/abs/1011.4928)), and $`I'`$ in a flavor model of four generations of quarks and leptons ([Chen, Kephart and Yuan 2013](https://arxiv.org/abs/1110.6233)). There the group acts on family space and flavon fields break it; here $`2I`$ acts on the covering sphere $`S^3`$ by deck transformations, defining the quotient $`S^3/2I`$, and the generations are a proposed reading of its flat connections.
 
 ### 1. Color from Faces
 
@@ -265,7 +267,7 @@ The $`b`$ label on $`R_4`$ marks the colored channel of the tau's rank-17 addres
 
 Under the McKay correspondence, removing $`R_3`$ (the node killed by $`Z_3`$ alongside $`R_4`$ and $`R_8`$) from the extended $`E_8`$ Dynkin diagram produces the maximal subalgebra $`SU(3) \times E_6`$; MIT reads that $`SU(3)`$ as the color factor the face stabilizer $`Z_3`$ sorts.
 
-Color is generation-independent. The equivariant eta at the order-6 face class is perfectly vacuum-invariant: $`\eta = 2`$ in all three vacua. The face geometry looks the same from every vacuum. This matches the Standard Model: color charge is the same across generations.
+The framework reads color as generation-independent. The face stabilizer and the channel-reading rule are common to the three vacua, but their restricted representations do not all agree. The per-element summand of the Dirac eta formula, before the group average, equals 2 in all three vacua at the order-six class. This equality does not extend to the order-three class used for the color decomposition. The generation-independent color reading is not a consequence of that equality, but is consistent with the Standard Model.
 
 ### 2. Domain from Edges
 
@@ -343,7 +345,7 @@ All ingredients are representation-theoretic, once the vacuum's adjoint is adopt
 
 ### 5. The Vertex and the Twist
 
-The vertex stabilizer $`Z_5 \subset 2I`$ produces a well-defined decomposition of each irrep into three components $`(n_0, n_1, n_2)`$, where $`n_1`$ counts $`(\zeta, \zeta^4)`$ pairs and $`n_2`$ counts $`(\zeta^2, \zeta^3)`$ pairs under the fifth roots of unity. The Galois conjugation $`\sqrt{5} \to -\sqrt{5}`$ swaps $`n_1 \leftrightarrow n_2`$.
+The vertex stabilizer $`Z_5 \subset 2I`$ produces a well-defined decomposition of each irrep into three components $`(n_0, n_1, n_2)`$, where, with a generator $`g`$ of $`Z_5`$ and the primitive fifth root of unity $`\zeta`$ chosen so that $`g`$ acts on $`R_1`$ with eigenvalues $`\zeta^{\pm 1}`$, $`n_1`$ counts $`(\zeta, \zeta^4)`$ pairs and $`n_2`$ counts $`(\zeta^2, \zeta^3)`$ pairs. The Galois conjugation $`\sqrt{5} \to -\sqrt{5}`$ swaps $`n_1 \leftrightarrow n_2`$.
 
 | Irrep | dim | $`Z_5`$: $`n_0`$ / $`n_1`$ / $`n_2`$ |
 |---|---|---|

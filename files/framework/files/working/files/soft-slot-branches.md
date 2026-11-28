@@ -399,7 +399,7 @@ The representatives are written in orthonormal Condon–Shortley components $`v_
 
 **What it does not give.**
 - Anything at finite amplitude: where a branch goes, whether ellipticity is lost, the spectrum along it, or its nonlinear persistence.
-- The orbital stability of the maxima and saddles, for which (d) and (e) give spectral stability only.
+- The orbital stability at the maxima and at the saddles where (d) and (e) give spectral stability only.
 - That the minimizing branches are the ground-state sets, which the Slot Ground States derives in $`R_4`$ and $`R_5`$ at small charge (Proposition C3) and which stays open in $`R_2`$.
 - The degenerate orbits $`v_1`$ and $`R_2`$'s level 161/143.
 - Completeness of either critical set.
