@@ -19,7 +19,7 @@ The postulate itself is one sentence: **time is the boundary of a non-orientable
 
 The observable domain is not that smooth covering space itself but its quotient by the binary icosahedral group, a symmetry group of order 120: fold the space down by that symmetry, and the result is the Poincaré homology sphere. Together, the embedded Möbius band and the 2I quotient fix what is rigid: the boundary condition, the mode domain, the stabilizers, and the McKay graph. What is read off that structure ranges in firmness, from the dimensionless ratios that need no anchor at all to the well positions, grids, and exponents whose selection rule is open ([Research Frontier](#research-frontier)); measured anchors set only the absolute scales.
 
->**📗 [Mode Identity Theory: Modal Realization from Nested Topology](https://doi.org/10.5281/zenodo.18064856):** the framework as a paper on Zenodo, from the postulate to the three open problems: each result with the hypotheses it needs, the contact with observation and every recorded null, and a table of claims at a glance, each claim read from this repository at one commit.
+>**📗 [Full Paper PDF](https://doi.org/10.5281/zenodo.18064856):**
 
 >[![One Shape](https://img.youtube.com/vi/U3VtY8GZox8/mqdefault.jpg)](https://www.youtube.com/watch?v=U3VtY8GZox8)
 >
