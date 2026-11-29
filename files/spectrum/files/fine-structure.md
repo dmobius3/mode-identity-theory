@@ -189,7 +189,7 @@ The number does occur as a computed geometric invariant, by a different route. T
 
 What remains underived is the insertion: why the weak coupling carries that factor, at the first power, and alone. The weak force is the only Standard Model interaction that violates parity, but the factor cannot encode that: it is even in the twist's orientation, so if chirality is what singles out the weak row, it enters elsewhere. The factor is a discrete geometric quantity rather than a continuously adjustable coefficient, and until the insertion is derived the correction remains an ansatz.
 
-Numerically, the correction is selective: it uniquely improves $`\alpha_W`$ (from 5.5% to 0.3%), and uniquely degrades both $`\alpha`$ (from 0.4% to 4.5%) and $`\alpha_s`$ (from 1.5% to 6.4%) if misapplied. That selectivity is specific to the weak row; deriving why is what the ladder still owes.
+Numerically, the correction is selective: it uniquely improves $`\alpha_W`$ (from 5.5% to 0.3%), and uniquely degrades both $`\alpha`$ (from 0.4% to 4.5%) and $`\alpha_s`$ (from 1.5% to 6.4%) if misapplied. That selectivity is specific to the weak row.
 
 ### $`\alpha_s / \alpha_W`$: pure geometry
 
