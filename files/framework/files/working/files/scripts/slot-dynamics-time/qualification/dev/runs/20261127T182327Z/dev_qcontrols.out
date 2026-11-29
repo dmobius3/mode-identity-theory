@@ -1,0 +1,98 @@
+[      0.0 s] gates_c1_c2: control 1
+[      0.1 s]   R1 N=8: worst 4.55e-16
+[      0.3 s]   R1 N=12: worst 5.82e-16
+[      0.3 s]   R2 N=8: worst 3.65e-16
+[      0.4 s]   R2 N=12: worst 5.57e-16
+[      0.5 s]   R3 N=8: worst 7.47e-16
+[      0.8 s]   R3 N=12: worst 5.96e-16
+[      0.8 s]   R4 N=8: worst 3.49e-16
+[      1.0 s]   R4 N=12: worst 6.70e-16
+[      1.1 s]   R5 N=8: worst 3.54e-16
+[      1.5 s]   R5 N=12: worst 6.47e-16
+[      1.5 s] gates_c1_c2: control 1 pass
+[      1.5 s] gates_c1_c2: control 2
+[      1.5 s]   R1 N=8: energy 8.88e-16, gradient 6.66e-16
+[      1.6 s]   R1 N=12: energy 3.30e-15, gradient 5.13e-16
+[      1.7 s]   R2 N=8: energy 2.81e-15, gradient 2.81e-16
+[      1.8 s]   R2 N=12: energy 5.32e-15, gradient 1.74e-16
+[      1.8 s]   R3 N=8: energy 1.22e-15, gradient 3.61e-16
+[      2.0 s]   R3 N=12: energy 6.27e-15, gradient 1.17e-16
+[      2.1 s]   R4 N=8: energy 6.62e-15, gradient 1.93e-16
+[      2.2 s]   R4 N=12: energy 9.37e-15, gradient 2.30e-16
+[      2.3 s]   R5 N=8: energy 3.25e-15, gradient 4.17e-16
+[      2.5 s]   R5 N=12: energy 8.40e-15, gradient 1.54e-16
+[      2.5 s] gates_c1_c2: control 2 pass
+[      0.0 s] gates_R1_R3: control 3
+[      0.0 s]   R1 N=12: worst 1.30e-16
+[      0.0 s]   R3 N=12: worst 1.59e-16
+[      0.0 s] gates_R1_R3: control 3 pass
+[      0.0 s] gates_R1_R3: control 4
+[      3.2 s]   R1/12/strang: reversibility 2.58e-15 (floor 2.4e-15)
+[      7.1 s]   R3/12/strang: reversibility 1.97e-15 (floor 2.1e-15)
+[      7.1 s] gates_R1_R3: control 4 pass
+[      7.1 s] gates_R1_R3: control 7
+[      7.1 s] gates_R1_R3: control 7 pass
+[      7.1 s] gates_R1_R3: control 8
+[      7.1 s] gates_R1_R3: control 8 pass
+[      7.1 s] gates_R1_R3: control 9
+[     32.8 s]   R1/12/strang: energy [4.62e-04, 1.12e-04, 2.77e-05, 6.90e-06, 1.72e-06, 4.31e-07] (ok)
+[     60.1 s]   R3/12/strang: energy [4.07e-04, 9.72e-05, 2.40e-05, 5.99e-06, 1.50e-06, 3.74e-07] (ok)
+[     60.1 s] gates_R1_R3: control 9 pass
+[      0.0 s] gates_rigid_12: control 5
+[    221.9 s]   R1 strang: matched 2.22e-14; continuum at t5 [2.25e-02, 5.59e-03, 1.40e-03, 3.49e-04, 8.73e-05, 2.18e-05] (ok)
+[    539.5 s]   R3 strang: matched 4.48e-14; continuum at t5 [1.56e-02, 3.86e-03, 9.65e-04, 2.41e-04, 6.03e-05, 1.51e-05] (ok)
+[    539.5 s] gates_rigid_12: control 5 pass
+[    539.5 s] gates_rigid_12: control 6
+[    602.1 s]   R1 N=12: control 6 pass
+[    693.5 s]   R3 N=12: control 6 pass
+[    693.5 s] gates_rigid_12: control 6 pass
+[    693.5 s] gates_rigid_12: control 9
+[    693.5 s]   R1 strang: drift [1.26e-03, 9.52e-04, 1.52e-03, 1.68e-03, 2.36e-03, 2.93e-03] of the largest oscillation
+[    693.5 s]   R3 strang: drift [1.13e-02, 1.09e-02, 1.07e-02, 1.07e-02, 1.14e-02, 6.51e-03] of the largest oscillation
+[    693.5 s] gates_rigid_12: control 9 FAIL
+[      0.0 s] R2: control 3
+[      0.0 s]   R2 N=12: worst 0.00e+00
+[      0.0 s] R2: control 3 pass
+[      0.0 s] R2: control 4
+[      2.0 s]   R2/12/strang: reversibility 1.54e-15 (floor 6.8e-16)
+[      2.0 s] R2: control 4 pass
+[      2.0 s] R2: control 7
+[      2.0 s] R2: control 7 pass
+[      2.0 s] R2: control 8
+[      2.0 s] R2: control 8 pass
+[      2.0 s] R2: control 9
+[     10.8 s]   R2/12/strang: energy [7.05e-04, 1.50e-04, 3.62e-05, 8.98e-06, 2.24e-06, 5.60e-07] (ok)
+[     10.8 s] R2: control 9 pass
+[      0.0 s] R4: control 3
+[      0.0 s]   R4 N=12: worst 0.00e+00
+[      0.0 s] R4: control 3 pass
+[      0.0 s] R4: control 4
+[      2.5 s]   R4/12/strang: reversibility 1.09e-15 (floor 1.1e-15)
+[      2.5 s] R4: control 4 pass
+[      2.5 s] R4: control 7
+[      2.5 s] R4: control 7 pass
+[      2.5 s] R4: control 8
+[      2.5 s] R4: control 8 pass
+[      2.5 s] R4: control 9
+[     20.2 s]   R4/12/strang: energy [5.67e-04, 1.26e-04, 3.09e-05, 7.69e-06, 1.92e-06, 4.80e-07] (ok)
+[     20.2 s] R4: control 9 pass
+[      0.0 s] R5: control 3
+[      0.0 s]   R5 N=12: worst 4.02e-16
+[      0.0 s] R5: control 3 pass
+[      0.0 s] R5: control 4
+[      3.5 s]   R5/12/strang: reversibility 1.00e-15 (floor 1.5e-15)
+[      3.5 s] R5: control 4 pass
+[      3.5 s] R5: control 7
+[      3.5 s] R5: control 7 pass
+[      3.5 s] R5: control 8
+[      3.5 s] R5: control 8 pass
+[      3.5 s] R5: control 9
+[     29.1 s]   R5/12/strang: energy [4.66e-04, 9.60e-05, 2.31e-05, 5.71e-06, 1.42e-06, 3.56e-07] (ok)
+[     29.1 s] R5: control 9 pass
+PASS  every context runs each of its controls: ['R2', 'R4', 'R5', 'gates_R1_R3', 'gates_c1_c2', 'gates_rigid_12']
+PASS  every control's verdict a Python bool: gates_c1_c2/c1 pass, gates_c1_c2/c2 pass, gates_R1_R3/c3 pass, gates_R1_R3/c4 pass, gates_R1_R3/c7 pass, gates_R1_R3/c8 pass, gates_R1_R3/c9 pass, gates_rigid_12/c5 pass, gates_rigid_12/c6 pass, gates_rigid_12/c9 FAIL, R2/c3 pass, R2/c4 pass, R2/c7 pass, R2/c8 pass, R2/c9 pass, R4/c3 pass, R4/c4 pass, R4/c7 pass, R4/c8 pass, R4/c9 pass, R5/c3 pass, R5/c4 pass, R5/c7 pass, R5/c8 pass, R5/c9 pass
+PASS  each round-off row on its ceiling, the larger of 1e-10 and ten floors: 56 rows
+PASS  control 5's matched waves on their ceilings: R1 2.2e-14 against 1.0e-10, R3 4.5e-14 against 1.0e-10
+[      1.2 s]   R1 N=12: control 6 unjudged
+PASS  arm refused: the kick at half its factor, at h0 in R1: read True; frequencies 3.879975, 4.018064 against 4.000000, 4.242641
+5 of 5 checks pass

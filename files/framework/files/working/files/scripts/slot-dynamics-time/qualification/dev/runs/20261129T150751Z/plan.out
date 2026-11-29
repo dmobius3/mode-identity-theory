@@ -1,0 +1,5 @@
+the plan: 21 parts at the smoke point, seed 7300505, over 4 jobs
+  job 1: 1 parts, 0.10 core-hours INFERRED: B/R3/16
+  job 2: 3 parts, 0.09 core-hours INFERRED: cubic/R3/12, cubic/R5/8, B/R1/16
+  job 3: 9 parts, 0.09 core-hours INFERRED: A/R1/12, A/R3/12, A/R5/12, charges/R2/12, charges/R5/12, cubic/R1/12, cubic/R2/12, cubic/R4/8, cubic/R5/12
+  job 4: 8 parts, 0.08 core-hours INFERRED: A/R2/12, A/R4/12, c3, charges/R4/12, cubic/R1/8, cubic/R2/8, cubic/R3/8, cubic/R4/12

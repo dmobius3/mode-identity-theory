@@ -1,0 +1,55 @@
+R1 N=16: m 28, r 2; build 0.0 s, dense 0.1 s; h0 0.0401 (w-bar 39.9), rigid h0 0.0665; step 3.68 ms, cubic off 5.3 us, diagnostics 2.06 ms; peak 0.17 GB (0 s)
+R2 N=16: m 22, r 2; build 0.0 s, dense 0.0 s; h0 0.0688 (w-bar 23.2); step 3.51 ms, cubic off 5.1 us, diagnostics 1.91 ms; peak 0.13 GB (0 s)
+R3 N=16: m 42, r 3; build 0.0 s, dense 0.1 s; h0 0.0477 (w-bar 33.6), rigid h0 0.0686; step 5.72 ms, cubic off 5.1 us, diagnostics 2.90 ms; peak 0.25 GB (0 s)
+R4 N=16: m 50, r 3; build 0.0 s, dense 0.1 s; h0 0.0549 (w-bar 29.2); step 6.36 ms, cubic off 5.5 us, diagnostics 3.25 ms; peak 0.32 GB (0 s)
+R5 N=16: m 61, r 4; build 0.0 s, dense 0.2 s; h0 0.0589 (w-bar 27.2); step 7.91 ms, cubic off 5.5 us, diagnostics 5.53 ms; peak 0.51 GB (1 s)
+R1 N=24: m 94, r 2; build 0.0 s, dense 0.7 s; h0 0.0100 (w-bar 160.6), rigid h0 0.0400; step 40.75 ms, cubic off 6.4 us, diagnostics 21.66 ms; peak 0.94 GB (3 s)
+R2 N=24: m 84, r 2; build 0.0 s, dense 0.4 s; h0 0.0330 (w-bar 48.4); step 39.98 ms, cubic off 8.1 us, diagnostics 27.14 ms; peak 0.97 GB (2 s)
+R3 N=24: m 153, r 3; build 0.0 s, dense 1.0 s; h0 0.0161 (w-bar 99.6), rigid h0 0.0406; step 57.54 ms, cubic off 6.8 us, diagnostics 30.56 ms; peak 2.19 GB (5 s)
+R4 N=24: m 138, r 3; build 0.0 s, dense 0.9 s; h0 0.0298 (w-bar 53.7); step 57.83 ms, cubic off 6.6 us, diagnostics 36.57 ms; peak 2.06 GB (4 s)
+R5 N=24: m 193, r 4; build 0.0 s, dense 0.0 s; h0 0.0278 (w-bar 57.5); step 78.48 ms, cubic off 6.8 us, diagnostics 46.00 ms; peak 0.73 GB (8 s)
+R2 N=32: m 200, r 2; build 0.1 s, dense 0.0 s; h0 0.0190 (w-bar 84.2); step 46.52 ms, cubic off 6.8 us, diagnostics 31.09 ms; peak 0.74 GB (8 s)
+R4 N=32: m 316, r 3; build 0.1 s, dense 0.0 s; h0 0.0160 (w-bar 100.2); step 75.27 ms, cubic off 7.7 us, diagnostics 46.20 ms; peak 0.85 GB (22 s)
+R5 N=32: m 433, r 4; build 0.1 s, dense 0.0 s; h0 0.0162 (w-bar 98.7); step 96.07 ms, cubic off 8.2 us, diagnostics 68.47 ms; peak 0.78 GB (40 s)
+the cost (INFERRED), core-hours:
+  controls 4, 7, 8 on R1/16: 0.00
+  control 9 energy order on R1/16: 0.03
+  controls 4, 7, 8 on R2/16: 0.00
+  control 9 energy order on R2/16: 0.02
+  controls 4, 7, 8 on R3/16: 0.00
+  control 9 energy order on R3/16: 0.04
+  controls 4, 7, 8 on R4/16: 0.00
+  control 9 energy order on R4/16: 0.04
+  controls 4, 7, 8 on R5/16: 0.00
+  control 9 energy order on R5/16: 0.04
+  control 5 and 9 drift on R1/16: 2.00
+  control 6 on R1/16: 0.10
+  control 5 and 9 drift on R3/16: 3.01
+  control 6 on R3/16: 0.15
+  controls 4, 7, 8 on R1/24: 0.14
+  control 9 energy order on R1/24: 1.28
+  controls 4, 7, 8 on R2/24: 0.04
+  control 9 energy order on R2/24: 0.38
+  controls 4, 7, 8 on R3/24: 0.10
+  control 9 energy order on R3/24: 1.12
+  controls 4, 7, 8 on R4/24: 0.06
+  control 9 energy order on R4/24: 0.61
+  controls 4, 7, 8 on R5/24: 0.08
+  control 9 energy order on R5/24: 0.89
+  control 5 and 9 drift on R1/24: 36.62
+  control 6 on R1/24: 1.78
+  control 5 and 9 drift on R3/24: 50.91
+  control 6 on R3/24: 2.48
+  the dry run at 16: 0.16
+  the dry run at 24: 0.95
+  member C2a: 14.74
+  member C2a_R5: 33.85
+  member C2b: 10.82
+  member C3: 35.53
+  member P5: 35.94
+  member C3R_R4: 29.15
+  member T3_R4: 5.24
+in all, controls: 101.9 core-hours
+in all, dry: 1.1 core-hours
+in all, members: 165.3 core-hours
+in all: 268.3 core-hours, about 67.1 hours of wall time at four single-thread jobs

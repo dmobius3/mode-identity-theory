@@ -1,0 +1,31 @@
+[      0.0 s] the dry run: every floor, the cubic off
+[      0.2 s]   R1 N=12: rev 2.4e-15, charge 1.7e-15, equiv 2.0e-15, energy ladder [1.21e-15, 6.05e-16, 2.12e-15, 1.51e-15, 3.33e-15, 4.09e-15]
+[      0.3 s]   R2 N=12: rev 6.8e-16, charge 3.5e-16, equiv 1.1e-15, energy ladder [5.64e-16, 1.13e-15, 7.89e-16, 1.02e-15, 2.37e-15, 2.48e-15]
+[      0.4 s]   R3 N=12: rev 2.1e-15, charge 3.3e-16, equiv 2.0e-15, energy ladder [3.87e-16, 5.80e-16, 3.87e-16, 7.74e-16, 1.16e-15, 2.52e-15]
+[      0.6 s]   R4 N=12: rev 1.1e-15, charge 1.6e-16, equiv 1.3e-15, energy ladder [2.30e-16, 4.60e-16, 5.75e-16, 1.50e-15, 1.96e-15, 2.07e-15]
+[      0.8 s]   R5 N=12: rev 1.5e-15, charge 3.2e-16, equiv 1.2e-15, energy ladder [8.11e-16, 8.11e-16, 8.11e-16, 8.11e-16, 8.11e-16, 2.03e-15]
+[      1.6 s]   R1 N=12: the matched wave's floor at each step [1.95e-14, 1.69e-14, 2.60e-14, 2.01e-14, 3.05e-14, 3.24e-14]
+[      3.4 s]   R3 N=12: the matched wave's floor at each step [3.41e-14, 5.25e-14, 5.37e-14, 3.49e-14, 3.62e-14, 3.98e-14]
+[      4.3 s]   R1 N=12: worst 1.30e-16
+[      4.3 s]   R2 N=12: worst 0.00e+00
+[      4.3 s]   R3 N=12: worst 3.28e-16
+[      4.3 s]   R4 N=12: worst 0.00e+00
+[      4.3 s]   R5 N=12: worst 4.02e-16
+[      4.3 s]   control 3's floors: largest 4.0e-16 over 10 levels
+[      4.6 s]   charges at N=12 in R4 over 20000 steps, every 32: 3.4e-15
+[      4.6 s]   cubic R1 N=8: phase 1.9e-16, right SU(2) 1.0e-15
+[      4.7 s]   cubic R1 N=12: phase 5.3e-16, right SU(2) 1.2e-15
+[      4.7 s]   cubic R2 N=8: phase 3.7e-16, right SU(2) 9.6e-16
+[      4.8 s]   cubic R2 N=12: phase 3.7e-16, right SU(2) 1.6e-15
+[      4.8 s]   cubic R3 N=8: phase 7.3e-16, right SU(2) 8.7e-16
+[      4.9 s]   cubic R3 N=12: phase 4.3e-16, right SU(2) 1.2e-15
+[      4.9 s]   cubic R4 N=8: phase 4.1e-16, right SU(2) 2.8e-15
+[      5.0 s]   cubic R4 N=12: phase 4.8e-16, right SU(2) 2.1e-15
+[      5.0 s]   cubic R5 N=8: phase 4.9e-16, right SU(2) 1.7e-15
+[      5.1 s]   cubic R5 N=12: phase 5.8e-16, right SU(2) 2.3e-15
+PASS  every floor finite and below 1e-10: 117 floors, largest 5.37e-14
+PASS  the ceiling table holds every slot and cutoff: 25 multi-level ceilings, largest 1.0e-10
+PASS  arm refused: a floor run with the cubic on, before any context: refused True; its folder made False
+PASS  arm refused: a ceiling table missing a multi-level cutoff: by check_ceilings
+PASS  arm refused: a ceiling table missing a member's cutoff: by check_ceilings
+5 of 5 checks pass

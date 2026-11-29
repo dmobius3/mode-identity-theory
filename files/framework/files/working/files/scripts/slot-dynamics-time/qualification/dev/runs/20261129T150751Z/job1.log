@@ -1,0 +1,4 @@
+2026-11-29T15:07:52Z job 1: attempt 1: 1 parts at the smoke point, seed 7300505, 0.10 core-hours INFERRED
+2026-11-29T15:07:52Z job 1: B/R3/16: start
+2026-11-29T15:07:53Z job 1: B/R3/16: done in 1.3 s: 6 steps: the matched wave to 5.5e-14, the continuum-started wave's energy to 1.5e-14, its drift to 8.6e-15
+2026-11-29T15:07:53Z job 1: every part written

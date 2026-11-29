@@ -1,0 +1,33 @@
+PASS  a passing point on a ladder: outcomes []
+PASS  a failed admission at step 1: outcomes ['failed admission']
+PASS  a run past C-bar: outcomes ['past C-bar']
+PASS  a read missing from the ladder: outcomes ['failed admission']
+PASS  an Unresolved group, by step 8 at h0/32: outcomes ['Unresolved']
+PASS  a failed value, |e_g| over b_g: outcomes ['failed value', 'failed value']
+PASS  a failed value, a ratio of 5: outcomes ['failed value']
+PASS  no eligible ratio: h w_max over the window: outcomes ['no eligible ratio']
+PASS  no eligible ratio: a difference within ten floors: outcomes ['no eligible ratio']
+PASS  eligible on the finer read's floors, not the larger's: outcomes []
+PASS  a failed value: (R3), the sign differs: outcomes ['failed value']
+PASS  a failed value: (R3), the double group's form indefinite at h0: outcomes ['failed value']
+PASS  a failed value: (R2) alone: outcomes ['failed value']
+PASS  a point without a ladder, inside the factor 2: outcomes []
+PASS  a real triple, with no sign read: outcomes []
+PASS  every slot QUALIFIED: QUALIFIED in R1, R2, R3, R4, R5.
+PASS  a common gate failed: the run stops, every slot NOT QUALIFIED: The run stopped at a common gate. NOT QUALIFIED in R1 (control 2, R1 to R5); R2 (control 2, R1 to R5); R3 (control 2, R1 to R5); R4 (control 2, R1 to R5); R5 (control 2, R1 to R5).
+PASS  an arm left green: the run stops: The run stopped at a common gate. NOT QUALIFIED in R1 (arm: the broken pair, C3 eps=2 N=16); R2 (arm: the broken pair, C3 eps=2 N=16); R3 (arm: the broken pair, C3 eps=2 N=16); R4 (arm: the broken pair, C3 eps=2 N=16); R5 (arm: the broken pair, C3 eps=2 N=16).
+PASS  R2 fails alone: R4 and R5 stay QUALIFIED: QUALIFIED in R1, R3, R4, R5. NOT QUALIFIED in R2 (C2b, eps=1 N=16).
+PASS  control 1 at the members fails during the slots: the run stops: The run stopped at a common gate. NOT QUALIFIED in R1 (control 1, at the members: C2a eps=1 N=16, last observation); R2 (control 1, at the members: C2a eps=1 N=16, last observation); R3 (control 1, at the members: C2a eps=1 N=16, last observation); R4 (control 1, at the members: C2a eps=1 N=16, last observation); R5 (control 1, at the members: C2a eps=1 N=16, last observation).
+PASS  Verlet's cross-check fails: nothing stops: QUALIFIED in R1, R2, R3, R4, R5.
+PASS  R5 not complete: NOT QUALIFIED alone: QUALIFIED in R1, R2, R3, R4. NOT QUALIFIED in R5 (its reads, not complete).
+PASS  the common gates not complete: no slot qualifies: NOT QUALIFIED in R1 (the common gates, not complete); R2 (the common gates, not complete); R3 (the common gates, not complete); R4 (the common gates, not complete); R5 (the common gates, not complete).
+PASS  what stops, after each failure: after an R4 failure (None, {'R4'}); after a common one ('run', {'R4', 'R3', 'R1', 'R2', 'R5'})
+PASS  arm refused: the window at 0.5 -> P_window red: outcomes []
+PASS  arm refused: ten floors of the larger read -> P_finer red: outcomes ['no eligible ratio']
+PASS  arm refused: the factor 2 at 1 -> P_noladder red: outcomes ['failed value', 'failed value']
+PASS  arm refused: step 8 at its whole bound -> P_unresolved red: outcomes []
+PASS  arm refused: one slot failing them all -> V_apart red: QUALIFIED in R1, R3. NOT QUALIFIED in R2 (C2b, eps=1 N=16); R4 (C2b, eps=1 N=16); R5 (C2b, eps=1 N=16).
+PASS  arm refused: a slot passing incomplete -> V_incomplete red: QUALIFIED in R1, R2, R3, R4, R5.
+PASS  arm refused: a report scored -> V_report red: QUALIFIED in R1, R2, R3, R5. NOT QUALIFIED in R4 (Verlet's cross-check, C2a eps=1 N=16).
+PASS  arm refused: (R3) at the scored read alone -> P_definite red: outcomes []
+32 of 32 checks pass

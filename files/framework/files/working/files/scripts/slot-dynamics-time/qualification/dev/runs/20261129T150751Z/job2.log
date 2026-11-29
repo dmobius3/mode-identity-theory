@@ -1,0 +1,8 @@
+2026-11-29T15:07:53Z job 2: attempt 1: 3 parts at the smoke point, seed 7300505, 0.09 core-hours INFERRED
+2026-11-29T15:07:53Z job 2: cubic/R3/12: start
+2026-11-29T15:07:53Z job 2: cubic/R3/12: done in 0.1 s: phase 4.3e-16, right SU(2) 1.2e-15
+2026-11-29T15:07:53Z job 2: cubic/R5/8: start
+2026-11-29T15:07:53Z job 2: cubic/R5/8: done in 0.0 s: phase 4.9e-16, right SU(2) 1.7e-15
+2026-11-29T15:07:53Z job 2: B/R1/16: start
+2026-11-29T15:07:54Z job 2: B/R1/16: done in 1.1 s: 6 steps: the matched wave to 3.6e-14, the continuum-started wave's energy to 5.4e-14, its drift to 4.5e-14
+2026-11-29T15:07:54Z job 2: every part written

@@ -1,0 +1,22 @@
+{
+ "part": "charges/R2/12",
+ "job": 3,
+ "attempt": 1,
+ "started": "2026-11-29T15:07:55Z",
+ "ended": "2026-11-29T15:07:55Z",
+ "seconds": 0.12687475001439452,
+ "value": {
+  "part": "charges",
+  "cubic_on": false,
+  "slot": "R2",
+  "N": 12,
+  "T": 77.15167498104596,
+  "margin": 0.0,
+  "h": 0.003857583749052298,
+  "steps": 20000,
+  "every": 32,
+  "reads": [],
+  "floor": 8.979972013098365e-15,
+  "observations": 625
+ }
+}

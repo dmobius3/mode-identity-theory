@@ -1,0 +1,5 @@
+PASS  every field of the registered schedule a plain Python value: 9 runs, 41 reads; fields N, T, eps, eps_reached, every, finest, free_h0, h, h0_bound, m, margin, member, reads, slot, steps
+PASS  the registered schedule through JSON unchanged, field for field and type for type: json.dumps, then json.loads
+PASS  entry 28's development floors, read back, whole at both points, with their ceilings: 3 charges records, 12 and 12 rigid floors
+PASS  arm refused: a numpy step count in the schedule, against the read-back record: R4/12, by check_floors
+4 of 4 checks pass

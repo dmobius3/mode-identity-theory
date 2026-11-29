@@ -133,3 +133,602 @@ The review packets carried this folder, and its development scripts were also ru
 - **From the first packet of 2026-11-23, after filing:** `dev/dev_control6.py` at `R1`, `‖φ‖²` = 0.5, over the whole ladder, and at 2 to `h₀/8`, where it was stopped; and its first read at `R1`, 0.5, once more, against `controls.perturbed_run`.
 
 Entry 13 counts one run where there were two, one per script, from one check. Nothing ran for this entry.
+
+## 15. The scoring, and its verdict paths on synthetic records (2026-11-24T01:41:12Z)
+
+`score.py` `12e06fca8160abad84c88b8bfa70de0b636da13f5b2329e9efdd7278032de34c` is the scoring of `DRIVER_PLAN.md`'s items 3 and 5: (R1) to (R3), the outcomes kept apart, and the verdict with its stops, as pure functions on records. `test_verdicts.py`, the part of the terms' test 4 that needs no driver, ran twice into `dev/runs/`. It read synthetic records only: no instrument, no evolution, and no file but `score.py`, with `readcore.py` imported.
+- **First,** into `dev/runs/20261124T014004Z/`, with the script as first written, `61cf410a6bfe55121984ad12f8d57220fdc3720ca39c852ead6d1b6240aaf972`, kept in `dev/entry15_as_run/test_verdicts_first.py`. `test_verdicts.out` `e504fc51f2ac2b454edd50198ea7285fb5cd19e3820ce66fbc98c7c19a819b8a`: 32 of 32. Its line on what stops printed a set, whose order Python draws afresh in each process, so that output would not reproduce byte for byte.
+- **Again,** into `dev/runs/20261124T014025Z/`, with that line sorted and nothing else changed, `test_verdicts.py` `3cbd616816ae277c0c8514d5237cbf24c4e979b2e8c3a0a4d2a9ae93dbcf9c48`. `test_verdicts.out` `b3a014574b7a6f8782239ba92a5f06cf3ab7da37340d277c318bd384139ac879`: 32 of 32, every other line as the first run's.
+- **The point records, 15:**
+  - one passing on a ladder;
+  - one for each outcome or edge of the read's scoring: a failed admission at step 1, a run past `C̄`, a missing read, an Unresolved group, two failed values, the window, ten floors, eligibility on the finer read's floors and not the larger's, (R3)'s sign, the double group's form at `h₀`, and (R2) alone;
+  - a point without a ladder, inside the factor 2;
+  - a real triple, with no sign read.
+- **The run records, 9:**
+  - every slot QUALIFIED;
+  - a common gate failed, and an arm left green, each stopping the run;
+  - `R2` failing alone, with `R4` and `R5` QUALIFIED;
+  - control 1 at the members failing during the slots, which stops the run;
+  - Verlet's cross-check failing and stopping nothing;
+  - a slot, and the common gates, not complete;
+  - what stops after each failure.
+- **The arms, 8,** each a mutation of a temporary copy of `score.py` that turned its case red: the window at 0.5; ten floors of the larger read; the factor 2 at 1; step 8 at its whole bound; one slot failing them all; a slot passing incomplete; a report scored; and (R3) at the scored read alone.
+- **Not yet:** the stops and the resume through the driver, which follow with it.
+
+## 16. The scoring's review packet, run elsewhere, and the scoring's second version (2026-11-24T02:04:52Z)
+
+**Runs outside this session.** From the scoring's review packet, on another machine, as reported to this session: `test_verdicts.py` once, 32 of 32, and `score.py` on synthetic records of that review's own, which probed the omission paths and a complex quartet beside an imaginary group. Their outputs are not in this folder. None read a member or a point the terms register.
+
+**What those runs found,** each confirmed here by reading the code:
+- an owed item written as a report met its obligation, and an empty obligation list qualified;
+- a record with no groups passed;
+- a step read twice kept only its last read.
+
+**The second version.** `score.py` `d420d5978fc4bc4b1bcd61ec5e17973f16ac7bf44d724451827d8e49036a13e3`, which entry 15 had at `12e06fca…`, takes these changes:
+- A point is held to a frozen inventory passed apart from its record, as `loader.leading` gives it. A record whose groups differ from it in number, class, size, sign or `L_g`, whose ladder differs from (R1)'s placement, whose steps are not (R1)'s or repeat, or whose arrays lack a group, fails its admission before any value is scored.
+- An obligation is met only by a scored item that passed, and something must be owed. The obligations are checked before any verdict: exactly the four parts, none empty, none repeated.
+- Every read is reported for each group: its error, deviation, stored deviation, floor and sign. So is M8.16.1's two-term residual, `|λ_g − εκs_g − ε²c_g| / (ε|κs_g|)` at the reached amplitude, where M8.16.1 froze a next-order value; and at `N = 24` the next-order floor, the error at `h₀`.
+
+**Its run.** `test_verdicts.py` `69b013a6b4611998a1375772fb9543fba575de8534ed4010728d9aa2b54c498b` ran once into `dev/runs/20261124T020425Z/`. `test_verdicts.out` `e305d94564178f8e86b99f13dc9d63a578b6318a793321b836a69926c0d46546`: 51 of 51.
+- **The cases:** entry 15's 24, and 14 more: no groups; a group dropped; a sign and an `L_g` against the frozen ones; a step read twice, the wrong read first; C2b at `ε = 2`, `N = 24`, without its ladder; a class misspelt; a read short of a group; a complex quartet; two groups with only the first off, and with only the second; the reports; an owed control written as a report; and obligations empty, missing or repeated.
+- **The arms:** entry 15's 8, and 5 more: a report meeting an obligation; the inventory uncounted; a step read twice allowed; the ladder's placement unchecked; and the frozen sign unread.
+- **What it read:** synthetic records only, with no instrument and no evolution.
+
+## 17. Entry 15's two files kept (2026-11-24T02:05:35Z)
+
+Entry 16 changed `score.py` and `test_verdicts.py`, so the files entry 15 names are kept beside its first script in `dev/entry15_as_run/`, rebuilt from the session's record of writes and edits:
+- `score.py` `12e06fca8160abad84c88b8bfa70de0b636da13f5b2329e9efdd7278032de34c`, the file as first written;
+- `test_verdicts.py` `3cbd616816ae277c0c8514d5237cbf24c4e979b2e8c3a0a4d2a9ae93dbcf9c48`, the first script, `61cf410a…`, with its one edit, the sorted print.
+
+Each equals the SHA-256 entry 15 names for it. Nothing ran for this entry.
+
+## 18. The scoring's second review packet, run elsewhere, and the scoring's third version (2026-11-24T02:26:14Z)
+
+**Runs outside this session.** From the scoring's second review packet, on another machine, as reported to this session: `test_verdicts.py`'s 51 cases, and `score.py` on further synthetic records of that review's own, probing which references a record could bring. Their outputs are not in this folder. None read a member or a point the terms register.
+
+**What those runs found,** each confirmed here by reading the code:
+- the scoring took its stored centre, its stored deviation and the allowance at `N = 16` from the record it judged;
+- a residual vanished when the record left out its next-order value;
+- the inventory had no adapter to the loader, whose key is `L` where the scoring read `lead`.
+
+Another review found the reference's amplitude unstated.
+
+**The third version.**
+- **`loader.py`** gains `reference(point)`: the point, the stored reached amplitude, and for each stored slow group, in the stored record's order, which the read's admission holds:
+  - its spectrum index, class, size and sign;
+  - its stored centre;
+  - `L_g` at that amplitude;
+  - the stored deviation;
+  - M8.16.1's next-order `c_g(N)` where it froze one.
+
+  Every value comes from the pinned record and `FROZEN.json`. To build it, `leading` and `pair_leading` now carry each group's spectrum index and stored place.
+- **`score.py`** `5138642abe94f236db7f6d7f67ffcfc778f77d21c5a8b577e87a858857d53cb2`, which entry 16 had at `d420d597…`. Its record carries measurements only, and a record that brings references of its own fails its admission.
+  - Every reference comes from `loader.reference`. Without a ladder, the allowance comes from the passed score of the same member and amplitude at `N = 16`, its N = 16 dependency.
+  - A record whose floors or bounds are not finite, or below zero, fails its admission.
+  - Every item's `passed` must be a Python bool. The obligations' docstring says the driver checks them against the frozen schedule.
+  - No `L_g` is compared twice, so no new tolerance enters.
+
+**Its runs,** three, into `dev/runs/`, with `score.py` as above:
+- **First, `20261124T022350Z/`:** the test as first written, `e37faf3db4f6e525a51e94a241853f2291ab1a5916a477304010340f6e8607e2`, with `loader.py` as first written, `ca50bff5ad55c42030b21ffce4856107b3448c7af4a55f00a72ec071eddc7908`, both kept in `dev/entry18_as_run/`.
+  - It stopped at the loader's case on an `AttributeError`: `reference` parsed M8.16.1's next-order values, written as decimal strings, with the loader's parser for its fractions.
+  - Its `test_verdicts.out` `8a8c1310aa569c165917ac7ce9fcc12ad644b16e10b08fbe041c54d6a53b4848` is withheld from the repository, since its traceback names local paths.
+- **Second, `20261124T022418Z/`:** with that fixed, `float` on the strings, `loader.py` `44ea3aebb63e48b86df4962a940a61a28b709d847faf971fbc5c8f5546ea93e7`.
+  - The loader's case passed. The run stopped at the arm that leaves the arrays uncounted, whose mutated scoring raised an `IndexError` on the short record, which the test did not catch.
+  - Its `test_verdicts.out` `d3f07abf227e4ee4bda206c39dd94e8b5805690721800c3d5f07e7e931407983` is withheld likewise.
+- **Third, `20261124T022451Z/`:** the test counting an exception under an arm as its case's failure, and a mutation that does not load as the arm's own defect, `test_verdicts.py` `4775f8f1d208971d89306401b1b711955a4625a98702d34f2248780f713fce9c`. Its `test_verdicts.out` `22e5bbba8a91944a2a2736fadc6d36da094715a8f728209d5bfb28884292f19e`: 64 of 64.
+  - **The cases, 47:** among them a record with a stored centre of its own; another point's reference; a floor below zero and a bound not finite; the N = 16 dependency missing, failed and another point's; a large error against its true dependency; the residual at a reached amplitude off the nominal one, and none without a next-order value; numpy's bool refused; and the loader's reference on P5 and C2a at `ε = 1`, `N = 16`, with its schema, its next-order values, and a record built on it scored as passing.
+  - **The arms, 17:** eleven of entry 16's 13, the other two gone with the comparisons the reference replaced, and six more: the arrays uncounted; a record's own references accepted; a failed dependency accepted; the residual at the nominal amplitude; a floor below zero accepted; and numpy's bool accepted.
+- **What they read:** synthetic records, and two pinned stored records through the loader, with no instrument and no evolution.
+
+## 19. Entry 16's two files kept (2026-11-24T02:26:33Z)
+
+Entry 18 changed `score.py` and `test_verdicts.py`, so the files entry 16 names are kept in `dev/entry16_as_run/`, taken from the scoring's second review packet, which carried them byte for byte:
+- `score.py` `d420d5978fc4bc4b1bcd61ec5e17973f16ac7bf44d724451827d8e49036a13e3`;
+- `test_verdicts.py` `69b013a6b4611998a1375772fb9543fba575de8534ed4010728d9aa2b54c498b`.
+
+Each equals the SHA-256 entry 16 names for it. Nothing ran for this entry.
+
+## 20. Entry 18's `score.py` kept, and a phrase in its docstring fixed (2026-11-27T16:25:56Z)
+
+**Entry 18's `score.py`,** `5138642abe94f236db7f6d7f67ffcfc778f77d21c5a8b577e87a858857d53cb2`, kept in `dev/entry18_as_run/score.py`, copied before the change below.
+
+**The change.** In `score.py`'s account of the N = 16 dependency, "whose error at h0 and h0 give the allowance" now reads "whose error at its own h0, e16, and that h0, h16, give the allowance", and the paragraph is rewrapped. Only the module's docstring changed: the rest of the module parses to the same tree.
+
+**Its runs,** two, into `dev/runs/`, with `test_verdicts.py` and `loader.py` as entry 18 names them:
+- **First, `20261124T023436Z/`:** the phrase replaced on its line, which left that line wider than the docstring's others. That `score.py`, rebuilt by the same replacement from entry 18's, is `22f40991cf8ca9506442b43637872d481d6caf9d60ae4f86544c85802eb37831`, kept in `dev/entry20_as_run/score_first.py`. Its `test_verdicts.out` `22e5bbba8a91944a2a2736fadc6d36da094715a8f728209d5bfb28884292f19e`: 64 of 64.
+- **Second, `20261124T023500Z/`:** the paragraph rewrapped, `score.py` `935cf1bebbb1d1b9b363042a1acea2718048230114fd926d8b8985bbe8ff7576`. Its `test_verdicts.out` `22e5bbba8a91944a2a2736fadc6d36da094715a8f728209d5bfb28884292f19e`: 64 of 64.
+
+Both outputs are byte for byte the output of entry 18's third run, since the test prints no docstring.
+
+**Entry 18's account of the runs elsewhere, completed.** Those runs also scored an obligation list cut down with its run to one passing item, on which R4 still qualified, and a refit floor below zero, which passed. Entry 18's third version refuses the floor, and the obligations' docstring leaves their check against the frozen schedule to the driver.
+
+## 21. The scoring's third review packet, run elsewhere, and the scoring's fourth version (2026-11-27T17:07:02Z)
+
+**Runs outside this session.** From the scoring's third review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- `test_verdicts.py` twice, one output hashed, which is byte for byte the output of entry 20's second run;
+- `score.py` on synthetic records of that review's own: flags held as strings, a centre with three components, a real group carrying a Krein result, a member under another slot, an `h0` not finite, below zero or changed, and a dependency's error changed;
+- `loader.reference`, reading P5's and C2a's stored records at `N = 16` and 24, to compare their groups' order across the cutoffs;
+- on one of those machines, `loader.reference` at all 41 registered reads, on the full stored records at MIT's `main`: every one built, and none refused.
+
+None evolved a member or read a point in time.
+
+**What those runs found,** each confirmed here by reading the code:
+- the point's own `h0` was never checked. Without a ladder, an infinite one passed every group, and one ten times larger widened the allowance from 5.9 × 10⁻⁵ to 3.9 × 10⁻³; with a ladder, one not a number or below zero passed;
+- a flag held as a string read as true, as the admission's "false" and a Krein definiteness "False" did;
+- a centre with three components was read by its first two, a real group's Krein result was accepted, and a member labelled with another slot passed.
+
+They also found P5's groups stored in different orders at `N = 16` and 24, which the dependency's match by spectrum index absorbs.
+
+**Entry 20's dates.** Its two runs were made on 2026-11-24, at the times their folders name, after entry 19; the entry was written on 2026-11-27.
+
+**Kept before the change,** since it changes the files they name:
+- entry 18's `test_verdicts.py`, `4775f8f1d208971d89306401b1b711955a4625a98702d34f2248780f713fce9c`, kept in `dev/entry18_as_run/test_verdicts.py`;
+- entry 18's `loader.py`, `44ea3aebb63e48b86df4962a940a61a28b709d847faf971fbc5c8f5546ea93e7`, kept in `dev/entry18_as_run/loader.py`;
+- entry 20's `score.py`, `935cf1bebbb1d1b9b363042a1acea2718048230114fd926d8b8985bbe8ff7576`, kept in `dev/entry20_as_run/score.py`.
+
+**The fourth version.**
+- **`score.py`** `0ffdc799447c4b3d8d457dfdf9e67c910a0e216854aa4c4a3cb6753c243876d1`:
+  - its record's flags must be Python bools, and none is read before the record is found well formed;
+  - its `h0` must be finite and positive, and the one the driver fixed before the point's evolution, which `score_point` now takes apart from the record;
+  - each centre must be two finite numbers. An imaginary group's Krein result must be one that `readcore.krein` gives, (1, True), (-1, True) or (0, False), and a real group's or a complex quartet's must be None; (R3) reads definiteness as `True` itself;
+  - the record's slot must be its reference's;
+  - `stops()` checks the items' bools, as the verdict does;
+  - the two-term residual takes M8.16.1's frozen `kappa_s` beside its `c_g`, as M8.16.1's `checks.py` computes it;
+  - its docstring names what the contract leaves to the driver, each owed an integration test in the driver's piece.
+- **`loader.py`** `ea07df90361f9fae306d3c7916ae1d1bac03d3a835615d4307991c7bc42b0179`: `reference` gives the member's slot as M8.16.1 froze it, and each group's `kappa_s` beside its next-order value. It raises a refusal where it asserted, and its docstring says that the per-group stored deviation is its own, M8.16.1's `RECORD.md` reporting each point's largest.
+
+**Its run,** one, into `dev/runs/20261127T170535Z/`, with `test_verdicts.py` `2c560093e37f5f9712b0072c549ee396b312c61fbd27c9d255713f13781edb53`. Its `test_verdicts.out` `71ab3920203b8db05f03a4459af7092d6254ec416d60d8e35262bbeff9558be1`: 82 of 82.
+- **The cases, 56:**
+  - Nine are new: an `h0` not finite, as fixed, without a ladder; one not a number, below zero or zero, on a ladder; one ten times the one fixed; a flag held as a string; a Krein result out of place; a centre with three components; C2a labelled R2; `stops()` given numpy's bool; and P5's groups at `N = 16` and 24, stored in the orders [2, 1, 0] and [2, 0, 1], each allowance taken by its own spectrum index.
+  - The reports' case now reads the residual on M8.16.1's `kappa_s`, and the loader's case the slot and `kappa_s`.
+- **The arms, 26:** entry 18's 17, and nine more: the point's `h0` unchecked; the fixed `h0` not compared; the flags untyped; a Krein result out of place accepted; a centre's components uncounted; the slot not compared; the dependency matched by place; `stops()` without the item check; and the residual on `L_g`, not M8.16.1's `kappa_s`.
+- **What it read:** synthetic records, and P5's and C2a's pinned stored records through the loader, with no instrument and no evolution.
+
+## 22. The scoring's fourth review packet, run elsewhere, and the scoring's fifth version (2026-11-27T17:27:59Z)
+
+**Runs outside this session.** From the scoring's fourth review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- `test_verdicts.py` once, its output hashed, which is byte for byte entry 21's;
+- `loader.load`, `loader.check` and `loader.reference` at all 41 registered reads, on the packet's stored records: 134 group instances and 40 next-order values, each against `FROZEN.json`, with (R1)'s ladder placed at 19 of the reads;
+- on another machine, `loader.reference` at all 41 registered reads from the packet's own records, P5's stored orders, and M8.16.1's frozen κs against the loader's `L_g/ε`, which agree to 3.2 × 10⁻¹⁰;
+- `score.py` on synthetic records of that review's own: points stopped early, and run items whose flags are out of place.
+
+None evolved a member or read a point in time.
+
+**What those runs found,** each confirmed here by reading the code:
+- a point stopped early lost its own outcome. A run past C-bar whose ladder stopped short was recorded as a failed admission for the steps it lacked, a continuation's failure lost its reason to the same, and a record without an `h0` raised a `KeyError`;
+- an item's `scored` was read by its truthiness: "false" met an obligation, and None kept a failed item from stopping its slot;
+- a bool passed as a number.
+
+**Kept before the change:**
+- entry 21's `score.py`, `0ffdc799447c4b3d8d457dfdf9e67c910a0e216854aa4c4a3cb6753c243876d1`, kept in `dev/entry21_as_run/score.py`;
+- entry 21's `test_verdicts.py`, `2c560093e37f5f9712b0072c549ee396b312c61fbd27c9d255713f13781edb53`, kept in `dev/entry21_as_run/test_verdicts.py`.
+
+`loader.py` is unchanged.
+
+**The fifth version.** **`score.py`** `086a7edee12537eeec46a57de7257f5c237f31092e9260991d5b7288133b110f`:
+- the record is checked in two stages:
+  - its header always: its flags, each a Python bool; no references of its own; its point and slot, the reference's; its ladder, (R1)'s placement; and, where its admission failed, the failure named;
+  - its measurements only where it claims its admission and no stop: its `h0`, (R1)'s steps, each read's arrays, values and Krein results, and its dependency;
+- so a point stopped early is recorded with its own outcome, a failed admission with its reason or a run past C-bar, and the measurements its stop prevented are not asked of it. `score_point` takes `h0` as None where none was fixed;
+- an item's `scored`, where written, must be a Python bool;
+- a bool is not read as a number.
+
+**Its run,** one, into `dev/runs/20261127T172712Z/`, with `test_verdicts.py` `0d5feada6096ec132cbdb89c7c848373345eba6d9ef44b0591916432b9ac5cd3`. Its `test_verdicts.out` `1f1c0321bf8f8227dc31dc8db2c457e4d4ca9017229e8157fa8e8d918fc71ccd`: 92 of 92.
+- **The cases, 61:**
+  - Five are new: a continuation's failure before any evolution, with no `h0` or read, keeping its reason; a run past C-bar with its ladder short, recorded as that alone; a failed admission naming no reason; a number held as a bool; and `scored` held as a string or as None, refused at the verdict and at `stops()` beside a legitimate report.
+  - `P_missing`, a point that claims its admission and no stop but lacks a read, still fails its admission.
+- **The arms, 31:** entry 21's 26, and five more: a stopped point held to its measurements; the measurements never asked; a failed admission's reason unasked; `scored` untyped; and a bool taken for a number.
+- **What it read:** synthetic records, and P5's and C2a's pinned stored records through the loader, with no instrument and no evolution.
+
+## 23. The scoring's fifth review packet, run elsewhere, and the contract (2026-11-27T17:58:39Z)
+
+**Runs outside this session.** From the scoring's fifth review packet, on another machine, as reported to this session. Their outputs are not in this folder:
+- `test_verdicts.py` once: 92 of 92, its output byte for byte entry 22's, on Linux with Python 3.13.5 and NumPy 2.3.5;
+- `score.py` on synthetic records of that review's own: points stopped early, a stopped point's identity and slot, both stop flags at once, a stop flag out of place, and numbers of other types.
+
+None evolved a member or read a point in time.
+
+**What those runs found:** nothing to change. Each stopped record ended with `passed` False, with no group scored.
+
+**The contract.** The scoring's fifth version stands as the contract for the read, the controls and the driver: `score.py` and `test_verdicts.py` as entry 22 names them, and `loader.py` as entry 21 names it, each file unchanged since. Nothing ran here for this entry.
+
+## 24. The durations, and the timing run for the cost (2026-11-27T18:11:46Z)
+
+**A console read first,** which kept no file: through `loader.py` as entry 21 names it, the slow groups of four stored points at `N = 16`, C3 at `ε = 2` and P5, C2a and the hexagon at `ε = 1`, to see how a stored record holds its eigenvalues.
+
+**`loader.py`** `0fa68dbb6d56f4eb074aaf7b67812b85cf7a155111c38ab30b07a4d19e598aaf` gains, for DRIVER_PLAN.md's item 8:
+- `MEMBERS`, the terms' § THE MEMBERS, and `reads()`, its 41 reads, in one place for the dry run, the guard and the driver;
+- `duration(point)`, THE READ step 7's rule: the larger of one period of the slowest imaginary slow group, 2π over the smallest |Im λ| among the imaginary groups, and three e-foldings of the smallest positive real part, 3 over the smallest |Re λ| among the real groups and the complex quartets, each where it applies.
+
+**The durations,** `dev/dev_durations.py` `f87b23d53a183e50259f95da5b4d4f11c7b5dd94f4c6f8e65718c2c1b3041b55`, into `dev/runs/20261127T180356Z/`, reading the stored records alone. Its `dev_durations.out` `ee2beeb0c95b990772b9a4638c5ec962ee928a0febf8d280a7a612a7ad0ad1f4`: 4 of 4.
+- Every one of the 41 reads has a duration. The shortest is C3's at `ε = 2`, 156.4 at `N = 16`, and the longest P5's at `ε = 1`, 6,721.6 at `N = 24`: the terms' "about 160" and "about 6,700".
+- At the free-field step, `h₀ = 1.6/√(N(N+2))`, the most steps of any member's run are 2,275,442 at `N = 16` (P5 at `ε = 1`, at `h₀/32`), 132,873 at `N = 24` (C2b at `ε = 2`, at `h₀/32`) and 70,261 at `N = 32` (P5 at `ε = 2`, at `h₀`). The step is smaller at amplitude, so these are lower bounds.
+- The arm, the rule with the fastest imaginary group in place of the slowest, turns the longest-duration check red.
+
+**The timing run,** `dev/dev_timing.py` `04ee9fbcd7f5bf7719b77f8e6e019c0b47b3bf78d12d5e1567e8ffbd710a9956`, into `dev/runs/20261127T180557Z/`, its `dev_timing.out` `4495547e413e7b4473c1cce37825bc98171fba00d4f2c2b292dd48782b17e650`.
+- **What it measured:** each slot and cutoff the controls and the members use, `R1` to `R5` at `N = 16` and 24 and `R2`, `R4` and `R5` at 32, each in its own process. Its state is a development multi-level state from seed 7300404, and no member was continued or evolved. The rigid slots also gave the step at the rigid point, `κ = 1`, by the design's § 5 formula alone.
+- **What it ran on:** the prototype's `controls.py`, `timearm.py` and `fftcubic.py`, at the SHA-256s its `SHA256SUMS` lists.
+- **One step of the splitting** with the FFT cubic took 6.3 to 13.6 ms at `N = 16`, 67 to 143 ms at `N = 24` and 93 to 171 ms at `N = 32`; with the cubic off, 10 to 14 µs.
+- **The cost it infers:**
+  - 176 core-hours for the controls, the splitting alone, 151 of them control 5's ladder with control 9's drift at `N = 24`;
+  - 2 for the dry run;
+  - 294 for the members' runs at the free-field step, against the terms' COMPUTE of about 205.
+
+  In all about 472 core-hours, about 118 hours at four single-thread jobs.
+
+**A repeat in the foreground,** to tell the process's placement from the step's cost:
+- **First, `20261127T180917Z/`:** it stopped at its arguments before any measurement, since the shell passed each slot and cutoff as one argument. Its `dev_timing_foreground.out` `61b621579bcc13a96422b614968cc919de266828821a4ac5ca9ac4beb392ad5d` is withheld from the repository, since its traceback names local paths.
+- **Second, `20261127T180944Z/`:** `R4` at `N = 16` and 24, its `dev_timing_foreground.out` `80056d1d298e8ccdd5b62d65c7bf3b7b1223bdef20f884eee08e373ae2f9b712`: 12.2 and 105.7 ms per step, within 7 % of the timing run's. So the placement did not set the cost.
+
+**The conditions.** Low Power Mode was on throughout, and another process held one core during the repeat. On the same Python, numpy, scipy and platform, the prototype's control 10 recorded about half these per-step times, 5.7 and 59.5 ms in `R4` at 16 and 24. Every cost above is measured under these conditions.
+
+## 25. The controls on this task's states and the dry run, at development sizes (2026-11-27T18:38:15Z)
+
+**A console read first,** which kept no file: the instrument's levels in `R1` to `R5` at `N = 8` and 12, by the pinned basis, to see what the development sizes' states hold. At 12, `R2` holds one level, its seventh.
+
+**Entry 21's `loader.py`,** `ea07df90361f9fae306d3c7916ae1d1bac03d3a835615d4307991c7bc42b0179`, kept in `dev/entry21_as_run/loader.py`. It is rebuilt from today's file by removing entry 24's two additions, and equals the SHA-256 entry 21 names.
+
+**`qcontrols.py`** `08cf6dcc489743ee44e222f7bc7c7072048e9f7305a9e7f5fd1b5f4abcb5d786`, DRIVER_PLAN.md's item 4: the prototype's controls 1 to 9 under its `REG` with the terms' changes, in a context over `controls.Ctx` for each part the verdict scores apart.
+- Controls 3, 4, 5's matched wave, 7 and 8 are judged on the larger of 10⁻¹⁰ and ten times their floors; controls 1 and 2 keep their tolerances.
+- Control 6 is new: on (R1)'s ladder, with each frequency's nine-tenths floor, and its copy of the read held to `controls.perturbed_run` at `h₀`.
+- Control 9 is recomposed: the energy order under the window, and the drift on control 5's continuum-started waves.
+
+**`dry.py`** `8a5578cf85db37777e6e6ac1f6a2e9d31bf3ba799a8d87b92f3e772dba1de67b`, the terms' test 1: every round-off control's floor with the cubic off, the plan checked before any run, and the ceiling table with its check.
+
+**The dry run's smoke,** `dev/dev_dry.py` `55d170f8a060f86853a5510822a0e6a2353e27915a2994da771b3142e3a9eb63`, into `dev/runs/20261127T182237Z/`, its `dev_dry.out` `0526ebeee1da9de101a050034649ecc9cbd5664fc390770e0bbc7e5185d142c4`: 5 of 5.
+- **Its sizes:** development seed 7300505; `N = 8` and 12; the prototype's development durations.
+- **Its floors:** all 117 lie between 0.0e+00 and 5.4e-14, so every ceiling there is 10⁻¹⁰.
+- **The arms:** a plan with one run's cubic on is refused before any context is made; ceiling tables missing a multi-level cutoff or a member's cutoff are each refused.
+- **Its floors' file,** `dev/runs/20261127T182237Z/out/floors.json` `49dabd0e48b193aaf9b04fc4783701ddea288ae1ce897ae042ba86a72b73c0a9`, is the controls' smoke's input.
+
+**The controls' smoke,** `dev/dev_qcontrols.py` `f8336d1af12eba00bdceba63df5ed0bcd6a84819ccc7119939737959d1f0bc06`, into `dev/runs/20261127T182327Z/`, its `dev_qcontrols.out` `c5b9f263b012e7373ff10dfcdbcb3802494c1b379df5f7f645abf4d14a6f6fba`: 5 of 5.
+- **Its sizes:** development seed 7300606, on those floors, at the same sizes.
+- **What ran:** every context, each of its controls, with a bool verdict. Each passed but control 9's drift in the rigid families' context.
+- **Control 9's drift** failed in `R3`, at 1.07e-02 to 1.14e-02 of the largest oscillation at five of the six steps, over this run's T9 = 100; `R1`'s ran from 9.5e-04 to 2.9e-03. That is the development duration, not the code. Over a tenth of T9, a pure oscillation at the rigid wave's radial frequency, (4ω² + 2κ)^(1/2), moves the two tenths' means apart by at most 4/(ω_r T9/10) of its amplitude. In `R3`, at 6.16, that is 0.065 over 100 but 0.0032 over the registered 2,000; in `R1`, 0.0047 over 2,000, the prototype's reading 8.
+- **Control 6's copy** of the read agreed with `controls.perturbed_run` at `h₀`.
+- **The arm:** the kick at half its factor at `h₀` in `R1` leaves a frequency outside `b + 2|e(h₀)|` of its exact value.
+
+**What they read:** development states alone, at sizes and durations the terms do not register, and no member or stored record. They ran on the prototype's `controls.py`, `timearm.py` and `fftcubic.py`, at the SHA-256s its `SHA256SUMS` lists.
+
+## 26. Runs that entry 25 does not name, piece 2's review packet run elsewhere, and two corrections to entry 25 (2026-11-27T19:38:41Z)
+
+**A console read that entry 25 does not name,** at 18:19Z on 2026-11-27, which kept no file: the instrument's slot names and its quaternionic slots, `group2i.SLOTS` and `SPINORIAL`. Run without `-B`, it wrote bytecode caches into the prototype's folder and into M8.16.1's `instrument/`. Both were ignored by git and in no packet, and both were removed the same day.
+
+**Runs outside this session.** From piece 2's review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- `dev/dev_dry.py` once: 5 of 5, its 117 floors at most 6.0 × 10⁻¹⁴;
+- `dev/dev_qcontrols.py` in part, stopped by that review's limit during the common gates' control 9, before the rigid families' context;
+- `dev/dev_durations.py` once: 4 of 4;
+- `dry.check_ceilings` on synthetic changes to the smoke's ceiling table, each accepted: a free mode's ceiling removed while another level of its slot kept its own; a rigid key renamed; a reversibility ceiling set to NaN; a member's charge ceiling set to 10³⁰;
+- on another machine, the 41 durations recomputed from the stored records' JSON, apart from the loader.
+
+None evolved a member or read the rigid families with the cubic on.
+
+**What those reviews found,** each confirmed here by reading the code:
+- the charges' floor runs counted steps at the free-field step, took the read with the most steps rather than the longest duration, and kept one slot for each cutoff;
+- `check_ceilings` held the table's slots and cutoffs, not its keys or values;
+- a control that fails leaves its dependants, controls 7 and 8 on control 4's runs and control 9's drift on control 5's, to run on incomplete records;
+- entry 25's controls' smoke read the rigid families at the registered point, as below.
+
+**Entry 25's rigid context, against the split.** Its parameters kept the prototype's `kappa = 1.0`, so its controls' smoke read the rigid families at `‖φ‖² = 1`, the registered point, at `N = 12`. It did so through controls 5 and 6, control 9's drift and the halved-kick arm, with the cubic on.
+- **What the terms allow:** their split reads the rigid families in development only at `‖φ‖²` = 0.5 and 2, at `N = 16` and 24, never at 1 at any cutoff. So entry 25's "development states alone" is wrong for that context.
+- **Why the seal holds:** `N = 12` is no registered cutoff, and nothing was changed after these readings.
+- **What it repeats:** the prototype's registered controls read these families at `‖φ‖² = 1` and `N = 12`. Control 5's continuum errors at t5 there repeat that record in `R1` and `R3`, within about 10⁻⁹ relative at every step it holds, on an `h₀` the same to round-off.
+- **What it read beyond that:** control 6 passed in `R1` and `R3`, control 9's drift failed in `R3` at `T9 = 100`, and the halved kick left a frequency outside its bound.
+- **Its dry run** took the rigid floors there with the cubic off. Those runs are free waves of a single-level development state, which the split's "single-level states from development seeds" admits.
+
+**Entry 25's reading of control 9's drift, restated.** The failure is consistent with the shorter development duration, and the pure-oscillation estimate there explains its scale. The registered-duration result remains unmeasured, and the criterion stands as the terms fix it.
+
+**Kept before the change,** since piece 2's second version changes the files entry 25 names:
+- `qcontrols.py`, `08cf6dcc489743ee44e222f7bc7c7072048e9f7305a9e7f5fd1b5f4abcb5d786`, kept in `dev/entry25_as_run/qcontrols.py`;
+- `dry.py`, `8a5578cf85db37777e6e6ac1f6a2e9d31bf3ba799a8d87b92f3e772dba1de67b`, kept in `dev/entry25_as_run/dry.py`;
+- `dev/dev_dry.py`, `55d170f8a060f86853a5510822a0e6a2353e27915a2994da771b3142e3a9eb63`, kept in `dev/entry25_as_run/dev_dry.py`;
+- `dev/dev_qcontrols.py`, `f8336d1af12eba00bdceba63df5ed0bcd6a84819ccc7119939737959d1f0bc06`, kept in `dev/entry25_as_run/dev_qcontrols.py`.
+
+Nothing ran for this entry.
+
+## 27. Piece 2's second version: the members' coverage, the tables held whole, the failures and the split (2026-11-27T20:44:58Z)
+
+**Three console reads that entry 26 does not name,** each keeping no file:
+- at 19:37Z and 19:38Z on 2026-11-27, control 5's rows in the prototype's registered record, `record/05_c5.json`, beside those of entry 25's controls' smoke: their `h₀` and their continuum errors at t5, the comparison entry 26 reports;
+- at 19:42Z, the types of `lam` and `eps_reached` at one stored point of P5 at `N = 16`, for `dry.step_bound`.
+
+**`qcontrols.py`** `ef38ccd26993ac4ee8ec254880bed27119945284e37de7c73c062e6efae4bfb3`, its second version:
+- **The ceilings:** a floor that is not a finite number at least zero is refused, never passed through `max()`.
+- **The split:** controls 5 and 6 hold it before any evolution, by `require_split`. Development reads the rigid families only at `‖φ‖²` = 0.5 and 2, the registered run only at the rigid point, 1, and either only at `N = 16` and 24.
+- **The failures:**
+  - Controls 7 and 8 run only on control 4's whole runs, and control 9's drift only on control 5's. Otherwise each is skipped and recorded so.
+  - `run_context` runs one context, and with `stop_on_failure` ends it at its first failure, as the registered driver will call it. `run` is for development runs alone.
+
+**`dry.py`** `852d8e46eb0ca56a811817cff4cdc6cd22bf4d8369c3a43f943ed33879e14640`, its second version:
+- **The members' coverage,** `coverage`: one charges run for each member slot and cutoff, nine in all.
+  - Each lasts the longest duration of any read there and steps at the smallest step any read there takes, so it reaches every read's step count there.
+  - Each read's step is its `h₀` by `step_bound` over its finest ladder step. `step_bound` is the design's § 5 bound on pinned stationary information.
+  - A member's carrier, `(c₀, i√λ c₀)`, has `H(0) = λε − V₄`, at most `λε`, since `V₄ = ¼∫|ψ|⁴` is at least zero and `e c₀ + cubic(c₀) = λc₀` (DERIVED). The bound takes `H(0)` a tenth above that, `COVER_MARGIN`, for the perturbation (INFERRED).
+- **The check before a registered evolution,** `check_coverage`, refuses a run longer or finer than its coverage, or a slot and cutoff with none.
+- **The members' floors and ceilings** are keyed by slot and cutoff.
+- **The tables:** `check_floors` and `check_ceilings` hold their exact keys, every value a finite number at least zero, and each ceiling its own floor's.
+- **The docstring** says why the rigid floors lie inside the split.
+
+**The coverage,** `dev/dev_coverage.py` `81f47adb0398b548e75c46cb230af67acbbee6dbaf527c4241a790b8a41cbb06`, into `dev/runs/20261127T194512Z/`, reading the stored records alone, its `dev_coverage.out` `6309f09b75f92a1224564fd693e049dd10266bc31ef0cdfd81cde310d2039ec4`: 6 of 6.
+- **The nine runs** last from 266.0 to 6,721.6 time units and take from 11,602 to 6,559,640 steps.
+- **Every one of the 41 reads' bounds** lies below its free-field step, at most 0.922 of it.
+- **The duration and the step count apart:** at `R2` and `N = 24`, the longest read, C2b at `ε = 0.25`, differs from the read with the most steps, C2b at `ε = 2`, and the coverage reaches both.
+- **The check:** `check_coverage` admits a run inside its coverage, and refuses a finer step and a longer duration at `R4` and `N = 24`. It also refuses a slot and cutoff with none, `R3` at 16.
+- **The arm,** the coverage at the free-field step, turns the first check red.
+
+**The dry run's smoke,** `dev/dev_dry.py` `a11eddbd6cbc01e317d30a40ffc02b0411422937c75963445d2b1239c1c3c8b7`, into `dev/runs/20261127T194535Z/`, its `dev_dry.out` `bc348940f2249cd6f9ba91b98e36c150e540eaf8371d3d71ec6c633d81458ee8`: 13 of 13.
+- **Its sizes:** development seed 7300505, as entry 25's, with the multi-level states and the cubic's floors at `N` = 8 and 12. The rigid floors are at `N = 16`, at `‖φ‖² = 0.5` and again at 2 in a context of their own. The members' charges are in `R2`, `R4` and `R5` at 12, 20,000 steps each, observed every 32.
+- **Its floors:** all 155 lie between 0.0e+00 and 6.49e-14, so every ceiling there is 10⁻¹⁰. They pass `check_floors` at both points, and their ceilings pass `check_ceilings`.
+- **The arms:** 10 refused:
+  - a plan with one run's cubic on, before any context is made;
+  - ceiling tables with a multi-level cutoff gone, a member's slot gone, a free mode's ceiling gone while another level of its slot keeps its own, a rigid key renamed, a reversibility ceiling of NaN, or a member's charge ceiling of 10³⁰;
+  - a step's rigid floor gone, and an energy ladder holding NaN;
+  - `qcontrols.ceiling` on NaN, a negative, a bool and infinity.
+- **Its floors' files,** `dev/runs/20261127T194535Z/out/floors.json` `075da4887920d101a8716d83e4d706a015652d4adb1a9e1b1d73c1561ecc56dc` and `dev/runs/20261127T194535Z/out/floors_kappa2.json` `2531a2a92f880a33a2b93ea75b371e14c023358bebc24813f4dfc354a5d0bcb7`, are the controls' smoke's inputs.
+
+**The controls' smoke,** `dev/dev_qcontrols.py` `44634a3e656564b3ff25fb5b6bcf0fffe61518ab7fadcca5909828607947d511`, into `dev/runs/20261127T194604Z/`, its `dev_qcontrols.out` `e1b40727140900e33250a95d636661765861f75ec24c681925e85ac8b5d8553e`: 9 of 9, in about 52 minutes.
+- **Its sizes:** development seed 7300606, on those floors. Every context ran at `‖φ‖² = 0.5`, the rigid families' at `N = 16`; then the rigid context ran again at 2.
+- **What ran:** every context, each of its controls, with a bool verdict. Each passed but control 9's drift in the rigid context, at both points. Control 5's matched waves stood at 3.0 × 10⁻¹⁴ to 7.9 × 10⁻¹⁴ against ceilings of 10⁻¹⁰, and control 6 passed in `R1` and `R3` at both.
+- **Control 9's drift** failed at 8 of its 24 readings over this run's `T9 = 100`. Its records, `09_c9.json` in each rigid context's folder, give each reading's largest oscillation and floor.
+  - **Six sit far above their floors,** more than a thousand floors each, where drift over the largest oscillation is nearly the same at every step: `R1` at `h₀` at 2, 1.13 × 10⁻²; and `R3` at `h₀` to `h₀/16` at 2, 2.49 × 10⁻² to 2.70 × 10⁻².
+    Each lies inside its slot's pure-oscillation scale over this duration, `4/(ω_r T9/10)` at the radial frequency `ω_r = (4(λ₀ + κ) + 2κ)^(1/2)`: 0.082 in `R1` and 0.060 in `R3` at 2.
+  - **Two sit at the floor,** at `h₀/32`:
+    - `R3` at 0.5: a drift of 1.06 floors against an oscillation of 11.7 floors, 9.03 × 10⁻², above that slot's scale of 0.068;
+    - `R1` at 2: 0.62 floors against 33, 1.87 × 10⁻².
+
+    Their scale is round-off's, not the duration's.
+  - **The rest pass:**
+    - at 0.5, `R1` from 1.59 × 10⁻³ to 6.30 × 10⁻³, its `h₀/32` unread at 3.8 floors, and `R3` from 1.50 × 10⁻³ to 2.22 × 10⁻³;
+    - at 2, `R1` at `h₀/2` to `h₀/16` from 7.62 × 10⁻³ to 9.61 × 10⁻³, and `R3` at `h₀/32`, 1.72 × 10⁻³.
+- **The arms:**
+  - the kick at half its factor at `h₀` in `R1` leaves a frequency outside `b + 2|e(h₀)|` of its exact values, 3.741657 and 3.872983, which are `2Ω` and the radial frequency at 0.5;
+  - a development rigid context at 1, and one at `N = 12`, are each refused before any evolution, and so is `qcontrols.run` called as the registered run;
+  - stand-ins, with no evolution:
+    - control 4 run past `C̄` keeps its cause, controls 7 and 8 are skipped and control 9 runs; with the stop, the context ends at control 4;
+    - control 5 run past `C̄` leaves control 9's drift skipped; with the stop, the context ends at control 5.
+
+**A console read after the run,** at 20:40Z, keeping no file: control 9's drift rows in the prototype's registered record, `record/09_c9.json`, at `T9 = 2,000`, `κ = 1` and `N = 12`, on its ladder `h₀` to `h₀/16`. Every row passed. At `h₀/16` the splitting's drift was 0.44 and 0.58 floors in `R1` and `R3`, against oscillations of 355 and 137 floors.
+
+**What this leaves open.** In both runs the drift at a step whose oscillation stands within a few hundred floors is about a floor or less. There, `10⁻²` of the largest oscillation is reached only above about a hundred floors, while the drift is read from ten. Whether the registered ladder, to `h₀/32` at `N = 16` and 24 over 2,000, reads a step in that band is not measured (OPEN). The criterion stands as the terms fix it.
+
+**The cost,** `dev/dev_cost.py` `951d1a2aee25334134b6e21d7d08c36a38a76679064c345da103d6b8e19e1f99`, into `dev/runs/20261127T194614Z/`, its `dev_cost.out` `04ebee5ee55c8783a522f2f38deb993ceb2cb6f95b49eada31fc737e01060450`. It evolves nothing: it prices the schedules `qcontrols.py` and `dry.py` now run on the per-step times of entry 24's timing run, under that run's conditions.
+- **In all:** 675.1 core-hours: 176.3 for the controls, 18.2 for the dry run and 480.6 for the members' runs, at least 168.8 hours of wall time at four single-thread jobs.
+- **The longest single context,** the rigid families' at `N = 24`, takes 157.2 core-hours on one job, as today's code runs it.
+
+INFERRED throughout.
+
+**What they read:** the rigid families only at the split's development points, `‖φ‖²` = 0.5 and 2 at `N = 16`. Otherwise they read development states, and the stored records for the coverage. No member was continued or evolved. They ran on the prototype's `controls.py`, `timearm.py` and `fftcubic.py`, at the SHA-256s its `SHA256SUMS` lists.
+
+## 28. Piece 2's third version: the charges run held to what it ran, the carrier's energy restated, a skip ending its context, and runs elsewhere (2026-11-27T21:33:52Z)
+
+**Runs outside this session.** From piece 2's second review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- `dev/dev_coverage.py` once: 6 of 6;
+- `dev/dev_dry.py` once: 13 of 13, its 155 floors at most 5.37 × 10⁻¹⁴;
+- `qcontrols.run_context` on four stand-in failures of controls 4 and 5, with no evolution;
+- `dry.check_floors` on three synthetic changes to the smoke's charges records, each accepted: a completed step count of zero, a duration of 10³⁰, and a slot changed without its key;
+- read-only work:
+  - a bound on the perturbation's energy increment at all 41 reads, from pinned stationary information, at most 0.0082 % against `COVER_MARGIN`'s 10 %;
+  - the cost rebuilt, 675.1 core-hours;
+  - control 9's drift rows read from the saved records;
+- on another machine, the 41 reads' `m` and `eps_reached` read from the stored records, and control 9's drift rows in the prototype's registered record and in entry 27's smoke.
+
+None evolved a member or read the rigid families with the cubic on.
+
+**What those reviews found,** each confirmed here by reading the code:
+- a charges run's record was held to its floor alone, so a record whose schedule differed from the one `coverage` builds passed `check_floors`, and `check_coverage` trusted whatever schedule it was given;
+- the time arm observes only at whole multiples of `every`, so a nominal duration fixes neither a run's final time nor its observations;
+- entry 27's carrier energy wrote `ε` where the norm squared belongs. The instrument's `ε` is the continuation parameter, `λ − λ₀` (`branches.continue_to`), and `m = ‖c₀‖²` is stored apart;
+- a skipped control named no first failure, so a context that skipped one could return with none named;
+- a registered caller could leave `stop_on_failure` off.
+
+**Entry 27's carrier energy, restated.**
+- A member's carrier has `H(0) = λm − V₄`, at most `λm`, with `m = ‖c₀‖²` the stored record's, since `Σe|c₀|² = λm − 4V₄` and `V₄` is at least zero (DERIVED).
+- `λε` bounds it because `m` lies below `ε` at every registered read, from 0.7364 to 0.9996 of it, by this entry's coverage run.
+- `coverage` now refuses a read where it would not.
+
+**Entry 26's note on the split, made plain.** No registered point, `‖φ‖² = 1` at `N = 16` or 24, was evolved. Nevertheless, entry 25's development at `‖φ‖² = 1` and `N = 12` lay outside the answer of 2026-11-22, which admits development at 1 at no cutoff. Its procedural disposition rests with the maintainer.
+
+**Kept before the change,** since piece 2's third version changes the files entry 27 names:
+- `qcontrols.py`, `ef38ccd26993ac4ee8ec254880bed27119945284e37de7c73c062e6efae4bfb3`, kept in `dev/entry27_as_run/qcontrols.py`;
+- `dry.py`, `852d8e46eb0ca56a811817cff4cdc6cd22bf4d8369c3a43f943ed33879e14640`, kept in `dev/entry27_as_run/dry.py`;
+- `dev/dev_coverage.py`, `81f47adb0398b548e75c46cb230af67acbbee6dbaf527c4241a790b8a41cbb06`, kept in `dev/entry27_as_run/dev_coverage.py`;
+- `dev/dev_dry.py`, `a11eddbd6cbc01e317d30a40ffc02b0411422937c75963445d2b1239c1c3c8b7`, kept in `dev/entry27_as_run/dev_dry.py`.
+
+**`qcontrols.py`** `d1f76e72cab28d3d28057900120bcd47d3a1182e469b8bf3b81a6ee80f17d8ce`, its third version: `run_context` names the first control that does not pass, a failure or a skip. With `stop_on_failure` it ends the context there, and a registered call without the stop is refused before any context is made.
+
+**`dry.py`** `608a2dba677ff005fa44d7cae9ef26224132d3d13359a5ecec7dffc3178b7ccd`, its third version:
+- **The coverage:** each charges run lasts the longest read's duration and one free-field step more.
+  - The free-field step bounds every read's `h₀`, so a member's run rounded up to whole steps, or to whole observation blocks of `h₀`, still ends inside it.
+  - `coverage` refuses a read whose `m` exceeds its `ε`.
+- **The record:** `floor_charges` counts the observations its run completes. `check_floors` holds each charges record to its schedule: field for field and of the same type, its key its own slot and cutoff, and its observations the schedule's.
+- **The check before a registered evolution:** `check_coverage` takes the dry run's charges table, with the evolution's actual integer step count and step. It refuses a run that steps finer, or ends later, than the completed run.
+- **The rigid floors** keep the energy's drift with the cubic off beside its maximum, a diagnostic no ceiling reads.
+- **The docstring** states the carrier's energy with `m`.
+
+**The coverage,** `dev/dev_coverage.py` `5d80657299ed0bf180c93d55723941f2283dd43dfac863cabc1ff9d305ddcfcb`, into `dev/runs/20261127T213115Z/`, reading the stored records alone, its `dev_coverage.out` `0f84df4accc734ebfae8b94edbf88ca114a927929d77a9ee896f4457610b2ff0`: 10 of 10.
+- **The nine runs** take from 11,604 to 6,559,702 steps, the margin adding at most 62 to any.
+- **Every read's `m`** lies below its `ε`, from 0.7364, the hexagon at `ε = 1` and `N = 16`, to 0.9996, C2a/R5 at `ε = 2` and `N = 32`.
+- **`check_coverage`,** on a completed record at `R4` and `N = 24`:
+  - it admits the longest read's own run, and that read run at the free-field `h₀` over its finest step, rounded up to a whole observation block, which ends past the longest duration;
+  - it refuses a finer step, a run one step past the record's end, and step counts that are not whole numbers;
+  - it refuses a slot and cutoff with no record.
+- **The arms:** the coverage at the free-field step; a read whose `m` exceeds its `ε`; and a record without the margin, against the observation-aligned run.
+
+**The dry run's smoke,** `dev/dev_dry.py` `9485c00ff08631d51ff43c8b996d5045f90d04fc3fb87e9f9a5b9f94d0d75d63`, into `dev/runs/20261127T213131Z/`, its `dev_dry.out` `7f1318bf392b7fc9572d18c90006b28d006bd9f8a9bee146426863adb37d0d5d`: 18 of 18.
+- **Its sizes:** entry 27's, its three charges runs, with no margin, as their own schedule. Each completed its 625 observations.
+- **Its floors:** all 179, the 24 rigid drifts among them, lie between 0.0e+00 and 6.49e-14, so every ceiling there is 10⁻¹⁰.
+- **Five arms are new,** each refused by `check_floors`:
+  - a rigid floor's drift of NaN;
+  - charges records with a completed step count of zero, a duration of 10³⁰, a slot that differs from its key's, or one observation short.
+- **Its floors' files,** `dev/runs/20261127T213131Z/out/floors.json` `eb39e7725e95adce3be39540a8ac61208b1bbe5ee91f65c6138c517f4195a84a` and `dev/runs/20261127T213131Z/out/floors_kappa2.json` `f6b426d2a97a1a7f0a1b98f521c7345b7c0668b86d130a77d62d3a2454e34c95`.
+
+**The interface,** `dev/dev_interface.py` `53f1f88d1f2c81387c1dc80e76fb748c791b1befb4e8cb20608d37d288a69733`, into `dev/runs/20261127T213157Z/`, on stand-in controls with no evolution, its `dev_interface.out` `67b2d53ea970260d0e14d4fab3213679b7785bda750420ca430e7ffebc490459`: 5 of 5.
+- **Control 4 run past `C̄`:** its cause is kept, controls 7 and 8 are skipped and control 9 runs; with the stop, the context ends at control 4.
+- **Control 5 run past `C̄`:** control 9's drift is skipped; with the stop, the context ends at control 5.
+- **A control 4 that passes with its runs incomplete:** controls 7 and 8 are skipped and the first skip is named; with the stop, the context ends at it.
+- **The registered calls:** one without the stop is refused before any context is made, and `qcontrols.run` refuses a registered call.
+
+**The cost,** `dev/dev_cost.py` `951d1a2aee25334134b6e21d7d08c36a38a76679064c345da103d6b8e19e1f99`, unchanged, into `dev/runs/20261127T213208Z/`, its `dev_cost.out` `04ebee5ee55c8783a522f2f38deb993ceb2cb6f95b49eada31fc737e01060450`. On entry 24's timing, it gives 675.1 core-hours, as entry 27's run does; the margin changes no total or context it prints. INFERRED.
+
+**What they read:** development states alone, at sizes and points the terms do not register, and the stored records for the coverage. None read a rigid family with the cubic on, and none continued or evolved a member. They ran on the prototype's `controls.py`, `timearm.py` and `fftcubic.py`, at the SHA-256s its `SHA256SUMS` lists.
+
+## 29. Piece 2's third review: its runs elsewhere, entry 28's sentence said exactly, and the floors' JSON round trip (2026-11-27T22:00:48Z)
+
+**Runs outside this session.** From piece 2's third review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- `dev/dev_coverage.py` once: 10 of 10;
+- `dev/dev_dry.py` once: 18 of 18, its 179 floors at most 5.37 × 10⁻¹⁴;
+- `dev/dev_interface.py` once: 5 of 5, on stand-ins with no evolution;
+- `dev/dev_cost.py` three times: twice stopped at its arguments, a timing file missing or wrong, before any computation; once with an output byte for byte entry 28's;
+- read-only work: the time arm's observation semantics, the coverage's validation and the development record;
+- on another machine, entry 28's dry smoke's `floors.json` read, its twelve rigid drifts at `N = 16` from 0.02 to 1.00 of their maxima.
+
+None evolved a member or a rigid family. One script, prepared on another machine to try this entry's round trip, was declined there before it ran.
+
+**Entry 28's sentence on its runs elsewhere, said exactly.** Where entry 28 says "None evolved a member or read the rigid families with the cubic on.", it should say: None evolved a member or a rigid family. The drift rows with the cubic on were read from saved records alone.
+
+**The floors' JSON round trip,** `dev/dev_roundtrip.py` `4c473a701655112de59b8e3b746e5f785a9ead2d16ffb3993dcf9ab72089d920`, into `dev/runs/20261127T220018Z/`, with no evolution, its `dev_roundtrip.out` `429890a2a4f3133748322b7a49fd8658af8a0850b5aae77a9c0c4e9a9b414d32`: 4 of 4. `write_guard.py` will read the dry run's floors back from their file, and `check_floors` compares each schedule field's type as well as its value.
+- **The registered schedule,** `dry.coverage` at the terms' reads: every field of its nine runs and 41 reads is a plain Python value, and it passes through JSON unchanged, field for field and type for type.
+- **Entry 28's development floors,** read back from its `floors.json` and `floors_kappa2.json`: whole at both development points, with their ceilings.
+- **The arm:** the development schedule with one step count a numpy integer, which `check_floors` refuses against the read-back record.
+
+It ran on `qcontrols.py`, `dry.py` and `dev/dev_dry.py` as entry 28 names them. It read the stored records for the coverage and entry 28's development floors, and nothing else.
+
+## 30. The timing run on mains power, and the cost on it (2026-11-29T14:15:25Z)
+
+**The conditions.** Mains power, the battery charged, and Low Power Mode off on the adapter, as `pmset` read them at the start and at the end, with no thermal or performance warning recorded. Python 3.13.13, numpy 2.5.0 and scipy 1.18.0 on macOS 15.8.2, the versions the prototype's record lists.
+
+**The timing run again,** `dev/dev_timing.py` `04ee9fbcd7f5bf7719b77f8e6e019c0b47b3bf78d12d5e1567e8ffbd710a9956`, entry 24's, unchanged, into `dev/runs/20261129T141126Z/`, its `dev_timing.out` `33dc826458f0bd1645bcf4e386081406ad5582e65c1fd81c941ded18200ca267`. Launched as entry 24's was, it measured the same 13 slots and cutoffs from development seed 7300404, each in its own process, one after another. It ran on the prototype's `controls.py`, `timearm.py` and `fftcubic.py`, at the SHA-256s its `SHA256SUMS` lists, with `loader.py` as entry 24 names it and `score.py` as entry 22 names it. No member was continued or evolved.
+- **One step of the splitting** with the FFT cubic took 3.5 to 7.9 ms at `N = 16`, 40 to 78 ms at `N = 24` and 47 to 96 ms at `N = 32`; with the cubic off, 5 to 8 µs.
+- **Against entry 24's run:** each step took 0.49 to 0.60 of its time there, and each diagnostics call 0.43 to 0.72. The steps the design's formula gives are the same at every slot and cutoff.
+- **Against the prototype's control 10,** which entry 24 cites at 5.7 and 59.5 ms per step in `R4` at 16 and 24: 6.36 and 57.83 ms. The factor of about two that entry 24 found against that record is gone on mains power.
+- **The cost it prints,** by entry 24's count: 101.9 core-hours for the controls, 1.1 for the dry run and 165.3 for the members' runs at the free-field step, 268.3 in all, where entry 24's run printed 472.2.
+
+**The cost on it,** `dev/dev_cost.py` `951d1a2aee25334134b6e21d7d08c36a38a76679064c345da103d6b8e19e1f99`, unchanged, into `dev/runs/20261129T141322Z/`, its `dev_cost.out` `a1b885f3cc51b28dc1ced629dc8d3d9c165b8c976a0532527e30f7faf20144a6`. It evolves nothing: it prices the schedules that `qcontrols.py` and `dry.py`, as entry 28 names them, now run, on this run's per-step times.
+- **In all:** 383.0 core-hours: 102.1 for the controls, 11.1 for the dry run and 269.8 for the members' runs, at least 95.7 hours of wall time at four single-thread jobs. On entry 24's timing, entry 28's run gives 675.1: 176.3, 18.2 and 480.6.
+- **The longest single context,** the rigid families' at `N = 24`, takes 91.4 core-hours on one job, as today's code runs it, where entry 28's run gives 157.2.
+
+INFERRED throughout.
+
+**Not measured here.** Each measurement ran alone. The dry run and the registered runs put four single-thread jobs on the four performance cores at once, for hours, and a job's per-step time under that load is not measured. The wall times above take it to be a job's time alone.
+
+## 31. The full dry run's launcher, its smoke, and the full dry run started (2026-11-29T15:10:34Z)
+
+**The launcher,** `dev/dev_dry_full.py` `002c2d62f758460fd9b7b7a0331ae04fecde711f4fad371db5bada3708f9bbde`. It runs `dry.py`'s parts as `dry.dry` runs them, in four single-thread jobs instead of one process, and merges them in `dry.dry`'s order:
+- **its plan:** `dry.plan`'s specs, held to `dry.check_plan` before any context is made, with the cubic's algebraic floors beside them. Each part goes to one of four jobs, longest first, by entry 30's INFERRED core-hours. The parts, the jobs, the code's SHA-256 and the environment are written once into `plan.json`;
+- **each job:** its parts, cheapest first, each by the call `dry.dry` makes for it, in contexts of the job's own, the rigid floors' one for each cutoff, the cache cleared after each part. Each part's floors are written once into `parts/`, with its wall time;
+- **its merge:** the parts assembled as `dry.dry` assembles them, written once into `floors.json`, read back and held to `check_floors` and `check_ceilings`; then the ceiling table, written once into `ceilings.json`.
+
+A job or a merge refuses a plan whose parts, jobs or code differ from its own. Each job sets one BLAS thread before numpy loads, as the prototype's `controls.py` does.
+
+**A console read first,** at 15:07Z, keeping no file: the launcher's parts and jobs at both points, through its own functions. It read the stored records for the coverage; it made no context and evolved nothing.
+
+**The smoke,** into `dev/runs/20261129T150751Z/`, its `SHA256SUMS` `9fc02fb30175b87b8d4afc7ff5fc9894189bbce22b055c89dd0307dd23296cca` over its 31 files: the launcher at `dev/dev_dry.py`'s sizes, schedule and development seed 7300505. Its plan, its four jobs and its merge each ran in a process of its own, one after another.
+- **Its parts:** 21, over the four jobs. Every job and the merge exited cleanly.
+- **Its `floors.json`** `eb39e7725e95adce3be39540a8ac61208b1bbe5ee91f65c6138c517f4195a84a` is byte for byte entry 28's `dev/runs/20261127T213131Z/out/floors.json`, written by `dry.dry` in one process. So the split changed no floor there.
+- **Read back,** the merged floors pass `check_floors`, and their ceiling table passes `check_ceilings`: its `ceilings.json` `d7ec6c03d718e9c9854faf466262d92565082305c362b7d6d0b1fedf6f247333`, its `merge.out` `3bdf66cd3383f76b4c65def751742a9cf1864fe53cc59ff03927ef4014215af6`.
+- **Its code:** `dry.py`, `qcontrols.py` and `dev/dev_dry.py` as entry 28 names them, `loader.py` as entry 24 names it, `score.py` as entry 22 names it, `readcore.py` as entry 4 names it, and the prototype's `controls.py`, `timearm.py` and `fftcubic.py` at the SHA-256s its `SHA256SUMS` lists.
+
+**The full dry run, test 1,** into `dev/runs/20261129T150829Z/`, its `plan.json` `ba14299ebba40d388f8700416795ebdfa7b3cb9e8fa2fde11a5b5c463bd9177c`, on the same code:
+- **Its point:** `qcontrols.QREG`'s sizes, the members' charges by `dry.coverage` at the terms' reads, and development seed 7300808, which no earlier run used. Its rigid floors are `dry.py`'s: free waves with the cubic off, at the steps the rigid point's energy sets, so no rigid family is evolved or read.
+- **Its parts:** 39, over four jobs of 2.74, 2.74, 2.74 and 2.97 core-hours by entry 30's estimates (INFERRED). The fourth holds the rigid floors in `R3` at `N = 24` and the members' charges in `R5` at 24.
+- **Its start:** the four jobs at 15:08:47Z, each a single-thread process kept awake by `caffeinate` on its own command line, on mains power with Low Power Mode off.
+
+Its results go in a later entry.
+
+## 32. The full dry run's results (2026-11-29T15:16:13Z)
+
+**The run,** `dev/dev_dry_full.py` as entry 31 names it, into `dev/runs/20261129T150829Z/`, its `SHA256SUMS` `a1d1dd06d5f52a409d1f26fcc4fc12bbb4d77511e19804eb990b716066c01d4a` over its 49 files:
+- **The four jobs** wrote all 39 parts between 15:08:47Z and 15:13:54Z, each on its first attempt, with no exception: 717.2 core-seconds over 5.1 minutes of wall time. Job 1 took 5.1 minutes, job 2 3.1, job 3 2.5, and job 4 75 seconds.
+- **The merge,** its `merge.out` `c67b22dd3aa53c831ce2b62c64cb8e29c1ca041a7aec34675626c70a1b910579`, wrote `floors.json` `8fdc8d24a1f0fdc270e191964a26cb725ae9660b8d9af339e47096bf5b9691f0` and `ceilings.json` `4b70f84f1fa7e9d3aca11854feb585f43fb78176c372b752f1bc406b236a9545`, each once. Read back from its file, the floors pass `check_floors` against `dry.coverage`'s schedule at the terms' reads, and their ceiling table passes `check_ceilings`.
+
+**The floors,** all 287 with the cubic off:
+- **the multi-level states,** `R1` to `R5` at `N = 16` and 24: at most 1.64 × 10⁻¹⁴;
+- **the rigid floors,** `R1` and `R3` at 16 and 24, at each of the ladder's six steps:
+  - the matched wave, from 2.79 × 10⁻¹³ to 1.03 × 10⁻¹²;
+  - the continuum-started wave's state error at t5, from 2.66 × 10⁻¹⁵ to 2.57 × 10⁻¹⁴;
+  - its energy's largest relative change, from 1.48 × 10⁻¹⁴ to 1.60 × 10⁻¹³, and that change's drift over the run, from 2.77 × 10⁻¹⁶ to 9.52 × 10⁻¹⁴;
+- **control 3's free modes,** 52 levels: at most 4.37 × 10⁻¹⁶;
+- **the members' charges,** one run at each of the nine member slots and cutoffs, every observation of its schedule completed: from 1.13 × 10⁻¹⁵ to 7.13 × 10⁻¹⁴;
+- **the cubic's algebraic floors,** 15: at most 4.53 × 10⁻¹⁵.
+
+**The ceilings,** 95 of them, are every one the base, 10⁻¹⁰: ten times the largest floor, 1.03 × 10⁻¹², lies below it.
+
+**Against entry 30's cost:** the run took 12.0 core-minutes, where that count gave 11.1 core-hours, a factor of about 55. The count priced each observation at one diagnostics call, the energy and the charges with the cubic on, which `dev_cost.py` calls an upper bound for the dry run's charges-only observations. In `R5` at `N = 24`, the charges run took 15.2 s over 151,451 steps, each observed, about 0.1 ms a step with its observation, where entry 30 timed a diagnostics call there at 46 ms. The controls' and the members' runs observe the energy with the cubic on, which that call measures, so their counts are not loosened the same way (INFERRED).
+
+**For the review of these floors,** each rigid slot, cutoff and step keeps the energy's largest change and its drift beside the matched wave's floor, its step and its step count: the cubic-off side of entry 27's question on control 9's drift near the floor.
+
+These floors and ceilings are test 1's values for `FROZEN.json`, to be reviewed before the go.
+
+## 33. Control 9's drift near the floor at the registered sizes, estimated from stored records (2026-11-29T15:44:24Z)
+
+**The table,** `dev/dev_drift_table.py` `7134cdeffcaef1094caf05af0934d926386808eeeb58cbb7e0bbc0b7d90f7a4f`, into `dev/runs/20261129T154224Z/`, its `dev_drift_table.out` `be88959f5c8587515eef0b1cd9610e54c5fd8c28c16e501e1f0c804d2774fd1b`. It evolves nothing. It reads entry 32's `floors.json`, the prototype's registered record `record/09_c9.json` `e4a590cac6968e84e85e536e2894b163e028e66a08ff9e256f5747fdbfd8d4f9`, and control 9's records from entry 27's controls' smoke at `N = 16`, `dev/runs/20261127T194604Z/out/gates_rigid_16/09_c9.json` `0d4d88b6cff1ec3a4c0a7c0e2b6705ddcc9c22287eb15392843f5b991acbfc7a` at `‖φ‖² = 0.5` and `dev/runs/20261127T194604Z/out/kappa2/gates_rigid_16/09_c9.json` `befb29ce84393e71c1f5da6b4532caf5f2502b148397e237a867b3121acaa769` at 2.
+
+For each rigid slot, cutoff and step it gives what control 9's drift reads: the cubic-off floor of the continuum-started wave's energy, `F`; its cubic-off drift, `D₀`; an estimate of its largest oscillation with the cubic on, `A_est`; `A_est/F`, against the ten floors above which control 9 reads a step; and `D₀/(0.01 A_est)`, against the line a read step's drift is held to.
+
+**The estimate (INFERRED):** `A_est = C h⁴`, at the rigid point over 2,000 time units, at the dry run's steps.
+- **`C`** is the median of `A/h⁴` over the prototype's five steps at `N = 12`: 2.968 × 10⁻² in `R1` and 2.027 × 10⁻² in `R3`. There the oscillation falls by 15.97 to 16.22 at each halving of the step.
+- **It takes `C` as independent of `N`.** No record holds the rigid point at `N = 16` or 24.
+- **The check:** at `N = 16`, the smoke's `C` at 0.5 and at 2, over 100 time units, has a geometric mean of 1.026 of the record's `C` at 12 in `R1`, and 1.043 in `R3`. That mean is the value at 1 if `C` goes as a power of `‖φ‖²`: here its 2.45th power in `R1` and its 2.30th in `R3`.
+
+**What it finds:**
+- **At `N = 16`,** control 9 reads each slot through `h₀/16`. There the oscillation is about 98 floors in `R1` and 96 in `R3`, and the cubic-off drift is 0.80 and 0.74 of the line.
+- **At `N = 24`,** it reads through `h₀/16` at about 13 floors in `R1` and 16 in `R3`, where the cubic-off drift is 8.2 and 4.5 times the line.
+- **At `h₀/32`,** neither cutoff is read.
+
+So if the registered run's drift at `N = 24` and `h₀/16` is of the cubic-off drift's scale, control 9 fails there in both slots, and on the rigid families control 9 is a common gate (INFERRED).
+
+**What it does not settle.** The registered run's state has its own direction on `E0`, so its steps differ from the dry run's a little, and its drift is its own. The cubic-off drift stands in for the round-off drift's scale, not for its value.
+
+## 34. The full dry run's review: its runs elsewhere, a console read, and two of entry 32's descriptions said exactly (2026-11-29T21:20:57Z)
+
+**Runs outside this session.** From the full dry run's review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- the review's check, twice: 19 of 19 each time;
+- the launcher's own `read_plan`, then `check_floors` and `check_ceilings`, on the completed records, read-only;
+- `dev/dev_drift_table.py` once: its output byte for byte entry 33's;
+- `dev/dev_cost.py` once, on entry 30's timing: its output byte for byte entry 30's;
+- read-only work: `floors.json`, `ceilings.json` and the three control 9 records read as JSON; the inherited energy statistics, the rigid floors' construction, control 9's criterion and the launcher inspected.
+
+None evolved a member or a rigid family, and no trajectory of the dry run was repeated.
+
+**A console read,** at 21:20Z, keeping no file: the cubic-off drift over its floor, `D₀/F`, at the 24 rigid steps of entry 32's `floors.json` and the 12 of entry 28's, read as JSON alone. 7 of the 36 lie at or below 0.13 of a floor, the same 7 at or below 0.16, 3 lie above 0.96, and the largest is 1.09.
+
+**Entry 32's floors, described exactly.**
+- Where entry 32 says "The floors, all 287 with the cubic off:", it should say: The 287 recorded calibration and diagnostic values comprise the cubic-off trajectory measurements, including the rigid energy drifts, and the 30 nonzero-cubic algebraic diagnostics. The latter set no trajectory ceiling.
+- Where it says "the continuum-started wave's state error at t5", it should say: the matched wave's state error at t5, used as the round-off reference for the continuum-started convergence test.
+  - `floor_B` takes both state errors from the matched wave, as the prototype's `dry` does, and the continuum-started wave gives the energy's largest change and its drift. Control 5 reads the continuum-started wave's convergence at t5 against these floors.
+  - `dry.py`'s docstring says what entry 32 says. It stays as the dry run ran it, and the next version of `dry.py` takes the correction.
+
+## 35. The control 9 proposal's review: its runs elsewhere, a console read, and entry 33's sentence on the steps said exactly (2026-11-29T22:01:01Z)
+
+**Runs outside this session.** From the control 9 proposal's review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- the proposal's check, twice: 18 of 18 each time;
+- read-only calculations from the stored records: the cubic-off drifts over their floors, the oscillation's coefficients, the cubic-on readings near the floor, the development smoke's verdicts under the proposed line, and the rigid `h₀` across seeds;
+- read-only work: the relevant passages of entries 25 to 34, and the source the proposal cites.
+
+None evolved a member or a rigid family.
+
+**A console read,** at 21:56Z, keeping no file, from the stored records alone:
+- the rigid `h₀` at `‖φ‖² = 0.5` and `N = 16`, from seeds 7300505 (entry 28) and 7300606 (entry 27): the same to the last digit in `R1` and in `R3`;
+- at the rigid point, the full dry run's `h₀` from seed 7300808 against the timing runs' from seed 7300404: the same at every digit the timing prints, at `N = 16` and 24;
+- the cubic-on drifts at steps read below 200 floors: 5, from 0.11 to 1.06 floors;
+- entry 27's pure-oscillation scale over 100 time units: 0.082 in `R1` and 0.060 in `R3`.
+
+**Entry 33's sentence on the steps, said exactly.** Where entry 33 says "The registered run's state has its own direction on `E0`, so its steps differ from the dry run's a little, and its drift is its own.", it should say: The registered run's state has its own direction on `E0`, but its steps are the dry run's: at a given `‖φ‖²` the energy is the same in every direction there, and at 0.5 entries 27 and 28 give the same `h₀` to the last digit from two seeds. Its drift is its own.
+- **Why** (DERIVED, on the premise `setup_B` takes, that every direction on `E0` is rigid with `Ω² = λ₀ + κ`): the cubic there is `κφ`, so the quartic's Euler identity fixes `V₄` by `κ` alone, and `H(0)` and `h₀` are the same in every direction.
+- **`dev/dev_drift_table.py`'s docstring** says what entry 33 says. It stays as entry 33's run ran it, and this entry corrects it.
+
+## 36. The control 9 proposal's second review: its runs elsewhere, and entry 25's control 9 record read (2026-11-29T22:12:32Z)
+
+**Runs outside this session.** From the control 9 proposal's second review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- the proposal's check, twice: 20 of 20 each time;
+- read-only work: the adjudication, the diff, the merged terms, `qcontrols.c9_drift`, the saved answer of 2026-11-22, and entries 25 to 35;
+- entry 25's stored control 9 record, read from an earlier review packet.
+
+None evolved a member or a rigid family.
+
+**A console read,** at 22:11Z, keeping no file: entry 25's control 9 record, `dev/runs/20261127T182327Z/out/gates_rigid_12/09_c9.json` `f1f6d8996b0db941a243bb70ff45a6d5210d21263ffbccb3ad61f9566bb99e11`, which no entry had named by its SHA-256, at `‖φ‖² = 1` and `N = 12` over 100 time units. The same run's `dev_qcontrols.out` is the one entry 25 names. Of the record's 12 readings, under the line as filed and under the proposed one alike:
+- `R3`'s five failures lie at 878 floors and up, with drifts of 1.07 to 1.14 × 10⁻² of the oscillation;
+- the two steps read below 200 floors, at 92 floors in `R1` and 43 in `R3`, pass, with drifts of 0.27 and 0.28 floors;
+- every other step passes.
+
+No verdict changes.

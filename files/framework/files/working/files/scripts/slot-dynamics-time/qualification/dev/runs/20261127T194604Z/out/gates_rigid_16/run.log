@@ -1,0 +1,12 @@
+[      0.0 s] gates_rigid_16: control 5
+[    589.6 s]   R1 strang: matched 5.86e-14; continuum at t5 [4.67e-03, 1.17e-03, 2.91e-04, 7.28e-05, 1.82e-05, 4.55e-06] (ok)
+[   1133.7 s]   R3 strang: matched 2.95e-14; continuum at t5 [3.33e-03, 8.29e-04, 2.07e-04, 5.18e-05, 1.29e-05, 3.23e-06] (ok)
+[   1133.7 s] gates_rigid_16: control 5 pass
+[   1133.7 s] gates_rigid_16: control 6
+[   1227.2 s]   R1 N=16: control 6 pass
+[   1363.5 s]   R3 N=16: control 6 pass
+[   1363.5 s] gates_rigid_16: control 6 pass
+[   1363.5 s] gates_rigid_16: control 9
+[   1363.5 s]   R1 strang: drift [5.91e-03, 6.02e-03, 6.04e-03, 6.30e-03, 1.59e-03, 9.23e-03] of the largest oscillation
+[   1363.5 s]   R3 strang: drift [1.77e-03, 1.58e-03, 1.54e-03, 1.50e-03, 2.22e-03, 9.03e-02] of the largest oscillation
+[   1363.5 s] gates_rigid_16: control 9 FAIL

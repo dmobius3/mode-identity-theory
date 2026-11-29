@@ -1,0 +1,93 @@
+PASS  a passing point on a ladder: outcomes []
+PASS  a failed admission at step 1: outcomes ['failed admission']
+PASS  a run past C-bar: outcomes ['past C-bar']
+PASS  a read missing from the ladder: outcomes ['failed admission']
+PASS  an Unresolved group, by step 8 at h0/32: outcomes ['Unresolved']
+PASS  a failed value, |e_g| over b_g: outcomes ['failed value', 'failed value']
+PASS  a failed value, a ratio of 5: outcomes ['failed value']
+PASS  no eligible ratio: h w_max over the window: outcomes ['no eligible ratio']
+PASS  no eligible ratio: a difference within ten floors: outcomes ['no eligible ratio']
+PASS  eligible on the finer read's floors, not the larger's: outcomes []
+PASS  a failed value: (R3), the sign differs: outcomes ['failed value']
+PASS  a failed value: (R3), the double group's form indefinite at h0: outcomes ['failed value']
+PASS  a failed value: (R2) alone: outcomes ['failed value']
+PASS  a point without a ladder, inside the factor 2 of its dependency: outcomes []
+PASS  a real triple, with no sign read: outcomes []
+PASS  a complex quartet: outcomes []
+PASS  two groups, the first off: every outcome names it: outcomes ['group 0', 'group 0', 'group 0']
+PASS  two groups, the second off: every outcome names it: outcomes ['group 1', 'group 1']
+PASS  every read reported, the residual at the reached amplitude, the next-order floor: steps [1, 8, 16, 32]; residual 24.855619 against 24.855619; next-order floor [3.999999999999837e-05]
+PASS  no next-order value, no residual: a group without a next-order value reports no residual
+PASS  a reference with no groups: outcomes ['failed admission']
+PASS  a record short of a group the reference holds: outcomes ['failed admission']
+PASS  a record carrying a stored centre of its own: outcomes ['failed admission']
+PASS  another point's reference: outcomes ['failed admission']
+PASS  a step read twice, the wrong read first: outcomes ['failed admission']
+PASS  C2b at eps=2 N=24 without its ladder: outcomes ['failed admission']
+PASS  a class misspelt: outcomes ['failed admission']
+PASS  an imaginary group without a sign: outcomes ['failed admission']
+PASS  a floor below zero: outcomes ['failed admission']
+PASS  a bound not finite: outcomes ['failed admission']
+PASS  no N = 16 dependency: outcomes ['failed admission']
+PASS  an N = 16 dependency that failed: outcomes ['failed admission']
+PASS  another point's dependency: outcomes ['failed admission']
+PASS  a large error at N = 24 against its true dependency: outcomes ['failed value', 'failed value']
+PASS  the loader's reference, on P5 and C2a at eps=1 N=16: P5: 3 groups, next-order 3, passed; C2a: 5 groups, next-order 0, passed
+PASS  P5's groups in two stored orders: each allowance by its own spectrum index: stored orders [2, 1, 0] at N = 16 and [2, 0, 1] at N = 24; allowances by index 0: 3.797e-05, 1: 8.899e-05, 2: 0.001971
+PASS  an h0 not finite, as fixed, without a ladder: outcomes ['failed admission']
+PASS  an h0 not a number, below zero or zero, on a ladder: outcomes [['failed admission'], ['failed admission'], ['failed admission']]
+PASS  an h0 ten times the one fixed before the evolution: outcomes ['failed admission']
+PASS  a flag held as a string: outcomes [['failed admission'], ['failed admission'], ['failed admission']]
+PASS  a Krein result out of place: outcomes [['failed admission'], ['failed admission'], ['failed admission'], ['failed admission']]
+PASS  a centre with three components: outcomes ['failed admission']
+PASS  C2a, an R4 member, labelled R2: outcomes ['failed admission']
+PASS  a continuation's failure before any evolution, with no h0 or read: its own reason: outcomes [('failed admission', 'step 1: the continuation stopped at eps = 0.62 of 1')]
+PASS  a run past C-bar, its ladder short: past C-bar alone: outcomes ['past C-bar']
+PASS  a failed admission naming no reason: outcomes [['the record: its failed admission names no reason'], ['the record: its failed admission names no reason']]
+PASS  a number held as a bool: outcomes [['failed admission'], ['failed admission']]
+PASS  every slot QUALIFIED: QUALIFIED in R1, R2, R3, R4, R5.
+PASS  a common gate failed: the run stops, every slot NOT QUALIFIED: The run stopped at a common gate. NOT QUALIFIED in R1 (control 2, R1 to R5); R2 (control 2, R1 to R5); R3 (control 2, R1 to R5); R4 (control 2, R1 to R5); R5 (control 2, R1 to R5).
+PASS  an arm left green: the run stops: The run stopped at a common gate. NOT QUALIFIED in R1 (arm: the broken pair, C3 eps=2 N=16); R2 (arm: the broken pair, C3 eps=2 N=16); R3 (arm: the broken pair, C3 eps=2 N=16); R4 (arm: the broken pair, C3 eps=2 N=16); R5 (arm: the broken pair, C3 eps=2 N=16).
+PASS  R2 fails alone: R4 and R5 stay QUALIFIED: QUALIFIED in R1, R3, R4, R5. NOT QUALIFIED in R2 (C2b, eps=1 N=16).
+PASS  control 1 at the members fails during the slots: the run stops: The run stopped at a common gate. NOT QUALIFIED in R1 (control 1, at the members: C2a eps=1 N=16, last observation); R2 (control 1, at the members: C2a eps=1 N=16, last observation); R3 (control 1, at the members: C2a eps=1 N=16, last observation); R4 (control 1, at the members: C2a eps=1 N=16, last observation); R5 (control 1, at the members: C2a eps=1 N=16, last observation).
+PASS  Verlet's cross-check fails: nothing stops: QUALIFIED in R1, R2, R3, R4, R5.
+PASS  R5 not complete: NOT QUALIFIED alone: QUALIFIED in R1, R2, R3, R4. NOT QUALIFIED in R5 (its reads, not complete).
+PASS  the common gates not complete: no slot qualifies: NOT QUALIFIED in R1 (the common gates, not complete); R2 (the common gates, not complete); R3 (the common gates, not complete); R4 (the common gates, not complete); R5 (the common gates, not complete).
+PASS  an owed control written as a report: its slot NOT QUALIFIED: QUALIFIED in R1, R3, R4, R5. NOT QUALIFIED in R2 (its reads, not complete).
+PASS  obligations empty, missing or repeated: refused: nothing owed, a part missing, an entry twice: ['refused', 'refused', 'refused']
+PASS  an item's 'passed' as numpy's bool: refused: refused: R4: the item 'controls 3, 4, 7, 8, 9' at 'R4' holds 'passed'
+PASS  what stops, after each failure: after an R4 failure None, ['R4']; after a common one run, ['R1', 'R2', 'R3', 'R4', 'R5']
+PASS  stops() given numpy's bool: refused: refused: R4: the item 'controls 3, 4, 7, 8, 9' at 'R4' holds 'passed'
+PASS  'scored' held as a string or None: refused at the verdict and at stops(): 'false' and None, at the verdict and at stops(): ['refused', 'refused', 'refused', 'refused']; the report alone accepted: True
+PASS  arm refused: the window at 0.5 -> P_window red: outcomes []
+PASS  arm refused: ten floors of the larger read -> P_finer red: outcomes ['no eligible ratio']
+PASS  arm refused: the factor 2 at 1 -> P_noladder red: outcomes ['failed value', 'failed value']
+PASS  arm refused: step 8 at its whole bound -> P_unresolved red: outcomes []
+PASS  arm refused: one slot failing them all -> V_apart red: QUALIFIED in R1, R3. NOT QUALIFIED in R2 (C2b, eps=1 N=16); R4 (C2b, eps=1 N=16); R5 (C2b, eps=1 N=16).
+PASS  arm refused: a slot passing incomplete -> V_incomplete red: QUALIFIED in R1, R2, R3, R4, R5.
+PASS  arm refused: a report scored -> V_report red: QUALIFIED in R1, R2, R3, R5. NOT QUALIFIED in R4 (Verlet's cross-check, C2a eps=1 N=16).
+PASS  arm refused: (R3) at the scored read alone -> P_definite red: outcomes []
+PASS  arm refused: a report meeting an obligation -> V_owed_report red: QUALIFIED in R1, R2, R3, R4, R5.
+PASS  arm refused: the arrays uncounted -> P_short red: IndexError: list index out of range
+PASS  arm refused: a step read twice allowed -> P_twice red: outcomes []
+PASS  arm refused: the ladder's placement unchecked -> P_ladder_flag red: outcomes []
+PASS  arm refused: a record's own references accepted -> P_own_refs red: outcomes ['failed value', 'failed value']
+PASS  arm refused: a failed dependency accepted -> P_dep_failed red: outcomes []
+PASS  arm refused: the residual at the nominal amplitude -> P_reports red: steps [1, 8, 16, 32]; residual 24.8556242 against 24.855619; next-order floor [3.999999999999837e-05]
+PASS  arm refused: a floor below zero accepted -> P_negative_floor red: outcomes []
+PASS  arm refused: numpy's bool accepted -> V_items_bool red: accepted
+PASS  arm refused: the point's h0 unchecked -> P_h0 red: outcomes []
+PASS  arm refused: the fixed h0 not compared -> P_h0_inflated red: outcomes []
+PASS  arm refused: the flags untyped -> P_flags red: outcomes [[], ['past C-bar'], ['failed admission']]
+PASS  arm refused: a Krein result out of place accepted -> P_krein red: TypeError: 'NoneType' object is not subscriptable
+PASS  arm refused: a centre's components uncounted -> P_centre red: outcomes []
+PASS  arm refused: the slot not compared -> P_wrong_slot red: outcomes []
+PASS  arm refused: the dependency matched by place -> L_cross_cutoff red: stored orders [2, 1, 0] at N = 16 and [2, 0, 1] at N = 24; allowances by index 0: 0.001956, 1: 8.899e-05, 2: 5.371e-05
+PASS  arm refused: stops() without the item check -> V_stops_items red: accepted
+PASS  arm refused: the residual on L_g, not M8.16.1's kappa_s -> P_reports red: steps [1, 8, 16, 32]; residual 24.9748923 against 24.855619; next-order floor [3.999999999999837e-05]
+PASS  arm refused: a stopped point held to its measurements -> P_cbar_short red: outcomes ['past C-bar', 'failed admission']
+PASS  arm refused: the measurements never asked -> P_missing red: KeyError: 16
+PASS  arm refused: a failed admission's reason unasked -> P_admission_reason red: outcomes [[None], ['']]
+PASS  arm refused: 'scored' untyped -> V_scored_bool red: 'false' and None, at the verdict and at stops(): ['accepted', 'accepted', 'accepted', 'accepted']; the report alone accepted: True
+PASS  arm refused: a bool taken for a number -> P_bool_number red: outcomes [['no eligible ratio'], []]
+92 of 92 checks pass
