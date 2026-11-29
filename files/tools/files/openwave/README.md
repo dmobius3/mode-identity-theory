@@ -11,6 +11,10 @@
 
 **M8** is MIT's column. Its tasks fall into two categories: blind reproductions of MIT's papers, where independent solvers recompute frozen claims from an evidence packet while an audit attempts to refute them; and forward tests of what MIT's geometry supports once wave content is allowed to evolve. Every run is pre-registered, frozen before execution, and reviewed in public. This page maps each task to its OpenWave record, tracks MIT's column of the coverage matrix, and serves as the archive for task files and results.
 
+## Work in Progress
+
+Next comes the dynamics of the branches, which the [Standing-Wave Branches](/files/framework/files/dynamics/files/standing-wave-branches.md#62-what-stays-open) leaves to a sequel: the response to perturbations over several directions, amplitudes and durations, time integration that keeps the continuous symmetry, and evolution near the bracketed changes of type. It needs a new discretization first, since the Galerkin instrument was qualified without time integration. The maintainer admitted one on [#512](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-19798236) on 2026-11-21: a time arm on M8.16.1's instrument, for named branches under the frozen slot action, its qualification first, under its own pre-registration. MIT's prototype of it and its record are on [The Slot Dynamics in Time](/files/framework/files/working/files/slot-dynamics-time.md). Nothing has filed under it. The same section of the paper lists what else stays open.
+
 ## Completed Tasks
 
 | Task | What it asked | Outcome | MIT's side |
@@ -41,12 +45,6 @@
 | [M8.17](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/tasks/m8_17_task_details.md) | The census run | ✅ Adjudicated as recorded: four rows meet an S4 completion condition, and five are not settled by the run | [run record](/files/framework/files/working/files/scripts/soft-slot-dynamics-m8-17/RECORD.md) |
 | [M8.18](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/tasks/m8_18_task_details.md) | The census's two remedies | ✅ Adjudicated as recorded: T4/R5's change of type located; the items left open close instrument-limited | [run record](/files/framework/files/working/files/scripts/soft-slot-dynamics-m8-18/RECORD.md) |
 | [M8.19](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/tasks/m8_19_task_details.md) | The census's persistence tests (S5) | ✅ Adjudicated, the record as filed: the coherent row in R5 Persists at 32; T1's and T4's stretches end untested | [run record](/files/framework/files/working/files/scripts/soft-slot-dynamics-m8-19/RECORD.md) |
-
-## Work in Progress
-
-Nothing is in progress.
-
-Next comes the dynamics of the branches, which the [Standing-Wave Branches](/files/framework/files/dynamics/files/standing-wave-branches.md#62-what-stays-open) leaves to a sequel: the response to perturbations over several directions, amplitudes and durations, time integration that keeps the continuous symmetry, and evolution near the bracketed changes of type. It needs a new discretization first, since the Galerkin instrument was qualified without time integration. The maintainer admitted one on [#512](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-19798236) on 2026-11-21: a time arm on M8.16.1's instrument, for named branches under the frozen slot action, its qualification first, under its own pre-registration. MIT's prototype of it and its record are on [The Slot Dynamics in Time](/files/framework/files/working/files/slot-dynamics-time.md). Nothing has filed under it. The same section of the paper lists what else stays open.
 
 ## The Criteria
 
