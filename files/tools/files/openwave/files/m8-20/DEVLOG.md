@@ -769,3 +769,13 @@ No verdict changes.
 - **`dev/dev_coverage.py`, `dev/dev_roundtrip.py`, `dev/dev_interface.py`, `dev/dev_cost.py` and `dev/dev_drift_table.py`:** each output byte for byte entry 28's, 29's, 28's, 30's and 33's.
 
 Every relative link in the folder's pages, the dynamics index and the tracker resolves.
+
+## 38. The move checked from a clean export of main, and the prototype's manifest corrected (2026-11-29T22:52:07Z)
+
+**The check,** after the move landed as `1d0078277bba1791c0804589ef3457dcf32779ba`, at 22:50Z. This folder, M8.16.1's and M8.15.x's were exported from `main` into a folder outside this checkout, with no git and no untracked file, and run there. Nothing was kept from the export.
+- **GitHub** serves the commit's tree exactly: 3,531 files, 407 of them in this folder. The old paths are gone from `main`, and links pinned at earlier commits, the terms' among them, still resolve.
+- **The prototype's pins** pass in the export, and the qualification imports and builds its coverage.
+- **Entry 37's checks,** rerun in the export: each output byte for byte its earlier run's, and `dev_dry.out` the same but for its stamps.
+- **The `SHA256SUMS`** of `terms/` and of entries 31, 32 and 37's run folders hold.
+
+**One defect, corrected here.** The prototype's `SHA256SUMS` failed on its `DEVLOG.md`: entry 37 updated the manifest, and the prototype's entry 15 was appended after it, so the manifest still held the log's earlier hash. Its `DEVLOG.md` line now holds the log's hash with entry 15, and the manifest holds for all 35 files. So `prototype/SHA256SUMS` is now `ce81cd7e60816e427494e6bc6c5577b8051a13e37c9d82be264b44ca8ba725b1`, where entry 37 gives `9955480b…`, and the prototype's entry 15 holds as written.
