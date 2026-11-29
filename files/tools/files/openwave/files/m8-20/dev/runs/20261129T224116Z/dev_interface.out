@@ -1,0 +1,44 @@
+[      0.0 s] c4_dev: control 3
+[      0.0 s] c4_dev: control 3 pass
+[      0.0 s] c4_dev: control 4
+[      0.0 s] c4_dev: control 4 FAIL
+[      0.0 s] c4_dev: control 7
+[      0.0 s] c4_dev: control 7 skipped
+[      0.0 s] c4_dev: control 8
+[      0.0 s] c4_dev: control 8 skipped
+[      0.0 s] c4_dev: control 9
+[      0.0 s] c4_dev: control 9 pass
+[      0.0 s] c4_stop: control 3
+[      0.0 s] c4_stop: control 3 pass
+[      0.0 s] c4_stop: control 4
+[      0.0 s] c4_stop: control 4 FAIL
+PASS  a control 4 run past C-bar: its cause kept, controls 7 and 8 skipped and control 9 run; with the stop, the context ends there: development ['c3', 'c4', 'c7', 'c8', 'c9'], first c4; stopped ['c3', 'c4'], first c4; its cause: stand-in: ||c||^2 above C-bar at step 7
+[      0.0 s] c5_dev: control 5
+[      0.0 s] c5_dev: control 5 FAIL
+[      0.0 s] c5_dev: control 6
+[      0.0 s] c5_dev: control 6 pass
+[      0.0 s] c5_dev: control 9
+[      0.0 s] c5_dev: control 9 skipped
+[      0.0 s] c5_stop: control 5
+[      0.0 s] c5_stop: control 5 FAIL
+PASS  a control 5 run past C-bar: control 9's drift skipped; with the stop, the context ends there: development ['c5', 'c6', 'c9'], first c5; stopped ['c5'], first c5
+[      0.0 s] skip_dev: control 3
+[      0.0 s] skip_dev: control 3 pass
+[      0.0 s] skip_dev: control 4
+[      0.0 s] skip_dev: control 4 pass
+[      0.0 s] skip_dev: control 7
+[      0.0 s] skip_dev: control 7 skipped
+[      0.0 s] skip_dev: control 8
+[      0.0 s] skip_dev: control 8 skipped
+[      0.0 s] skip_dev: control 9
+[      0.0 s] skip_dev: control 9 pass
+[      0.0 s] skip_stop: control 3
+[      0.0 s] skip_stop: control 3 pass
+[      0.0 s] skip_stop: control 4
+[      0.0 s] skip_stop: control 4 pass
+[      0.0 s] skip_stop: control 7
+[      0.0 s] skip_stop: control 7 skipped
+PASS  a control 4 that passes with its runs incomplete: controls 7 and 8 skipped, the first skip named; with the stop, the context ends at it: development ['c3', 'c4', 'c7', 'c8', 'c9'], first c7; stopped ['c3', 'c4', 'c7'], first c7
+PASS  arm refused: a registered context without the stop, before any context is made: refused True; its folder made False
+PASS  arm refused: qcontrols.run called as the registered run: it is for development runs
+5 of 5 checks pass

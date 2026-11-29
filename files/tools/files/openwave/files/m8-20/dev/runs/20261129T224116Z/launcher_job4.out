@@ -1,0 +1,23 @@
+2026-11-29T22:41:28Z job 4: attempt 1: 8 parts at the smoke point, seed 7300505, 0.08 core-hours INFERRED
+2026-11-29T22:41:28Z job 4: A/R2/12: start
+2026-11-29T22:41:28Z job 4: A/R2/12: done in 0.1 s: rev 6.8e-16, charge 3.5e-16, equiv 1.1e-15, energy 5.6e-16, energy ladder to 2.5e-15
+2026-11-29T22:41:28Z job 4: A/R4/12: start
+2026-11-29T22:41:28Z job 4: A/R4/12: done in 0.1 s: rev 1.1e-15, charge 1.6e-16, equiv 1.3e-15, energy 2.3e-16, energy ladder to 2.1e-15
+2026-11-29T22:41:28Z job 4: c3: start
+[      0.1 s]   R1 N=12: worst 1.30e-16
+[      0.1 s]   R2 N=12: worst 0.00e+00
+[      0.2 s]   R3 N=12: worst 3.28e-16
+[      0.2 s]   R4 N=12: worst 0.00e+00
+[      0.2 s]   R5 N=12: worst 4.02e-16
+2026-11-29T22:41:28Z job 4: c3: done in 0.1 s: 10 free modes, the largest 4.0e-16
+2026-11-29T22:41:28Z job 4: charges/R4/12: start
+2026-11-29T22:41:28Z job 4: charges/R4/12: done in 0.2 s: 625 observations over 20000 steps of 0.003858: 3.4e-15
+2026-11-29T22:41:28Z job 4: cubic/R1/8: start
+2026-11-29T22:41:28Z job 4: cubic/R1/8: done in 0.0 s: phase 1.9e-16, right SU(2) 1.0e-15
+2026-11-29T22:41:28Z job 4: cubic/R2/8: start
+2026-11-29T22:41:29Z job 4: cubic/R2/8: done in 0.0 s: phase 3.7e-16, right SU(2) 9.6e-16
+2026-11-29T22:41:29Z job 4: cubic/R3/8: start
+2026-11-29T22:41:29Z job 4: cubic/R3/8: done in 0.0 s: phase 7.3e-16, right SU(2) 8.7e-16
+2026-11-29T22:41:29Z job 4: cubic/R4/12: start
+2026-11-29T22:41:29Z job 4: cubic/R4/12: done in 0.0 s: phase 4.8e-16, right SU(2) 2.1e-15
+2026-11-29T22:41:29Z job 4: every part written

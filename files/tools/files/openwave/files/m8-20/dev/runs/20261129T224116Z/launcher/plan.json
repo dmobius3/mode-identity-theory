@@ -1,0 +1,287 @@
+{
+ "point": "smoke",
+ "seed": 7300505,
+ "written": "2026-11-29T22:41:24Z",
+ "P": {
+  "seed": 7300505,
+  "slots": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "rigid": [
+   "R1",
+   "R3"
+  ],
+  "kinds": [
+   "strang"
+  ],
+  "cubic_tol": 1e-11,
+  "ceiling": 1e-10,
+  "charge_tol": 1e-10,
+  "ratio": [
+   3.5,
+   4.5
+  ],
+  "hw_read": 0.25,
+  "drift": 0.01,
+  "quarter": 0.25,
+  "margin": 0.8,
+  "floor": 10.0,
+  "N1": [
+   8,
+   12
+  ],
+  "NA": [
+   12
+  ],
+  "NB": null,
+  "N10": [
+   16,
+   24,
+   32
+  ],
+  "cost_slot": "R4",
+  "states1": 2,
+  "dirs2": 2,
+  "TA": 5.0,
+  "nobsA": 200,
+  "kappa": 0.5,
+  "ladder": 6,
+  "T9": 100.0,
+  "dtobs9": 0.2,
+  "t5": 50.0,
+  "T6": 30.0,
+  "eps6": 1e-05,
+  "rank6": 1e-08,
+  "time6": 300,
+  "cost_steps": {
+   "fft": 20,
+   "dense": 3
+  },
+  "fe": {
+   "N": 12,
+   "level": 2,
+   "nq": 3,
+   "amp2": 1e-06,
+   "T": 20.0,
+   "every": 100
+  },
+  "rigid_N": [
+   16
+  ]
+ },
+ "parts": {
+  "A/R1/12": {
+   "part": "A",
+   "slot": "R1",
+   "N": 12,
+   "cubic_on": false
+  },
+  "A/R2/12": {
+   "part": "A",
+   "slot": "R2",
+   "N": 12,
+   "cubic_on": false
+  },
+  "A/R3/12": {
+   "part": "A",
+   "slot": "R3",
+   "N": 12,
+   "cubic_on": false
+  },
+  "A/R4/12": {
+   "part": "A",
+   "slot": "R4",
+   "N": 12,
+   "cubic_on": false
+  },
+  "A/R5/12": {
+   "part": "A",
+   "slot": "R5",
+   "N": 12,
+   "cubic_on": false
+  },
+  "B/R1/16": {
+   "part": "B",
+   "slot": "R1",
+   "N": 16,
+   "cubic_on": false
+  },
+  "B/R3/16": {
+   "part": "B",
+   "slot": "R3",
+   "N": 16,
+   "cubic_on": false
+  },
+  "c3": {
+   "part": "c3",
+   "cubic_on": false
+  },
+  "charges/R2/12": {
+   "part": "charges",
+   "cubic_on": false,
+   "slot": "R2",
+   "N": 12,
+   "T": 77.15167498104596,
+   "margin": 0.0,
+   "h": 0.003857583749052298,
+   "steps": 20000,
+   "every": 32,
+   "reads": []
+  },
+  "charges/R4/12": {
+   "part": "charges",
+   "cubic_on": false,
+   "slot": "R4",
+   "N": 12,
+   "T": 77.15167498104596,
+   "margin": 0.0,
+   "h": 0.003857583749052298,
+   "steps": 20000,
+   "every": 32,
+   "reads": []
+  },
+  "charges/R5/12": {
+   "part": "charges",
+   "cubic_on": false,
+   "slot": "R5",
+   "N": 12,
+   "T": 77.15167498104596,
+   "margin": 0.0,
+   "h": 0.003857583749052298,
+   "steps": 20000,
+   "every": 32,
+   "reads": []
+  },
+  "cubic/R1/8": {
+   "part": "cubic",
+   "slot": "R1",
+   "N": 8
+  },
+  "cubic/R1/12": {
+   "part": "cubic",
+   "slot": "R1",
+   "N": 12
+  },
+  "cubic/R2/8": {
+   "part": "cubic",
+   "slot": "R2",
+   "N": 8
+  },
+  "cubic/R2/12": {
+   "part": "cubic",
+   "slot": "R2",
+   "N": 12
+  },
+  "cubic/R3/8": {
+   "part": "cubic",
+   "slot": "R3",
+   "N": 8
+  },
+  "cubic/R3/12": {
+   "part": "cubic",
+   "slot": "R3",
+   "N": 12
+  },
+  "cubic/R4/8": {
+   "part": "cubic",
+   "slot": "R4",
+   "N": 8
+  },
+  "cubic/R4/12": {
+   "part": "cubic",
+   "slot": "R4",
+   "N": 12
+  },
+  "cubic/R5/8": {
+   "part": "cubic",
+   "slot": "R5",
+   "N": 8
+  },
+  "cubic/R5/12": {
+   "part": "cubic",
+   "slot": "R5",
+   "N": 12
+  }
+ },
+ "jobs": {
+  "1": [
+   "B/R3/16"
+  ],
+  "2": [
+   "cubic/R3/12",
+   "cubic/R5/8",
+   "B/R1/16"
+  ],
+  "3": [
+   "A/R1/12",
+   "A/R3/12",
+   "A/R5/12",
+   "charges/R2/12",
+   "charges/R5/12",
+   "cubic/R1/12",
+   "cubic/R2/12",
+   "cubic/R4/8",
+   "cubic/R5/12"
+  ],
+  "4": [
+   "A/R2/12",
+   "A/R4/12",
+   "c3",
+   "charges/R4/12",
+   "cubic/R1/8",
+   "cubic/R2/8",
+   "cubic/R3/8",
+   "cubic/R4/12"
+  ]
+ },
+ "inferred_core_hours": {
+  "1": 0.1,
+  "2": 0.09,
+  "3": 0.09,
+  "4": 0.08
+ },
+ "code": {
+  "dry.py": "608a2dba677ff005fa44d7cae9ef26224132d3d13359a5ecec7dffc3178b7ccd",
+  "qcontrols.py": "df6f1e15a31873f1da0c1584029615f2838ed407a9d67cfd12c657ce3f35a241",
+  "loader.py": "a97384c43de539938460617f00a26679bbe052fc32115aa442624f8ec430470d",
+  "score.py": "086a7edee12537eeec46a57de7257f5c237f31092e9260991d5b7288133b110f",
+  "readcore.py": "4c307afcf78f1d926b2486103d51a7061a1626156fb76ae7fee70ac54a56093c",
+  "dev/dev_dry.py": "9485c00ff08631d51ff43c8b996d5045f90d04fc3fb87e9f9a5b9f94d0d75d63",
+  "dev/dev_dry_full.py": "9e39af2141c0a37ed0fbdac23f9aaaeea7014d040e8122a5f00eb340fc4f01e6",
+  "prototype/controls.py": "86e167e4a9a33db6eea834a3eee071f613d2a28109250d77557269f9fb54805c",
+  "prototype/timearm.py": "975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015",
+  "prototype/fftcubic.py": "cf31a82c65d8d2730d125d74aa2b3397e36b829ed6ae1553c1266278e3e25b93"
+ },
+ "environment": {
+  "python": "3.13.13",
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "platform": "macOS-15.8.2-arm64-arm-64bit-Mach-O",
+  "blas_threads": 1,
+  "git_head": "98a0269fcc077f124a7a5088d569d077962f77d0",
+  "uncommitted": "AM files/tools/files/openwave/files/m8-20/prototype/DESIGN.md\nAM files/tools/files/openwave/files/m8-20/prototype/FE.sha256\nAM files/tools/files/openwave/files/m8-20/prototype/INSTRUMENT.sha256\nAM files/tools/files/openwave/files/m8-20/prototype/SHA256SUMS\nA  files/tools/files/openwave/files/m8-20/prototype/controls.py\nAM files/tools/files/openwave/files/m8-20/prototype/fecheck.py\nA  files/tools/files/openwave/files/m8-20/prototype/fftcubic.py\nAM files/tools/files/openwave/files/m8-20/prototype/pin.py\nA  files/tools/files/openwave/files/m8-20/prototype/timearm.py",
+  "new_code": {
+   "controls.py": "86e167e4a9a33db6eea834a3eee071f613d2a28109250d77557269f9fb54805c",
+   "fecheck.py": "824ed3919394211f5d438d9a017bc2e41c4c151cd5101c5be901c90e10609b6a",
+   "fftcubic.py": "cf31a82c65d8d2730d125d74aa2b3397e36b829ed6ae1553c1266278e3e25b93",
+   "timearm.py": "975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015"
+  },
+  "pins": {
+   "pin.py": "cebb5b688e15285ca868ce2c2a08184c35a812c6a871fc70ccce11ebb1a1164d",
+   "INSTRUMENT.sha256": "765dc9c1045f7da71b4c6986b9717c5245942d32fb164908510dbcc607f32ada",
+   "FE.sha256": "3f5f91471577ab46f5e7f798368bdf02a3d1d1614d6b05a9ce5c3e5b339ea78f"
+  },
+  "qualification": {
+   "qcontrols.py": "df6f1e15a31873f1da0c1584029615f2838ed407a9d67cfd12c657ce3f35a241",
+   "dry.py": "608a2dba677ff005fa44d7cae9ef26224132d3d13359a5ecec7dffc3178b7ccd",
+   "score.py": "086a7edee12537eeec46a57de7257f5c237f31092e9260991d5b7288133b110f",
+   "readcore.py": "4c307afcf78f1d926b2486103d51a7061a1626156fb76ae7fee70ac54a56093c",
+   "loader.py": "a97384c43de539938460617f00a26679bbe052fc32115aa442624f8ec430470d",
+   "member.py": "1f13228e6c62cbf9ec379ac79534699e1c421fec5cc35a1aac7d76c1c323e2dc"
+  }
+ }
+}

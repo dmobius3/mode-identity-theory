@@ -1,0 +1,70 @@
+the cost (INFERRED), core-hours, on the timing run's per-step times:
+  context R2: control 9 order in R2 at 16: 0.02
+  context R2: control 9 order in R2 at 24: 0.43
+  context R2: controls 4, 7, 8 in R2 at 16: 0.00
+  context R2: controls 4, 7, 8 in R2 at 24: 0.04
+  context R4: control 9 order in R4 at 16: 0.04
+  context R4: control 9 order in R4 at 24: 0.69
+  context R4: controls 4, 7, 8 in R4 at 16: 0.00
+  context R4: controls 4, 7, 8 in R4 at 24: 0.06
+  context R5: control 9 order in R5 at 16: 0.05
+  context R5: control 9 order in R5 at 24: 1.00
+  context R5: controls 4, 7, 8 in R5 at 16: 0.00
+  context R5: controls 4, 7, 8 in R5 at 24: 0.08
+  context gates_R1_R3: control 9 order in R1 at 16: 0.03
+  context gates_R1_R3: control 9 order in R1 at 24: 1.43
+  context gates_R1_R3: control 9 order in R3 at 16: 0.04
+  context gates_R1_R3: control 9 order in R3 at 24: 1.26
+  context gates_R1_R3: controls 4, 7, 8 in R1 at 16: 0.00
+  context gates_R1_R3: controls 4, 7, 8 in R1 at 24: 0.14
+  context gates_R1_R3: controls 4, 7, 8 in R3 at 16: 0.00
+  context gates_R1_R3: controls 4, 7, 8 in R3 at 24: 0.10
+  context gates_rigid_16: control 5 and 9 drift in R1 at 16: 2.00
+  context gates_rigid_16: control 5 and 9 drift in R3 at 16: 3.01
+  context gates_rigid_16: control 6 in R1 at 16: 0.09
+  context gates_rigid_16: control 6 in R3 at 16: 0.13
+  context gates_rigid_24: control 5 and 9 drift in R1 at 24: 36.58
+  context gates_rigid_24: control 5 and 9 drift in R3 at 24: 50.90
+  context gates_rigid_24: control 6 in R1 at 24: 1.64
+  context gates_rigid_24: control 6 in R3 at 24: 2.28
+  dry: members' charges in R2 at 16: 0.02
+  dry: members' charges in R2 at 24: 0.46
+  dry: members' charges in R2 at 32: 0.10
+  dry: members' charges in R4 at 16: 0.12
+  dry: members' charges in R4 at 24: 2.16
+  dry: members' charges in R4 at 32: 1.95
+  dry: members' charges in R5 at 16: 0.14
+  dry: members' charges in R5 at 24: 1.94
+  dry: members' charges in R5 at 32: 2.15
+  dry: multi-level floors in R1 at 16: 0.00
+  dry: multi-level floors in R1 at 24: 0.01
+  dry: multi-level floors in R2 at 16: 0.00
+  dry: multi-level floors in R2 at 24: 0.01
+  dry: multi-level floors in R3 at 16: 0.00
+  dry: multi-level floors in R3 at 24: 0.01
+  dry: multi-level floors in R4 at 16: 0.00
+  dry: multi-level floors in R4 at 24: 0.01
+  dry: multi-level floors in R5 at 16: 0.00
+  dry: multi-level floors in R5 at 24: 0.02
+  dry: rigid floors in R1 at 16: 0.07
+  dry: rigid floors in R1 at 24: 0.73
+  dry: rigid floors in R3 at 16: 0.10
+  dry: rigid floors in R3 at 24: 1.03
+  members: member C2a: 24.62
+  members: member C2a_R5: 56.17
+  members: member C2b: 16.88
+  members: member C3: 54.84
+  members: member C3R_R4: 48.63
+  members: member P5: 59.96
+  members: member T3_R4: 8.74
+in all, the controls: 102.1 core-hours
+in all, the dry run: 11.1 core-hours
+in all, the members' runs: 269.8 core-hours
+in all: 383.0 core-hours; at four single-thread jobs, at least 95.7 hours of wall time
+the longest single context: gates_rigid_24, 91.4 core-hours, on one job as today's code runs it
+  R2: 0.5 core-hours
+  R4: 0.8 core-hours
+  R5: 1.1 core-hours
+  gates_R1_R3: 3.0 core-hours
+  gates_rigid_16: 5.2 core-hours
+  gates_rigid_24: 91.4 core-hours

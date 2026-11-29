@@ -1,0 +1,21 @@
+slot   N        T   margin      step      steps   every   reads
+R2    16   2059.9  0.09428  0.001884    1093282     32   3
+R2    24   2061.3  0.06405  0.001063    1939370     32   3
+R2    32    266.0  0.04851  0.022925      11604      1   1
+R4    16   6704.1  0.09428  0.001644    4077055     32   12
+R4    24   6721.6  0.06405  0.001025    6559702     31   12
+R4    32   3408.2  0.04851  0.022380     152289      1   5
+R5    16   4875.7  0.09428  0.001695    2877051     32   2
+R5    24   4878.8  0.06405  0.032214     151451      1   2
+R5    32   2507.0  0.04851  0.022140     113236      1   1
+PASS  every read steps below the free-field step: 41 reads, the bound at most 0.922 of the free-field step
+PASS  the longest read and the most steps differ somewhere, and the coverage reaches both: R2/24: longest C2b eps=0.25, most steps C2b eps=2
+PASS  every member slot and cutoff covered: R2/16, R2/24, R2/32, R4/16, R4/24, R4/32, R5/16, R5/24, R5/32
+PASS  every read's m below its eps, so lambda eps bounds its energy: 41 reads, m/eps from 0.7364 (T3_R4 eps=1 N=16) to 0.9996 (C2a_R5 eps=2 N=32)
+PASS  each coverage run ends at least one free-field step after its longest read: the smallest excess 2.75e-04
+PASS  check_coverage on a completed record: admits the longest read and its observation-aligned run, refuses the rest: R4/24, P5 eps=1 at T 6721.6: [('its own run', 'admitted'), ('rounded up to a whole observation block at the free-field h0', 'admitted'), ('a finer step', 'refused'), ('one step past the end', 'refused'), ('a step count not a whole number', 'refused'), ('a step count of True', 'refused')]; the aligned run ends at 6721.667, past 6721.641
+PASS  check_coverage refuses a slot and cutoff with no record: R3 at N = 16
+PASS  arm refused: the coverage at the free-field step: the first check red
+PASS  arm refused: a read whose m exceeds its eps: C2a at N = 16, eps = 1, by coverage
+PASS  arm refused: a record without the margin, against the observation-aligned run: R4/24: its 6559640 steps end at 6721.642
+10 of 10 checks pass

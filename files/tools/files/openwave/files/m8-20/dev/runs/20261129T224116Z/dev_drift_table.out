@@ -1,0 +1,33 @@
+the prototype's registered record, at kappa = 1, N = 12, over 2,000 time units, the splitting:
+  R1: A/h^4 from 2.9637e-02 to 2.9920e-02, median C = 2.9681e-02; A's ratio at each halving 16.12, 16.03, 16.01, 15.98
+  R3: A/h^4 from 2.0228e-02 to 2.0590e-02, median C = 2.0270e-02; A's ratio at each halving 16.22, 16.05, 16.01, 15.97
+the check, the development smoke at N = 16 over 100 time units:
+  R1: C at kappa 0.5 5.5605e-03 and at 2 1.6687e-01, so kappa^2.45; their geometric mean 3.0461e-02, 1.026 of the record's C at N = 12
+  R3: C at kappa 0.5 4.2851e-03 and at 2 1.0427e-01, so kappa^2.30; their geometric mean 2.1138e-02, 1.043 of the record's C at N = 12
+the registered sizes, kappa = 1 over 2,000 time units, at the dry run's steps (INFERRED):
+  cutoff slot step: h, F, D0, A_est, A_est/F, read, D0/(0.01 A_est)
+  N=16 R1 h0/1: h 0.06646, F 2.41e-14, D0 2.06e-14, A_est 5.79e-07, A_est/F 2.4e+07, read, D0/(0.01 A_est) 3.56e-06
+  N=16 R1 h0/2: h 0.03323, F 1.48e-14, D0 1.04e-14, A_est 3.62e-08, A_est/F 2.44e+06, read, D0/(0.01 A_est) 2.87e-05
+  N=16 R1 h0/4: h 0.01661, F 2.09e-14, D0 6.66e-15, A_est 2.26e-09, A_est/F 1.08e+05, read, D0/(0.01 A_est) 0.000295
+  N=16 R1 h0/8: h 0.00831, F 7.28e-14, D0 5.35e-14, A_est 1.41e-10, A_est/F 1.94e+03, read, D0/(0.01 A_est) 0.0379
+  N=16 R1 h0/16: h 0.00415, F 9.00e-14, D0 7.05e-14, A_est 8.83e-12, A_est/F 98.1, read, D0/(0.01 A_est) 0.798
+  N=16 R1 h0/32: h 0.00208, F 1.14e-13, D0 8.90e-14, A_est 5.52e-13, A_est/F 4.83, not read, D0/(0.01 A_est) 16.1
+  N=16 R3 h0/1: h 0.06865, F 1.89e-14, D0 9.47e-15, A_est 4.50e-07, A_est/F 2.39e+07, read, D0/(0.01 A_est) 2.1e-06
+  N=16 R3 h0/2: h 0.03432, F 4.27e-14, D0 5.51e-15, A_est 2.81e-08, A_est/F 6.58e+05, read, D0/(0.01 A_est) 1.96e-05
+  N=16 R3 h0/4: h 0.01716, F 6.39e-14, D0 6.07e-14, A_est 1.76e-09, A_est/F 2.75e+04, read, D0/(0.01 A_est) 0.00345
+  N=16 R3 h0/8: h 0.00858, F 1.16e-13, D0 5.30e-14, A_est 1.10e-10, A_est/F 948, read, D0/(0.01 A_est) 0.0483
+  N=16 R3 h0/16: h 0.00429, F 7.13e-14, D0 5.08e-14, A_est 6.87e-12, A_est/F 96.4, read, D0/(0.01 A_est) 0.74
+  N=16 R3 h0/32: h 0.00215, F 1.39e-13, D0 7.44e-14, A_est 4.29e-13, A_est/F 3.08, not read, D0/(0.01 A_est) 17.3
+  N=24 R1 h0/1: h 0.03996, F 2.61e-14, D0 2.53e-14, A_est 7.57e-08, A_est/F 2.91e+06, read, D0/(0.01 A_est) 3.35e-05
+  N=24 R1 h0/2: h 0.01998, F 2.13e-14, D0 2.77e-16, A_est 4.73e-09, A_est/F 2.22e+05, read, D0/(0.01 A_est) 5.85e-06
+  N=24 R1 h0/4: h 0.00999, F 4.80e-14, D0 9.23e-15, A_est 2.96e-10, A_est/F 6.16e+03, read, D0/(0.01 A_est) 0.00312
+  N=24 R1 h0/8: h 0.00500, F 8.10e-14, D0 5.99e-14, A_est 1.85e-11, A_est/F 228, read, D0/(0.01 A_est) 0.324
+  N=24 R1 h0/16: h 0.00250, F 8.73e-14, D0 9.52e-14, A_est 1.15e-12, A_est/F 13.2, read, D0/(0.01 A_est) 8.24
+  N=24 R1 h0/32: h 0.00125, F 1.60e-13, D0 7.82e-14, A_est 7.22e-14, A_est/F 0.452, not read, D0/(0.01 A_est) 108
+  N=24 R3 h0/1: h 0.04059, F 2.53e-14, D0 1.62e-15, A_est 5.50e-08, A_est/F 2.17e+06, read, D0/(0.01 A_est) 2.95e-06
+  N=24 R3 h0/2: h 0.02030, F 5.28e-14, D0 5.02e-14, A_est 3.44e-09, A_est/F 6.51e+04, read, D0/(0.01 A_est) 0.00146
+  N=24 R3 h0/4: h 0.01015, F 3.80e-14, D0 4.01e-15, A_est 2.15e-10, A_est/F 5.66e+03, read, D0/(0.01 A_est) 0.00186
+  N=24 R3 h0/8: h 0.00507, F 5.80e-14, D0 2.71e-14, A_est 1.34e-11, A_est/F 232, read, D0/(0.01 A_est) 0.202
+  N=24 R3 h0/16: h 0.00254, F 5.13e-14, D0 3.80e-14, A_est 8.40e-13, A_est/F 16.4, read, D0/(0.01 A_est) 4.53
+  N=24 R3 h0/32: h 0.00127, F 4.62e-14, D0 1.70e-14, A_est 5.25e-14, A_est/F 1.14, not read, D0/(0.01 A_est) 32.5
+the read steps where D0 exceeds 1e-2 of A_est: N=24 R1/strang/4, 8.24 of the line at 13.2 floors; N=24 R3/strang/4, 4.53 of the line at 16.4 floors
