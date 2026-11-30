@@ -1,4 +1,4 @@
-"""M8.20's controls on this task's states (the merged terms, THE CONTROLS; DRIVER_PLAN.md, item 4).
+"""M8.20's controls on this task's states (the terms as amended on 2026-11-30, THE CONTROLS; DRIVER_PLAN.md, item 4).
 
 The prototype's controls.py at MIT d14d06be is imported byte for byte and read only. Its controls 1 to 9 run here under
 its REG with the terms' changes, QREG:
@@ -26,7 +26,10 @@ The kick's factor is an argument, 1 by default, for the registered arm, which ha
 
 Control 9 is recomposed:
 - the energy order on the multi-level states, its halving ratios read under the window, at h0/8, h0/16 and h0/32;
-- the drift on control 5's continuum-started rigid waves, at every step of its ladder over 2,000 time units.
+- the drift on control 5's continuum-started rigid waves, at every step of its ladder over 2,000 time units: read where
+  the largest oscillation exceeds ten floors, and held within the larger of 1e-2 of it and twice the floor, the dry run's
+  floor of that energy at the same slot, cutoff and step, as the terms read it since the answer of 2026-11-30 on #512.
+  Each step is reported against both lines, and a step that passes within twice its floor alone is labelled so.
 
 Its frequency part is control 6's now, and the prototype's linear Verlet row goes with Verlet's pass lines.
 
@@ -73,7 +76,8 @@ RIGID_POINT = 1.0             # the terms' rigid point, ||phi||^2 = 1, read only
 DEV_POINTS = (0.5, 2.0)       # the split's development points, ||phi||^2 = 0.5 and 2, never registered
 RIGID_CUTOFFS = (16, 24)      # where the split admits them, and where the registered run reads the rigid point
 QREG = dict(ct.REG, seed=None, slots=('R1', 'R2', 'R3', 'R4', 'R5'), rigid=('R1', 'R3'), kinds=('strang',),
-            N1=(16, 24, 32), NA=(16, 24), NB=None, rigid_N=(16, 24), ladder=6, hw_read=score.WINDOW)
+            N1=(16, 24, 32), NA=(16, 24), NB=None, rigid_N=(16, 24), ladder=6, hw_read=score.WINDOW,
+            drift_allowance=2.0)   # control 9's drift may pass within twice its floor (the terms, as amended on 2026-11-30)
 APART = ('R2', 'R4', 'R5')
 QFILES = ('qcontrols.py', 'dry.py', 'score.py', 'readcore.py', 'loader.py', 'member.py')
 
@@ -305,21 +309,53 @@ def c9_order(ctx, floors):
     return judged(P, dict(rows=rows))
 
 
+def drift_step(A, D, F, P):
+    """Control 9's drift at one step of the ladder, as the terms read it since the answer of 2026-11-30 on #512: the step
+    is read where its largest oscillation A exceeds ten floors, P['floor'] times its floor F, and a read step's drift D
+    passes within the larger of the filed line, P['drift'] times A, and the allowance, P['drift_allowance'] times F. Both
+    lines are reported. A read step that passes within the allowance alone is labelled so (on_allowance). A measurement
+    that is not a finite number at least zero fails, so a NaN oscillation can never pass as a step left unread."""
+    if not all(valid(x) for x in (A, D, F)):
+        return dict(largest=A, drift=D, floor=F, read=None, line=None, allowance=None, within_line=False,
+                    within_allowance=False, ok=False, on_allowance=False, invalid=True)
+    A, D, F = float(A), float(D), float(F)
+    read = A > P['floor'] * F
+    line, allowance = P['drift'] * A, P['drift_allowance'] * F
+    within_line, within_allowance = D <= line, D <= allowance
+    return dict(largest=A, drift=D, floor=F, read=read, line=line, allowance=allowance, within_line=within_line,
+                within_allowance=within_allowance, ok=(not read) or within_line or within_allowance,
+                on_allowance=read and within_allowance and not within_line, invalid=False)
+
+
+def drift_row(slot, kind, hs, largest, drifts, floors, P):
+    """Control 9's drift at one rigid slot and stepper: drift_step at every step of the ladder. The row passes when every
+    step does, and names the steps that passed on the allowance alone."""
+    if not len(hs) == len(largest) == len(drifts) == len(floors) == P['ladder']:
+        raise ValueError(f"a drift row needs a step, an oscillation, a drift and a floor at each of the {P['ladder']} steps")
+    steps = [dict(h=h, **drift_step(a, d, f, P)) for h, a, d, f in zip(hs, largest, drifts, floors)]
+    return dict(part='energy drift', slot=slot, kind=kind, energy=list(largest), floors=list(floors), drift=steps,
+                ok=all(x['ok'] for x in steps), on_allowance=[j for j, x in enumerate(steps) if x['on_allowance']])
+
+
+def _over(a, b):
+    """a over b for the log alone: NaN where either is not a finite number, or b is zero."""
+    return a / b if valid(a) and valid(b) and b > 0 else float('nan')
+
+
 def c9_drift(ctx, floors):
-    """Control 9's drift on control 5's continuum-started rigid waves, at every step of its ladder over T9: within 1e-2
-    of the largest oscillation wherever that exceeds ten floors, as the prototype's control 9 reads it."""
+    """Control 9's drift on control 5's continuum-started rigid waves, at every step of its ladder over T9, by
+    drift_row: within the larger of 1e-2 of the largest oscillation and twice the floor, wherever the oscillation
+    exceeds ten floors, as the terms read it since the answer of 2026-11-30."""
     P, rows = ctx.P, []
     for slot in P['rigid']:
         for kind in P['kinds']:
             e = ctx.runsB[(slot, kind)]
             efl = [floors['B'][f'{slot}/{kind}/{j}']['energy'] for j in range(P['ladder'])]
-            drift = [dict(h=e['hs'][j], drift=x['drift'], largest=x['max'], read=bool(x['max'] > P['floor'] * efl[j]),
-                          ok=bool(x['max'] <= P['floor'] * efl[j] or x['drift'] <= P['drift'] * x['max']))
-                     for j, x in enumerate(e['energy'])]
-            rows.append(dict(part='energy drift', slot=slot, kind=kind, energy=[x['max'] for x in e['energy']],
-                             floors=efl, drift=drift, ok=all(x['ok'] for x in drift)))
-            ctx.log(f'  {slot} {kind}: drift ' + ct.sci(x['drift'] / max(x['largest'], 1e-300) for x in drift)
-                    + ' of the largest oscillation')
+            row = drift_row(slot, kind, e['hs'], [x['max'] for x in e['energy']], [x['drift'] for x in e['energy']], efl, P)
+            rows.append(row)
+            ctx.log(f'  {slot} {kind}: drift ' + ct.sci(_over(x['drift'], x['largest']) for x in row['drift'])
+                    + ' of the largest oscillation; in floors ' + ct.sci(_over(x['drift'], x['floor']) for x in row['drift'])
+                    + (f"; on the allowance alone at steps {row['on_allowance']}" if row['on_allowance'] else ''))
     return judged(P, dict(rows=rows))
 
 

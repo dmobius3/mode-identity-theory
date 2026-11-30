@@ -1,6 +1,6 @@
-# M8.20: the driver, the guard, the freeze and the tests before the freeze (plan v3, the reviews of v1 and v2 folded, 2026-11-23)
+# M8.20: the driver, the guard, the freeze and the tests before the freeze (plan v4, 2026-11-30: v3 of 2026-11-23 with the reviews of v1 and v2 folded, and the terms' amendment of 2026-11-30 and the move of 2026-11-29 carried)
 
-For review first. This plan turns the merged terms into code in `qualification/`. The terms are `m8_20_task_details.md` at OpenWave `9265c3f0`. The sections it covers:
+For review first. This plan turns the terms into code in this folder, where the qualification moved on 2026-11-29 (`DEVLOG.md`, entry 37). The terms are `m8_20_task_details.md` at OpenWave `9265c3f0`, as amended at `21808eb7` on 2026-11-30, and are copied in `terms/`. The sections it covers:
 - THE READ;
 - THE REFERENCES AND THE TOLERANCE;
 - THE CONTROLS;
@@ -17,11 +17,13 @@ For review first. This plan turns the merged terms into code in `qualification/`
 
 Where a piece has a counterpart in M8.16.1, the plan follows M8.16.1's `DRIVER_PLAN.md` (v2) and says what changes.
 
+**Built so far (2026-11-30):** items 3 and 5 (`score.py`, `DEVLOG.md` entries 15 to 23); item 4 (`qcontrols.py`, entries 25 to 29, with control 9's drift line as amended, entry 42); item 8's durations and ceilings (`loader.py`, `dry.py`); test 1 (entries 31 and 32); and test 4's part without the driver (`test_verdicts.py`). The rest follows one piece at a time: the member path (items 1 and 2, tests 2 and 3), the guard and the freeze (items 7 to 9, tests 5 and 6), then the driver (items 6 and 10).
+
 **What it does not do.** Nothing registered is constructed: no member is continued or evolved, no registered seed is drawn, and no `FROZEN.json` is written. The code is built only after review clears it.
 
 ## The tree
 
-- **`qualification/` today** (MIT `094af7df`): `README.md`, `DEVLOG.md` (entries 1 to 14), `readcore.py`, `loader.py`, `member.py` and `dev/`.
+- **The folder at MIT `094af7df`,** then `qualification/`: `README.md`, `DEVLOG.md` (entries 1 to 14), `readcore.py`, `loader.py`, `member.py` and `dev/`.
 - **New:**
   - `driver.py`, `score.py`, `qcontrols.py` and `dry.py`;
   - `guard.py`, `write_guard.py`, `pin_manifest.py` and `freeze_block.py`;
@@ -89,7 +91,7 @@ Where a piece has a counterpart in M8.16.1, the plan follows M8.16.1's `DRIVER_P
 - **Control 6** is new, as `dev/dev_control6.py` prototyped it (`DEVLOG.md` entry 11): `controls.perturbed_run` with its snapshots kept, step 8's nine-tenths refit floor for each frequency, (R1)'s ratio rule with its eligibility, and 10⁻³ relative at `h₀/32`. It takes the kick as an argument, the instrument's by default, for the registered arm (item 6).
 - **Control 9** is recomposed from the prototype's pieces:
   - the energy order on the multi-level states at `h₀/8`, `h₀/16` and `h₀/32`, by `energy_ladder` and `ratios` under the window;
-  - the drift on control 5's continuum waves over 2,000 time units.
+  - the drift on control 5's continuum waves over 2,000 time units, read where the largest oscillation exceeds ten floors and held within the larger of 10⁻² of it and twice the dry run's floor at the same slot, cutoff and step, as the terms read it since 2026-11-30. Each step is reported against both lines, and a step that passes within twice its floor alone is labelled so (`drift_step`, `drift_row`).
 
   It drops the prototype's frequency part, which control 6 now carries.
 - **On the members' runs:** control 1's snapshots and control 7's charges come from item 2's hooks.
@@ -139,7 +141,7 @@ An arm left green stops the run as at a common gate. THE RUN puts the arms among
 - **`write_guard.py`,** after the go, writes `FROZEN.json` and `FROZEN_PIN`, by exclusive create. `FROZEN.json` holds every frozen value with:
   - the members' points, cutoffs, durations and seeds;
   - the stored records' SHA-256;
-  - the dry run's ceilings;
+  - the dry run's floors and ceilings;
   - the terms' SHA-256, the go and the manifest's SHA-256.
 
   It refuses unless each stored record matches its pin and each duration is its rule's value.
@@ -187,10 +189,12 @@ On development inputs only, each logged in `DEVLOG.md` from entry 15, each with 
    - **Step 1's failures** through stand-ins: a seed that fails its check, a continuation that fails before the point, and a recomputed record that misses the stored one, each a failed admission.
    - **The parts scored apart:** a failure planted in `R2` beside passing `R4` and `R5`, which neither inherits.
    - **Control 1's part at the members,** failing during the slots, which stops the run with every slot NOT QUALIFIED.
+   - **Control 9's drift,** as the amended terms ask: a drift within 10⁻² of the oscillation passes, a drift within twice the floor alone passes and is reported so, and a drift beyond both fails, each a synthetic step and row of `qcontrols.drift_step` and `drift_row`, with its verdict at the common gates. Their arms mutate `qcontrols.py` as the others mutate `score.py`. The driver's integration tests add a seventh: control 9's `on_allowance` steps reach its item and the run's record. The driver builds the common-gate item from an actual control 9 row, keeps its allowance-only steps with their slot and cutoff in the written record, and keeps them in the final report and through a resume; a row beyond both lines takes the same path.
    - **Its arms:** the scoring code mutated, for example the window at 0.5, or ten floors of the larger read. Each mutation must turn its assertion red.
 5. **Every constant, `test_constants.py`,** as M8.16.1's test 2:
    - each numeric item in FROZEN VALUES is classified as a literal `FROZEN.json` holds, a value its calculation reproduces, or an unscored report;
-   - the reverse scan of `score.py`, `qcontrols.py`, `dry.py`, `driver.py`, `member.py`, `readcore.py` and `loader.py` rejects an unregistered scoring literal.
+   - the reverse scan of `score.py`, `qcontrols.py`, `dry.py`, `driver.py`, `member.py`, `readcore.py` and `loader.py` rejects an unregistered scoring literal;
+   - FROZEN VALUES' "twice the dry run's floor" is `QREG['drift_allowance']`, 2.0, beside the drift line's 10⁻² and ten floors, the prototype's `REG` `drift` and `floor`.
 
    **Its arms:** a registered literal changed, and a new tolerance added to a copy of `score.py`.
 6. **Every import, `test_imports.py`,** as M8.16.1's test 3. `driver.py`, `write_guard.py` and `freeze_block.py` are each imported in a fresh `python3 -I -B` process on a temporary copy of the tree. Every module file loaded from the tree must be in the manifest and named in the freeze block: `timearm.py`, `fftcubic.py`, `pin.py`, `controls.py`, the instrument's twelve and `run/seeds.py`. **Its arm:** a module loaded from outside the manifest.
@@ -204,20 +208,17 @@ They run again on the filed text before the go.
 - **The tests above,** each with its arms red.
 - **The FFT arms at `N = 8` to 32** on development states (MUTATION ARMS).
 - **The plumbing pass, `driver.py --dev`.**
-  - **Its inputs:** the controls on development states at `N = 12`; the rigid families at `‖φ‖²` = 0.5 and 2 through the member path, as entry 5 read them; and stand-ins for the members' reads.
+  - **Its inputs:** the controls on development states at `N = 12`; the rigid families at `‖φ‖²` = 0.5 and 2 at `N = 16` and 24 through the member path, as entry 5 read them; and stand-ins for the members' reads.
   - **Its claims:** no exception; every output written and logged with its SHA-256; the gate record written; and the verdict incomplete.
+  - **Its rigid reads** at 0.5 and 2 are development readings of the rigid families, which the terms must name as known outcomes before the freeze (the answer of 2026-11-22). Either stand-ins take their place, or their readings go into one last update of the terms' known outcomes before the request for the go: a decision for the driver's piece. Stand-ins are recommended there: the plumbing pass tests scheduling, records, gates, stops and resume, and entries 4, 5 and 10 already ran the member path on the rigid families, and entries 25 and 27 their controls, all named in the terms.
 - **A timing run** for the cost below.
 
 ## The cost (INFERRED)
 
-- **The prototype's registered controls** took about 2.9 hours at `N` up to 16 in four slots (`record/run.log`). Control 5 was 2.35 hours of that: its continuum waves over 2,000 time units at every step of the ladder.
-- **Here,** with five slots, `N = 24`, and the ladder carried to `h₀/32`, the same drift runs would take tens of hours at `N = 24`. The terms' COMPUTE says "a few hours more" for the rigid families, the controls and the dry run.
-- **The drift's steps are the terms':** control 9 reads the drift as the prototype's reading 8 reads it, at every step of control 5's ladder over 2,000 time units. The plan reads it there, and measures the cost in the timing run before the go.
-- **Its scale (INFERRED).** The prototype's control 5 took 4,055 s for the splitting at `N = 12`, in `R1` and `R3`.
-  - Scaled by the ladder's rungs, the step count and the per-step growth to `N = 24`, control 5 there takes about a hundred core-hours for the splitting alone.
-  - The splitting alone in the controls (item 4) keeps it from doubling.
-  - If the full reading cannot be run, its schedule goes to the maintainer before the freeze, and the criterion is not weakened.
-- **The tests themselves:** minutes. The dry run: hours, measured.
+- **Measured on mains power** (`DEVLOG.md` entry 30), on the schedules `qcontrols.py` and `dry.py` run: about 383 core-hours in all, 11 of them the dry run's, which then ran in 12 core-minutes (entries 31 and 32). The registered run is the other 372: 102 for the controls and 270 for the members' runs, the terms' COMPUTE since the amendment.
+- **The wall time** at four single-thread jobs: about 93 hours with the rigid families' runs at `N = 24` spread over the jobs, and about 160 with that context, about 91 hours, on one job before the slots. The driver's job layout decides which (item 10).
+- **Not measured:** four jobs at once. Each part was timed alone.
+- **The tests themselves:** minutes.
 
 ## What the plan does not do
 

@@ -6,7 +6,11 @@ out of place, an h0 not finite or not the one fixed, a member under another slot
 dependency, an obligation met by a report, an item whose 'passed' or 'scored' is not a bool, and a point stopped early,
 whose record holds only what it reached, are among the outcomes: nothing may pass by omission, and nothing a stop
 prevented is counted against it. Two cases read the loader's real references, on M8.16.1's pinned stored records, with no
-evolution: their schema, and P5's groups, which N = 16 and 24 store in different orders. Each arm mutates a temporary copy of score.py once, and the case it targets must then turn red.
+evolution: their schema, and P5's groups, which N = 16 and 24 store in different orders. Control 9's drift line, as the terms
+read it since the answer of 2026-11-30 on #512, has its three outcomes as synthetic steps and rows of qcontrols.drift_step
+and drift_row, with their verdicts at the common gates: a drift within 1e-2 of the oscillation passes, a drift within twice
+the floor alone passes and is reported so, and a drift beyond both fails. Each arm mutates a temporary copy of score.py, or
+of qcontrols.py for control 9's drift, once, and the case it targets must then turn red.
 
 Usage: python3 -I -B test_verdicts.py"""
 import copy
@@ -22,6 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import score  # noqa: E402  (the code under test)
 import loader  # noqa: E402  (the reference's real schema, from the pinned stored records; nothing evolves)
+import qcontrols as qc  # noqa: E402  (control 9's drift line, as the amended terms read it; nothing evolves)
 
 
 def module_from(path, name):
@@ -672,6 +677,117 @@ def V_stops(m):
             f'after an R4 failure {a[0]}, {sorted(a[1])}; after a common one {b[0]}, {sorted(b[1])}')
 
 
+# ---- control 9's drift, as the terms read it since the answer of 2026-11-30: three outcomes, and their verdicts ----
+FLOOR = 1.0e-13                # a floor of the dry run's scale; every oscillation and drift below is given in floors
+
+
+def step_in_floors(q, A, D):
+    return q.drift_step(A * FLOOR, D * FLOOR, FLOOR, q.QREG)
+
+
+def row_in_floors(q, A, D):
+    hs = [0.0641 / 2 ** j for j in range(q.QREG['ladder'])]
+    return q.drift_row('R1', 'strang', hs, [a * FLOOR for a in A], [d * FLOOR for d in D], [FLOOR] * len(A), q.QREG)
+
+
+def C_line(q):
+    s = step_in_floors(q, 1000.0, 5.0)
+    return (s['read'] is True and s['within_line'] is True and s['within_allowance'] is False and s['ok'] is True and s['on_allowance'] is False,
+            f"1,000 floors, a drift of 5: line {s['line'] / FLOOR:.3g}, allowance {s['allowance'] / FLOOR:.3g}, ok {s['ok']}, on the allowance {s['on_allowance']}")
+
+
+def C_allowance(q):
+    s = step_in_floors(q, 13.2, 1.09)
+    r = row_in_floors(q, [1e5, 1e4, 1e3, 228.0, 13.2, 1.1], [0.3, 0.3, 0.5, 0.6, 1.09, 0.8])
+    return (s['read'] is True and s['within_line'] is False and s['within_allowance'] is True and s['ok'] is True and s['on_allowance'] is True
+            and r['ok'] is True and r['on_allowance'] == [4],
+            f"13.2 floors, a drift of 1.09: line {s['line'] / FLOOR:.3g}, allowance {s['allowance'] / FLOOR:.3g}, ok {s['ok']}, on the allowance {s['on_allowance']}; "
+            f"in a row, ok {r['ok']}, reported on the allowance at steps {r['on_allowance']}")
+
+
+def C_beyond(q):
+    a, b = step_in_floors(q, 13.2, 2.5), step_in_floors(q, 1000.0, 12.0)
+    return (a['read'] is True and a['ok'] is False and a['on_allowance'] is False and b['read'] is True and b['ok'] is False,
+            f"13.2 floors with 2.5: ok {a['ok']}; 1,000 floors with 12: ok {b['ok']}")
+
+
+def C_both(q):
+    s = step_in_floors(q, 150.0, 1.2)
+    return (s['within_line'] is True and s['within_allowance'] is True and s['ok'] is True and s['on_allowance'] is False,
+            f"150 floors, a drift of 1.2, inside both lines: ok {s['ok']}, labelled {s['on_allowance']}")
+
+
+def C_unread(q):
+    s = step_in_floors(q, 9.0, 5.0)
+    return (s['read'] is False and s['ok'] is True and s['on_allowance'] is False,
+            f"9 floors, a drift of 5: read {s['read']}, ok {s['ok']}")
+
+
+def C_invalid(q):
+    bad = [(float('nan'), 1e-14, FLOOR), (1e-12, float('inf'), FLOOR), (1e-12, 1e-14, -FLOOR), (True, 1e-14, FLOOR), (1e-12, None, FLOOR)]
+    res = [q.drift_step(A, D, F, q.QREG) for A, D, F in bad]
+    return (all(r['ok'] is False and r['invalid'] is True for r in res), f"{sum(not r['ok'] for r in res)} of {len(res)} invalid measurements fail")
+
+
+def C_nan(q):
+    s = q.drift_step(float('nan'), 1e-14, FLOOR, q.QREG)
+    return (s['ok'] is False and s['invalid'] is True, f"a NaN oscillation: ok {s['ok']}, invalid {s['invalid']}")
+
+
+def C_row(q):
+    A, D = [1e5, 150.0, 13.2, 9.0, 16.4, 13.2], [5.0, 1.2, 1.09, 5.0, 0.74, 2.5]
+    bad = row_in_floors(q, A, D)
+    good = row_in_floors(q, A, D[:5] + [1.5])
+    return (bad['ok'] is False and bad['on_allowance'] == [2, 4] and good['ok'] is True and good['on_allowance'] == [2, 4, 5],
+            f"with one step beyond both: ok {bad['ok']}, on the allowance at {bad['on_allowance']}; without it: ok {good['ok']}, at {good['on_allowance']}")
+
+
+def C_row_shape(q):
+    try:
+        q.drift_row('R1', 'strang', [0.1] * 5, [1e-12] * 5, [1e-14] * 5, [FLOOR] * 5, q.QREG)
+        return False, 'a row short of a step accepted'
+    except ValueError as e:
+        return True, f'refused: {str(e)[:60]}'
+
+
+def V_c9_beyond(m):
+    r = row_in_floors(qc, [1e5, 150.0, 13.2, 9.0, 16.4, 13.2], [5.0, 1.2, 1.09, 5.0, 0.74, 2.5])
+    run = green_run()
+    run['common'].append(dict(item("control 9's drift", 'R1 N=24', passed=r['ok']), on_allowance=r['on_allowance']))
+    v = m.verdict(run, OWED)
+    return (r['ok'] is False and v['stopped'] == 'run' and all(v['slots'][s]['verdict'] == 'NOT QUALIFIED' and v['slots'][s]['check'] == "control 9's drift" for s in m.SLOTS),
+            v['text'])
+
+
+def V_c9_allowance(m):
+    r = row_in_floors(qc, [1e5, 150.0, 13.2, 9.0, 16.4, 13.2], [5.0, 1.2, 1.09, 5.0, 0.74, 1.5])
+    run = green_run()
+    it = dict(item("control 9's drift", 'R1 N=24', passed=r['ok']), on_allowance=r['on_allowance'])
+    run['common'].append(it)
+    v = m.verdict(run, OWED)
+    return (r['ok'] is True and v['stopped'] is None and all(v['slots'][s]['verdict'] == 'QUALIFIED' for s in m.SLOTS)
+            and r['on_allowance'] == [2, 4, 5], f"{v['text']} Its item carries the allowance steps {it['on_allowance']}.")
+
+
+QCASES = [("control 9: a drift within 1e-2 of the oscillation passes", C_line),
+          ("control 9: a drift within twice the floor alone passes and is reported so", C_allowance),
+          ("control 9: a drift beyond both fails", C_beyond),
+          ("control 9: a drift inside both lines passes, not labelled", C_both),
+          ("control 9: a step within ten floors is not read", C_unread),
+          ("control 9: a measurement not a finite number at least zero fails", C_invalid),
+          ("control 9: a NaN oscillation fails, never passing as unread", C_nan),
+          ("control 9: a row passes when every step does, naming its allowance steps", C_row),
+          ("control 9: a row short of a step refused", C_row_shape)]
+
+QARMS = [('the allowance dropped', "line, allowance = P['drift'] * A, P['drift_allowance'] * F", "line, allowance = P['drift'] * A, 0.0 * F", C_allowance),
+         ('the allowance unlabelled', 'on_allowance=read and within_allowance and not within_line, invalid=False)', 'on_allowance=False, invalid=False)', C_allowance),
+         ('the filed line dropped', 'ok=(not read) or within_line or within_allowance', 'ok=(not read) or within_allowance', C_line),
+         ('the label on every pass the allowance covers', 'on_allowance=read and within_allowance and not within_line', 'on_allowance=read and within_allowance', C_both),
+         ('a NaN passing as unread', '    if not all(valid(x) for x in (A, D, F)):', '    if False:', C_nan),
+         ('every step read', "read = A > P['floor'] * F", 'read = True', C_unread),
+         ('the row passing on its first step', "ok=all(x['ok'] for x in steps)", "ok=steps[0]['ok']", C_row)]
+
+
 CASES = [('a passing point on a ladder', P_pass), ('a failed admission at step 1', P_admission), ('a run past C-bar', P_cbar),
          ('a read missing from the ladder', P_missing), ('an Unresolved group, by step 8 at h0/32', P_unresolved),
          ('a failed value, |e_g| over b_g', P_value), ('a failed value, a ratio of 5', P_ratio),
@@ -706,7 +822,9 @@ CASES = [('a passing point on a ladder', P_pass), ('a failed admission at step 1
          ('an owed control written as a report: its slot NOT QUALIFIED', V_owed_report),
          ('obligations empty, missing or repeated: refused', V_owed_invalid), ("an item's 'passed' as numpy's bool: refused", V_items_bool),
          ('what stops, after each failure', V_stops), ("stops() given numpy's bool: refused", V_stops_items),
-         ("'scored' held as a string or None: refused at the verdict and at stops()", V_scored_bool)]
+         ("'scored' held as a string or None: refused at the verdict and at stops()", V_scored_bool),
+         ("control 9's drift beyond both lines at the common gates: the run stops, every slot NOT QUALIFIED", V_c9_beyond),
+         ("control 9's drift passing on the allowance alone: every slot QUALIFIED, its item carrying the allowance steps", V_c9_allowance)]
 
 ARMS = [("the window at 0.5", 'WINDOW = 0.25', 'WINDOW = 0.5', P_window),
         ("ten floors of the larger read", "TEN_FLOORS * reads[LADDER[2]]['floors'][gi]",
@@ -759,6 +877,10 @@ def main():
         ok, detail = case(score)
         res.append(ok)
         print(f'{"PASS" if ok else "FAIL"}  {what}: {detail}')
+    for what, case in QCASES:
+        ok, detail = case(qc)
+        res.append(ok)
+        print(f'{"PASS" if ok else "FAIL"}  {what}: {detail}')
     src = open(score.__file__, encoding='utf-8').read()
     with tempfile.TemporaryDirectory() as tmp:
         for i, (what, old, new, case) in enumerate(ARMS):
@@ -775,6 +897,24 @@ def main():
             try:
                 ok, detail = case(mod)
             except Exception as e:               # the mutated scoring breaks on the case's record: the case does not hold
+                ok, detail = False, f'{type(e).__name__}: {e}'
+            res.append(not ok)
+            print(f'{"PASS" if not ok else "FAIL"}  arm refused: {what} -> {case.__name__} red: {detail}')
+        qsrc = open(qc.__file__, encoding='utf-8').read()
+        for i, (what, old, new, case) in enumerate(QARMS):
+            assert qsrc.count(old) == 1, old
+            path = os.path.join(tmp, f'qcontrols_arm{i}.py')
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(qsrc.replace(old, new))
+            try:
+                mod = module_from(path, f'qcontrols_arm{i}')
+            except Exception as e:               # a mutation that does not load is the arm's defect, never a red
+                res.append(False)
+                print(f'FAIL  arm {what}: the mutated controls do not load: {type(e).__name__}')
+                continue
+            try:
+                ok, detail = case(mod)
+            except Exception as e:               # the mutated controls break on the case's steps: the case does not hold
                 ok, detail = False, f'{type(e).__name__}: {e}'
             res.append(not ok)
             print(f'{"PASS" if not ok else "FAIL"}  arm refused: {what} -> {case.__name__} red: {detail}')

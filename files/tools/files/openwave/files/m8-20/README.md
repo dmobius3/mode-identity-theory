@@ -44,6 +44,7 @@ The code that qualifies the time arm, the prototype's `timearm.py` and `fftcubic
 - `dev/entry21_as_run/`: the `score.py` and `test_verdicts.py` entry 21 names, kept (`DEVLOG.md`, entry 22), and its `loader.py`, rebuilt (entry 25).
 - `dev/entry25_as_run/`: the `qcontrols.py`, `dry.py` and two smoke scripts entry 25 names, kept (`DEVLOG.md`, entry 26).
 - `dev/entry27_as_run/`: the `qcontrols.py`, `dry.py` and two development scripts entry 27 names, kept (`DEVLOG.md`, entry 28).
+- `dev/entry42_as_run/`: the `test_verdicts.py`, `dry.py` and `DRIVER_PLAN.md` entry 42 names, kept (`DEVLOG.md`, entry 44).
 
 ## Notes
 

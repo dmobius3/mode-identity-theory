@@ -810,3 +810,72 @@ None evolved a member or a rigid family.
 The terms as filed stay at commit `a0901b0720969c534be01610a235428414872548` under the same paths. M8.20's page records the answer in a dated note of 2026-11-30.
 
 Nothing ran for this entry.
+
+## 42. The amended drift line in code, test 4's three outcomes, and two docstrings (2026-11-30T19:27:40Z)
+
+**Under the terms as amended on 2026-11-30** (entry 41), control 9's drift line enters the controls' code. The files as they were are at commit `b34298b94fe4d22029fd1813292193e53e1419cf`, where entries 37, 22 and 28 name them.
+- **`qcontrols.py`** `df6f1e15a31873f1da0c1584029615f2838ed407a9d67cfd12c657ce3f35a241` to `10a856b4640324d474645feda81b4ff8dcd69233ae41633b42dbb2dead37d7cb`:
+  - `drift_step` judges one step: it is read where its largest oscillation exceeds ten floors, and passes within the larger of 10⁻² of that oscillation and twice its floor. Both lines are reported, and a step that passes within twice its floor alone is labelled so. A measurement that is not a finite number at least zero fails, where a NaN oscillation had read as a step left unread;
+  - `drift_row` judges a slot's ladder and names its steps on the allowance alone, and `c9_drift` builds its rows by it;
+  - `QREG` holds the allowance, `drift_allowance`, 2.0.
+- **`test_verdicts.py`** `0d5feada6096ec132cbdb89c7c848373345eba6d9ef44b0591916432b9ac5cd3` to `0d4d5a7b9ccff735acb758f2eb0ea6b6c3a29b2581c7e07cf71af3f6750ab547`, the terms' test 4:
+  - control 9's three outcomes as the answer of 2026-11-30 words them: a drift within 10⁻² of the oscillation passes, one within twice the floor alone passes and is reported so, and one beyond both fails;
+  - beside them, a drift inside both lines, a step left unread, five invalid measurements, two rows and a row short of a step;
+  - two verdicts at the common gates: a row beyond both lines stops the run with every slot NOT QUALIFIED, and a row on the allowance leaves every slot QUALIFIED with the allowance reported;
+  - seven arms that mutate `qcontrols.py`, as the others mutate `score.py`.
+- **`dry.py`** `608a2dba677ff005fa44d7cae9ef26224132d3d13359a5ecec7dffc3178b7ccd` to `0ea61718ee7b2776cf9e94b9398952131cd75330dfe59bcfca2a2ab9fa829fec`, its docstrings alone:
+  - the rigid floors' state error is the matched wave's, the prototype's convention (entry 34);
+  - the energy floor now sets the drift line's allowance;
+  - the free-field step is the design's § 5 step with `C̄` = 0, since the amended terms no longer state its values.
+- **`DRIVER_PLAN.md`** `fd9ee26424ba2d5d5a0645422e064dbaf741103f46c9c956d22ca7f564cca641` to `0b150b6b9502ed429b8f073a4f04a27b6bb3c223a37e0f227ac5e131b0c73b9c`, its fourth version: the folder after the move, the amended terms, what is built, control 9's line, test 4's drift outcomes, the cost as entry 30 measured it, and the plumbing pass's rigid reads, a decision for the driver's piece.
+
+**A console run,** at 19:24Z, keeping no file: `drift_step` on five synthetic steps, one each within the line, on the allowance alone, beyond both, unread and not a number.
+
+**The tests,** `test_verdicts.py` as above, into `dev/runs/20261130T192640Z/`, its `test_verdicts.out` `bde12cce797630b246073bab70ba7fd0dbfdccc5abd4eafde81dda44d2c2706a`: 109 of 109. Those are entry 22's 92, and 17 new: 10 cases and 7 arms.
+
+**The stored records re-judged,** `dev/dev_c9_rejudge.py` `acd8735a2d89659b1c9de129feb2b4fb72495b40ff1144cc74f3da5668291c71`, into `dev/runs/20261130T192648Z/`, its `dev_c9_rejudge.out` `fa9c88a95af2d0f30917fa2186a3a9adeabd6cd1f84402b35b92e94804f5ee4f`. It evolves nothing: it reads the prototype's registered control 9 record and entries 25 and 27's, each at the SHA-256 entries 33 and 36 name, and judges every step under both lines.
+- **46 steps.** Every recorded verdict is the filed line's, and no step the filed line passes fails the amended one.
+- **2 change,** both from a failure to a pass on the allowance alone: entry 27's steps at `h₀/32`, `R3` at 0.5 with a drift of 1.06 floors against an oscillation of 11.7, and `R1` at 2 with 0.625 against 33.3.
+- **The rest stand:** the prototype's record passes at every step under both lines, and entry 25's five failures in `R3`, at 878 floors and up, fail under both.
+
+**What they read:** synthetic steps and records, the four stored records above, and in test 4 the loader's two pinned stored records, as before. Nothing was evolved.
+
+## 43. Entry 42's review packet: the files it carries, traced, and its runs from an unpacked copy (2026-11-30T19:32:12Z)
+
+**The trace,** at 19:28Z, keeping no file here: `test_verdicts.py` and `dev/dev_c9_rejudge.py` ran once more each, as entry 42 ran them, under an audit hook listing every file they open, their outputs discarded. They open 32 files of this repository. The packet carries those, in the repository's layout, with the files entry 42 changes.
+
+**The packet,** unpacked into a folder outside this checkout, at 19:31Z, keeping no file here:
+- its check, which reads files only: 13 of 13;
+- `test_verdicts.py`: its output byte for byte entry 42's;
+- `dev/dev_c9_rejudge.py` on the same four records: its output byte for byte entry 42's.
+
+Nothing was evolved.
+
+## 44. Entry 42's review: its runs elsewhere, and what it found taken here (2026-11-30T19:40:46Z)
+
+**Runs outside this session.** From entry 42's review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- the packet's check, twice: 13 of 13 each time;
+- `test_verdicts.py` once: its output byte for byte entry 42's;
+- `dev/dev_c9_rejudge.py` once: its output byte for byte entry 42's;
+- eight synthetic boundary probes of `drift_step`, and `c9_drift` called on stand-in contexts at `N = 16` and 24, with different floor tables and a NaN oscillation;
+- a re-judge of the four stored control 9 records by a script of the review's own, reading their JSON alone: 46 steps, two changing, as entry 42 found;
+- read-only on GitHub: OpenWave's `main`, its task document the terms `terms/` copies, and MIT's `main` at `b34298b9`, the files the packet carries unchanged.
+
+None evolved a member or a rigid family.
+
+**Kept before the change,** since the changes below change files entry 42 names, each at the SHA-256 entry 42 gives it: `test_verdicts.py`, `dry.py` and `DRIVER_PLAN.md`, in `dev/entry42_as_run/`.
+
+**What the review found, taken here:**
+- **`test_verdicts.py`** `0d4d5a7b9ccff735acb758f2eb0ea6b6c3a29b2581c7e07cf71af3f6750ab547` to `03ad119431e781eeefa4840277c8cae9f92a947abcab1da747466211db89c985`:
+  - the case for a drift on the allowance alone tests the row's own label, where it tested the item it built itself, and its name says so;
+  - a new case, `C_nan`: a NaN oscillation fails. The arm that lets a NaN pass as unread now turns it red. In entry 42 that arm turned `C_invalid` red on its `None` case's crash (entry 42's output, line 107), not on the NaN.
+- **`dry.py`** `0ea61718ee7b2776cf9e94b9398952131cd75330dfe59bcfca2a2ab9fa829fec` to `5ec051e77761a66c6427a78eb32f26dc00cb6eafd357559c1c9dec1bf242aa05`, its docstring alone: the energy floor sets the ten floors above which control 9 reads a step, as well as the allowance.
+- **`DRIVER_PLAN.md`** `0b150b6b9502ed429b8f073a4f04a27b6bb3c223a37e0f227ac5e131b0c73b9c` to `c1f39908a7e8a72f94eadf86a6eeee09c2f97949562b6496cc2c0f5adb856576`:
+  - the freeze's `FROZEN.json` holds the dry run's floors and ceilings;
+  - test 4 owes the driver a seventh integration test: control 9's allowance steps reach its item and the run's record, through a resume, with a row beyond both lines on the same path;
+  - test 5 maps FROZEN VALUES' twice the floor to `QREG['drift_allowance']`;
+  - the plumbing pass names the split's cutoffs for its rigid reads, and recommends stand-ins there.
+
+**The tests again,** `test_verdicts.py`, into `dev/runs/20261130T194027Z/`, its `test_verdicts.out` `1b0d4bdfbd86a550c21459127bcf1e20907e4c6db47407dec734cab49365dbde`: 110 of 110, entry 42's 109 and `C_nan`. Every other line is as entry 42's.
+
+Nothing was evolved.

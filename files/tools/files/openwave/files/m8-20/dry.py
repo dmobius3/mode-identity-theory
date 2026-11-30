@@ -5,8 +5,10 @@ exact in exact arithmetic, on development states, at the cutoffs and the longest
 - **the multi-level states,** in R1 to R5 at N = 16 and 24: reversibility, the charges, equivariance and the energy at
   each step of the ladder (controls 4, 7, 8 and 9);
 - **the rigid floors,** in R1 and R3 at 16 and 24, at each step of the ladder h0 to h0/32: the matched wave's state
-  error, and the continuum-started wave's state error at t5 and its energy (controls 5 and 9), the energy's drift over
-  the run kept beside its maximum, a diagnostic no ceiling reads. With the cubic off these are free waves of a development single-level state on E0, at the steps the rigid point's energy sets. No rigid family
+  error at t5 and at its largest, which control 5 reads the continuum-started wave's convergence at t5 against, as the
+  prototype's dry run does; and the continuum-started wave's energy (control 9), whose floor sets the ten floors above which control 9
+  reads a step and, since the terms' amendment of 2026-11-30, the drift line's allowance, twice it. The energy's drift over the run is kept beside its
+  maximum, a diagnostic no line reads. With the cubic off these are free waves of a development single-level state on E0, at the steps the rigid point's energy sets. No rigid family
   is evolved or read, so the split's "never at 1 at any cutoff" holds: they are its "single-level states from
   development seeds";
 - **control 3's floors,** the free modes, which run with the cubic off already, so the dry run reads their error as
@@ -67,7 +69,7 @@ class Refused(Exception):
 
 
 def free_h0(N):
-    """The step at the free-field limit, 1.6/sqrt(N(N+2)), as the terms state it for N = 16, 24 and 32."""
+    """The step at the free-field limit, 1.6/sqrt(N(N+2)), the design's section 5 step with C-bar = 0."""
     return 1.6 / math.sqrt(N * (N + 2))
 
 
