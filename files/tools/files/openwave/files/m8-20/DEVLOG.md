@@ -779,3 +779,34 @@ Every relative link in the folder's pages, the dynamics index and the tracker re
 - **The `SHA256SUMS`** of `terms/` and of entries 31, 32 and 37's run folders hold.
 
 **One defect, corrected here.** The prototype's `SHA256SUMS` failed on its `DEVLOG.md`: entry 37 updated the manifest, and the prototype's entry 15 was appended after it, so the manifest still held the log's earlier hash. Its `DEVLOG.md` line now holds the log's hash with entry 15, and the manifest holds for all 35 files. So `prototype/SHA256SUMS` is now `ce81cd7e60816e427494e6bc6c5577b8051a13e37c9d82be264b44ca8ba725b1`, where entry 37 gives `9955480b…`, and the prototype's entry 15 holds as written.
+
+## 39. The terms amendment's review: its runs elsewhere (2026-11-30T17:15:45Z)
+
+**Runs outside this session.** From the review packet of the amendment to M8.20's terms, on other machines, as reported to this session. Their outputs are not in this folder:
+- the amendment's check, twice, offline: 29 of 29 each time;
+- read-only work: the amended terms and their diff against the merged terms, the posted proposal, the saved answer of 2026-11-30, entry 30's cost output and entries 15 to 38; word counts of the amended text with proposed changes applied to a copy in memory;
+- on GitHub, read-only: commit `4fefc5d7`, its `DEVLOG.md` and `README.md` against the SHA-256s the packet records, its `DEVLOG.md` ending at entry 38, and entries 1 to 14 at `094af7df` a byte prefix of it.
+
+None evolved a member or a rigid family.
+
+## 40. The terms amendment's second review: its runs elsewhere (2026-11-30T17:25:31Z)
+
+**Runs outside this session.** From the review packet of the amendment's second version, on other machines, as reported to this session. Their outputs are not in this folder:
+- the amendment's check, twice, offline: 34 of 34 each time;
+- read-only work: the adjudication of the first reviews, the diff between the two versions, the amended terms, the posted proposal, the saved answer of 2026-11-30, § 12.2 of OpenWave's review standards, entry 30's cost output, entries 25 and 27's control outputs, `dry.py`, and entry 39; the archive's SHA-256 and the amended text's word count;
+- on GitHub, read-only: OpenWave's `main` at `6112a113`, its task document byte for byte the merged terms and its § 12.2 the packet's copy; and on MIT's `main`, this log, 102,904 bytes ending at entry 38, and the prototype's entry 15.
+
+None evolved a member or a rigid family.
+
+## 41. The terms amended on OpenWave, and their copy here (2026-11-30T19:13:37Z)
+
+**The amendment** merged on OpenWave on 2026-11-30 as [#764](https://github.com/openwave-labs/openwave/pull/764), merge commit `21808eb7a060024486086e6885a98a683b580b1b` onto `6112a1137702854cfc87213d30f25e3d95df664d`, under the answer of 2026-11-30 on #512. The maintainer's commit at the merge, `bff2f5d8a6fdb1ecbe7f3548476e64a8dee2f201`, edits only `m8_roadmap.md`. The task document as merged is the amendment's text, SHA-256 `0efc741af4609b456ec707b196c0ec150bf224b25286588c3bf295b55c08a111`.
+
+**The copy in `terms/`** now holds it. Each file's SHA-256, before and after:
+- `terms/m8_20_task_details.md` `20316969a76756f1407d6c53d2d5c0d262bc5cf5b6b9fe414d96166e825af00e` to `0efc741af4609b456ec707b196c0ec150bf224b25286588c3bf295b55c08a111`;
+- `terms/SHA256SUMS` `5a95992a7a6d7d5f0001cee08ba2894ba2dcc7dfd90f456448fa021c5d09f7c9` to `cceb46707b48ac9a2ee0e55309f18d661b806498d0454c1094b2203d7e228374`;
+- `terms/README.md` `5a70c0c860cdfda7597e3a98603b7d471883de983dde4ffdc2aed80e7bd9bddd` to `b3c84226d4e5f0f4e72097dd1e89b481086e3daafa4d55eeb200f832ac198a43`, naming the merge and the filing's.
+
+The terms as filed stay at commit `a0901b0720969c534be01610a235428414872548` under the same paths. M8.20's page records the answer in a dated note of 2026-11-30.
+
+Nothing ran for this entry.
