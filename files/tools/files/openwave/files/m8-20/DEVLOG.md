@@ -1639,3 +1639,13 @@ No member was continued or evolved, and no registered seed was drawn.
 **Next:** the request for the go, its three placeholders filled from entries 68 to 70, which the author opens on OpenWave once this lands on `main`; then the maintainer's go, `write_guard.py` and the freeze block, and the run.
 
 No member was continued or evolved, and no registered seed was drawn.
+
+## 71. The terms sent for the go merged on OpenWave unedited, and the readings admitted (2026-12-01T19:46:09Z)
+
+**The merge.** The terms' last update before the go merged on OpenWave on 2026-12-01 as [#767](https://github.com/openwave-labs/openwave/pull/767), merge commit `53c3a48a775a00e4da7ce7a072686cd78bd070aa` onto `3f0cb95ed0a8ac3a227e0b34fa17a5a44418bdd7`, at 19:39:20Z, with no edit at the merge and no other commit. The task document on OpenWave's `main` is the text sent for the go, `ea42bab2dedcb522bafc8b1f9cad90ac9d76acb75c4b769e149406c09b825114`, the bytes of both copies here since entry 68. So the pin of entry 70, `e110ac2c17a36d2b722d65226fb94d0b2aa5c928e88c2eb08a1efc240b94f568`, stands, and `terms/` stays as it is: its `README.md` names the text by its SHA-256, in words that stay true now that it has merged unedited.
+
+**The approval,** [review 6138656213](https://github.com/openwave-labs/openwave/pull/767#pullrequestreview-6138656213), 2026-12-01T19:39:23Z, kept verbatim outside this repository, body SHA-256 `45ae67a2bd8f7ee921ff15ea25fb157686265a5b47bce1d242d0ad45504b6de1`. It records its own checks: of the pinned text, the pin's 150 lines against their files and the three commits' order; of the values for review, the floors and ceilings by their hashes and the 41 durations recomputed from M8.16.1's stored records; and of the request's figures against this log at `5f7f45d7`. It admits the five readings of the terms and the driver's interruption policy as written, restating each, and names what it did not check: the code beyond the lines it names, the tests of entries 69 and 70, and the floors one by one. The roadmap needs no edit. The go, and the review of `FROZEN.json` in the freeze block's pull request, it calls separate acts.
+
+**Next:** the maintainer's go, its own act. Then `write_guard.py`, given the reviewed floors and the go, writes `FROZEN.json` and its pin; the freeze block's pull request carries `FROZEN.json` for review; then the run.
+
+Nothing ran for this entry, and no registered seed was drawn.
