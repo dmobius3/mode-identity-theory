@@ -1687,3 +1687,13 @@ No member was continued or evolved, and no registered seed was drawn.
 **Next, on the author's word:** the run, from a clone of its own, on mains power with sleep off, with at most four jobs at once.
 
 No member was continued or evolved. The registered seed was drawn in entry 73's freeze, and nothing registered has run.
+
+## 75. The freeze block merged on OpenWave unedited, and `FROZEN.json` reviewed (2026-12-01T21:21:49Z)
+
+**The pull request,** [#768](https://github.com/openwave-labs/openwave/pull/768), opened by the author at 2026-12-01T20:07:36Z from the branch entry 74 names, its one commit `5ab7aac73f101975569a25ac53c29f79960259d3`, merged by the maintainer at 20:45:08Z as `d5e5970b8e3040355be670b9e52bdcb5bfd1bdda` onto `53c3a48a775a00e4da7ce7a072686cd78bd070aa`, with no edit at the merge and no other commit. The block it published, `research/m8_20/freeze_block.md`, is `FREEZE_BLOCK.md` here byte for byte, SHA-256 `4e9e9a831603a4e6804039d80c88c6beabab25751bec226f90ee9dd91ff604e2`: the SHA-256 the run's `--block` takes.
+
+**The approval,** [review 6139846114](https://github.com/openwave-labs/openwave/pull/768#pullrequestreview-6139846114), 2026-12-01T20:45:12Z, kept verbatim outside this repository, body SHA-256 `080b284721f97741a3b7cdfd92f04e4b0880c84c293980cd1bf5c2a659926924`, restates the block's SHA-256 where it cannot be edited. It records its own checks, each armed with a change that turns it red: `FROZEN.json` against its pin and in the block in full, its go the comment's link and its time after the go; the terms', the manifest's and the floors' SHA-256, the manifest's 150 rows recomputed; the floors and the 95 ceilings; the frozen values item by item, the admission's two readings among them; the 41 reads recomputed from the stored records; the records, M8.16.1's two files and the instrument's twelve, each against its pin; and the seed, a nonnegative 63-bit integer. It did not check that the pinned writers wrote these files, the seed's randomness, or the run's conditions that no code checks. It records one commitment: the block stays as merged, byte for byte, with no edit at the merge or after.
+
+**Next, on the author's word:** the run, from a clone of its own, on mains power with sleep off, at four jobs, with `--block 4e9e9a831603a4e6804039d80c88c6beabab25751bec226f90ee9dd91ff604e2`.
+
+No member was continued or evolved, and nothing registered has run.
