@@ -1,4 +1,4 @@
-# M8.20: the driver, the guard, the freeze and the tests before the freeze (plan v7, 2026-12-01: v3 of 2026-11-23 with the reviews of v1 and v2 folded, the terms' amendment of 2026-11-30 and the move of 2026-11-29 carried, and the member path built and twice reviewed)
+# M8.20: the driver, the guard, the freeze and the tests before the freeze (plan v10, 2026-12-01: v3 of 2026-11-23 with the reviews of v1 and v2 folded, the terms' amendment of 2026-11-30 and the move of 2026-11-29 carried, the member path built and twice reviewed, and the guard and the freeze built and both their reviews taken)
 
 For review first. This plan turns the terms into code in this folder, where the qualification moved on 2026-11-29 (`DEVLOG.md`, entry 37). The terms are `m8_20_task_details.md` at OpenWave `9265c3f0`, as amended at `21808eb7` on 2026-11-30, and are copied in `terms/`. The sections it covers:
 - THE READ;
@@ -17,7 +17,7 @@ For review first. This plan turns the terms into code in this folder, where the 
 
 Where a piece has a counterpart in M8.16.1, the plan follows M8.16.1's `DRIVER_PLAN.md` (v2) and says what changes.
 
-**Built so far (2026-11-30):** items 1 and 2 (`member.py`, `DEVLOG.md` entry 45); items 3 and 5 (`score.py`, entries 15 to 23); item 4 (`qcontrols.py`, entries 25 to 29, with control 9's drift line as amended, entry 42); item 8's durations and ceilings (`loader.py`, `dry.py`); test 1 (entries 31 and 32); test 2 (`test_read.py`, entry 46); test 3 (`test_loader.py`, entry 45); and test 4's part without the driver (`test_verdicts.py`, with item 1's cases on stand-ins, entry 45). The rest follows one piece at a time: the guard and the freeze (items 7 to 9, tests 5 and 6), then the driver (items 6 and 10).
+**Built so far (2026-12-01):** items 1 and 2 (`member.py`, `DEVLOG.md` entry 45); items 3 and 5 (`score.py`, entries 15 to 23); item 4 (`qcontrols.py`, entries 25 to 29, with control 9's drift line as amended, entry 42); item 8's durations and ceilings (`loader.py`, `dry.py`); test 1 (entries 31 and 32); test 2 (`test_read.py`, entry 46); test 3 (`test_loader.py`, entry 45); test 4's part without the driver (`test_verdicts.py`, with item 1's cases on stand-ins, entry 45); and items 7 to 9 (`guard.py`, `pin_manifest.py`, `write_guard.py` and `freeze_block.py`, entries 54, 56 and 58), with `test_guard.py` and tests 5 and 6 (`test_constants.py` and `test_imports.py`) as far as they go without the driver (entries 54, 56 and 58). The rest is the driver (items 6 and 10), with which tests 5 and 6 are completed and `test_guard.py` gains the driver's tests.
 
 **What it does not do.** Nothing registered is constructed: no member is continued or evolved, no registered seed is drawn, and no `FROZEN.json` is written. The code is built only after review clears it.
 
@@ -132,7 +132,8 @@ An arm left green stops the run as at a common gate. THE RUN puts the arms among
   - a read in `R2`, `R4` or `R5` before the gate record shows the common gates passed, except the two unmutated reads the registered arms follow, C3 at `ε = 2` and the hexagon at `ε = 1`, at `N = 16`;
   - a resume past a recorded stop.
 - **Two more, for the seeds:** the registered seed is refused outside the registered run, and a development seed inside it.
-- **And `run/seeds.py`'s bytes,** against its line in the manifest the guard has just held to `MANIFEST_PIN`, before any seed is built. `seeds.seed_state` hands M8.16's names to `branches.seed_state`, and `pin.py` checks only the instrument's twelve, so for C2a, C2a/R5, C2b and C3 nothing else checks it at run time.
+- **And `run/seeds.py`'s bytes,** against its line in the manifest the guard has just held to `MANIFEST_PIN`, before any seed is built. `member.seeds_module` checks the bytes it runs against M8.16.1's own `MANIFEST_PIN`; this holds them to this freeze's too.
+- **As built** (entry 54): each refusal raises `PermissionError`, never an assert, so each holds under `python -O`, and `require_debug`, which the driver calls first, refuses `-O` outright, as M8.16.1's `devtools.require` does. `frozen` also holds each stored record `FROZEN.json` names, and M8.16.1's `run/FROZEN.json` and `run/seeds.py`, to its SHA-256 there (entry 56).
 
 **8. The frozen values the run computes: the durations, the seeds and the ceilings.**
 - **Durations:** `loader.duration(point)` applies step 7's rule to each stored record, and `write_guard.py` writes each into `FROZEN.json`.
@@ -142,6 +143,7 @@ An arm left green stops the run as at a common gate. THE RUN puts the arms among
   - the controls draw by `controls.Ctx.rng`, `[seed, control, slot, N, draw]`, as the prototype did. Its `int()` would give `ε` = 0.25 and 0.5 one stream, so it draws no member's direction;
   - no seed is a code literal, which test 5's reverse scan checks. `test_guard.py` checks that the same identifiers give the same draws in separate processes, and that changing any one changes the seed sequence.
 - **Ceilings:** from the dry run (test 1), into `FROZEN.json`.
+- **As built** (entry 54): the scheme is `guard.member_rng`, with its table `guard.identifiers`, and `write_guard.py` draws the registered seed by `secrets.randbits(63)`. `member_rng` refuses a seed, `N` or draw that is not a nonnegative integer as given, never truncating one (entry 56).
 
 **9. The freeze: `pin_manifest.py`, `write_guard.py` and `freeze_block.py`** (new, after M8.16.1's).
 - **`pin_manifest.py`** writes `MANIFEST_PIN` over the qualification's folder, with `record/`, `dev/runs/`, `MANIFEST_PIN`, `FROZEN.json`, `FROZEN_PIN` and the freeze block aside, `timearm.py`, `fftcubic.py`, `pin.py`, `controls.py`, `INSTRUMENT.sha256` and M8.16.1's `run/seeds.py`.
@@ -156,6 +158,12 @@ An arm left green stops the run as at a common gate. THE RUN puts the arms among
 
   It refuses unless each stored record matches its pin and each duration is its rule's value.
 - **`freeze_block.py`** builds the block from the tree: every manifest file with its SHA-256, `run/seeds.py` among them, both pins, the terms' SHA-256, the environment, the seed, and `FROZEN.json` in full.
+- **As built** (entry 54):
+  - the manifest also sets aside `DEVLOG.md` and `README.md`, the folder's log and page, which grow during the run and after it, as M8.16.1's lie outside its manifest. The block is `FREEZE_BLOCK.md`;
+  - `pin_manifest.py` refuses unless the manifest is the one HEAD's committed files give, compared both ways under one rule of exclusion, `guard.aside`, so that the pin is a clean checkout's: an untracked or ignored file, a deleted one, a changed one and a symbolic link are each refused (entry 56). `guard.manifest` itself refuses a symbolic link in the folders and files it takes, after the exclusions and before it descends or hashes, and M8.16.1's `run/seeds.py` absent, so at the pin and at run time alike (entry 58);
+  - `write_guard.py` holds each input to the one reviewed, by a SHA-256 the manifest holds, never by hashing the input itself (entry 56): the floors file to `guard.REVIEWED_FLOORS`, entry 32's, before its contents are read, the same bytes then parsed and recorded; the terms beside the driver to their filed copy in `terms/` and its line in `terms/SHA256SUMS`; and M8.16.1's `run/FROZEN.json` to the loader's pin. It also refuses a second freeze, no go, a manifest that differs from `MANIFEST_PIN`, terms not beside the driver, and floors or ceilings that test 1's checks refuse at `QREG`. `FROZEN.json` also holds the admission's two readings of the gap in the terms, each read's case, slot and points, M8.16.1's `run/FROZEN.json` and `run/seeds.py` by SHA-256, the identifiers' table and the environment;
+  - the go is the maintainer's authorization for these terms and this manifest. The code checks only that one is given, so the operator gives the maintainer's own, and the freeze block's PR precedes the registered run (entry 56);
+  - the block also names the instrument's twelve, each with its SHA-256, through `INSTRUMENT.sha256`, since test 6 asks that each file the driver imports be named in it. It refuses, as `pin.py` does, unless they are exactly the instrument folder's files and each equals its pin.
 
 **10. The driver: `driver.py`** (new), as M8.16.1's in its outputs, gate record, resume and transcript.
 - **The order is THE RUN's:**
@@ -170,6 +178,14 @@ An arm left green stops the run as at a common gate. THE RUN puts the arms among
 - **Every read's targets carry their tolerance** `b_g`, which the admission needs (`readcore.admit`), the rigid read's included.
 - **The target indices** a read passes to `member.target_basis` are whole eigenspaces up to conjugation, without duplicates, with independent eigenvectors: the basis's rank assumes them and does not test them, and the driver's integration tests keep them.
 - **Memory.** Test 2's largest system peaked at 6.8 GB at the free-field step and 14.2 GB in the step-bound repeat (entry 49). The job layout limits concurrent memory-heavy reads, allowing for fitting workspaces and the other running jobs. That changes the schedule alone, and no registered number.
+- **Carried from the review of piece 3** (entry 56), for the driver and its tests:
+  - `require_slot`'s gate flag derived from the authenticated gate record, never given by a caller;
+  - the two bootstrap reads not repeated once recorded, through a resume;
+  - the `N = 16` dependency a read without a ladder scores against, and its step, taken from the authenticated record;
+  - a slot's stop and a common gate's failure each kept as registered;
+  - the registered and development seeds kept apart at every draw;
+  - the freeze block and the go in place before any registered read, `FROZEN.json` and both pins held to the published block's, since a local file of that name establishes nothing by itself;
+  - tests 5 and 6 completed with `driver.py`.
 
 ## The tests before the freeze
 
@@ -217,11 +233,15 @@ On development inputs only, each logged in `DEVLOG.md` from entry 15, each with 
    - FROZEN VALUES' "twice the dry run's floor" is `QREG['drift_allowance']`, 2.0, beside the drift line's 10⁻² and ten floors, the prototype's `REG` `drift` and `floor`.
 
    **Its arms:** a registered literal changed, and a new tolerance added to a copy of `score.py`.
+
+   **As built** (entry 54): the scan also covers `guard.py`, `write_guard.py`, `pin_manifest.py` and `freeze_block.py`, which hold the seeds' scheme and the freeze. Two claims more: `QREG`'s keys, each on a table with its value and kind, its unused keys read by no code the qualification runs; and `FROZEN.json` holding nothing beside FROZEN VALUES but the admission's two readings, each checked against the code that applies it, the reads' own fields and the freeze's record. Four arms more, so that each claim has one. Until `driver.py` is built, the test names it absent and exits 2.
 6. **Every import, `test_imports.py`,** as M8.16.1's test 3. `driver.py`, `write_guard.py` and `freeze_block.py` are each imported in a fresh `python3 -I -B` process on a temporary copy of the tree. Every module file loaded from the tree must be in the manifest and named in the freeze block: `timearm.py`, `fftcubic.py`, `pin.py`, `controls.py`, the instrument's twelve and `run/seeds.py`. **Its arm:** a module loaded from outside the manifest.
 
-**Beyond the six: `test_guard.py`,** as M8.16.1 kept its guard's tests. Each refusal of item 7 is tested beside its green parent, under `python -O` too. So are the bootstrap reads' exception, beside the refusal and through a resume after one of them is recorded, and the seeds' scheme (item 8).
+   **As built** (entry 54): the seeds are loaded as the member path loads them, by `member.seeds_module`, which runs their checked bytes outside `sys.modules`, and the instrument's twelve are named in the block's own table (item 9). Two arms more: the block without `run/seeds.py`'s row, and without one of the instrument's. Until `driver.py` is built, the test names it absent and exits 2.
 
-They run again on the filed text before the go.
+**Beyond the six: `test_guard.py`,** as M8.16.1 kept its guard's tests. Each refusal of item 7 is tested beside its green parent, under `python -O` too. So are the bootstrap reads' exception, beside the refusal and through a resume after one of them is recorded, and the seeds' scheme (item 8). **As built** (entry 54), without the driver: item 7's refusals and `frozen`'s, each beside its green parent and again under `python -O` in one process; item 8's scheme; and item 9's refusals, with the pin's git checks on a synthetic repository and the block's refusals of the instrument. The freeze's provenance too (entry 56): the floors and terms held to the reviewed ones, and M8.16.1's `run/FROZEN.json` and `run/seeds.py` to `FROZEN.json`'s record, each refused when changed, with the checks before it re-pinned; and the clean check's ignored, deleted, untracked and linked files. And a folder linked into the tree, and M8.16.1's `run/seeds.py` absent, refused by the manifest at the pin and by `frozen` (entry 58). The bootstrap reads through a resume, and the gate record's file, come with the driver.
+
+They run again on the filed text before the go, test 1 before the pin. Test 1's rerun is held to `guard.REVIEWED_FLOORS`: a `floors.json` equal to entry 32's byte for byte confirms it; one that differs is reported with the request for the go, and the freeze takes it only after review, with `REVIEWED_FLOORS` moved to it by a logged change before the pin.
 
 ## The development runs in this step
 
@@ -229,7 +249,7 @@ They run again on the filed text before the go.
 - **The FFT arms at `N = 8` to 32** on development states (MUTATION ARMS).
 - **The plumbing pass, `driver.py --dev`.**
   - **Its inputs:** the controls on development states at `N = 12`; the rigid families at `‖φ‖²` = 0.5 and 2 at `N = 16` and 24 through the member path, as entry 5 read them; and stand-ins for the members' reads.
-  - **Its claims:** no exception; every output written and logged with its SHA-256; the gate record written; and the verdict incomplete.
+  - **Its claims:** no exception; every output written and logged with its SHA-256; the gate record written; the verdict incomplete; and every module file of this repository its execution paths load, after the first imports too, in the manifest and named in the freeze block, as test 6 asks of the imports (entry 56).
   - **Its rigid reads** at 0.5 and 2 are development readings of the rigid families, which the terms must name as known outcomes before the freeze (the answer of 2026-11-22). Either stand-ins take their place, or their readings go into one last update of the terms' known outcomes before the request for the go: a decision for the driver's piece. Stand-ins are recommended there: the plumbing pass tests scheduling, records, gates, stops and resume, and entries 4, 5 and 10 already ran the member path on the rigid families, and entries 25 and 27 their controls, all named in the terms.
 - **A timing run** for the cost below.
 

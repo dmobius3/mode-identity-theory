@@ -1129,3 +1129,179 @@ No member and no rigid family was continued or evolved.
 None evolved a member or a rigid family.
 
 **The member path, closed.** Both reviews of the third packet are GO with no finding, so DRIVER_PLAN.md's items 1 and 2 and its tests 2 and 3 are closed. Both readings of the admission go to the maintainer in the request for the go, as the plan states, before anything is frozen.
+
+
+## 54. The guard and the freeze: items 7 to 9, `test_guard.py`, and tests 5 and 6 as far as they go without the driver (2026-12-01T04:30:23Z)
+
+**Under DRIVER_PLAN.md's items 7 to 9, its tests 5 and 6 and its `test_guard.py`,** the third piece. Every file is new but the plan.
+- **`guard.py`** `874feedd723c6d3eb00eff81c881a2037c6aa3e480998b7ab65c42c15908ce89`, items 7 and 8:
+  - `frozen`, as M8.16.1's `devtools.frozen`: `FROZEN.json`'s SHA-256 against `FROZEN_PIN` before anything else is read, its manifest SHA-256 against the running tree's and `MANIFEST_PIN`'s, its terms SHA-256 against the terms beside the driver, and each stored record it names against its SHA-256 there;
+  - the manifest: every file of this folder but `record/`, `dev/runs/`, the pins, `FROZEN.json`, `FREEZE_BLOCK.md`, `DEVLOG.md`, `README.md`, caches and `.DS_Store`, with M8.16.1's `run/seeds.py` under `m8-16-1/run/seeds.py`;
+  - the terms' four refusals, the seeds' two, `run/seeds.py`'s bytes against their manifest line under the pinned manifest, and `require_debug`, which refuses `python -O`. Each refusal raises `PermissionError`, never an assert;
+  - the seeds' scheme, `member_rng`, `numpy.random.default_rng` on `[seed, purpose, slot, N, member, e, draw]`, and its table, `identifiers`.
+- **`pin_manifest.py`** `bb71ab24f934fb16021c3be7481e6f1020e0b2605a2ad1b68285e8729ef663b6`: `MANIFEST_PIN` once, by exclusive create, refusing a file git does not track or holds changed since the last commit.
+- **`write_guard.py`** `3b4438188bfbc0311f52721c798a4ccaa8a23da4efe779509a6b86476ad06c06`: `FROZEN.json` and `FROZEN_PIN` once, after the go:
+  - the frozen values, each from the code that holds it, with the admission's two readings of the gap in the terms;
+  - the 41 reads, each duration recomputed from its record's JSON apart from the loader;
+  - the records against their pins, and the dry run's floors and ceilings checked at `QREG`;
+  - the seed by `secrets.randbits(63)`, and the identifiers' table;
+  - the terms', manifest's and floors' SHA-256, the go and the environment.
+- **`freeze_block.py`** `b2ee9270ca684099d915d78b293f05adf5fce10677ea577ced69397f24a5c17e`: `FREEZE_BLOCK.md` once, from the tree. Beside what the plan lists, it names the instrument's twelve through `INSTRUMENT.sha256`, since test 6 asks that each file the driver imports be named in the block, and refuses as `pin.py` does unless they are exactly the instrument folder's files, each equal to its pin.
+- **`test_guard.py`** `e7927dc1a9403c000f74559b233bd2aeb15329097e389c75185d042cdc42e836`: 42 checks on temporary trees in the repository's layout: `frozen`'s eight refusals; the terms' four and the seeds' two, each beside its green parent, and all of them again under `python -O` in one process; the seeds' scheme across processes and identifiers; the pin's refusals on a synthetic git repository; `write_guard.py`'s seven; and the block's, the instrument's two among them.
+- **`test_constants.py`** `16c012a3c51b5c7bcc996aad58c71b82e823309217721b090f7bb510909c1da7`, the terms' test 5: five claims and six arms, its docstring's. Beside the plan's three parts:
+  - the scan also covers `guard.py`, `write_guard.py`, `pin_manifest.py` and `freeze_block.py`;
+  - `QREG`'s keys are each on a table with their value and kind;
+  - `FROZEN.json` holds nothing beside FROZEN VALUES but the admission's readings, each checked against the code that applies it, the reads' own fields and the freeze's record.
+- **`test_imports.py`** `17db7274858ca7cf49143a43a914f615e68b3ff2dcda71bd0950575557436532`, the terms' test 6: three claims and three arms, the seeds loaded as the member path loads them.
+- **`DRIVER_PLAN.md`** `5e87e8b7f6e9f25a7250706c8c49cb17b8321fcda0defeffa51ac0f69c20fa9f` to `e3b6857e00005b65c0b888877aab684c4da887d3015b93852e18726cb72c7516`, its eighth version: this piece built, with what it adds to the plan under each item and test.
+
+Until `driver.py` is built, tests 5 and 6 name it absent and exit 2, with no failure, since they are incomplete.
+
+**Console reads,** keeping no file here:
+- at 03:54Z, the floors files kept in `dev/runs/`, by SHA-256: the full dry run's at the registered sizes is `20261129T150829Z/floors.json`, `8fdc8d24a1f0fdc270e191964a26cb725ae9660b8d9af339e47096bf5b9691f0`;
+- at 04:16Z, M8.16.1's `run/FROZEN.json`: its keys, its values' keys and `values.solve`;
+- at 04:16Z, this folder's files, for the development seeds already used.
+
+**Console runs,** keeping no file here:
+- at 03:53Z, `guard.py` imported: its manifest over this folder, 196 lines, and the identifiers' table; and three normals drawn by `guard.member_rng` at development seed 12345, for `R4`, `N = 16`, C2a and `ε = 1`;
+- at 03:54Z, `dry.check_floors` at `QREG`: the smoke run's floors, `20261129T224116Z/out/floors.json`, `eb39e7725e95adce3be39540a8ac61208b1bbe5ee91f65c6138c517f4195a84a`, refused as not whole; the full dry run's whole, and their ceilings theirs;
+- at 03:55Z, the freeze on a temporary tree: the manifest pinned, `FROZEN.json` written with development seed 123456789 and a placeholder go, `frozen` and `require_seeds_file` passing on it, and the block built, 2,233 lines. `pin_manifest.unclean` on this folder named 83 files, the new ones and the prototype's untracked development outputs;
+- from 04:05Z to 04:09Z, scans of the code's numeric literals, of the prototype's functions the qualification calls, and of `QREG`'s keys with the functions that read them;
+- `test_guard.py` at 03:58Z, 36 of 37: the terms changed beside the driver were refused by the manifest first, since it holds them. At 03:59Z, after that case's relabelling and two re-pinned cases more, 39 of 39; at 04:12Z, after the block's table of the instrument, 42 of 42;
+- `test_constants.py` at 04:21Z, one failure, `freeze_block.py`'s twelve on no list; at 04:21Z again, after its entry, no failure and incomplete; and at 04:24Z, after the check of what `FROZEN.json` holds beside the items, the same;
+- `test_imports.py` at 04:23Z: no failure, incomplete.
+
+**The runs,** into `dev/runs/`, on the files as above:
+- `20261201T042738Z/`, `test_guard.py`, its `test_guard.out` `7ddc69714c9c915a8256ecafda1ed2f8dfb1652d3d6948ed696599f6dc9971fe`: 42 of 42, exit 0;
+- `20261201T042854Z/`, `test_constants.py`, its `test_constants.out` `a7c01133e01a898c7be7589f030ab308e3c06ea2d8b2c5e740392686b351aa2f`: its five claims pass and its six arms are red, exit 2, `driver.py` absent;
+- `20261201T042902Z/`, `test_imports.py`, its `test_imports.out` `9500a9b7bf20303940c8d0507de4267fc8adc8c5d420afee16370fce59362604`: its three claims pass and its three arms are red, exit 2, `driver.py` absent.
+
+**What they read and evolved:** the tests read the seven stored records, M8.16.1's `run/FROZEN.json`, `run/seeds.py` and instrument, and the full dry run's floors, and write `FROZEN.json` only on temporary trees, with development seeds 7301313, 7301414 and 7301515. `test_guard.py` draws normals by `guard.member_rng` at 7301313 and 7301314 for the scheme's tests. No member's direction is drawn, no member or rigid family was continued or evolved, and no registered seed was drawn.
+
+
+## 55. Entry 54's review packet: the files it carries, traced, and its runs from an unpacked copy (2026-12-01T04:39:39Z)
+
+**The trace,** at 04:33Z, keeping no file here: `test_guard.py`, `test_constants.py` and `test_imports.py` ran under an audit hook listing every file they open.
+- Each output was byte for byte its run's in entry 54.
+- They open 261 files: 175 the repository holds, the seven new ones, and 79 untracked development outputs of the prototype, in `prototype/dev/`, which the repository does not hold and the manifest takes, since they lie in this folder. The packet carries the first two sets, with the plan, the log, `README.md`, the tracker and the three outputs, in the repository's layout, and leaves the 79 out.
+
+**What the 79 change.** Entry 54's runs took this folder with them, so the two lines that count the manifest count them: the block's line in `test_guard.py`, 2,255 lines and 203 files, and the freeze's line in `test_imports.py`, 203 files. A tree without them gives 2,176, 124 and 124. The pin and the run need such a tree: `pin_manifest.py` refuses a file git does not track, and the guard refuses a run whose manifest differs from its pin.
+
+**The check,** which reads files only, on this checkout at 04:32Z and 04:37Z: 11 of 11.
+
+**The packet,** unpacked into a folder outside this checkout, from 04:37Z to 04:39Z, keeping no file here:
+- its check: 11 of 11, its output byte for byte the one the packet carries;
+- `test_constants.py`: its output byte for byte its run's;
+- `test_guard.py` and `test_imports.py`: each output its run's but for the line that counts the manifest, which reads 2,176 lines and 124 files, and 124 files.
+
+No member and no rigid family was continued or evolved, and no registered seed was drawn.
+
+
+## 56. Entries 54 and 55's review: its runs elsewhere, the freeze's provenance, and what it found taken here (2026-12-01T05:06:34Z)
+
+**Runs outside this session.** From entries 54 and 55's review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- the packet's check, twice: 11 of 11 each time, its six arms each refused, one output byte for byte the packet's;
+- `test_guard.py` once: 42 of 42, its block's line at 2,176 lines and 124 files, as entry 55 gives for a tree without the 79 untracked files;
+- `test_constants.py` once: its output byte for byte entry 54's;
+- `test_imports.py` once: its output entry 54's but for the manifest's count, 124 files;
+- probes on temporary trees, with development seeds alone. M8.16.1's `run/FROZEN.json` changed after a test freeze: `frozen` accepted it. Other terms beside the driver, with the manifest pinned over them: the writer froze them and `frozen` accepted them. A floors file with `R1/16/strang`'s `rev` at 1.0: whole by test 1's checks, its control 4 ceiling 10 for 10⁻¹⁰, and accepted. In scratch repositories, twice, an ignored file and a deleted tracked file: the clean check named neither;
+- numpy's seeding: a 63-bit seed is taken as two 32-bit words, so `[2⁴⁰ + 5, 1, …]` seeds as `[5, 256, 1, …]`, and with the seed fixed the word list stays one to one with the identifiers; a list one word longer gives other draws;
+- read-only: the archive's SHA-256, `old/` against this repository's `main` at `614f3b3d`, entry 54's hashes, and the code.
+
+None evolved a member or a rigid family, and no registered seed was drawn.
+
+**What the review found.** The freeze recorded M8.16.1's `run/FROZEN.json` by SHA-256 and checked it nowhere. The writer took whatever floors and terms it was given that were whole and consistent, and recorded their hashes as their provenance. The clean check missed ignored files and deleted ones. Each input is now held to the one reviewed, by a SHA-256 committed in the manifest, never by hashing the input itself.
+
+**Kept before the changes,** since they change files entry 54 names, each at the SHA-256 entry 54 gives it: `guard.py`, `pin_manifest.py`, `write_guard.py`, `test_guard.py` and `DRIVER_PLAN.md`, in `dev/entry54_as_run/`.
+
+**The changes:**
+- **`guard.py`** `874feedd723c6d3eb00eff81c881a2037c6aa3e480998b7ab65c42c15908ce89` to `f7c9abb489f1314519239433611df85bc67bd660d32ec3860c4c84daa0a1d092`:
+  - `frozen` also holds M8.16.1's `run/FROZEN.json` and `run/seeds.py` to the SHA-256 `FROZEN.json` records for each;
+  - `REVIEWED_FLOORS`, entry 32's `floors.json` by path and SHA-256, computed from the file and held to the one entry 32 logged; and `FILED_TERMS`, the terms' copy in `terms/` and its `SHA256SUMS`;
+  - `aside`, the manifest's exclusions as one rule, which `manifest` and the pin's check both use;
+  - `member_rng` refuses a seed, `N` or draw that is not a nonnegative integer as given, where `int()` had truncated a fraction;
+  - `require_seeds_file`'s docstring: `member.seeds_module` checks the seeds' bytes against M8.16.1's own `MANIFEST_PIN`, so "nothing else checks it" was out of date.
+- **`write_guard.py`** `3b4438188bfbc0311f52721c798a4ccaa8a23da4efe779509a6b86476ad06c06` to `4271c1c2efa43b87676d500859e8a01f3809f3f5319912d2fbde1a99cf47e225`, each check before the seed is drawn:
+  - the floors file's bytes held to `REVIEWED_FLOORS`, before anything in them is read, and the same bytes parsed and recorded;
+  - the terms beside the driver held to their filed copy, byte for byte, and its line in `terms/SHA256SUMS`;
+  - M8.16.1's `run/FROZEN.json` held to the loader's pin;
+  - its docstring: the go is the maintainer's own authorization for these terms and this manifest, which the code cannot verify, and the freeze block's PR precedes the registered run.
+- **`pin_manifest.py`** `bb71ab24f934fb16021c3be7481e6f1020e0b2605a2ad1b68285e8729ef663b6` to `d6e116b3dfe73ea01785f0c9362a072c1684f786c8594678d85be7ac41116af9`: the clean check compares the live manifest with the one HEAD's committed files give, from `git ls-tree` and the blobs' own bytes, both ways. It refuses an untracked or ignored file, a deleted one, a changed one, and a symbolic link.
+- **`test_guard.py`** `e7927dc1a9403c000f74559b233bd2aeb15329097e389c75185d042cdc42e836` to `a2335f36ab9e06ad9710708313d8fb4b39ba3e25b975707a70999e9ab93a8bc4`, 14 checks more, 56 in all:
+  - `frozen` refuses M8.16.1's `run/FROZEN.json` changed with M8.20's pins untouched, and its `run/seeds.py` changed with the manifest and `FROZEN.json` re-pinned, both again under `python -O`;
+  - the writer refuses a floors file that is not the reviewed one, and a whole one with one value changed; the completeness arm keeps its place behind the hash, given its own expected SHA-256;
+  - the writer refuses other terms beside the driver with the manifest pinned over them, and the terms and their copy changed alike, and an inherited `run/FROZEN.json` that is not the loader's pin;
+  - the reviewed floors are the file and SHA-256 entry 32 logged;
+  - the pin refuses an ignored file, a deleted one, the seeds untracked at HEAD, and a committed symbolic link;
+  - `member_rng` refuses a fractional draw, a float cutoff and a bool draw, and draws numpy integers as integers.
+- **`DRIVER_PLAN.md`** `e3b6857e00005b65c0b888877aab684c4da887d3015b93852e18726cb72c7516` to `2c0ca81e6c813cda6cefbfa4b73fefe0c8b0d9e8e6a787011462e7aa69bcbd91`, its ninth version: the as-built notes of items 7 to 9 and `test_guard.py`; item 7's out-of-date sentence; the plumbing pass's imports, checked after the first imports too; and the review's obligations for the driver, under item 10.
+
+**Console runs,** keeping no file here:
+- at 05:01Z, `test_guard.py`: 56 of 56;
+- at 05:03Z, `test_constants.py` and `test_imports.py`: no failure, incomplete;
+- at 05:03Z, `write_guard.py` imported in a fresh process: of the instrument's twelve, it loads all but `convergence.py`.
+
+**The runs,** into `dev/runs/`, on the files as above:
+- `20261201T050355Z/`, `test_guard.py`, its `test_guard.out` `5a4d624e42b1e8ad8c1ad2fc79fbea9ecce406880b50f0af9da8c64078aa7d07`: 56 of 56, exit 0;
+- `20261201T050523Z/`, `test_constants.py`, its `test_constants.out` `a7c01133e01a898c7be7589f030ab308e3c06ea2d8b2c5e740392686b351aa2f`: byte for byte entry 54's, exit 2, `driver.py` absent;
+- `20261201T050532Z/`, `test_imports.py`, its `test_imports.out` `7b3b1c70974256ba0c829cd21eff5f6c25f8bfc0b2af39cd487d7f598243ebb3`: entry 54's but for its manifest's count, 208 files for 203 with the five kept files, exit 2, `driver.py` absent.
+
+**What they read and evolved:** as entry 54's runs, on the folder with the 79 untracked files still in it. No member's direction is drawn, no member or rigid family was continued or evolved, and no registered seed was drawn.
+
+
+## 57. Entry 56's review packet: the files it carries, traced, and its runs from an unpacked copy (2026-12-01T05:14:41Z)
+
+**This checkout brought forward** to MIT `main`, `0307ba5d`, whose one commit since `614f3b3d` touches only `files/spectrum/files/the-mirror.md`. The plan, the log, the folder's `README.md` and the tracker are the same at both, as the packet's `old/` holds them.
+
+**The trace,** at 05:09Z, keeping no file here: `test_guard.py`, `test_constants.py` and `test_imports.py` ran under an audit hook listing every file they open.
+- Each output was byte for byte its run's in entry 56.
+- They open 267 files: entry 55's 261, with this log, whose entry 32 `test_guard.py` now reads, and the five kept versions. The packet carries them but the 79 untracked files, as entry 55's did, with the changed files, the log and the six outputs, in the repository's layout.
+
+**The check,** which reads files only, on this checkout from 05:08Z to 05:09Z, while its second version was written: at last 14 of 14.
+
+**The packet,** unpacked into a folder outside this checkout, from 05:12Z to 05:14Z, keeping no file here:
+- its check: 14 of 14, its output byte for byte the one the packet carries;
+- `test_constants.py`: its output byte for byte its run's;
+- `test_guard.py` and `test_imports.py`: each output its run's but for the line that counts the manifest, which reads 2,181 lines and 129 files, and 129 files.
+
+No member and no rigid family was continued or evolved, and no registered seed was drawn.
+
+
+## 58. Entries 56 and 57's review: its runs elsewhere, a linked folder, and what it found taken here (2026-12-01T05:32:49Z)
+
+**Runs outside this session.** From entries 56 and 57's review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- the packet's check, twice: 14 of 14 each time, its nine arms each refused, one output byte for byte the packet's;
+- `test_guard.py`, begun once and stopped by the machine's time limit after its first green parent, so its 56 of 56 has no full rerun elsewhere;
+- `test_constants.py` once: byte for byte entry 56's, exit 2;
+- `test_imports.py` once: entry 56's but for the manifest's count, 129 files, exit 2;
+- probes on temporary trees, with development seeds alone. M8.16.1's `run/FROZEN.json` changed with M8.20's pins untouched, and its `run/seeds.py` changed with the manifest and `FROZEN.json` re-pinned: each refused. The floors file with `R1/16/strang`'s `rev` at 1.0, and other terms beside the driver: each refused, the reviewed floors and the filed terms accepted. The reviewed floors' and the filed terms' SHA-256, recomputed: each its record's;
+- in scratch repositories: the ignored file and the deleted one, each now named; a folder link to M8.16.1's `run/`, untracked, which the clean check passed; and M8.16.1's `run/seeds.py` deleted, which raised `FileNotFoundError`, not a refusal;
+- read-only: the archive's SHA-256; `old/` against `main`, which had moved to `0307ba5d` with one commit touching only `the-mirror.md`; the kept versions; entries 1 to 54 unchanged and entry 56's SHA-256s; the floors file against `main`'s blob; and `main`'s attributes, no `.gitattributes` and only ordinary files in this folder.
+
+None evolved a member or a rigid family, and no registered seed was drawn.
+
+**What the review found, taken here:**
+- **A linked folder passed unseen.** `os.walk` does not descend a linked folder, so neither the link nor its contents entered the manifest, while Python could still import through it. `guard.manifest` now refuses a symbolic link in the folders and files it takes, after the exclusions and before it descends or hashes, at the pin and at run time alike. The pin's check of links HEAD holds stays.
+- **M8.16.1's `run/seeds.py` absent** raised `FileNotFoundError`. The manifest now refuses it by `PermissionError`, as every refusal here is raised.
+- **Test 1's rerun before the go:** the plan now says it is held to `REVIEWED_FLOORS`, in the review's words, and what happens if it differs.
+- **The published block:** the driver must hold `FROZEN.json` and both pins to the published freeze block, since a local file of that name establishes nothing by itself. It joins the obligations carried under the plan's item 10.
+- **No run-time recheck** of the floors and terms in `frozen`: the review agrees with leaving it out, since the writer binds both before the seed and the block publishes `FROZEN.json` whole.
+
+**Kept before the changes,** since they change files entry 56 names, each at the SHA-256 entry 56 gives it: `guard.py`, `pin_manifest.py`, `test_guard.py` and `DRIVER_PLAN.md`, in `dev/entry56_as_run/`.
+
+**The changes:**
+- **`guard.py`** `f7c9abb489f1314519239433611df85bc67bd660d32ec3860c4c84daa0a1d092` to `0bece2c8d1cae946138b0bb00e3caa40aa4667f704bf0f1e863d30fb59b36d62`: `manifest`'s two refusals above.
+- **`pin_manifest.py`** `d6e116b3dfe73ea01785f0c9362a072c1684f786c8594678d85be7ac41116af9` to `d0ac56c71991b4a56e4fb94b3ec9cc2aff6b5a8232b293d2c8054b1bfe3b9a18`: its check of live links, which the manifest's own refusal now leaves unreachable, taken out, and its docstring.
+- **`test_guard.py`** `a2335f36ab9e06ad9710708313d8fb4b39ba3e25b975707a70999e9ab93a8bc4` to `b6ab30387c96b3f8c7acd8de21a4116483edc974225db4916f710f2240e63b4a`, 4 checks more, 60 in all: `frozen` refuses a folder linked into the tree after the freeze, and M8.16.1's `run/seeds.py` absent, both again under `python -O`; and the pin refuses an untracked folder link and the seeds absent, beside its clean green parent.
+- **`DRIVER_PLAN.md`** `2c0ca81e6c813cda6cefbfa4b73fefe0c8b0d9e8e6a787011462e7aa69bcbd91` to `7a0d95a490d129552e06b5e6055a3e98896c3b1e3041f715f198d59e8142a385`, its tenth version: the refusals above under items 9 and the guard's tests, the rerun of test 1, and the published block among the driver's obligations.
+
+**A console run,** keeping no file here: at 05:28Z, `test_guard.py`, 60 of 60.
+
+**The runs,** into `dev/runs/`, on the files as above:
+- `20261201T053011Z/`, `test_guard.py`, its `test_guard.out` `2f86830eecc914a9f8623f09ae707852bca9e3373697bb4df943103dc133d7c7`: 60 of 60, exit 0;
+- `20261201T053152Z/`, `test_constants.py`, its `test_constants.out` `a7c01133e01a898c7be7589f030ab308e3c06ea2d8b2c5e740392686b351aa2f`: byte for byte entry 56's, exit 2, `driver.py` absent;
+- `20261201T053201Z/`, `test_imports.py`, its `test_imports.out` `080605eed80b9456a5db97d1bab2f449f9ae9c33cb05ed25d8fbcf836c3bc4ff`: entry 56's but for its manifest's count, 212 files for 208 with the four kept files, exit 2, `driver.py` absent.
+
+**What they read and evolved:** as entry 56's runs. No member's direction is drawn, no member or rigid family was continued or evolved, and no registered seed was drawn.
+
+**For the driver.** The first round's three findings are closed by the second review, and the second's narrow case and its NITs are taken above; the review that raised the case sees this change before it closes the guard. Both reviews call for the driver, piece 4, to be built against this guard.

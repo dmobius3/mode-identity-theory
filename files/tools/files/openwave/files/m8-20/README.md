@@ -34,6 +34,11 @@ The code that qualifies the time arm, the prototype's `timearm.py` and `fftcubic
 - `test_loader.py`: the loader on the stored records (the terms' test 3).
 - `qcontrols.py`: the controls on this task's states: the prototype's controls 1 to 9 in a context for each part the verdict scores apart, each round-off control on its ceiling, control 6 new and control 9 recomposed, the terms' split held before any rigid family is read, and a failure's dependants skipped or, for the driver, its context ended (`DRIVER_PLAN.md`, item 4).
 - `dry.py`: the dry run, every round-off control's floor with the cubic off, the members' charges coverage at each slot and cutoff, and the ceilings from them, each table checked whole (the terms' test 1).
+- `guard.py`: the guard: the freeze's checks, the terms' four refusals and the two for the seeds, each holding under `python -O`, and the scheme every member's draw follows (`DRIVER_PLAN.md`, items 7 and 8).
+- `pin_manifest.py`, `write_guard.py` and `freeze_block.py`: the freeze, each file written once: the manifest's pin before the go, `FROZEN.json` and its pin after it, and the freeze block (`DRIVER_PLAN.md`, item 9).
+- `test_guard.py`: the guard's and the freeze's refusals, each beside its green parent and under `python -O` too, and the seeds' scheme.
+- `test_constants.py`: every constant: FROZEN VALUES against the code and a test `FROZEN.json`, and every numeric literal of the qualification's code on a list with its reason (the terms' test 5).
+- `test_imports.py`: every import: each file the freeze's tools load, and the seeds as the member path loads them, in the manifest and named in the freeze block (the terms' test 6).
 - `DRIVER_PLAN.md`: the plan for the driver, the guard, the freeze and the tests before the freeze, which the code follows.
 - `dev/`: the development runs so far, on synthetic systems, on the stored records, and on the rigid families at points the terms leave unregistered. They never run a member the terms read (`DEVLOG.md`, entry 1). They run no point the terms register with the cubic on, but for entry 25's smoke at `‖φ‖² = 1` and `N = 12`, which lay outside the terms' rule (entries 26 and 28).
 - `dev/runs/`: each logged run's outputs, under the time it started. Five outputs whose tracebacks name local paths stay out of the repository; `DEVLOG.md` keeps their SHA-256s (entries 4, 6, 18 and 24).
@@ -52,6 +57,8 @@ The code that qualifies the time arm, the prototype's `timearm.py` and `fftcubic
 - `dev/entry47_as_run/`: the `DRIVER_PLAN.md` entry 47 names, kept (`DEVLOG.md`, entry 49).
 - `dev/entry48_as_run/`: the `member.py`, `readcore.py`, `test_verdicts.py`, `test_read.py` and `dev_read_hooks.py` entries 45 to 48 name, kept (`DEVLOG.md`, entry 49).
 - `dev/entry49_as_run/`: the `member.py`, `readcore.py`, `test_read.py` and `DRIVER_PLAN.md` entry 49 names, kept (`DEVLOG.md`, entry 51).
+- `dev/entry54_as_run/`: the `guard.py`, `pin_manifest.py`, `write_guard.py`, `test_guard.py` and `DRIVER_PLAN.md` entry 54 names, kept (`DEVLOG.md`, entry 56).
+- `dev/entry56_as_run/`: the `guard.py`, `pin_manifest.py`, `test_guard.py` and `DRIVER_PLAN.md` entry 56 names, kept (`DEVLOG.md`, entry 58).
 
 ## Notes
 
