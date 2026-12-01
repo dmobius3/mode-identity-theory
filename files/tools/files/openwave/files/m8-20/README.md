@@ -17,13 +17,14 @@ PROGRAM, with its method stated before the prototype ran. The [Standing-Wave Bra
 
 **Related:** [The Slot Action](/files/framework/files/working/files/slot-action.md), [The Slot Ground States](/files/framework/files/working/files/slot-ground-states.md), [The Slot Dynamics Census](/files/framework/files/working/files/slot-dynamics-census.md), [The Hamiltonian–Krein Identification](/files/framework/files/working/files/hamiltonian-krein-identification.md), [Standing-Wave Branches](/files/framework/files/dynamics/files/standing-wave-branches.md).
 
-**M8.20.** [OpenWave's ruling](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-19798236) admitted the arm with its qualification first, and M8.20 is that qualification. Its [terms](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/tasks/m8_20_task_details.md) merged on 2026-11-23, were amended on 2026-11-30, and are copied byte for byte in [`terms/`](terms/). This folder holds its code and its development record, [`DEVLOG.md`](DEVLOG.md), and in [`prototype/`](prototype/) the prototype it qualifies.
+**M8.20.** [OpenWave's ruling](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-19798236) admitted the arm with its qualification first, and M8.20 is that qualification. Its [terms](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/tasks/m8_20_task_details.md) merged on 2026-11-23 and were amended on 2026-11-30; their last update before the go, as sent with the request for the go, is copied byte for byte in [`terms/`](terms/) and beside the driver. This folder holds its code and its development record, [`DEVLOG.md`](DEVLOG.md), and in [`prototype/`](prototype/) the prototype it qualifies.
 
 ## The files
 
 The code that qualifies the time arm, the prototype's `timearm.py` and `fftcubic.py` byte for byte, on M8.16.1's instrument at its pin, under M8.20's terms. It is development code until the freeze: nothing here is registered, and nothing in it earns credit before then. Every run is logged in `DEVLOG.md`, with its script's SHA-256 and each output's; runs made from the review packets on other machines are logged as they were reported (entry 14).
 
-- `terms/`: the terms as merged on OpenWave, byte for byte, with their SHA-256.
+- `terms/`: the terms as sent to OpenWave with the request for the go, byte for byte, with their SHA-256.
+- `m8_20_task_details.md`: the same terms beside the driver, which the freeze holds to the copy in `terms/` (the terms, THE FREEZE).
 - `prototype/`: the time arm's prototype: its method, `DESIGN.md`, its code and pins, its development log and its registered run's [`record/`](prototype/record/).
 - `readcore.py`: the read that does not touch the instrument. It covers the one-step map fitted at the data's numerical rank, the mode fraction, the slow circle, mode admission with its pairs and quartets, the floor, the Krein test and the ratio of successive differences.
 - `loader.py`: M8.16.1's stored records and frozen values, each by its pin, Theorem 4.2's leading order at a point, and the scoring's reference there.

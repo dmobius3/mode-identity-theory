@@ -1563,3 +1563,35 @@ Neither the whole of `test_driver.py` or `test_guard.py` nor the smoke was rerun
 Nothing was run here, and nothing was evolved. No code changed, so the tests' runs of entry 65 stand.
 
 **The driver, closed.** Both reviews of entry 66's patch are GO, their two wordings taken above, so DRIVER_PLAN.md's items 6 and 10, the driver's tests and tests 5 and 6 are closed, and with them the build's four pieces. Before the freeze come the request for the go, with the terms' last update of their known outcomes, the development pass's rigid readings and the cost among them, and the five readings and the interruption policy for the maintainer; then test 1's rerun, the pin and the go.
+
+## 68. The terms sent for the go, copied in and beside the driver, the request's review, and the folder made clean for the pin (2026-12-01T17:58:50Z)
+
+**The terms' last update before the go,** sent to OpenWave with the request for the go: `m8_20_task_details.md` `ea42bab2dedcb522bafc8b1f9cad90ac9d76acb75c4b769e149406c09b825114`, 7,999 words by the filing's count, the filed text's 7,998. Under the answer of 2026-11-22, which has every development run disclosed before the freeze, it names entries 46 to 65 as known outcomes: test 2 on synthetic systems; the driver's two development passes, the first stopped on a harness error at its rigid context, the second passing every control and every rigid score, with the kick and both rigid arms red; and the three smokes of entries 60, 62 and 65, which scored nothing complete. It names the choices made knowing them, gives COMPUTE with entry 61's four jobs at once, cites this log, entries 1 to 67, at `3348af02`, and takes the room the cap needs from asides, two explanations and filing-time text. The sections that carry the rules are the filed text's, byte for byte.
+
+**The request's review, runs outside this session.** From two review files of the update and the request, on other machines, as reported to this session. Their outputs are not in this folder:
+- of the first: the update rebuilt from its fourteen changes on the filed text without fuzz, at the SHA-256 of the text sent then, `2d530020…`, its words counted two ways; entry 34 reopened from an earlier packet; the reviewed floors' and ceilings' SHA-256s recomputed and the 95 ceilings counted, each 10⁻¹⁰; the 41 durations recomputed from M8.16.1's stored records by a script written for the review, each as `write_guard.members` gives it; and the excerpts and the filed copy checked at `3348af02`;
+- of the second: the two copies of the file compared; the update rebuilt again with its three changed parts, at `ea42bab2…`, and its words counted; the ten sections that carry the rules compared with the filed text; the 21 figures of the request's check found in the entries they cite; the 41 durations compared row by row; `ceilings.json` and the third smoke's `R3` record hashed, and control 1's 61 values there parsed, Verlet's twelve at most 3.644 × 10⁻¹⁵ against the line of 10⁻¹¹; and, read only, the check's source, `readcore.mirror` and the request's text.
+
+The request's check, which reads files outside this folder, was not rerun elsewhere. None of these runs evolved a member or a rigid family, and no registered seed was drawn.
+
+**What the review found, taken in the request:** the known outcomes count two passes and three smokes, each run's outcome told apart; the dry run's floors are described as entry 34 corrected them; reading 2 says what `readcore.mirror` does, a one-to-one matching at the least largest distance; the request's last line asks for every correction in review, not at merge, so that the text that merges is the text pinned and tested; and the order is this commit, then the tests on it, then the pin, with `terms/README.md` and the plan's opening naming the text sent for the go.
+
+**Console reads,** keeping no file here:
+- at 16:37Z and 17:07Z, `write_guard.members`: the 41 durations by step 7's rule, for the request's table;
+- at about 17:25Z, `dev/runs/20261201T155147Z/`, its `smoke.out` and its `R3` `reports.json`: control 1's 61 values, Verlet's twelve at most 3.644 × 10⁻¹⁵.
+
+**The changes:**
+- **`terms/m8_20_task_details.md`** `0efc741af4609b456ec707b196c0ec150bf224b25286588c3bf295b55c08a111` to `ea42bab2dedcb522bafc8b1f9cad90ac9d76acb75c4b769e149406c09b825114`: the text sent for the go;
+- **`terms/SHA256SUMS`:** its line;
+- **`m8_20_task_details.md`,** new, the same bytes beside the driver, where the freeze holds them to the copy in `terms/` and its line (`DRIVER_PLAN.md`, item 9). The manifest holds it, so it is committed before the pin;
+- **`terms/README.md`** `b3c84226d4e5f0f4e72097dd1e89b481086e3daafa4d55eeb200f832ac198a43` to `a01e5175b62a4d773ed441f84017db03efd15dd7b4bbcb1c067afcc562da8514`: the copy named by its SHA-256 as the text sent with the request for the go, in words that stay true if it merges unedited. Its merge commit goes into this log alone, which the manifest sets aside;
+- **`DRIVER_PLAN.md`** `015d3fe405ceb48645aea983796c5054304c9b723c9bf18ef4a15fe8e12be70b` to `66d33ca47d409fce25ef255c3bf03cc3499747da93fcd2d0647c2caaf6b48959`, its sixteenth version: its opening names that text, and its title;
+- **`README.md`:** the terms' lines, and the copy beside the driver.
+
+Git holds each version these replace, at `3348af02`.
+
+**Moved out of this checkout,** kept outside the repository with their SHA-256s, each untracked: the prototype's 79 development outputs in `prototype/dev/`, since the pin's clean check refuses them; and the seven outputs in `dev/runs/` that stay out of the repository (entries 4, 6, 18, 24, 60 and 61), which the manifest sets aside but which stay out all the same.
+
+**Next,** on this commit: tests 1 to 6, the guard's tests and the driver's, test 1 first, its floors held to `guard.REVIEWED_FLOORS`; then the pin.
+
+No member was continued or evolved, and no registered seed was drawn.

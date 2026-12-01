@@ -1,6 +1,6 @@
-# M8.20: the driver, the guard, the freeze and the tests before the freeze (plan v15, 2026-12-01: v3 of 2026-11-23 with the reviews of v1 and v2 folded, the terms' amendment of 2026-11-30 and the move of 2026-11-29 carried, the member path built and twice reviewed, the guard and the freeze built and closed, and the driver built, with its plumbing pass and the timing run at four jobs, reviewed three times and closed)
+# M8.20: the driver, the guard, the freeze and the tests before the freeze (plan v16, 2026-12-01: v3 of 2026-11-23 with the reviews of v1 and v2 folded, the terms' amendment of 2026-11-30 and the move of 2026-11-29 carried, the member path built and twice reviewed, the guard and the freeze built and closed, and the driver built, with its plumbing pass and the timing run at four jobs, reviewed three times and closed, and the terms sent for the go copied in)
 
-For review first. This plan turns the terms into code in this folder, where the qualification moved on 2026-11-29 (`DEVLOG.md`, entry 37). The terms are `m8_20_task_details.md` at OpenWave `9265c3f0`, as amended at `21808eb7` on 2026-11-30, and are copied in `terms/`. The sections it covers:
+For review first. This plan turns the terms into code in this folder, where the qualification moved on 2026-11-29 (`DEVLOG.md`, entry 37). The terms are `m8_20_task_details.md` at OpenWave `9265c3f0`, as amended at `21808eb7` on 2026-11-30 and updated by the text sent with the request for the go, SHA-256 `ea42bab2dedcb522bafc8b1f9cad90ac9d76acb75c4b769e149406c09b825114`, which is copied in `terms/` and beside the driver. The sections it covers:
 - THE READ;
 - THE REFERENCES AND THE TOLERANCE;
 - THE CONTROLS;
