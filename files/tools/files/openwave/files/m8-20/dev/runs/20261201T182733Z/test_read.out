@@ -1,0 +1,382 @@
+seed 7301212; 41 of the 41 reads
+PASS  the admission: C3's real triple at eps = 2, N = 16, read as a quartet and a pair: 0.05 b_g off the real axis admitted, 0.1 b_g admitted, 0.2 b_g refused (an eigenvalue 3.98e-06 off the real axis, beyond a tenth of b_g); split by rounding at 2e-4 b_g admitted
+PASS  the admission: C3's real triple with its two sides apart, its folded centre kept: 0.5 b_g apart admitted; 200 b_g apart refused (its eigenvalues right of the imaginary axis not mirrored on the left within b_g, 0.00398 off)
+PASS  the admission: C2a's first imaginary pair at eps = 1, N = 16, off its axis: as stored admitted; 0.05 b_g off admitted, 0.2 b_g refused (an eigenvalue 1.04e-05 off the imaginary axis, beyond a tenth of b_g)
+PASS  the admission: P5's quartet at eps = 1, N = 16: as stored admitted; its four right of the imaginary axis refused (not a quarter in each quadrant)
+PASS  the admission: P5's quartet with its left pair moved toward the axis: 0.5 b_g admitted; 2 b_g refused (its eigenvalues right of the imaginary axis not mirrored on the left within b_g, 2.25e-06 off)
+PASS  the target basis: the basis spans exactly the target eigenspaces: 8 columns for 8 eigenvalues, its projector 6e-14 from the targets'
+PASS  the target basis: a real group, a conjugate pair, and a direction outside: the real group's imaginary columns 0, the pair's eigenvectors conjugate to 0; a direction outside the targets has 2e-14 of its norm in the basis
+PASS  the target basis: a conjugate pair's representative alone: 2 columns, its projector 4e-14 from the pair's whole plane
+PASS  the target basis: the share excitation reports: 0.459, 0.075, the directions' own within 6e-16
+PASS  arm refused: the pairs and quartets left out of the admission: 5 red: C3's real triple at eps = 2, N = 16, read as a quartet and a pair; C3's real triple with its two sides apart, its folded centre kept; C2a's first imaginary pair at eps = 1, N = 16, off its axis; P5's quartet at eps = 1, N = 16; P5's quartet with its left pair moved toward the axis
+PASS  arm refused: the axis line at b_g: 2 red: C3's real triple at eps = 2, N = 16, read as a quartet and a pair; C2a's first imaginary pair at eps = 1, N = 16, off its axis
+PASS  arm refused: the mirror pairing left out: 2 red: C3's real triple with its two sides apart, its folded centre kept; P5's quartet with its left pair moved toward the axis
+PASS  arm refused: the mirror line at a tenth of b_g: 2 red: C3's real triple with its two sides apart, its folded centre kept; P5's quartet with its left pair moved toward the axis
+PASS  arm refused: the target basis by an unpivoted QR: 4 red: the basis spans exactly the target eigenspaces; a real group, a conjugate pair, and a direction outside; a conjugate pair's representative alone; the share excitation reports
+PASS  arm refused: the indices not closed under conjugation: 2 red: a conjugate pair's representative alone; the share excitation reports
+read 0, C2a at N = 16, eps = 1: dimension 204 = 4m + 4, kernel 4, k = 1, 29041 observations every h0 = 0.094281, 5 slow groups
+PASS  read 0, C2a at N = 16, eps = 1: recovered: rank 185; every group with its multiplicity, the worst 1e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 4e-13
+PASS  read 0, C2a at N = 16, eps = 1: floor: at most 2e-06 b_g
+PASS  read 0, C2a at N = 16, eps = 1: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 0, C2a at N = 16, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 0, C2a at N = 16, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 0, C2a at N = 16, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 0, C2a at N = 16, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 0, C2a at N = 16, eps = 1: arm refused, the projection left out: admission failed, rank
+read 1, C2a at N = 24, eps = 1: dimension 556 = 4m + 4, kernel 4, k = 1, 42775 observations every h0 = 0.064051, 5 slow groups
+PASS  read 1, C2a at N = 24, eps = 1: recovered: rank 421; every group with its multiplicity, the worst 1e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 4e-13
+PASS  read 1, C2a at N = 24, eps = 1: floor: at most 5e-06 b_g
+PASS  read 1, C2a at N = 24, eps = 1: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 1, C2a at N = 24, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 1, C2a at N = 24, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 1, C2a at N = 24, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 1, C2a at N = 24, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 1, C2a at N = 24, eps = 1: arm refused, the projection left out: admission failed, rank
+read 2, C2a at N = 16, eps = 2: dimension 204 = 4m + 4, kernel 4, k = 1, 14885 observations every h0 = 0.094281, 5 slow groups
+PASS  read 2, C2a at N = 16, eps = 2: recovered: rank 185; every group with its multiplicity, the worst 8e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 4e-14
+PASS  read 2, C2a at N = 16, eps = 2: floor: at most 5e-06 b_g
+PASS  read 2, C2a at N = 16, eps = 2: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 2, C2a at N = 16, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 2, C2a at N = 16, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 2, C2a at N = 16, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 2, C2a at N = 16, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 2, C2a at N = 16, eps = 2: arm refused, the projection left out: admission failed, rank
+read 3, C2a at N = 24, eps = 2: dimension 556 = 4m + 4, kernel 4, k = 1, 21937 observations every h0 = 0.064051, 5 slow groups
+PASS  read 3, C2a at N = 24, eps = 2: recovered: rank 443; every group with its multiplicity, the worst 1e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 4e-14
+PASS  read 3, C2a at N = 24, eps = 2: floor: at most 2e-06 b_g
+PASS  read 3, C2a at N = 24, eps = 2: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 3, C2a at N = 24, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 3, C2a at N = 24, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 3, C2a at N = 24, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 3, C2a at N = 24, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 3, C2a at N = 24, eps = 2: arm refused, the projection left out: admission failed, rank
+read 4, C2a at N = 32, eps = 2: dimension 1268 = 4m + 4, kernel 4, k = 1, 28967 observations every h0 = 0.048507, 5 slow groups
+PASS  read 4, C2a at N = 32, eps = 2: recovered: rank 671; every group with its multiplicity, the worst 2e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 3e-14
+PASS  read 4, C2a at N = 32, eps = 2: floor: at most 3e-06 b_g
+PASS  read 4, C2a at N = 32, eps = 2: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 4, C2a at N = 32, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 4, C2a at N = 32, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 4, C2a at N = 32, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 4, C2a at N = 32, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 4, C2a at N = 32, eps = 2: arm refused, the projection left out: admission failed, rank
+read 5, C2a_R5 at N = 16, eps = 1: dimension 248 = 4m + 4, kernel 4, k = 1, 51716 observations every h0 = 0.094281, 5 slow groups
+PASS  read 5, C2a_R5 at N = 16, eps = 1: recovered: rank 235; every group with its multiplicity, the worst 3e-07 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 6e-13
+PASS  read 5, C2a_R5 at N = 16, eps = 1: floor: at most 2e-07 b_g
+PASS  read 5, C2a_R5 at N = 16, eps = 1: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 5, C2a_R5 at N = 16, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 5, C2a_R5 at N = 16, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 5, C2a_R5 at N = 16, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 5, C2a_R5 at N = 16, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 5, C2a_R5 at N = 16, eps = 1: arm refused, the projection left out: admission failed, rank
+read 6, C2a_R5 at N = 24, eps = 1: dimension 776 = 4m + 4, kernel 4, k = 1, 76172 observations every h0 = 0.064051, 5 slow groups
+PASS  read 6, C2a_R5 at N = 24, eps = 1: recovered: rank 555; every group with its multiplicity, the worst 2e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 6e-13
+PASS  read 6, C2a_R5 at N = 24, eps = 1: floor: at most 4e-06 b_g
+PASS  read 6, C2a_R5 at N = 24, eps = 1: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 6, C2a_R5 at N = 24, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 6, C2a_R5 at N = 24, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 6, C2a_R5 at N = 24, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 6, C2a_R5 at N = 24, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 6, C2a_R5 at N = 24, eps = 1: arm refused, the projection left out: admission failed, rank
+read 7, C2a_R5 at N = 16, eps = 2: dimension 248 = 4m + 4, kernel 4, k = 1, 26558 observations every h0 = 0.094281, 5 slow groups
+PASS  read 7, C2a_R5 at N = 16, eps = 2: recovered: rank 237; every group with its multiplicity, the worst 4e-08 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 4e-13
+PASS  read 7, C2a_R5 at N = 16, eps = 2: floor: at most 4e-08 b_g
+PASS  read 7, C2a_R5 at N = 16, eps = 2: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 7, C2a_R5 at N = 16, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 7, C2a_R5 at N = 16, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 7, C2a_R5 at N = 16, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 7, C2a_R5 at N = 16, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 7, C2a_R5 at N = 16, eps = 2: arm refused, the projection left out: admission failed, rank
+read 8, C2a_R5 at N = 24, eps = 2: dimension 776 = 4m + 4, kernel 4, k = 1, 39142 observations every h0 = 0.064051, 5 slow groups
+PASS  read 8, C2a_R5 at N = 24, eps = 2: recovered: rank 583; every group with its multiplicity, the worst 7e-07 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 3e-13
+PASS  read 8, C2a_R5 at N = 24, eps = 2: floor: at most 2e-06 b_g
+PASS  read 8, C2a_R5 at N = 24, eps = 2: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 8, C2a_R5 at N = 24, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 8, C2a_R5 at N = 24, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 8, C2a_R5 at N = 24, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 8, C2a_R5 at N = 24, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 8, C2a_R5 at N = 24, eps = 2: arm refused, the projection left out: admission failed, rank
+read 9, C2a_R5 at N = 32, eps = 2: dimension 1736 = 4m + 4, kernel 4, k = 1, 51684 observations every h0 = 0.048507, 5 slow groups
+PASS  read 9, C2a_R5 at N = 32, eps = 2: recovered: rank 905; every group with its multiplicity, the worst 2e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 3e-13
+PASS  read 9, C2a_R5 at N = 32, eps = 2: floor: at most 4e-06 b_g
+PASS  read 9, C2a_R5 at N = 32, eps = 2: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 9, C2a_R5 at N = 32, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 9, C2a_R5 at N = 32, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 9, C2a_R5 at N = 32, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 9, C2a_R5 at N = 32, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 9, C2a_R5 at N = 32, eps = 2: arm refused, the projection left out: admission failed, rank
+read 10, C2b at N = 16, eps = 0.25: dimension 92 = 4m + 4, kernel 6, k = 1, 21850 observations every h0 = 0.094281, 5 slow groups
+PASS  read 10, C2b at N = 16, eps = 0.25: recovered: rank 69; every group with its multiplicity, the worst 1e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 3e-13
+PASS  read 10, C2b at N = 16, eps = 0.25: floor: at most 1e-06 b_g
+PASS  read 10, C2b at N = 16, eps = 0.25: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 10, C2b at N = 16, eps = 0.25: arm refused, the mode fraction off: admission failed, rank
+PASS  read 10, C2b at N = 16, eps = 0.25: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 10, C2b at N = 16, eps = 0.25: arm refused, the broken pair: admission failed, rank
+PASS  read 10, C2b at N = 16, eps = 0.25: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 10, C2b at N = 16, eps = 0.25: arm refused, the projection left out: admission failed, rank
+read 11, C2b at N = 24, eps = 0.25: dimension 340 = 4m + 4, kernel 6, k = 1, 32183 observations every h0 = 0.064051, 5 slow groups
+PASS  read 11, C2b at N = 24, eps = 0.25: recovered: rank 167; every group with its multiplicity, the worst 2e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 3e-13
+PASS  read 11, C2b at N = 24, eps = 0.25: floor: at most 3e-06 b_g
+PASS  read 11, C2b at N = 24, eps = 0.25: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 11, C2b at N = 24, eps = 0.25: arm refused, the mode fraction off: admission failed, rank
+PASS  read 11, C2b at N = 24, eps = 0.25: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 11, C2b at N = 24, eps = 0.25: arm refused, the broken pair: admission failed, rank
+PASS  read 11, C2b at N = 24, eps = 0.25: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 11, C2b at N = 24, eps = 0.25: arm refused, the projection left out: admission failed, rank
+read 12, C2b at N = 16, eps = 1: dimension 92 = 4m + 4, kernel 6, k = 1, 5528 observations every h0 = 0.094281, 5 slow groups
+PASS  read 12, C2b at N = 16, eps = 1: recovered: rank 71; every group with its multiplicity, the worst 1e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 2e-13
+PASS  read 12, C2b at N = 16, eps = 1: floor: at most 5e-06 b_g
+PASS  read 12, C2b at N = 16, eps = 1: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 12, C2b at N = 16, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 12, C2b at N = 16, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 12, C2b at N = 16, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 12, C2b at N = 16, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 12, C2b at N = 16, eps = 1: arm refused, the projection left out: admission failed, rank
+read 13, C2b at N = 24, eps = 1: dimension 340 = 4m + 4, kernel 6, k = 1, 8158 observations every h0 = 0.064051, 5 slow groups
+PASS  read 13, C2b at N = 24, eps = 1: recovered: rank 165; every group with its multiplicity, the worst 8e-07 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 1e-13
+PASS  read 13, C2b at N = 24, eps = 1: floor: at most 3e-06 b_g
+PASS  read 13, C2b at N = 24, eps = 1: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 13, C2b at N = 24, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 13, C2b at N = 24, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 13, C2b at N = 24, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 13, C2b at N = 24, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 13, C2b at N = 24, eps = 1: arm refused, the projection left out: admission failed, rank
+read 14, C2b at N = 16, eps = 2: dimension 92 = 4m + 4, kernel 6, k = 1, 2808 observations every h0 = 0.094281, 5 slow groups
+PASS  read 14, C2b at N = 16, eps = 2: recovered: rank 71; every group with its multiplicity, the worst 1e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 1e-13
+PASS  read 14, C2b at N = 16, eps = 2: floor: at most 2e-06 b_g
+PASS  read 14, C2b at N = 16, eps = 2: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 14, C2b at N = 16, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 14, C2b at N = 16, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 14, C2b at N = 16, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 14, C2b at N = 16, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 14, C2b at N = 16, eps = 2: arm refused, the projection left out: admission failed, rank
+read 15, C2b at N = 24, eps = 2: dimension 340 = 4m + 4, kernel 6, k = 1, 4154 observations every h0 = 0.064051, 5 slow groups
+PASS  read 15, C2b at N = 24, eps = 2: recovered: rank 173; every group with its multiplicity, the worst 1e-06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 9e-15
+PASS  read 15, C2b at N = 24, eps = 2: floor: at most 2e-06 b_g
+PASS  read 15, C2b at N = 24, eps = 2: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 15, C2b at N = 24, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 15, C2b at N = 24, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 15, C2b at N = 24, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 15, C2b at N = 24, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 15, C2b at N = 24, eps = 2: arm refused, the projection left out: admission failed, rank
+read 16, C2b at N = 32, eps = 2: dimension 804 = 4m + 4, kernel 6, k = 1, 5484 observations every h0 = 0.048507, 5 slow groups
+PASS  read 16, C2b at N = 32, eps = 2: recovered: rank 293; every group with its multiplicity, the worst 9e-07 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 1e-13
+PASS  read 16, C2b at N = 32, eps = 2: floor: at most 1e-06 b_g
+PASS  read 16, C2b at N = 32, eps = 2: (R3): 5 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 16, C2b at N = 32, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 16, C2b at N = 32, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 16, C2b at N = 32, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 16, C2b at N = 32, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 16, C2b at N = 32, eps = 2: arm refused, the projection left out: admission failed, rank
+read 17, C3 at N = 16, eps = 0.25: dimension 204 = 4m + 4, kernel 8, k = 3, 12867 observations every h0 = 0.094281, 1 slow groups
+PASS  read 17, C3 at N = 16, eps = 0.25: recovered: rank 185; every group with its multiplicity, the worst 3e-05 b_g from its value; 3 fitted inside the circle set apart, their fraction at most 4e-05; the rotation measured within 2e-11
+PASS  read 17, C3 at N = 16, eps = 0.25: floor: at most 2e-05 b_g
+PASS  read 17, C3 at N = 16, eps = 0.25: arm refused, the mode fraction off: admission failed, rank
+PASS  read 17, C3 at N = 16, eps = 0.25: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 17, C3 at N = 16, eps = 0.25: arm refused, the broken pair: admission failed, rank
+PASS  read 17, C3 at N = 16, eps = 0.25: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 17, C3 at N = 16, eps = 0.25: arm refused, the projection left out: admission failed, rank
+read 18, C3 at N = 24, eps = 0.25: dimension 556 = 4m + 4, kernel 8, k = 3, 18951 observations every h0 = 0.064051, 1 slow groups
+PASS  read 18, C3 at N = 24, eps = 0.25: recovered: rank 471; every group with its multiplicity, the worst 3e-05 b_g from its value; 3 fitted inside the circle set apart, their fraction at most 3e-05; the rotation measured within 6e-12
+PASS  read 18, C3 at N = 24, eps = 0.25: floor: at most 9e-06 b_g
+PASS  read 18, C3 at N = 24, eps = 0.25: arm refused, the mode fraction off: admission failed, rank
+PASS  read 18, C3 at N = 24, eps = 0.25: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 18, C3 at N = 24, eps = 0.25: arm refused, the broken pair: admission failed, rank
+PASS  read 18, C3 at N = 24, eps = 0.25: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 18, C3 at N = 24, eps = 0.25: arm refused, the projection left out: admission failed, rank
+read 19, C3 at N = 16, eps = 0.5: dimension 204 = 4m + 4, kernel 8, k = 3, 6463 observations every h0 = 0.094281, 1 slow groups
+PASS  read 19, C3 at N = 16, eps = 0.5: recovered: rank 191; every group with its multiplicity, the worst 1e-05 b_g from its value; 3 fitted inside the circle set apart, their fraction at most 3e-05; the rotation measured within 1e-10
+PASS  read 19, C3 at N = 16, eps = 0.5: floor: at most 7e-06 b_g
+PASS  read 19, C3 at N = 16, eps = 0.5: arm refused, the mode fraction off: admission failed, rank
+PASS  read 19, C3 at N = 16, eps = 0.5: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 19, C3 at N = 16, eps = 0.5: arm refused, the broken pair: admission failed, rank
+PASS  read 19, C3 at N = 16, eps = 0.5: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 19, C3 at N = 16, eps = 0.5: arm refused, the projection left out: admission failed, rank
+read 20, C3 at N = 24, eps = 0.5: dimension 556 = 4m + 4, kernel 8, k = 3, 9525 observations every h0 = 0.064051, 1 slow groups
+PASS  read 20, C3 at N = 24, eps = 0.5: recovered: rank 471; every group with its multiplicity, the worst 2e-05 b_g from its value; 3 fitted inside the circle set apart, their fraction at most 4e-05; the rotation measured within 3e-11
+PASS  read 20, C3 at N = 24, eps = 0.5: floor: at most 5e-05 b_g
+PASS  read 20, C3 at N = 24, eps = 0.5: arm refused, the mode fraction off: admission failed, rank
+PASS  read 20, C3 at N = 24, eps = 0.5: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 20, C3 at N = 24, eps = 0.5: arm refused, the broken pair: admission failed, rank
+PASS  read 20, C3 at N = 24, eps = 0.5: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 20, C3 at N = 24, eps = 0.5: arm refused, the projection left out: admission failed, rank
+read 21, C3 at N = 16, eps = 1: dimension 204 = 4m + 4, kernel 8, k = 3, 3261 observations every h0 = 0.094281, 1 slow groups
+PASS  read 21, C3 at N = 16, eps = 1: recovered: rank 191; every group with its multiplicity, the worst 7e-05 b_g from its value; 3 fitted inside the circle set apart, their fraction at most 3e-05; the rotation measured within 9e-11
+PASS  read 21, C3 at N = 16, eps = 1: floor: at most 2e-05 b_g
+PASS  read 21, C3 at N = 16, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 21, C3 at N = 16, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 21, C3 at N = 16, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 21, C3 at N = 16, eps = 1: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 21, C3 at N = 16, eps = 1: arm refused, the projection left out: admission failed, rank
+read 22, C3 at N = 24, eps = 1: dimension 556 = 4m + 4, kernel 8, k = 3, 4812 observations every h0 = 0.064051, 1 slow groups
+PASS  read 22, C3 at N = 24, eps = 1: recovered: rank 459; every group with its multiplicity, the worst 0.0002 b_g from its value; 3 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 5e-11
+PASS  read 22, C3 at N = 24, eps = 1: floor: at most 0.0001 b_g
+PASS  read 22, C3 at N = 24, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 22, C3 at N = 24, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 22, C3 at N = 24, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 22, C3 at N = 24, eps = 1: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 22, C3 at N = 24, eps = 1: arm refused, the projection left out: admission failed, rank
+read 23, C3 at N = 16, eps = 2: dimension 204 = 4m + 4, kernel 8, k = 3, 1660 observations every h0 = 0.094281, 1 slow groups
+PASS  read 23, C3 at N = 16, eps = 2: recovered: rank 193; every group with its multiplicity, the worst 1e-05 b_g from its value; 3 fitted inside the circle set apart, their fraction at most 5e-05; the rotation measured within 8e-10
+PASS  read 23, C3 at N = 16, eps = 2: floor: at most 8e-06 b_g
+PASS  read 23, C3 at N = 16, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 23, C3 at N = 16, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 23, C3 at N = 16, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 23, C3 at N = 16, eps = 2: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 23, C3 at N = 16, eps = 2: arm refused, the projection left out: admission failed, rank
+read 24, C3 at N = 24, eps = 2: dimension 556 = 4m + 4, kernel 8, k = 3, 2455 observations every h0 = 0.064051, 1 slow groups
+PASS  read 24, C3 at N = 24, eps = 2: recovered: rank 473; every group with its multiplicity, the worst 7e-05 b_g from its value; 3 fitted inside the circle set apart, their fraction at most 3e-05; the rotation measured within 1e-10
+PASS  read 24, C3 at N = 24, eps = 2: floor: at most 4e-05 b_g
+PASS  read 24, C3 at N = 24, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 24, C3 at N = 24, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 24, C3 at N = 24, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 24, C3 at N = 24, eps = 2: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 24, C3 at N = 24, eps = 2: arm refused, the projection left out: admission failed, rank
+read 25, C3 at N = 32, eps = 2: dimension 1268 = 4m + 4, kernel 8, k = 3, 3241 observations every h0 = 0.048507, 1 slow groups
+PASS  read 25, C3 at N = 32, eps = 2: recovered: rank 725; every group with its multiplicity, the worst 4e-05 b_g from its value; 3 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 6e-11
+PASS  read 25, C3 at N = 32, eps = 2: floor: at most 4e-05 b_g
+PASS  read 25, C3 at N = 32, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 25, C3 at N = 32, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 25, C3 at N = 32, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 25, C3 at N = 32, eps = 2: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 25, C3 at N = 32, eps = 2: arm refused, the projection left out: admission failed, rank
+read 26, P5 at N = 16, eps = 1: dimension 204 = 4m + 4, kernel 6, k = 1, 71109 observations every h0 = 0.094281, 3 slow groups
+PASS  read 26, P5 at N = 16, eps = 1: recovered: rank 195; every group with its multiplicity, the worst 0.002 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 1e-10
+PASS  read 26, P5 at N = 16, eps = 1: floor: at most 0.001 b_g
+PASS  read 26, P5 at N = 16, eps = 1: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 26, P5 at N = 16, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 26, P5 at N = 16, eps = 1: arm refused, demodulation at the continuum: admission failed, match
+PASS  read 26, P5 at N = 16, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 26, P5 at N = 16, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 26, P5 at N = 16, eps = 1: arm refused, the projection left out: admission failed, rank
+read 27, P5 at N = 24, eps = 1: dimension 556 = 4m + 4, kernel 6, k = 1, 104943 observations every h0 = 0.064051, 3 slow groups
+PASS  read 27, P5 at N = 24, eps = 1: recovered: rank 497; every group with its multiplicity, the worst 0.02 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 9e-05; the rotation measured within 4e-11
+PASS  read 27, P5 at N = 24, eps = 1: floor: at most 0.03 b_g
+PASS  read 27, P5 at N = 24, eps = 1: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 27, P5 at N = 24, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 27, P5 at N = 24, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 27, P5 at N = 24, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 27, P5 at N = 24, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 27, P5 at N = 24, eps = 1: arm refused, the projection left out: admission failed, rank
+read 28, P5 at N = 16, eps = 2: dimension 204 = 4m + 4, kernel 6, k = 1, 35963 observations every h0 = 0.094281, 3 slow groups
+PASS  read 28, P5 at N = 16, eps = 2: recovered: rank 195; every group with its multiplicity, the worst 0.0003 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 2e-11
+PASS  read 28, P5 at N = 16, eps = 2: floor: at most 0.0002 b_g
+PASS  read 28, P5 at N = 16, eps = 2: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 28, P5 at N = 16, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 28, P5 at N = 16, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 28, P5 at N = 16, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 28, P5 at N = 16, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 28, P5 at N = 16, eps = 2: arm refused, the projection left out: admission failed, rank
+read 29, P5 at N = 24, eps = 2: dimension 556 = 4m + 4, kernel 6, k = 1, 53212 observations every h0 = 0.064051, 3 slow groups
+PASS  read 29, P5 at N = 24, eps = 2: recovered: rank 521; every group with its multiplicity, the worst 0.003 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 4e-05; the rotation measured within 4e-11
+PASS  read 29, P5 at N = 24, eps = 2: floor: at most 0.007 b_g
+PASS  read 29, P5 at N = 24, eps = 2: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 29, P5 at N = 24, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 29, P5 at N = 24, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 29, P5 at N = 24, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 29, P5 at N = 24, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 29, P5 at N = 24, eps = 2: arm refused, the projection left out: admission failed, rank
+read 30, P5 at N = 32, eps = 2: dimension 1268 = 4m + 4, kernel 6, k = 1, 70263 observations every h0 = 0.048507, 3 slow groups
+PASS  read 30, P5 at N = 32, eps = 2: recovered: rank 785; every group with its multiplicity, the worst 0.06 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 0.0002; the rotation measured within 6e-11
+PASS  read 30, P5 at N = 32, eps = 2: floor: at most 0.06 b_g
+PASS  read 30, P5 at N = 32, eps = 2: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 30, P5 at N = 32, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 30, P5 at N = 32, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 30, P5 at N = 32, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 30, P5 at N = 32, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 30, P5 at N = 32, eps = 2: arm refused, the projection left out: admission failed, rank
+read 31, C3R_R4 at N = 16, eps = 1: dimension 204 = 4m + 4, kernel 6, k = 1, 57730 observations every h0 = 0.094281, 3 slow groups
+PASS  read 31, C3R_R4 at N = 16, eps = 1: recovered: rank 195; every group with its multiplicity, the worst 1e-05 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 5e-13
+PASS  read 31, C3R_R4 at N = 16, eps = 1: floor: at most 1e-05 b_g
+PASS  read 31, C3R_R4 at N = 16, eps = 1: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 31, C3R_R4 at N = 16, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 31, C3R_R4 at N = 16, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 31, C3R_R4 at N = 16, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 31, C3R_R4 at N = 16, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 31, C3R_R4 at N = 16, eps = 1: arm refused, the projection left out: admission failed, rank
+read 32, C3R_R4 at N = 24, eps = 1: dimension 556 = 4m + 4, kernel 6, k = 1, 85005 observations every h0 = 0.064051, 3 slow groups
+PASS  read 32, C3R_R4 at N = 24, eps = 1: recovered: rank 509; every group with its multiplicity, the worst 3e-05 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 5e-13
+PASS  read 32, C3R_R4 at N = 24, eps = 1: floor: at most 3e-05 b_g
+PASS  read 32, C3R_R4 at N = 24, eps = 1: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 32, C3R_R4 at N = 24, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 32, C3R_R4 at N = 24, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 32, C3R_R4 at N = 24, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 32, C3R_R4 at N = 24, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 32, C3R_R4 at N = 24, eps = 1: arm refused, the projection left out: admission failed, rank
+read 33, C3R_R4 at N = 16, eps = 2: dimension 204 = 4m + 4, kernel 6, k = 1, 29267 observations every h0 = 0.094281, 3 slow groups
+PASS  read 33, C3R_R4 at N = 16, eps = 2: recovered: rank 193; every group with its multiplicity, the worst 4e-07 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 3e-13
+PASS  read 33, C3R_R4 at N = 16, eps = 2: floor: at most 5e-07 b_g
+PASS  read 33, C3R_R4 at N = 16, eps = 2: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 33, C3R_R4 at N = 16, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 33, C3R_R4 at N = 16, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 33, C3R_R4 at N = 16, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 33, C3R_R4 at N = 16, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 33, C3R_R4 at N = 16, eps = 2: arm refused, the projection left out: admission failed, rank
+read 34, C3R_R4 at N = 24, eps = 2: dimension 556 = 4m + 4, kernel 6, k = 1, 42994 observations every h0 = 0.064051, 3 slow groups
+PASS  read 34, C3R_R4 at N = 24, eps = 2: recovered: rank 525; every group with its multiplicity, the worst 0.0002 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 3e-12
+PASS  read 34, C3R_R4 at N = 24, eps = 2: floor: at most 0.0002 b_g
+PASS  read 34, C3R_R4 at N = 24, eps = 2: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 34, C3R_R4 at N = 24, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 34, C3R_R4 at N = 24, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 34, C3R_R4 at N = 24, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 34, C3R_R4 at N = 24, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 34, C3R_R4 at N = 24, eps = 2: arm refused, the projection left out: admission failed, rank
+read 35, C3R_R4 at N = 32, eps = 2: dimension 1268 = 4m + 4, kernel 6, k = 1, 56771 observations every h0 = 0.048507, 3 slow groups
+PASS  read 35, C3R_R4 at N = 32, eps = 2: recovered: rank 827; every group with its multiplicity, the worst 7e-05 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 4e-13
+PASS  read 35, C3R_R4 at N = 32, eps = 2: floor: at most 5e-05 b_g
+PASS  read 35, C3R_R4 at N = 32, eps = 2: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 35, C3R_R4 at N = 32, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 35, C3R_R4 at N = 32, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 35, C3R_R4 at N = 32, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 35, C3R_R4 at N = 32, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 35, C3R_R4 at N = 32, eps = 2: arm refused, the projection left out: admission failed, rank
+read 36, T3_R4 at N = 16, eps = 1: dimension 204 = 4m + 4, kernel 8, k = 2, 5228 observations every h0 = 0.094281, 2 slow groups
+PASS  read 36, T3_R4 at N = 16, eps = 1: recovered: rank 166; every group with its multiplicity, the worst 2e-05 b_g from its value; 2 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 6e-14
+PASS  read 36, T3_R4 at N = 16, eps = 1: floor: at most 2e-05 b_g
+PASS  read 36, T3_R4 at N = 16, eps = 1: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 36, T3_R4 at N = 16, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 36, T3_R4 at N = 16, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 36, T3_R4 at N = 16, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 36, T3_R4 at N = 16, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 36, T3_R4 at N = 16, eps = 1: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 36, T3_R4 at N = 16, eps = 1: arm refused, the projection left out: admission failed, rank
+read 37, T3_R4 at N = 24, eps = 1: dimension 556 = 4m + 4, kernel 8, k = 2, 7721 observations every h0 = 0.064051, 2 slow groups
+PASS  read 37, T3_R4 at N = 24, eps = 1: recovered: rank 390; every group with its multiplicity, the worst 1e-06 b_g from its value; 2 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 9e-14
+PASS  read 37, T3_R4 at N = 24, eps = 1: floor: at most 7e-06 b_g
+PASS  read 37, T3_R4 at N = 24, eps = 1: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 37, T3_R4 at N = 24, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 37, T3_R4 at N = 24, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 37, T3_R4 at N = 24, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 37, T3_R4 at N = 24, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 37, T3_R4 at N = 24, eps = 1: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 37, T3_R4 at N = 24, eps = 1: arm refused, the projection left out: admission failed, rank
+read 38, T3_R4 at N = 16, eps = 2: dimension 204 = 4m + 4, kernel 8, k = 2, 2595 observations every h0 = 0.094281, 2 slow groups
+PASS  read 38, T3_R4 at N = 16, eps = 2: recovered: rank 166; every group with its multiplicity, the worst 1e-06 b_g from its value; 2 fitted inside the circle set apart, their fraction at most 3e-05; the rotation measured within 2e-13
+PASS  read 38, T3_R4 at N = 16, eps = 2: floor: at most 8e-06 b_g
+PASS  read 38, T3_R4 at N = 16, eps = 2: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 38, T3_R4 at N = 16, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 38, T3_R4 at N = 16, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 38, T3_R4 at N = 16, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 38, T3_R4 at N = 16, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 38, T3_R4 at N = 16, eps = 2: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 38, T3_R4 at N = 16, eps = 2: arm refused, the projection left out: admission failed, rank
+read 39, T3_R4 at N = 24, eps = 2: dimension 556 = 4m + 4, kernel 8, k = 2, 3846 observations every h0 = 0.064051, 2 slow groups
+PASS  read 39, T3_R4 at N = 24, eps = 2: recovered: rank 408; every group with its multiplicity, the worst 2e-06 b_g from its value; 2 fitted inside the circle set apart, their fraction at most 2e-05; the rotation measured within 2e-13
+PASS  read 39, T3_R4 at N = 24, eps = 2: floor: at most 1e-06 b_g
+PASS  read 39, T3_R4 at N = 24, eps = 2: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 39, T3_R4 at N = 24, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 39, T3_R4 at N = 24, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 39, T3_R4 at N = 24, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 39, T3_R4 at N = 24, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 39, T3_R4 at N = 24, eps = 2: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 39, T3_R4 at N = 24, eps = 2: arm refused, the projection left out: admission failed, rank
+read 40, T3_R4 at N = 32, eps = 2: dimension 1268 = 4m + 4, kernel 8, k = 2, 5078 observations every h0 = 0.048507, 2 slow groups
+PASS  read 40, T3_R4 at N = 32, eps = 2: recovered: rank 628; every group with its multiplicity, the worst 2e-06 b_g from its value; 2 fitted inside the circle set apart, their fraction at most 3e-05; the rotation measured within 2e-13
+PASS  read 40, T3_R4 at N = 32, eps = 2: floor: at most 1e-06 b_g
+PASS  read 40, T3_R4 at N = 32, eps = 2: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 40, T3_R4 at N = 32, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 40, T3_R4 at N = 32, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 40, T3_R4 at N = 32, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 40, T3_R4 at N = 32, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 40, T3_R4 at N = 32, eps = 2: arm refused, one direction for a multiple group: admission failed, rank
+PASS  read 40, T3_R4 at N = 32, eps = 2: arm refused, the projection left out: admission failed, rank
+339 of 339 checks pass

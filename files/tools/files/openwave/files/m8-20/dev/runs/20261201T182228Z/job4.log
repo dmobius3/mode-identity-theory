@@ -1,0 +1,8 @@
+2026-12-01T18:22:31Z job 4: attempt 1: 2 parts at the registered point, seed 7300808, 2.97 core-hours INFERRED
+2026-12-01T18:22:31Z job 4: B/R3/24: start
+2026-12-01T18:23:33Z job 4: B/R3/24: done in 62.6 s: 6 steps: the matched wave to 7.5e-13, the continuum-started wave's energy to 5.8e-14, its drift to 5.0e-14
+2026-12-01T18:23:33Z job 4: charges/R5/24: start
+2026-12-01T18:23:48Z job 4: charges/R5/24: done in 15.3 s: 151451 observations over 151451 steps of 0.03221: 4.0e-15
+2026-12-01T18:23:48Z job 4: every part written
+-12-01T18:23:48Z job 4: charges/R5/24: done in 15.3 s: 151451 observations over 151451 steps of 0.03221: 4.0e-15
+2026-12-01T18:23:48Z job 4: every part written

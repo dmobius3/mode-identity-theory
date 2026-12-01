@@ -1622,3 +1622,20 @@ Each test was timed by the system's own timer, its figures kept outside this fol
 **Next,** on this commit: every test again, test 1 first, then the pin.
 
 No member was continued or evolved, and no registered seed was drawn.
+
+## 70. Every test before the freeze on entry 69's commit, and the manifest pinned (2026-12-01T18:41:39Z)
+
+**On entry 69's commit,** `6e215b0bcc0b42c69d4917d2e64093429d043690`, the tree to be pinned, into `dev/runs/`, the machine kept awake on mains power:
+- `20261201T182228Z/`, test 1, `dev/dev_dry_full.py` as entry 69 gives it, its `SHA256SUMS` `ad7d7478c757227b035013898256ab325ebd37ef7035abfbb64cde509bbf68ff` over its 49 files: the four jobs wrote all 39 parts between 18:22:31Z and 18:27:29Z, each on its first attempt, with no exception, and the merge, its `merge.out` `22f714ef676b71d83cb34ea7704bb9ab6aade546bdb29c844514f0a24cda9637`, wrote `floors.json` and `ceilings.json` at entry 32's SHA-256s again, "byte for byte the reference's";
+- `20261201T182733Z/`, `test_read.py`, its `test_read.out` `d0bb907392cf90cae95ec1eb77a4717e16230f35b71829eb227853b41966e343`: 339 of 339, byte for byte entry 69's and entry 51's, in 510 s, at most 6.8 GB;
+- `20261201T183603Z/`, `test_loader.py`, its `test_loader.out` `707c6f5a46d46bdb1f7afe8d03737a37f36305fea6cd570832af825214820a89`: 8 of 8;
+- `20261201T183608Z/`, `test_verdicts.py`, its `test_verdicts.out` `a3ba807bbdaf6f74c42ef667f92f23a4dd4241c91d093c02dd8953e154eaf86f`: 136 of 136;
+- `20261201T183614Z/`, `test_constants.py`, its `test_constants.out` `3bed92ee1b1e2bef06d50c6db8532a6006b8fb7c2a3c51b506d48ac9abc26794`, and `20261201T183620Z/`, `test_imports.py`, its `test_imports.out` `529aefe7dbe3f997214ed2499e1b6e832453c01a972083cb396349c0938ba689`: each claim passing and each arm red, no failure, exit 0. These four outputs are byte for byte entry 69's;
+- `20261201T183625Z/`, `test_guard.py`, its `test_guard.out` `2f0c61fb8dd95349e7fdb104302860a00cf27b8e1823a908b460ab6cc6ebe274`: 60 of 60, exit 0, its output entry 65's but for the block's green parent, now over 150 files;
+- `20261201T183727Z/`, `test_driver.py`, its `test_driver.out` `7e0c414103b8ebd1189e44ea83173433aeb551c6e955f94f246798663f060b44`: 75 of 75, exit 0, its output entry 69's but for the two lines that give the times of planted stops.
+
+**The pin,** `pin_manifest.py` at 18:40:59Z on this checkout of entry 69's commit, clean, its output, the manifest's table and the pin, in `dev/runs/20261201T184059Z/pin_manifest.out` `1c7f64b2d5cc87b9d4a175031d00c13b238fc268806b5adb12049ba629152c4b`: `MANIFEST_PIN` `e110ac2c17a36d2b722d65226fb94d0b2aa5c928e88c2eb08a1efc240b94f568`, the manifest's SHA-256 over its 150 files. Among them are M8.16.1's `run/seeds.py`, `test_guard.py` as entry 69 fixed it, and the terms sent for the go, `ea42bab2dedcb522bafc8b1f9cad90ac9d76acb75c4b769e149406c09b825114`, beside the driver and in `terms/`. A console read after it, keeping no file here: `guard.manifest` gives the pin again over 150 files, and the table printed is its text.
+
+**Next:** the request for the go, its three placeholders filled from entries 68 to 70, which the author opens on OpenWave once this lands on `main`; then the maintainer's go, `write_guard.py` and the freeze block, and the run.
+
+No member was continued or evolved, and no registered seed was drawn.
