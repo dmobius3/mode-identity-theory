@@ -1649,3 +1649,41 @@ No member was continued or evolved, and no registered seed was drawn.
 **Next:** the maintainer's go, its own act. Then `write_guard.py`, given the reviewed floors and the go, writes `FROZEN.json` and its pin; the freeze block's pull request carries `FROZEN.json` for review; then the run.
 
 Nothing ran for this entry, and no registered seed was drawn.
+
+## 72. The maintainer's go, and the read before the freeze (2026-12-01T19:55:26Z)
+
+**The go,** [comment 7323430716](https://github.com/openwave-labs/openwave/pull/767#issuecomment-7323430716) on #767, posted by the maintainer at 2026-12-01T19:47:16Z and unedited, kept verbatim outside this repository, body SHA-256 `81d13a877663ad5b7656fe361af8f7c64a15b532fe2f8f97a4911b2128105111`. It covers the terms, `ea42bab2dedcb522bafc8b1f9cad90ac9d76acb75c4b769e149406c09b825114`, as merged in `53c3a48a` and held beside the driver and in `terms/` at `5f7f45d7`; the folder at `5f7f45d7`, its manifest over 150 files pinned by `MANIFEST_PIN` `e110ac2c17a36d2b722d65226fb94d0b2aa5c928e88c2eb08a1efc240b94f568`, M8.16.1's `run/seeds.py` among them; and the dry run's floors and ceilings, `floors.json` `8fdc8d24a1f0fdc270e191964a26cb725ae9660b8d9af339e47096bf5b9691f0` and `ceilings.json` `4b70f84f1fa7e9d3aca11854feb585f43fb78176c372b752f1bc406b236a9545`, with the 41 durations the request lists. Its order is the request's: the go; `write_guard.py` writing `FROZEN.json` once, with the seed drawn then, the manifest's SHA-256 and the link to the comment as the go; the freeze block, in a pull request, where `FROZEN.json` is reviewed; then the run, from a clone of its own, on mains power, at most four jobs at once. It names three conditions that no code checks: the run from a clone of its own, on mains power with sleep off, and the go `write_guard.py` records being the comment's link.
+
+**The read before the freeze,** a console run at 19:54Z on `main` at `c625acd4`, keeping no file here and writing nothing: no `FROZEN.json`, `FROZEN_PIN`, `FREEZE_BLOCK.md` or `record/`; the manifest equal to `MANIFEST_PIN`; the terms beside the driver held to their copy in `terms/` and its line; M8.16.1's `run/FROZEN.json` the loader's pin; the seven stored records and the 41 reads, as `write_guard.py` reads them; the floors held to `guard.REVIEWED_FLOORS`; and the environment, equal to that of entry 70's test 1 but for the commit: Python 3.13.13, NumPy 2.5.0 and SciPy 1.18.0 on macOS 15.8.2, arm64. No seed was drawn.
+
+**The machine,** read then: on mains power, charged, Low Power Mode off; no thermal or performance warning; 293 GiB free; 24 GB of memory, 68% of it free; no other run. Two system updates are on offer, and they stay uninstalled until the record is written, since the numerical libraries ship with the system and an update restarts the machine.
+
+**Next, each on the author's word:** the freeze, then the freeze block and its pull request; then the run.
+
+No member was continued or evolved, and no registered seed was drawn.
+
+## 73. The freeze, written after the go (2026-12-01T19:59:35Z)
+
+**On the author's word,** after entry 72's read, on `main` at `c625acd4`, with the manifest equal to `MANIFEST_PIN` again, no freeze in the tree, and the floors file held to `guard.REVIEWED_FLOORS`.
+
+**The write,** `write_guard.py dev/runs/20261129T150829Z/floors.json` with the go's link, in this folder, its output in `dev/runs/20261201T195812Z/write_guard.out` `333f93a24ff346654e395d56550b9a18f1f5de93f5d91cc72e315f8d067e0d3e`. It wrote by exclusive create:
+- **`FROZEN.json`** `bb406f8ed1d6e82184a066c54b94e53adc4879d13cb66397c285a92acd906adc`, written 2026-12-01T19:58:15Z: the 15 frozen values with the admission's two readings; the 41 reads, each with its member, slot, cutoff, amplitude, duration and directions' count; the seven stored records and M8.16.1's two files by SHA-256; the dry run's floors and ceilings, with the floors file's SHA-256 `8fdc8d24a1f0fdc270e191964a26cb725ae9660b8d9af339e47096bf5b9691f0`; the registered seed, drawn then, and the identifiers every member's draw is made by; the terms' SHA-256 `ea42bab2dedcb522bafc8b1f9cad90ac9d76acb75c4b769e149406c09b825114`; the manifest's `e110ac2c17a36d2b722d65226fb94d0b2aa5c928e88c2eb08a1efc240b94f568`; the go, the comment's link; and the environment;
+- **`FROZEN_PIN`,** its SHA-256, `bb406f8ed1d6e82184a066c54b94e53adc4879d13cb66397c285a92acd906adc`.
+
+**Read back,** a console run keeping no file here: the pin is the file's SHA-256; the go is the comment's link; the terms', the manifest's and the floors' SHA-256 are those the go names; and `guard.frozen` holds.
+
+## 74. The freeze block (2026-12-01T19:59:35Z)
+
+**The block,** `freeze_block.py`, its output in `dev/runs/20261201T195828Z/freeze_block.out` `e6221ea413c3763bc4542403b65e87bf4e849ef15bcdf58594bf160a87bdac6c`: `FREEZE_BLOCK.md` `4e9e9a831603a4e6804039d80c88c6beabab25751bec226f90ee9dd91ff604e2`, 2,202 lines, written once. Checked against its sources, a console run keeping no file here:
+- the terms' SHA-256, the go, the time `FROZEN.json` was written, and its pin;
+- the manifest's 150 rows, each pair equal to the manifest's, with its SHA-256 and `MANIFEST_PIN`, M8.16.1's `run/seeds.py` among them;
+- the instrument's twelve, each with its SHA-256, as `prototype/INSTRUMENT.sha256` pins them;
+- the environment as `FROZEN.json` records it and read again, with no difference;
+- the registered seed and its identifiers, the seven stored records and M8.16.1's two files, as `FROZEN.json` names them;
+- `FROZEN.json` in full, byte for byte.
+
+**To OpenWave:** the block goes as `research/m8_20/freeze_block.md`, byte for byte, in a pull request the author opens, where `FROZEN.json` is reviewed, as the go asks. The run takes the published block's SHA-256 from that pull request.
+
+**Next, on the author's word:** the run, from a clone of its own, on mains power with sleep off, with at most four jobs at once.
+
+No member was continued or evolved. The registered seed was drawn in entry 73's freeze, and nothing registered has run.
