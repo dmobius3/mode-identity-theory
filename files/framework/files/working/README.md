@@ -274,6 +274,14 @@ Technical gaps with specific paths forward.
 
 ---
 
+### [The Projective Completion: Temporal Phase and Multimode Realization](files/projective-completion.md)
+
+**Parked direction (2026-12-01):** Whether the round projective plane that the conic carrier already lies in can do more of the geometric work as a closed surface, with the Möbius region keeping the temporal boundary: completion, not replacement. Three arms, each able to return a negative alone: geometry (the closed plane is area-minimizing among embedded projective planes and stable under normal variations at fixed radius, classically; which interface it carries is the carrier's open sub-decision 1b), spectral realization (paired value and transverse traces are injective at a known degree, but the traces at one instant do not separate mixed degrees) and collective dynamics (a common phase reference is not a common frequency; a separate two-slot common-density action has exact lowest-level fixed-charge energy minimizers, at several charge ratios). Preliminary deductions with their hypotheses stated; ten gates, PC0 to PC9, none opened.
+
+**Inputs:** [The Projective Carrier](files/projective-carrier.md), [its decision records](files/carrier-decisions.md), [Standing-Wave Branches](../dynamics/files/standing-wave-branches.md), [pair_check.py](files/scripts/projective-completion/pair_check.py).
+
+---
+
 **Coupling and scaling exponents.** Each is a distinct single-principle-derivation gap on a gauge or scaling exponent; the load-bearing number stays in place.
 
 - **dist/30 Hierarchy Exponent:** The McKay elevator's denominator is the Coxeter number $`h(E_8) = 30`$, stated on [the mass spectrum](../../../spectrum/files/mass-spectrum.md) page and not derived; a single-principle derivation is open. *Deps:* McKay correspondence, $`E_8`$ Coxeter number.

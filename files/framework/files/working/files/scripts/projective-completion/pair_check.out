@@ -1,0 +1,20 @@
+PASS P1 2I has 120 elements; D^(1/2) and D^3 are homomorphisms
+PASS P2 V_3 restricted to 2I splits 3 + 4; P_3 and P_4 commute with 2I and sum to the identity
+PASS P3 End(V_3) holds spins 0 to 6 once each; P_3 has spins 0 and 6 only; |(P_3)_6|^2 = 12/7 = |(P_4)_6|^2; (P_3)_6 = -(P_4)_6
+PASS P4 924 r6 = 1, 36, 225, 400, 288, 463, 8800/43 on Table 2's representatives; beta = 28/39 (R4) and 21/52 (R5); Monte Carlo Q(v_0) in R4 and the masses 3/7, 4/7 within 1%
+PASS P5 Theta reverses J, commutes with P_3 and P_4, multiplies the spin-L part of uu^+ by (-1)^L, and leaves |P D3(x) u| unchanged at every sampled point
+PASS P6 the matched pair (u, u): constant, spin-6 parts equal, masses 3:4
+PASS P6 (u, Theta u): constant, spin-6 parts equal, masses 3:4
+PASS P6 (v_1, v_-1): constant, spin-6 parts equal, masses 3:4
+PASS P6 (v_3, v_-3): constant, spin-6 parts equal, masses 3:4
+PASS P6 (sqrt15 v_3, v_1): constant, spin-6 parts equal, masses 45:4
+PASS P6 (v_1, sqrt15 v_3): constant, spin-6 parts equal, masses 1:20
+PASS P6 (sqrt3 v_0, sqrt10 v_2): constant, spin-6 parts equal, masses 9:40
+PASS P6 (sqrt10 v_2, sqrt3 v_0): constant, spin-6 parts equal, masses 5:2
+PASS P7 arm two random vectors of equal norm: not constant (relative spread 0.9), spin-6 parts unequal
+PASS P7 arm (v_3, v_1) at equal norms: not constant (relative spread 0.6), spin-6 parts unequal
+PASS P7 arm (6 v_0, sqrt48 v_1), equal spin-6 size, opposite sign: not constant (relative spread 1), spin-6 parts unequal
+PASS P7 arm (u, 1.01 u): not constant (relative spread 0.01), spin-6 parts unequal
+PASS P8 at equal norms every converged solution is u_4 or Theta u_4 up to phase (6 random u_4, 40 starts each; at least 50 converged)
+PASS P9 1/924 <= r6 <= 463/924 on 2000 sampled vectors; the ratios found lie in [3/(4 sqrt 463), 3 sqrt(463)/4] = [0.0349, 16.14]
+all hold
