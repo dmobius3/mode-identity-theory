@@ -1697,3 +1697,16 @@ No member was continued or evolved. The registered seed was drawn in entry 73's 
 **Next, on the author's word:** the run, from a clone of its own, on mains power with sleep off, at four jobs, with `--block 4e9e9a831603a4e6804039d80c88c6beabab25751bec226f90ee9dd91ff604e2`.
 
 No member was continued or evolved, and nothing registered has run.
+
+## 76. The registered run, launched on the author's word (2026-12-01T21:46:13Z)
+
+**The word:** the author's own, with the freeze block merged as #768 (entry 75).
+
+**The read before the launch,** keeping no file here, on a clone of its own made at 21:44:47Z from MIT `main` at `f1eb149201b77be05fa062e1c72135aaf943d0a6`, equal to GitHub's `main`, clean, outside this checkout: the manifest equal to `MANIFEST_PIN`, `e110ac2c17a36d2b722d65226fb94d0b2aa5c928e88c2eb08a1efc240b94f568`; `guard.frozen` holding, `FROZEN_PIN` `bb406f8ed1d6e82184a066c54b94e53adc4879d13cb66397c285a92acd906adc`; `FREEZE_BLOCK.md` the block published on OpenWave's `main`, read again there, `4e9e9a831603a4e6804039d80c88c6beabab25751bec226f90ee9dd91ff604e2`; the go the comment's link; no `record/`; and M8.16.1's folder in the clone. The machine: on mains power, charged, Low Power Mode off; no thermal or performance warning; 90% of memory free; 318 GiB free; macOS 15.8.2; no other run.
+
+**The launch:**
+- **The command:** `python3 -I -B -u driver.py --block 4e9e9a831603a4e6804039d80c88c6beabab25751bec226f90ee9dd91ff604e2 --jobs 4`, from the clone's copy of this folder, as a background task whose output shows live, with a keep-awake assertion against system and idle sleep held on its own shell for as long as the run lasts.
+- **Started** at 2026-12-01T21:45:30Z: "registered run started: 7 contexts, 41 reads, 4 jobs". The driver wrote the schedule, the obligations and the references into the clone's `record/`, which it writes only once its checks of the freeze have passed, and started control 5's four continuum runs, in `R1` and `R3` at `N` = 16 and 24, one in each job.
+- **The cost** (INFERRED, entry 61): about 98 hours at a job's time alone, and about 125 at the slowdown four jobs at once showed.
+
+The run's record of itself is its `record/RUNLOG.json`, in the clone. The run's end, or a stop, gets its own entry here, and the record lands on MIT `main` as the terms' § DEFINITION OF DONE states. If the run is interrupted, the same command resumes it, holding the whole freeze again before anything runs.
