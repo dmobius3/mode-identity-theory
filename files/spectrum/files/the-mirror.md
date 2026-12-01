@@ -445,6 +445,8 @@ $`S^3/2I`$ is a perfect arithmetic mirror. It reflects:
 
 **Remark.** The curvature shift of § VI governs the scalar Laplacian on every round spherical space form and is not specific to $`2I`$.
 
+**Remark.** The C9 identity is not specific to $`2I`$ either. Lemma D computes it on $`S^3`$ at an isoclinic rotation by $`\pi/2`$, so every quotient of $`S^3`$ by a finite subgroup of $`\mathrm{SU}(2)`$ with an element of order 4 has the same function, and it isolates $`\zeta(s-1)`$ there as well. What is specific to $`S^3/2I`$ is the reading of § III: the characters mod 120, the torsions and $`\mathbb{Q}(\sqrt5)`$.
+
 ---
 
 ## IX. Physics Application
