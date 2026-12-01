@@ -64,11 +64,13 @@ def refused(fn, *a, **k):
 
 
 def tree(terms=True):
-    """A temporary tree: (its root, the folder, M8.16.1's folder)."""
+    """A temporary tree: (its root, the folder, M8.16.1's folder). The terms beside the driver come from terms/ alone, and
+    only when terms is true, so that a tree without them lacks them whether or not this folder holds them."""
     root = tempfile.mkdtemp(dir=TMP)
     q, m = os.path.join(root, QREL), os.path.join(root, MREL)
     skip = lambda d, names: [n for n in names if n in ('__pycache__', '.DS_Store')
-                             or os.path.relpath(os.path.join(d, n), HERE).replace(os.sep, '/') in guard.ASIDE_DIRS + guard.ASIDE_FILES]
+                             or os.path.relpath(os.path.join(d, n), HERE).replace(os.sep, '/') in guard.ASIDE_DIRS + guard.ASIDE_FILES
+                             + (guard.TERMS,)]
     shutil.copytree(HERE, q, ignore=skip)
     os.makedirs(os.path.join(m, 'run', 'out'))
     for rel in ['run/seeds.py', 'run/FROZEN.json'] + [f'run/out/{s}.json' for s in ld.MEMBERS]:

@@ -1595,3 +1595,30 @@ Git holds each version these replace, at `3348af02`.
 **Next,** on this commit: tests 1 to 6, the guard's tests and the driver's, test 1 first, its floors held to `guard.REVIEWED_FLOORS`; then the pin.
 
 No member was continued or evolved, and no registered seed was drawn.
+
+## 69. The tests before the freeze on the terms sent for the go: test 1 confirms the reviewed floors, and the guard's tests take the terms from `terms/` alone (2026-12-01T18:21:57Z)
+
+**Test 1, a first attempt,** at 17:59:59Z: `dev/dev_dry_full.py` refused its plan into `dev/runs/20261201T175959Z/`, a folder the command line had made first, since the launcher makes its own and writes a plan once. Its `plan.out` `abe9f7083ad59d9e58c0bef1311de644747e85e2a9d40137c8f4dd90acd0e704` holds the refusal. Nothing ran.
+
+**Test 1, the full dry run,** `dev/dev_dry_full.py` `9e39af2141c0a37ed0fbdac23f9aaaeea7014d040e8122a5f00eb340fc4f01e6`, entry 37's, at its registered point and development seed 7300808, on entry 68's commit, into `dev/runs/20261201T180029Z/`, its `SHA256SUMS` `ab154c3219f8aa86dbd9d36b20df20aa4886cc8504d02579f859055664e25e28` over its 49 files, the same 49 names as entry 32's:
+- **the four jobs** wrote all 39 parts between 18:00:32Z and 18:05:37Z, each on its first attempt, with no exception: job 1 took 5.1 minutes, job 2 3.0, job 3 2.3 and job 4 79 seconds. Each job was kept awake, on mains power with Low Power Mode off;
+- **the merge,** its `merge.out` `a814d7342f5c9cfbaaf5363525cba26206ac7d2a8bed0a2766e9cc7f017a25b2`, wrote `floors.json` `8fdc8d24a1f0fdc270e191964a26cb725ae9660b8d9af339e47096bf5b9691f0` and `ceilings.json` `4b70f84f1fa7e9d3aca11854feb585f43fb78176c372b752f1bc406b236a9545`, each byte for byte entry 32's: "the merged floors.json: byte for byte the reference's". Read back, the floors pass `check_floors`, and their ceiling table `check_ceilings`.
+
+Its `plan.json` `928b83e26b0f30a3f79193a198c76d5981c849c591c04fc966aceccc9b10c420` records the code it ran, changed since entry 32 by the move of entry 37 and the pieces since, and an environment that differs from entry 32's only in the commit and the code's own hashes. So test 1's rerun confirms `guard.REVIEWED_FLOORS`: the floors and ceilings the request puts before the maintainer stand.
+
+**The other tests, on entry 68's commit,** into `dev/runs/`:
+- `20261201T180606Z/`, `test_read.py`, its `test_read.out` `d0bb907392cf90cae95ec1eb77a4717e16230f35b71829eb227853b41966e343`: 339 of 339, byte for byte entry 51's, in 500 s, at most 6.8 GB;
+- `20261201T181425Z/`, `test_loader.py`, its `test_loader.out` `707c6f5a46d46bdb1f7afe8d03737a37f36305fea6cd570832af825214820a89`: 8 of 8, byte for byte entry 45's;
+- `20261201T181430Z/`, `test_verdicts.py`, its `test_verdicts.out` `a3ba807bbdaf6f74c42ef667f92f23a4dd4241c91d093c02dd8953e154eaf86f`: 136 of 136, byte for byte entry 49's;
+- `20261201T181432Z/`, `test_constants.py`, its `test_constants.out` `3bed92ee1b1e2bef06d50c6db8532a6006b8fb7c2a3c51b506d48ac9abc26794`: its five claims pass and its six arms are red, no failure, exit 0, its output entry 65's but for the line that gives the terms' SHA-256 and their line in `terms/SHA256SUMS`, now each the text sent for the go;
+- `20261201T181437Z/`, `test_imports.py`, its `test_imports.out` `529aefe7dbe3f997214ed2499e1b6e832453c01a972083cb396349c0938ba689`: its three claims pass and its three arms are red, no failure, exit 0, the freeze's manifest on the copy 150 files: entry 65's 228, less the prototype's 79 outputs moved out of this checkout (entry 68), with the terms beside the driver;
+- `20261201T181442Z/`, `test_guard.py`, its `test_guard.out` `6c5afd450d3e4caff401d7199c7499769a71b468d9b24c5f8a0c7d82a25d2657`: 59 of 60, exit 1. The case "write_guard refuses: the terms not beside the driver" proceeded: its tree copies this folder, which holds the terms beside the driver since entry 68, and the case only left out the copy the tree adds from `terms/`. Its tree held the terms, so the writer had nothing to refuse. The other 59 are entry 65's, the block's green parent now over 150 files;
+- `20261201T181540Z/`, `test_driver.py`, its `test_driver.out` `301c6b7de6b83ec20e0a5f9aca4de83524c16c09191dacc9e4b200e7071a6ff8`: 75 of 75, exit 0, its output entry 65's but for the two lines that give the times of planted stops.
+
+Each test was timed by the system's own timer, its figures kept outside this folder.
+
+**The fix:** `test_guard.py` `b6ab30387c96b3f8c7acd8de21a4116483edc974225db4916f710f2240e63b4a` to `2b0ded501753671dbfe9e48363dbfea8d4c0585d467f8b05772b52da8b8658ae`: its tree no longer copies the terms beside the driver from this folder, and adds the copy in `terms/` only when the case asks for it, so that a tree without them lacks them whether or not this folder holds them. A console run at 18:19:55Z, keeping no file here: 60 of 60, exit 0, the case refused, "the filed terms are not beside the driver". Git holds the version replaced, at entry 68's commit.
+
+**Next,** on this commit: every test again, test 1 first, then the pin.
+
+No member was continued or evolved, and no registered seed was drawn.

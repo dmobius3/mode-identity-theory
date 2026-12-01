@@ -1,0 +1,5 @@
+the plan: 39 parts at the registered point, seed 7300808, over 4 jobs
+  job 1: 15 parts, 2.74 core-hours INFERRED: A/R1/24, A/R2/24, c3, cubic/R1/32, cubic/R2/32, cubic/R3/32, cubic/R4/32, cubic/R5/32, A/R5/24, charges/R2/16, B/R3/16, charges/R2/32, charges/R4/16, charges/R5/16, charges/R4/24
+  job 2: 14 parts, 2.74 core-hours INFERRED: A/R1/16, A/R2/16, A/R3/16, A/R4/16, A/R5/16, A/R3/24, cubic/R1/16, cubic/R2/16, cubic/R3/16, cubic/R4/16, cubic/R5/16, B/R1/16, charges/R2/24, charges/R5/32
+  job 3: 8 parts, 2.74 core-hours INFERRED: A/R4/24, cubic/R1/24, cubic/R2/24, cubic/R3/24, cubic/R4/24, cubic/R5/24, B/R1/24, charges/R4/32
+  job 4: 2 parts, 2.97 core-hours INFERRED: B/R3/24, charges/R5/24

@@ -1,0 +1,142 @@
+Every constant (DRIVER_PLAN.md, test 5): FROZEN VALUES against the code and a test FROZEN.json.
+   the terms terms/m8_20_task_details.md: ea42bab2dedcb522bafc8b1f9cad90ac9d76acb75c4b769e149406c09b825114; terms/SHA256SUMS gives ea42bab2dedcb522bafc8b1f9cad90ac9d76acb75c4b769e149406c09b825114
+   FROZEN.json written by write_guard.py on a temporary tree: seed 7301414, go 'test', 41 reads, floors dev/runs/20261129T150829Z/floors.json
+1. PASS: the forward items, 27: 23 of kind (a), 4 of kind (b), none of kind (c), and what FROZEN.json holds beside them
+      (a) ok  'the tolerance, `b_g = 10⁻³ |L_g|`': readcore.tolerance; FROZEN.json values.tolerance.b_g
+      (a) ok  "and the floor's tenth of it;": score.FLOOR_TENTH
+      (a) ok  'the ladder, `h₀`, `h₀/8`, `h₀/16` and `h₀/32`, where (R1) ': score.LADDER; score.has_ladder at the 41 reads: N = 16, and N = 24 for C2b and C3 at eps = 2
+      (a) ok  'the window, 0.25;': score.WINDOW, QREG['hw_read']
+      (a) ok  "the ratios' interval, [3.5, 4.5], of successive difference": score.RATIO, QREG['ratio']
+      (a) ok  'and ten floors;': score.TEN_FLOORS, QREG['floor']
+      (a) ok  'the factor 2 of reads without a ladder;': score.NO_LADDER_FACTOR
+      (a) ok  'the perturbation, `δ = 10⁻⁵`, drawn as two parts of equal ': member.DELTA
+      (b) ok  'and its directions, `k` = 3, 2 or 1;': the stored groups' largest multiplicity at all 41 reads: 3 at C3, 2 at the hexagon, 1 elsewhere
+      (a) ok  'the slow circle, of modulus 1;': readcore.SLOW_RADIUS, loader.SLOW_RADIUS
+      (a) ok  "the fit's cutoff, 10⁻⁸ of the largest singular value;": readcore.RANK_REL, QREG['rank6'] for control 6
+      (a) ok  'the mode fraction, 10⁻³;': readcore.MODE_FRACTION
+      (a) ok  "and the floor's nine tenths;": readcore.FLOOR_SHARE; control 6's floor, qcontrols.perturbed_read
+      (b) ok  "the duration's rule: the larger of one slowest period and ": 41 reads, each equal to the rule computed here, 156.4 to 6722
+      (a) ok  'the FFT and energy-gradient tolerance, 10⁻¹¹,': QREG['cubic_tol'], controls 1 and 2
+      (a) ok  "and the ceilings' base, 10⁻¹⁰, with ten floors;": qcontrols.CEILING_BASE, CEILING_FLOORS
+      (a) ok  'the drift, within the larger of 10⁻² of the largest oscill': QREG['drift'] and QREG['drift_allowance'] (claim 5)
+      (a) ok  "control 1's snapshots, the first, middle and last observat": member.pair_runs: observations 0, n // 2 and n - 1
+      (a) ok  "the stored record's agreement, 10⁻¹⁰;": member.HOLD_REL
+      (a) ok  'the rigid point, `‖φ‖² = 1`, at `N = 16` and 24, within `1': qcontrols.RIGID_POINT, RIGID_CUTOFFS, CONTROL6_REL; QREG['kappa'] and QREG['rigid_N']
+      (a) ok  'and the development points, `‖φ‖²` = 0.5 and 2, which are ': qcontrols.DEV_POINTS
+      (b) ok  'the floors and ceilings, from the dry run;': the dry run's floors, dev/runs/20261129T150829Z/floors.json, and dry.ceilings of them
+      (b) ok  "every point's duration, from the stored records;": 41 reads, each equal to the rule computed here, 156.4 to 6722
+      (a) ok  'every seed.': one nonnegative integer, and the identifiers table, guard.identifiers
+      (a) ok  "its `run/FROZEN.json`, for the members' cases, frozen spec": loader.PINS, beginning c258e299 as § THEOREM 4.2'S VALUES gives it
+      (a) ok  "its stored records, for the members' points;": the seven records, each its pin in M8.16.1's RECORD.md
+      (a) ok  'and its `run/seeds.py`, for their seeds.': M8.16.1's manifest line, and this folder's, m8-16-1/run/seeds.py
+      (d) ok  'beside the items': the admission's axis line and mirror pairing as readcore applies them; the 41 reads' fields; the freeze's record
+2. PASS: coverage: every number in FROZEN VALUES claimed once, each anchor once
+3. PASS: the reverse scan of score.py, qcontrols.py, dry.py, driver.py, member.py, readcore.py, loader.py, guard.py, write_guard.py, pin_manifest.py, freeze_block.py: every literal on exactly one list, no entry stale, the held values equal to M8.16.1's FROZEN.json, the members' amplitudes and cutoffs the text's
+      FROZEN VALUES: 30 literals
+      registered elsewhere in the terms: 29 literals
+      held from M8.16.1: 2 literals
+      QREG's, on claim 4's table: 8 literals
+      the seeds' scheme: 7 literals
+      a formula's own constant: 51 literals
+      a lookup or float guard: 7 literals
+      a record's shape or the command line: 4 literals
+      the dry run's step bound: 1 literal
+      an unscored report: 2 literals
+      the driver's job layout, which changes the order and the wall time alone: 8 literals
+      the lists other than FROZEN VALUES, each with its reason:
+        [a record's shape or the command line] score.pair_ok 'len(c) == 2': a complex value is a pair, its real and imaginary parts
+        [a record's shape or the command line] score.krein_ok 'len(k) == 2': a Krein result is a pair, its sign and its definiteness
+        [registered elsewhere in the terms] score.malformed "(point['member'], point['eps'], 16)": (R1) without a ladder reads the N = 16 read's error and step, § THE REFERENCES AND THE TOLERANCE
+        [an unscored report] score.score_point "if point['N'] == 24:": the next-order floor, the error at h0 at each member at N = 24, § THE REFERENCES AND THE TOLERANCE
+        [a record's shape or the command line] score.check_owed 'any(len(x) != 2 for x in xs)': an obligation is a pair, a check and its place
+        [a formula's own constant] readcore.<module> "PER_GROUP = {'imag': 2, 'real': 2, 'complex'": the real map's eigenvalues per pair or quartet
+        [registered elsewhere in the terms] readcore.admit '>= gap / 2': mode admission: inside half the distance to the nearest other group of the class, § THE READ
+        [a formula's own constant] readcore.pairs 'quads != [s] * 4': a quartet's four eigenvalues
+        [a lookup or float guard] readcore.floor 'max(3, int(share * t.shape[1]))': the refit keeps at least three observations
+        [a formula's own constant] readcore.krein '0.5 * (Hm + Hm.conj().T)': a matrix's Hermitian part
+        [registered elsewhere in the terms] loader.<module> "MEMBERS = {'C2a': (1.0, 2.0)": the members' amplitudes, § THE MEMBERS
+        [registered elsewhere in the terms] loader.<module> "'C3R_R4': (1.0, 2.0), 'T3_R4': (1.0, 2.0)}": the members' amplitudes, § THE MEMBERS
+        [registered elsewhere in the terms] loader.reads 'for N in (16, 24) + ((32,) if eps == 2.0': the cutoffs, N = 16 and 24, and 32 at amplitude 2, § THE MEMBERS
+        [a lookup or float guard] loader.load 'abs(float(k) - eps) < 1e-9': the stored point at the read's amplitude
+        [a formula's own constant] loader.duration 'parts = ([2 * math.pi' 2: a period, 2 pi over the frequency
+        [a lookup or float guard] loader.check 'abs(point.eps - eps) > 1e-12': the stored point's amplitude against the read's
+        [a formula's own constant] loader.leading "(8 * math.sqrt(f['lam0'])": chi = 1/(8 sqrt(lam0) Q(u)), § THEOREM 4.2'S VALUES
+        [QREG's, on claim 4's table] qcontrols.<module> 'N1=(16, 24, 32), NA=(16, 24), NB=None, rigid': QREG's cutoffs and ladder: N1, NA, rigid_N and ladder
+        [a formula's own constant] qcontrols.perturbed_read 'dv = dv - 1j * c0 * dN': the imaginary unit: the phase direction
+        [a formula's own constant] qcontrols.obs 'ph = np.exp(-1j * s * th)': the imaginary unit: the scheme's rotating frame
+        [a formula's own constant] qcontrols.perturbed_read "expect = np.array(([2 * R['Om']]": Theorem 3.7's exact spectrum, 2 omega and (4 omega^2 + 2 kappa)^(1/2), § THE MEMBERS
+        [registered elsewhere in the terms] qcontrols.perturbed_read 'cut = 0.25 * expect.min()': control 6: the frequencies above a quarter of the smaller exact one, § THE CONTROLS
+        [a lookup or float guard] qcontrols.perturbed_read "('nine_tenths', max(3, int(0.9 *" 3: the refit keeps at least three observations
+        [a formula's own constant] qcontrols.window_bound 'return float(h * np.sqrt(S.N * (S.N + 2) + 3': the design's section 5 bound, w-bar^2 = N(N+2) + 3(m/r)C-bar, § THE INSTRUMENT AND THE ARM
+        [a formula's own constant] qcontrols.c9_order "[A['h'] / 2 ** j for j in range(P['ladder'])": the ladder's halvings, h0/2^j
+        [the dry run's step bound] dry.<module> 'COVER_MARGIN = 0.1': a member's initial energy taken a tenth above lambda eps, for a lower bound on its step (test 1)
+        [registered elsewhere in the terms] dry.free_h0 'return 1.6 / math.sqrt(N * (N + 2))' 1.6: the step, h0 = 1.6/w-bar, here with C-bar = 0, § THE INSTRUMENT AND THE ARM
+        [a formula's own constant] dry.free_h0 'return 1.6 / math.sqrt(N * (N + 2))' 2: N(N+2), the top level's eigenvalue
+        [a formula's own constant] dry.sizes 'B.levels[0] * (B.levels[0] + 2)': lambda0 = n0(n0+2)
+        [a formula's own constant] dry.step_bound 'cbar = 2 * lam * eps * (1 + COVER_MARGIN)': the design's section 5 bound, C-bar = 2 H(0)/((1 - margin^2) lambda0)
+        [a formula's own constant] dry.step_bound "return P['margin'] * 2 / math.sqrt(N * (N + ": h0 = 2 margin/w-bar, w-bar^2 = N(N+2) + 3(m/r)C-bar
+        [a formula's own constant] dry.floor_cubic 'ph = np.exp(2j * np.pi * rng.random())': a random phase, e^(2 pi i u)
+        [a formula's own constant] dry.floor_cubic 'q = rng.standard_normal(4)': a random quaternion's four components
+        [registered elsewhere in the terms] member.<module> 'MARGIN = 0.8': the step, h0 = 1.6/w-bar = 2 (0.8)/w-bar, the design's section 5 margin, § THE INSTRUMENT AND THE ARM
+        [held from M8.16.1] member.<module> 'SEED_REL = 1e-12': M8.16.1's seed check, its FROZEN.json values.solve.seed_check
+        [held from M8.16.1] member.<module> 'ACCEPT_EPS = 1e-6': M8.16.1's secant tolerance, a point's acceptance, its FROZEN.json values.solve.secant
+        [a formula's own constant] member.__init__ 'self.n0 * (self.n0 + 2)': lambda0 = n0(n0+2)
+        [a formula's own constant] member.step5 'cbar = 2 * H0 / ((1 - MARGIN ** 2) * S.lam0)': the design's section 5 bound, C-bar
+        [a formula's own constant] member.step5 'wbar = float(np.sqrt(S.N * (S.N + 2) + 3 *': w-bar^2 = N(N+2) + 3(m/r)C-bar
+        [a formula's own constant] member.step5 'return MARGIN * 2 / wbar': h0 = 2 margin/w-bar
+        [a formula's own constant] member.linear_record 'np.linalg.norm(A, 2)': the spectral norm, of order 2
+        [a formula's own constant] member.linear_record 'np.zeros(2 * S.B.m)': a state's real and imaginary halves
+        [a formula's own constant] member.directions 'b = rng.normal(size=4 * m)': position and velocity, each with its two halves
+        [a formula's own constant] member.directions 'zeta, zdot = fn.to_complex(x[:2 * m])': position and velocity
+        [a formula's own constant] member.directions 'dc, dv = zeta, zdot + 1j * w * zeta': the imaginary unit: the lab frame
+        [a formula's own constant] member.directions 'charge_free(S, c0, 1j * w * c0': the imaginary unit: the carrier's velocity
+        [a formula's own constant] member.excitation 'fn.to_real(dv - 1j * w * dc)': the imaginary unit: the rotating frame
+        [a formula's own constant] member.pair_runs 'cs, vs = [c0 + sgn * scale * dc], [1j * w * ': the imaginary unit: the carrier's velocity
+        [a formula's own constant] member.window_bound 'return float(h * np.sqrt(S.N * (S.N + 2) + 3': the design's section 5 bound
+        [a formula's own constant] member.to_frame 'mean = cp if broken else 0.5 * (cp + cm)': the pair's mean
+        [a formula's own constant] member.to_frame 'dcz = (cp - np.exp(1j * w_cont * t)': the imaginary unit: the broken pair's carrier at the continuum's rotation
+        [a formula's own constant] member.to_frame 'dvz = (vp - 1j * w_cont * np.exp(1j * w_cont': the imaginary unit: likewise
+        [a formula's own constant] member.to_frame 'dcz, dvz = 0.5 * (cp - cm) / scale, 0.5 * (v': the pair's half difference, (x+ - x-)/2, § THE READ step 4
+        [a formula's own constant] member.to_frame 'ph = np.exp(-1j * w * t)': the imaginary unit: the rotating frame
+        [a formula's own constant] member.to_frame 'zdot = ph * (dvz - 1j * w * dcz)': the imaginary unit: the rotating frame
+        [a lookup or float guard] member.member_state "abs(p['eps'] - eps) < 1e-12": the read's amplitude among M8.16.1's points
+        [registered elsewhere in the terms] guard.<module> "BOOTSTRAP = (('C3', 16, 2.0), ('T3_R4', 16, ": the unmutated reads the registered arms follow, C3 at eps = 2 and the hexagon at eps = 1, at N = 16, § MUTATION ARMS
+        [the seeds' scheme] guard.<module> 'E_IDS = {0.25: 1, 0.5: 2, 1.0: 4, 2.0: 8}': e = round(4 eps), the identifiers' table FROZEN.json holds
+        [a lookup or float guard] guard.e_id 'if abs(eps - e) < 1e-12:': an amplitude among the table's
+        [a lookup or float guard] write_guard.raw_duration 'abs(float(k) - eps) < 1e-9': the stored point at the read's amplitude
+        [a formula's own constant] write_guard.raw_duration 'return max(([2 * math.pi' 2: a period, 2 pi over the frequency
+        [the seeds' scheme] write_guard.write 'secrets.randbits(63)': the registered seed's width: a nonnegative 63-bit integer, drawn at the freeze (DRIVER_PLAN.md item 8)
+        [a record's shape or the command line] write_guard.<module> 'if len(sys.argv) != 3:': the command line: the floors and the go
+        [registered elsewhere in the terms] freeze_block.instrument 'if len(rows) != 12 or set(rows) != present:': the instrument's 12 files, § THE INSTRUMENT AND THE ARM
+        [the driver's job layout, which changes the order and the wall time alone] driver.<module> 'JOBS = 4': four single-thread jobs, on the four performance cores
+        [the driver's job layout, which changes the order and the wall time alone] driver.<module> 'MEMORY_BUDGET = 18e9': what the running tasks may take together, by their estimates, of the machine's 24 GB
+        [the driver's job layout, which changes the order and the wall time alone] driver.<module> 'FIT_FACTOR = 10.0': a read's peak over its fit's data, 9.2 measured (entry 49), rounded up
+        [the driver's job layout, which changes the order and the wall time alone] driver.<module> 'CONTEXT_MEMORY = 1e9': what a context or a continuum run is taken to need
+        [a formula's own constant] driver.read_cost 'return dict(steps=obs * sum(ladder) * F_memb' 8: a float's 8 bytes
+        [a formula's own constant] driver.read_cost 'return dict(steps=obs * sum(ladder) * F_memb' 4: the read's 4m real rows: position and velocity, each with its two halves
+        [the driver's job layout, which changes the order and the wall time alone] driver.plan_tasks 'cost=2 ** j': the continuum runs longest first: each halving doubles the steps
+        [the driver's job layout, which changes the order and the wall time alone] driver.order "return ({'gate': 0, 'slot': 1, 'dev': 2}[t['": THE RUN's order: the gates, the slots, then a development run's own tasks; within a phase the continuum runs, the contexts, the kick, then the reads and any other task
+        [registered elsewhere in the terms] driver.read_state "if N == 16 and point['admission']['ok'] and ": Verlet's cross-check at h0 at N = 16, § THE INSTRUMENT AND THE ARM
+        [a formula's own constant] driver.read_state 'starts = [(c0 + s * scale * dc, 1j * w * c0 ': the imaginary unit: the carrier's velocity i w phi
+        [an unscored report] driver.runs_energy 'out.append([float(abs(S.D.energy(cs[:, i], v': the members' energy errors at each run's middle observation, reported unscored, § THE CONTROLS 9
+        [registered elsewhere in the terms] driver.arm_judgment 'far = [i for i, (c, g, t) in enumerate(zip(c': the broken pair's line, b_g + 2|e_g(h0)|, § MUTATION ARMS
+        [registered elsewhere in the terms] driver.kick_judgment 'far = [i for i, (f, x) in enumerate(zip(arm[': the kick's line, b_g + 2|e_g(h0)| of Theorem 3.7's values, § MUTATION ARMS
+        [registered elsewhere in the terms] driver.task_kick 'Pc = dict(P, NB=16)': the kick arm on the rigid read in R1 at N = 16, § MUTATION ARMS
+        [registered elsewhere in the terms] driver.task_kick "factor=0.5, slots=('R1',)": the kick with a wrong factor, -(h/2) grad V4, § MUTATION ARMS
+        [registered elsewhere in the terms] driver.score_read 'key = label(stem, 16, eps)': (R1) without a ladder: the N = 16 read's error and step, § THE REFERENCES AND THE TOLERANCE
+4. PASS: QREG's 35 keys, each on its table with its value and kind
+      FROZEN VALUES: cubic_tol 1e-11; ratio (3.5, 4.5); hw_read 0.25; drift 0.01; floor 10.0; kappa 1.0; rank6 1e-08; rigid_N (16, 24); drift_allowance 2.0
+      registered elsewhere in the terms: slots ('R1', 'R2', 'R3', 'R4', 'R5'); rigid ('R1', 'R3'); kinds ('strang',); margin 0.8; N1 (16, 24, 32); NA (16, 24); ladder 6; T9 2000.0
+      the prototype's schedule: states1 2; dirs2 2; TA 20.0; nobsA 200; dtobs9 0.2; t5 50.0; T6 100.0; eps6 1e-05
+      replaced: ceiling 1e-10; charge_tol 1e-10
+      given: seed None; NB None
+      unused: quarter 0.25; N10 (16, 24, 32); cost_slot 'R4'; time6 2000; cost_steps {'fft': 20, 'dense': 3}; fe {'N': 12, 'level': 2, 'nq': 3, 'amp2': 1e-06, 'T': 20.0, 'every': 100}
+5. PASS: the drift's lines: QREG['drift_allowance'] 2.0 beside QREG['drift'] 0.01 and QREG['floor'] 10.0, the prototype's REG drift and floor; drift_step reads those three, on its two lines
+arms, each of which must turn its claim red:
+   A1. score.WINDOW 0.5 in a copy of score.py: claim 1, the window's item: RED
+   A2. 1.07 on the Resolved line of a copy of score.py: claim 3 names it, ['score.score_point: 1.07']: RED
+   A3. "control 9's line, 0.37" in a copy of FROZEN VALUES: claim 2 names 0.37, not the control's 9: RED
+   A4. a key, new_tol, added to a copy of QREG: claim 4 names it: RED
+   A5. QREG's drift allowance 3.0 in a copy of qcontrols.py: claim 5 red, claim 1 red: RED
+   A6. values.extra added to a copy of FROZEN.json: claim 1 names it: RED
+0 failed
