@@ -1,0 +1,9 @@
+R4 N = 8, m = 7; seed 7301010; h0 0.175091, C-bar 0.500735; 300 steps observed every 5
+PASS  the hooks change no observation: 4 runs, each 61 observations, equal byte for byte
+PASS  the largest ||c||^2 is the guard's: 9.008586118786e-02: a ceiling 1e-12 below stops the run, 1e-12 above does not; the observed states reach 9.000500243153e-02
+PASS  control 1 at the first, middle and last observations: at observations [0, 30, 60] of 61: at most 3.8e-16
+PASS  control 7's charges at every observation: 4 charges at each of 61 observations, the first the start's
+PASS  Verlet's cross-check under the same record: 4 runs, finite, differing from the splitting's by up to 5.2e-01
+PASS  the window bound at h0 and C-bar: 1.600000000000000; at h0/8 with the run's own ||c||^2, 0.196527
+PASS  the Krein switch: off [(1, True), (-1, True)], on [(-1, True), (1, True)]
+7 of 7 checks pass

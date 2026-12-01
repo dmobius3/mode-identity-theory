@@ -1,4 +1,4 @@
-# M8.20: the driver, the guard, the freeze and the tests before the freeze (plan v4, 2026-11-30: v3 of 2026-11-23 with the reviews of v1 and v2 folded, and the terms' amendment of 2026-11-30 and the move of 2026-11-29 carried)
+# M8.20: the driver, the guard, the freeze and the tests before the freeze (plan v7, 2026-12-01: v3 of 2026-11-23 with the reviews of v1 and v2 folded, the terms' amendment of 2026-11-30 and the move of 2026-11-29 carried, and the member path built and twice reviewed)
 
 For review first. This plan turns the terms into code in this folder, where the qualification moved on 2026-11-29 (`DEVLOG.md`, entry 37). The terms are `m8_20_task_details.md` at OpenWave `9265c3f0`, as amended at `21808eb7` on 2026-11-30, and are copied in `terms/`. The sections it covers:
 - THE READ;
@@ -17,7 +17,7 @@ For review first. This plan turns the terms into code in this folder, where the 
 
 Where a piece has a counterpart in M8.16.1, the plan follows M8.16.1's `DRIVER_PLAN.md` (v2) and says what changes.
 
-**Built so far (2026-11-30):** items 3 and 5 (`score.py`, `DEVLOG.md` entries 15 to 23); item 4 (`qcontrols.py`, entries 25 to 29, with control 9's drift line as amended, entry 42); item 8's durations and ceilings (`loader.py`, `dry.py`); test 1 (entries 31 and 32); and test 4's part without the driver (`test_verdicts.py`). The rest follows one piece at a time: the member path (items 1 and 2, tests 2 and 3), the guard and the freeze (items 7 to 9, tests 5 and 6), then the driver (items 6 and 10).
+**Built so far (2026-11-30):** items 1 and 2 (`member.py`, `DEVLOG.md` entry 45); items 3 and 5 (`score.py`, entries 15 to 23); item 4 (`qcontrols.py`, entries 25 to 29, with control 9's drift line as amended, entry 42); item 8's durations and ceilings (`loader.py`, `dry.py`); test 1 (entries 31 and 32); test 2 (`test_read.py`, entry 46); test 3 (`test_loader.py`, entry 45); and test 4's part without the driver (`test_verdicts.py`, with item 1's cases on stand-ins, entry 45). The rest follows one piece at a time: the guard and the freeze (items 7 to 9, tests 5 and 6), then the driver (items 6 and 10).
 
 **What it does not do.** Nothing registered is constructed: no member is continued or evolved, no registered seed is drawn, and no `FROZEN.json` is written. The code is built only after review clears it.
 
@@ -38,9 +38,9 @@ Where a piece has a counterpart in M8.16.1, the plan follows M8.16.1's `DRIVER_P
 - **As M8.16.1's `driver.run_case` builds a case:**
   - the basis, the functional, and `R2`'s fibre structure;
   - the seed by `seeds.seed_state`, with M8.16.1's guards, checked by `branches.orbit_checks` as `run_case` checks it;
-  - then `branches.continue_to` through the case's points at that cutoff, from M8.16.1's `run/FROZEN.json`, in order, solving but not reading those before the point.
+  - then `branches.continue_to` through the case's points at that cutoff, from M8.16.1's `run/FROZEN.json`, in order, solving but not reading those before the point. Each is accepted before it is carried forward: a point not accepted, there or before it, is a failed admission at its amplitude. M8.16.1's own points up to every read were all accepted.
 - **The linear record** at the point comes from `member.linear_record`, which already builds it as `driver.read_point` does.
-- **Before any value is compared,** `loader.check` refuses a stored record of another case, amplitude, cutoff or pin. Then the recomputed `λ` and the slow groups' eigenvalues, classes, sizes and Krein counts are held to the stored ones within 10⁻¹⁰ relative.
+- **Before any value is compared,** a point outside the terms' reads is refused, and `loader.check` refuses a stored record of another case, amplitude, cutoff or pin. Then the recomputed `λ` and the slow groups' eigenvalues, classes, sizes and Krein counts are held to the stored ones within 10⁻¹⁰ relative.
 - **A gap in the terms, and its reading.** Step 1 names no outcome for a mismatch.
   - It is a failed admission of the point, with the field named, and so is a seed that fails `run_case`'s check or a continuation that fails before the point. Test 4 drives each.
   - The common gates are a closed list, so a stop would add to them.
@@ -56,6 +56,16 @@ Where a piece has a counterpart in M8.16.1, the plan follows M8.16.1's `DRIVER_P
 - **The eligibility bound.** Each run records the largest `‖c‖²` over every step. (R1)'s window is then read on `step5`'s formula with that value in place of `C̄`.
 - **The Krein form's sign flip,** for the registered arm, behind an argument whose default is off.
 - **`readcore.floor`'s docstring** still says "the largest change of a matched centre", while its code returns each group's change, as step 8 says. The docstring is corrected and its code is unchanged.
+- **The directions' target basis** is exactly the real span of the target eigenvectors, its indices closed under conjugation first, so that a group's representative cluster gives the group's whole plane. Its dimension is the one the group inventory sets, and `excitation` reports each direction's share in that same basis (`member.target_basis`).
+- **The Krein results** are None at a real group or a quartet, as `score.py`'s record holds them.
+- **The broken pair** measures its rotation on the `+δ` run alone.
+- **A gap in the terms, and its reading: a read pair's class.**
+  - Mode admission asks for each stored group's `k` read pairs or quartets, and the terms fix no allowance for telling a pair's class at numerical precision.
+  - Rounding alone leaves a real group's fitted eigenvalues split into conjugate pairs a little off the real axis: at 7 of C3's 9 reads in test 2, up to 2 × 10⁻⁴ `b_g`.
+  - The reading, adopted on 2026-11-30, classes each eigenvalue by its axis at a tenth of `b_g`, borrowing the registered floor's factor as the numerical axis-classification allowance. An imaginary group's eigenvalues lie within it of the imaginary axis, a real group's within it of the real axis, and a quartet's beyond it from both, each split evenly by sign.
+  - A second reading, adopted on 2026-12-01: each eigenvalue of a real group or a quartet right of the imaginary axis has its own mirror image on the left within `b_g`, the registered tolerance. A fitted map need not keep the Hamiltonian pairing, and a shift of all a group's real parts keeps the folded centre that (R1) reads. On exact synthetic data, genuine fits mirror within 0.13 `b_g`, P5's at `N = 32` the widest, so a line at the floor's tenth would refuse a genuine read.
+  - `readcore.pairs` holds both, reading the tenth from `score.FLOOR_TENTH`, and test 2 tests them.
+  - Both readings go to the maintainer in the request for the go, as implementation clarifications, before anything is frozen.
 
 **3. The scoring: `score.py`** (new). Pure functions on a point's record, so that test 4 can drive every outcome with synthetic records.
 - **(R1).** The tolerance `b_g = 10⁻³|L_g|`, from `loader.leading`.
@@ -154,6 +164,12 @@ An arm left green stops the run as at a common gate. THE RUN puts the arms among
   3. each slot, `R2`, `R4` and `R5`: its controls, then its members' reads, cheapest first;
   4. the record.
 - **Each output** is written once and logged with its SHA-256. A resume loads each completed item by its logged SHA-256, and never recomputes or overwrites it.
+- **Step 1's failure** is recorded under step 1, with its field, apart from the time arm's checks, so that the verdict cannot read it as the time arm's failure.
+- **Control 1 at the point itself:** one call of `member.control1` on the member's state, beside the runs' three snapshots.
+- **Control 7 on the members' runs:** each charge's drift is computed from the hooks' record as the controls' runs compute it, the largest change from the start over `‖D‖ ‖c(0)‖ ‖v(0)‖` (`controls.run_A`), not as the raw change.
+- **Every read's targets carry their tolerance** `b_g`, which the admission needs (`readcore.admit`), the rigid read's included.
+- **The target indices** a read passes to `member.target_basis` are whole eigenspaces up to conjugation, without duplicates, with independent eigenvectors: the basis's rank assumes them and does not test them, and the driver's integration tests keep them.
+- **Memory.** Test 2's largest system peaked at 6.8 GB at the free-field step and 14.2 GB in the step-bound repeat (entry 49). The job layout limits concurrent memory-heavy reads, allowing for fitting workspaces and the other running jobs. That changes the schedule alone, and no registered number.
 
 ## The tests before the freeze
 
@@ -177,11 +193,15 @@ On development inputs only, each logged in `DEVLOG.md` from entry 15, each with 
    - added: C2b-like in `R2`'s dimension, C2a/R5-like and C3R-like.
 
    **The checks:** the fit, the floor, the admission and (R3) recover each spectrum. The cutoff 10⁻⁸ and the fraction 10⁻³ are fixed and unchanged. **The arms:** the mode fraction off, demodulation at the continuum's rotation, the broken pair, the flipped form and one direction for a multiple group.
+
+   **As built** (entries 46, 49 and 51): one system for each of the 41 reads, carrying that read's stored spectrum and generalized kernel in the slot's dimension, observed at the free-field step over the read's duration, so the seven shapes above are the members' own. Its directions remove the kernel's charges, as `member.directions` removes the phase and right-SU(2) charges'. One arm more: the projection left out. Before the reads, it tests the read's parts on synthetic records: the admission's pairs and quartets, with C3's triple read either side of each line, and the directions' target basis through `member.directions` and `member.excitation`, on the representative clusters a record passes.
+
+   The free-field observation step is an upper bound on the registered observation step. It supplies a lower bound on the observation count, not a bound on the conditioning or error of the registered fit. Entry 49 repeats P5's two thinnest reads at the dry run's step bound, a lower bound on the registered step.
 3. **The loader, `test_loader.py`.** `dev/dev_loader.py` with two additions from the first review's § 6:
    - **every stored record's fast eigenvalues lie outside the slow circle,** which THE READ step 6 states;
    - **every duration** is reproduced from its record by step 7's rule.
 
-   **Its arm:** `N = 16`'s record supplied for a read at `N = 24`, refused by its cutoff and pin before any value is compared.
+   **Its arm:** `N = 16`'s record supplied for a read at `N = 24`, refused by its cutoff and pin before any value is compared. **As built** (entry 45), three more: a record at another amplitude, another member's, and one that is not the pinned record.
 4. **Every verdict path, `test_verdicts.py`.** A synthetic record for each registered outcome is scored by `score.py`, and the test asserts the verdict the terms give it, per slot and at the common gates.
    - **The outcomes:** a failed value, Unresolved, a failed admission, a run past `C̄`, and no eligible ratio.
    - **The arms** (as M8.16.1's test 1 reads its arms): green, red and not discriminating.

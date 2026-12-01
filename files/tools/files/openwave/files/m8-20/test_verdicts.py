@@ -10,7 +10,10 @@ evolution: their schema, and P5's groups, which N = 16 and 24 store in different
 read it since the answer of 2026-11-30 on #512, has its three outcomes as synthetic steps and rows of qcontrols.drift_step
 and drift_row, with their verdicts at the common gates: a drift within 1e-2 of the oscillation passes, a drift within twice
 the floor alone passes and is reported so, and a drift beyond both fails. Each arm mutates a temporary copy of score.py, or
-of qcontrols.py for control 9's drift, once, and the case it targets must then turn red.
+of qcontrols.py for control 9's drift, once, and the case it targets must then turn red. THE READ's step 1, member.member_state,
+runs on stand-ins for the instrument, since no member is continued before the registered run: a recording stand-in
+returns the stored point's own groups, read-only, and each case plants one miss, which must be a failed admission with
+its field named; its arms mutate a temporary copy of member.py.
 
 Usage: python3 -I -B test_verdicts.py"""
 import copy
@@ -27,6 +30,7 @@ sys.path.insert(0, HERE)
 import score  # noqa: E402  (the code under test)
 import loader  # noqa: E402  (the reference's real schema, from the pinned stored records; nothing evolves)
 import qcontrols as qc  # noqa: E402  (control 9's drift line, as the amended terms read it; nothing evolves)
+import member as mbr  # noqa: E402  (THE READ's step 1, on stand-ins: no member is continued or evolved)
 
 
 def module_from(path, name):
@@ -788,6 +792,207 @@ QARMS = [('the allowance dropped', "line, allowance = P['drift'] * A, P['drift_a
          ('the row passing on its first step', "ok=all(x['ok'] for x in steps)", "ok=steps[0]['ok']", C_row)]
 
 
+# ---- THE READ, step 1: member_state on stand-ins (DRIVER_PLAN.md, item 1, and test 4's step 1 failures) ------------
+class StandIn:
+    """The instrument's calls for member_state, with no instrument and no member: each call is recorded; the seed checks
+    return the frozen Q, k and r; the continuation reaches each frozen amplitude, and at the target the stored lambda;
+    the record returns the stored point's own slow groups, read-only, with their partners and fast groups beside them.
+    plant: one miss, by name."""
+
+    class S:
+        B, Fn, K = 'B', 'Fn', None
+
+    def __init__(self, stem, N, eps, **plant):
+        self.case = loader.FROZEN['cases'][loader.CASES[stem]]
+        self.stored, self.target, self.plant, self.calls = loader.load(stem, N, eps), eps, plant, []
+
+    def slot(self, slot, N):
+        self.calls.append(('slot', slot, N))
+        return self.S()
+
+    def seed(self, name, B):
+        self.calls.append(('seed', name))
+        return np.ones(4, dtype=complex)
+
+    def orbit_checks(self, S, u):
+        self.calls.append(('orbit_checks',))
+        Q = float(self.case['Q']['value']) * (1 + self.plant.get('dQ', 0.0))
+        return dict(Q=Q, crit=self.plant.get('crit', 0.0), k=self.case['k'] + self.plant.get('dk', 0), r=self.case['r'])
+
+    def continue_to(self, S, lam0, eps, c_prev, lam_prev, slope, acc):
+        self.calls.append(('continue_to', eps, acc))
+        if self.plant.get('fail_at') == eps:
+            return dict(ok=False, reason='the stand-in fails here')
+        at = abs(eps - self.target) < 1e-12
+        lam = self.stored.lam * (1 + self.plant.get('dlam', 0.0)) if at else lam0 + eps
+        miss = self.plant.get('miss_eps', 0.0) if at else (2e-6 if self.plant.get('miss_mid') == eps else 0.0)
+        return dict(ok=True, c=c_prev, lam=lam, eps=eps + miss, slope=slope, steps=[dict(accepted=True)])
+
+    def record(self, S, c, lam, case):
+        self.calls.append(('record',))
+        groups = []
+        for i, g in enumerate(self.stored.groups):
+            if self.plant.get('drop') and i == 0:
+                continue
+            cg = g['c'] * (1 + (self.plant.get('dc', 0.0) if i == 0 else 0.0))
+            cls = g['cls']
+            if self.plant.get('cls') and i == 0:          # the same eigenvalue, read as a quartet
+                cg, cls = complex(abs(cg.real) + 1e-14 * abs(cg), abs(cg.imag)), 'complex'
+            size = g['size'] + (1 if self.plant.get('size') and i == 0 else 0)
+            neg = (g['neg'] + 1) if (self.plant.get('neg') and i == 0) else g['neg']
+            parts = {'imag': [cg, cg.conjugate()], 'real': [cg, -cg], 'complex': [cg, cg.conjugate(), -cg, -cg.conjugate()]}[cls]
+            groups += [dict(centre=z, cls=cls, idx=list(range(size)), neg=neg, status='definite') for z in parts]
+        groups += [dict(centre=complex(0, w), cls='imag', idx=[0], neg=0, status='definite') for w in (13.9, -13.9, 17.9, -17.9)]
+        return dict(r=dict(groups=groups))
+
+
+def run_member(m, stem, N, eps, **plant):
+    I = StandIn(stem, N, eps, **plant)
+    return m.member_state(stem, N, eps, I=I), I
+
+
+def M_pass(m):
+    out, det = [], []
+    for stem, N, eps in (('C2a', 16, 1.0), ('P5', 16, 1.0), ('C3', 16, 2.0)):
+        r, I = run_member(m, stem, N, eps)
+        pts = [p['eps'] for p in I.case['points'] if p['eps'] <= eps + 1e-12]
+        want = [('slot', I.case['slot'], N), ('seed', loader.CASES[stem]), ('orbit_checks',)] + \
+               [('continue_to', e, i > 0) for i, e in enumerate(pts)] + [('record',)]
+        out.append(r['ok'] is True and I.calls == want)
+        det.append(f"{stem} eps={eps:g}: ok {r['ok']}, {len(pts)} points solved in order, the record read once, last")
+    return all(out), '; '.join(det)
+
+
+def M_seed(m):
+    a, _ = run_member(m, 'C2a', 16, 1.0, dQ=2e-12)
+    b, _ = run_member(m, 'C2a', 16, 1.0, dQ=0.5e-12)
+    c, Ic = run_member(m, 'C2a', 16, 1.0, crit=2e-12)
+    d, _ = run_member(m, 'C2a', 16, 1.0, dk=1)
+    return (a['ok'] is False and a['field'] == 'seed' and b['ok'] is True and c['field'] == 'seed' and d['field'] == 'seed'
+            and not any(x[0] == 'continue_to' for x in Ic.calls), f"Q off 2e-12: {a['why'][:40]}; 0.5e-12 passes; criticality and k refused; nothing solved")
+
+
+def M_continuation(m):
+    r, I = run_member(m, 'C2a', 16, 1.0, fail_at=0.5)
+    return (r['ok'] is False and r['field'] == 'continuation' and 'eps = 0.5' in r['why'] and ('record',) not in I.calls
+            and [x[1] for x in I.calls if x[0] == 'continue_to'] == [0.25, 0.5], r['why'])
+
+
+def M_accepted(m):
+    a, _ = run_member(m, 'C2a', 16, 1.0, miss_eps=2e-6)
+    b, _ = run_member(m, 'C2a', 16, 1.0, miss_eps=0.5e-6)
+    return a['field'] == 'accepted' and b['ok'] is True, f"{a['why'][:60]}; within 1e-6 accepted"
+
+
+def M_accepted_mid(m):
+    r, I = run_member(m, 'C2a', 16, 1.0, miss_mid=0.5)
+    return (r['field'] == 'accepted' and 'eps = 0.5' in r['why'] and ('record',) not in I.calls
+            and [x[1] for x in I.calls if x[0] == 'continue_to'] == [0.25, 0.5], f"{r['why'][:60]}; nothing solved after it")
+
+
+def M_unread(m):
+    I = StandIn('P5', 16, 1.0)
+    try:
+        m.member_state('P5', 16, 0.5, I=I)
+        return False, 'P5 at N = 16, eps = 0.5 not refused'
+    except loader.Refused as e:
+        return I.calls == [], f'{str(e)[:60]}; nothing called'
+
+
+def M_lambda(m):
+    a, _ = run_member(m, 'C2a', 16, 1.0, dlam=2e-10)
+    b, _ = run_member(m, 'C2a', 16, 1.0, dlam=0.5e-10)
+    return a['field'] == 'lambda' and b['ok'] is True, f"2e-10 off: {a['why'][:50]}; 0.5e-10 held"
+
+
+def M_eigen(m):
+    a, _ = run_member(m, 'C2a', 16, 1.0, dc=2e-10)
+    b, _ = run_member(m, 'C2a', 16, 1.0, dc=0.5e-10)
+    return a['field'] == 'eigenvalue' and b['ok'] is True, f"2e-10 off: {a['why'][:60]}; 0.5e-10 held"
+
+
+def M_class(m):
+    r, _ = run_member(m, 'C2a', 16, 1.0, cls=True)
+    return r['field'] == 'class', r['why'][:80]
+
+
+def M_krein(m):
+    r, _ = run_member(m, 'C2a', 16, 1.0, neg=True)
+    return r['field'] == 'Krein count', r['why'][:80]
+
+
+def M_size(m):
+    r, _ = run_member(m, 'C3', 16, 2.0, size=True)
+    return r['field'] == 'size', r['why'][:80]
+
+
+def M_drop(m):
+    r, _ = run_member(m, 'C2a', 16, 1.0, drop=True)
+    return r['field'] == 'groups', r['why'][:80]
+
+
+def M_refused(m):
+    det, ok = [], []
+    for args in (('C2a', 20, 1.0), ('C2a', 16, 0.3)):
+        I = StandIn('C2a', 16, 1.0)
+        try:
+            m.member_state(*args, I=I)
+            ok.append(False)
+        except loader.Refused as e:
+            ok.append(I.calls == [])
+            det.append(str(e)[:40])
+    I = StandIn('C2a', 16, 1.0)
+    real = m.ld.load
+    m.ld.load = lambda stem, N, eps: real('C2a', 16, 1.0)          # N = 16's point supplied for a read at N = 24
+    try:
+        m.member_state('C2a', 24, 1.0, I=I)
+        ok.append(False)
+    except loader.Refused as e:
+        ok.append(I.calls == [])
+        det.append(str(e)[:40])
+    finally:
+        m.ld.load = real
+    return all(ok) and len(ok) == 3, '; '.join(det) + '; nothing called'
+
+
+def M_seeds(m):
+    before = list(sys.path)
+    sd = m.seeds_module()
+    ok = sd.base('C2a') == 'C2a' and sd.base('C2a:ladder') == 'C2a' and sys.path == before and 'seeds' not in sys.modules
+    return ok, (f"M8.16.1's manifest at its pin, run/seeds.py its line, run as {sd.__name__}; the import path "
+                f"{'unchanged' if sys.path == before else 'changed'}")
+
+
+MCASES = [("step 1: the stand-in member path, points solved in order, the record read once, at the point", M_pass),
+          ("step 1: a seed off its guards, a failed admission, nothing solved", M_seed),
+          ("step 1: a continuation failing before the point, a failed admission naming it", M_continuation),
+          ("step 1: a point not accepted, a failed admission", M_accepted),
+          ("step 1: a point before it not accepted, a failed admission naming it, nothing solved after", M_accepted_mid),
+          ("step 1: a frozen point the terms do not read, refused before any call", M_unread),
+          ("step 1: lambda off the stored, a failed admission", M_lambda),
+          ("step 1: an eigenvalue off the stored, a failed admission", M_eigen),
+          ("step 1: a class off the stored, a failed admission", M_class),
+          ("step 1: a Krein count off the stored, a failed admission", M_krein),
+          ("step 1: a size off the stored, a failed admission", M_size),
+          ("step 1: a group missing, a failed admission", M_drop),
+          ("step 1: a wrong cutoff, a wrong amplitude or another cutoff's stored point refused before any call", M_refused),
+          ("step 1: M8.16.1's seeds, by its manifest's pin", M_seeds)]
+
+MARMS = [('the seed unchecked', "    if not (abs(chk['Q'] - Qx) / Qx < SEED_REL and chk['crit'] <= SEED_REL and (chk['k'], chk['r']) == (case['k'], case['r'])):",
+          '    if False:', M_seed),
+         ('the continuation failure ignored', "        if not res['ok']:\n            return failed('continuation'", "        if False:\n            return failed('continuation'", M_continuation),
+         ('the points solved past the target', "    pts = case['points'][:keys[0] + 1]", "    pts = case['points']", M_pass),
+         ('the hold loosened', 'HOLD_REL = 1e-10 ', 'HOLD_REL = 1e-8 ', M_lambda),
+         ('the Krein count unheld', "        for k in ('cls', 'size', 'neg'):", "        for k in ('cls', 'size'):", M_krein),
+         ('a point not accepted passing', "        if not accepted:\n", '        if False:\n', M_accepted),
+         ("the earlier points' acceptance unchecked", "        if not accepted:\n", "        if not accepted and abs(p['eps'] - eps) < 1e-12:\n", M_accepted_mid),
+         ("a point outside the reads admitted", "    if (stem, N, eps) not in ld.reads():\n", "    if False:\n", M_unread),
+         ('the stored point unchecked', '    ld.check(stored, stem, N, eps)\n', '', M_refused),
+         ('the partners read as groups', '        if rep and abs(c) < rc.SLOW_RADIUS:', '        if abs(c) < rc.SLOW_RADIUS:', M_pass),
+         ("the seeds checked against another file's line", "lines.get('run/seeds.py')", "lines.get('run/driver.py')", M_seeds),
+         ('the import path left changed', '        sys.path[:] = saved\n', '        pass\n', M_seeds)]
+
+
 CASES = [('a passing point on a ladder', P_pass), ('a failed admission at step 1', P_admission), ('a run past C-bar', P_cbar),
          ('a read missing from the ladder', P_missing), ('an Unresolved group, by step 8 at h0/32', P_unresolved),
          ('a failed value, |e_g| over b_g', P_value), ('a failed value, a ratio of 5', P_ratio),
@@ -877,6 +1082,13 @@ def main():
         ok, detail = case(score)
         res.append(ok)
         print(f'{"PASS" if ok else "FAIL"}  {what}: {detail}')
+    for what, case in MCASES:
+        try:
+            ok, detail = case(mbr)
+        except Exception as e:
+            ok, detail = False, f'{type(e).__name__}: {e}'
+        res.append(ok)
+        print(f'{"PASS" if ok else "FAIL"}  {what}: {detail}')
     for what, case in QCASES:
         ok, detail = case(qc)
         res.append(ok)
@@ -915,6 +1127,24 @@ def main():
             try:
                 ok, detail = case(mod)
             except Exception as e:               # the mutated controls break on the case's steps: the case does not hold
+                ok, detail = False, f'{type(e).__name__}: {e}'
+            res.append(not ok)
+            print(f'{"PASS" if not ok else "FAIL"}  arm refused: {what} -> {case.__name__} red: {detail}')
+        msrc = open(mbr.__file__, encoding='utf-8').read()
+        for i, (what, old, new, case) in enumerate(MARMS):
+            assert msrc.count(old) == 1, old
+            path = os.path.join(tmp, f'member_arm{i}.py')
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(msrc.replace(old, new))
+            try:
+                mod = module_from(path, f'member_arm{i}')
+            except Exception as e:
+                res.append(False)
+                print(f'FAIL  arm {what}: the mutated member path does not load: {type(e).__name__}')
+                continue
+            try:
+                ok, detail = case(mod)
+            except Exception as e:
                 ok, detail = False, f'{type(e).__name__}: {e}'
             res.append(not ok)
             print(f'{"PASS" if not ok else "FAIL"}  arm refused: {what} -> {case.__name__} red: {detail}')

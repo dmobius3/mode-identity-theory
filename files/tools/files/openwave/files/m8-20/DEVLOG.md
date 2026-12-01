@@ -879,3 +879,253 @@ None evolved a member or a rigid family.
 **The tests again,** `test_verdicts.py`, into `dev/runs/20261130T194027Z/`, its `test_verdicts.out` `1b0d4bdfbd86a550c21459127bcf1e20907e4c6db47407dec734cab49365dbde`: 110 of 110, entry 42's 109 and `C_nan`. Every other line is as entry 42's.
 
 Nothing was evolved.
+
+## 45. The member path's first stage: a member's state at its point, the read's hooks, and test 3 (2026-11-30T20:03:54Z)
+
+**Under DRIVER_PLAN.md's items 1 and 2 and its test 3,** the member path's first stage. The files as they were are at commit `d12c36cb56c0b8a753a3eed5d671fa2da94ec62d`, where entries 37 (`member.py`), 4 and 5 (`readcore.py`) and 44 (`test_verdicts.py`) name them.
+- **`member.py`** `1f13228e6c62cbf9ec379ac79534699e1c421fec5cc35a1aac7d76c1c323e2dc` to `6d5750e3142445d792f9aedb0e10da2b151d22135dde1c753061f21a1f702443`:
+  - THE READ's step 1, `member_state`. The stored point is loaded and checked first, so a point of another case, cutoff, amplitude or pin is refused before any call. Then, as M8.16.1's `driver.run_case` builds a case: the slot at the cutoff; the seed, checked against the frozen `Q`, criticality, `k` and `r`; and the continuation through the case's frozen points in order, to the point. At the point comes the linear record as `read_point` builds it, its `λ` and slow groups held to the stored point's within 10⁻¹⁰ relative. A seed off its guards, a continuation that fails, a point not accepted, or a record that misses the stored one is a failed admission of the point, its field named;
+  - the seeds come from M8.16.1's `run/seeds.py`, only when the manifest its own `devtools` computes hashes to its `MANIFEST_PIN` and `seeds.py`'s SHA-256 is the manifest's line for it;
+  - item 2: `pair_runs` takes the stepper, the splitting or Verlet's cross-check. With a record, it keeps each run's hooks without changing its observations: the largest `‖c‖²` at every state the step bound's guard checks, control 1 at the first, middle and last observations, and control 7's charges at every observation. Beside it, `window_bound` is (R1)'s window with the run's own largest `‖c‖²` in place of `C̄`, and `krein_signs` is (R3)'s Krein test, with the registered arm's switch off by default.
+- **`readcore.py`** `4c307afcf78f1d926b2486103d51a7061a1626156fb76ae7fee70ac54a56093c` to `55cc4694e37197dc02bc041fdf8fb08458917c5ec1d9acb956a136a8b3736bac`, its floor's docstring alone: step 8's floor is one value per stored group, in their order, where the docstring had called it the largest change.
+- **`test_verdicts.py`** `03ad119431e781eeefa4840277c8cae9f92a947abcab1da747466211db89c985` to `db0d36542b6280a7feb7c41ac360dc8c3812ecab8a2cccf5d6d2315796e18c00`, the terms' test 4, adds twelve cases of step 1 on stand-ins for the instrument, since no member is continued before the registered run. A recording stand-in returns the stored point's own groups, read-only:
+  - one case passes, its points solved in order and the record read once, at the point;
+  - nine plant one miss each, each a failed admission with its field named: the seed's guards, a continuation failing before the point, a point not accepted, `λ`, an eigenvalue, a class, a Krein count, a size, and a group missing;
+  - one supplies a wrong cutoff, a wrong amplitude or another cutoff's stored point, each refused before any call;
+  - one loads the seeds through their pin.
+
+  Eight arms mutate a temporary copy of `member.py`.
+- **`test_loader.py`**, new, `4b30b29f26b3cd68aa0faae66d6ca3d9d43c0a41c26f44ac36e5e6c550458630`, the terms' test 3: `dev/dev_loader.py`'s check with two additions, each read from the pinned records' JSON apart from the loader. At all 41 reads' points, the groups inside the slow circle are exactly those the loader pairs with the frozen slow spectrum, and every duration is reproduced by step 7's rule. Its four arms are each refused before any value is compared.
+- **`dev/dev_read_hooks.py`**, new, `a8f99c6aa276524d7e96757c378267d4e97be94e34096e805f50036b3a55313e`: item 2's additions on a development state, a random unit vector across `R4`'s levels at `N = 8` from development seed 7301010, carried as if it were a standing wave, since only the hooks are tested.
+
+**Console reads,** keeping no file:
+- at 19:26Z, one entry 42 did not log: the prototype's registered control 9 record, its rows' parts, a drift row's keys and its floor and drift parameters, and the keys of the prototype's dry-run record;
+- at 19:44Z, M8.16.1's stored record for `C2a`: its keys, a point's keys at `N = 16`, and the moduli, classes, sizes and statuses of the first twelve of its 98 groups at the first point;
+- at 19:45Z and 19:46Z, M8.16.1's `run/FROZEN.json`: its keys and cases, `C2a`'s case, the allowlist and the manifest's hash, with `run/MANIFEST_PIN`;
+- at 19:47Z, M8.16.1's manifest recomputed by its own `devtools`, from its folder: 48 lines, hashing to its `MANIFEST_PIN`, `run/seeds.py` among them;
+- at 19:49Z, through the loader: `C2a`'s frozen points and cutoffs, its stored `λ` and slow groups at `N = 16`, `ε = 1`, and `C3`'s at `N = 16`, `ε = 2`.
+
+**Console runs,** keeping no file:
+- at 19:48Z, `member.py` imported and the seeds loaded through their pin, `base('C2a')` called;
+- at 19:50Z, test 4's twelve step 1 cases alone, on stand-ins: all pass;
+- at 19:50Z, `test_loader.py` once: 8 of 8;
+- at 19:52Z, `member.py` imported after item 2;
+- at 19:53Z, `dev/dev_read_hooks.py` once: 7 of 7;
+- at 20:00Z, after the change below, the seeds loaded once more: run as their own module, the import path unchanged.
+
+**The runs,** into `dev/runs/`, on the files as above:
+- `20261130T195347Z/`, `test_verdicts.py`, its `test_verdicts.out` `5b05b2c9fabc646db2a0000df3eabd61d8c245adc7832399e3b5d4445eeed4c5`: 130 of 130. Those are entry 44's 110 and 20 new, 12 cases and 8 arms;
+- `20261130T195351Z/`, `test_loader.py`, its `test_loader.out` `707c6f5a46d46bdb1f7afe8d03737a37f36305fea6cd570832af825214820a89`: 8 of 8;
+- `20261130T195358Z/`, `dev/dev_read_hooks.py`, its `dev_read_hooks.out` `0aecbde587a0aa2c681e89f099c7f5fad7ae20495c1bdb9fe4830a0b7cd5a263`: 7 of 7.
+
+**Kept before the change,** since the change below changes three files these runs used, each at the SHA-256 above: `member.py`, `test_verdicts.py` and `test_loader.py`, in `dev/entry45_as_run/`.
+
+**The change after the runs:**
+- **`member.py`** `6d5750e3142445d792f9aedb0e10da2b151d22135dde1c753061f21a1f702443` to `3aec4c4d230d14d045d0e6b5e3eae988d0bf67da320906badbd29c233bde27c9`. Its seeds' loader had put M8.16.1's `run/` folder first on the import path, where that folder's own `test_verdicts.py`, `driver.py` and `checks.py` would answer any later import of those names in a process that had loaded the seeds. It now runs the checked bytes as a module of their own, and restores the import path after them;
+- **`test_verdicts.py`** `db0d36542b6280a7feb7c41ac360dc8c3812ecab8a2cccf5d6d2315796e18c00` to `37b76306e690783ea67282a5e644ed173a439ba76e8138c5abef89a17b7375b3`: the seeds' case also requires the import path unchanged and no module named `seeds`, and two arms join it, the seeds checked against another file's line and the import path left changed;
+- **`test_loader.py`** `4b30b29f26b3cd68aa0faae66d6ca3d9d43c0a41c26f44ac36e5e6c550458630` to `6b19e338bb10c10dfe14ddd7513407b0dc87132a05b883058da02b0d6b953e72`, its docstring alone, which had named one of its four arms.
+
+**The runs again:**
+- `20261130T200022Z/`, `test_verdicts.out` `aef634708c63e3cffca19143059e548a05df9e5fbebae2f8a7a3fb27fc4a901a`: 132 of 132, with the two new arms. Every other line is as at 19:53Z but the seeds' case's detail;
+- `20261130T200026Z/`, `test_loader.out`, before its docstring's change, and `20261130T200230Z/`, after it: each byte for byte its run at 19:53Z;
+- `20261130T200035Z/`, `dev_read_hooks.out`: byte for byte its run at 19:53Z.
+
+**What they read and evolved:** test 4's member cases run on stand-ins and read the loader's pinned stored records; test 3 reads the 41 reads' stored points; the hooks script evolves a development state in `R4` at `N = 8`, fourteen runs of at most 300 steps each time it runs. No member and no rigid family was continued or evolved.
+
+## 46. The read on synthetic systems in the slots' dimensions, test 2 (2026-11-30T20:53:42Z)
+
+**`test_read.py`**, new, the terms' test 2 and DRIVER_PLAN.md's. It runs member.py's own read, `to_frame`, `omega_complement`, `read` and `krein_signs`, on synthetic linear systems, one for each of the 41 planned reads, from development seed 7301212:
+- each carries its read's stored spectrum, every group's eigenvalue, class, size and Krein sign, read from the pinned record apart from the loader. Beside them it carries the record's generalized kernel, as Jordan chains of length 2, all mixed by a random symplectic map;
+- its dimension is the slot's `4m` at the cutoff, which the stored groups and the kernel fill exactly, with the two weakly excited zero-frequency directions of the prototype's entry 11 planted beside them at 2.3 × 10⁻⁵: `4(m + 1)`, from 92 to 1,736;
+- it is observed every `h₀ = 1.6/√(N(N+2))`, the free-field step entry 24 used, over the read's duration by step 7's rule: from 1,660 to 104,943 observations. A member's step is smaller at amplitude, so its reads hold at least these;
+- its `k` directions are drawn as `member.directions` draws them;
+- its lab frame turns faster than the continuum by the splitting's turn at `h₀`, 5.5 × 10⁻⁵ at `N = 16` as `dev/dev_synthetic.py` took it, scaled by `h₀²`, with terms of second order in `δ`.
+
+**The checks:** the fit, the floor, the admission and (R3) recover every planted slow group with its multiplicity, its centre within a tenth of `b_g` and its floor below a tenth of `b_g`, and each imaginary group with its Krein sign. **The arms:** the mode fraction off, demodulation at the continuum, the broken pair, the flipped form, one direction for a multiple group at C3 and the hexagon, and, beyond the plan's list, the projection left out. The cutoff 10⁻⁸ and the fraction 10⁻³ are `readcore.py`'s, unchanged.
+
+**Console reads,** keeping no file:
+- at 20:05Z, the 41 reads' sizes: each slot's `m` at its cutoff from the instrument's basis, each stored duration, each member's `k`, and the observations at the free-field step;
+- at 20:14Z, every stored spectrum at the 41 reads, in two runs: the first stopped after C2b's on a sort of the real groups' empty Krein status, and the second read the rest. A third, at 20:13Z, stopped at its imports before any read. Every fast group is imaginary, the largest real part times the duration is at most 5.32, and no imaginary group mixes Krein signs. The stored groups leave `4m` less their dimensions to the kernel, 4, 6 or 8, each the record's `sdim`.
+
+**Trial runs,** keeping no file here:
+- at 20:21Z, `test_read.py` on C2b at `N = 16`, `ε = 2`: 8 of 8;
+- from 20:21Z to 20:23Z, on C2a/R5 at `N = 32`, `ε = 2`, the largest read, its output in a folder outside this checkout: 8 of 8, in 83 s, with a peak footprint of 6.8 GB.
+
+**The first run,** `test_read.py` `2480560daeba36160862b2c475a86aa76665688d9807bffe89d81cdb4f98d309`, into `dev/runs/20261130T202414Z/`, its `test_read.out` `624969b7c77bd3ac9dcd8808a49c93557b316e871c44ec08bd18902d8e528c46`: 324 of 324, 114 checks and 210 arms, in 470 s, at most 6.8 GB. Its margins were thinnest at the quartet members' smallest groups. C3R/R4 at `N = 16`, `ε = 1` was read within 0.07 `b_g`, its floor 0.08 `b_g`; P5 within 0.06, one weak direction's fraction reaching 6 × 10⁻⁴.
+
+**A console run at 20:33Z,** keeping no file: those two reads again, each with the weak part off, with the kernel unexcited, and with both. With the kernel unexcited, C3R/R4's error fell to 10⁻⁵ `b_g`, and P5's to 0.002, its weak fraction to 2 × 10⁻⁵. The draw had left out what `member.directions` does next: it removes the first-order change of the conserved charges, and with it the Jordan partners whose growth is secular. Left in, those grew for thousands of time units, and what the projection left of them at rounding disturbed the smallest groups.
+
+**Kept before the change,** since the change below changes the file the first run used: `test_read.py`, at the SHA-256 above, in `dev/entry46_as_run/`.
+
+**The change:** `test_read.py` `2480560daeba36160862b2c475a86aa76665688d9807bffe89d81cdb4f98d309` to `72a464e51df4c5a412558ed14805235d6724b95966fe73b44bb75b90f3527c12`. Its directions now remove the first-order change of the kernel's charges by least squares, as `member.charge_free` removes the phase and right-SU(2) charges'. A console run at 20:35Z, keeping no file: the same two reads and C2b's at `N = 16`, `ε = 2`, 24 of 24, C3R/R4 within 10⁻⁵ `b_g`.
+
+**The second run,** into `dev/runs/20261130T203602Z/`, its `test_read.out` `1aa961c36ff7aace352656de6d2960b119498aee312f3dbf304d886e64f08113`: 324 of 324, in 795 s. The thinnest margins are P5's quartet, read within 0.06 `b_g` with a floor of 0.06 `b_g` at `N = 32`, `ε = 2`, and 0.02 and 0.03 at `N = 24`, `ε = 1`; every other read is within 0.007. Every arm of the admission kind fails its admission, and every flipped form is refused by its sign.
+
+**A run from 20:50Z to 20:52Z,** its output in a folder outside this checkout: P5 at `N = 32`, `ε = 2`, its read alone, five ways. The weak part sets the margin: without it the quartet is read within 3 × 10⁻⁴ `b_g`, with a floor of 5 × 10⁻⁴. Without the second-order terms, or with the kernel unexcited, nothing changes. The quartet lies within 10⁻⁴ of the weak directions' unit eigenvalue in the one-step map.
+
+**What they read and evolved:** the 41 reads' pinned stored records and the instrument's basis sizes, and synthetic linear systems alone, their flows in closed form. No member and no rigid family was continued or evolved.
+
+## 47. The plan's fifth version (2026-11-30T20:56:36Z)
+
+**`DRIVER_PLAN.md`** `c1f39908a7e8a72f94eadf86a6eeee09c2f97949562b6496cc2c0f5adb856576` to `7c7620e66d67bfac7d5009c7b952beb6aecee9ff84d54f53299e207211001811`, its fifth version, where entry 44 names the fourth:
+- the member path built: items 1 and 2 (entry 45), test 2 (entry 46) and test 3 (entry 45), with item 1's cases on stand-ins in test 4;
+- what the built tests add to the plan's lists: test 2's systems are the 41 reads' own stored spectra, its directions remove the kernel's charges, and it has one arm more, the projection left out; test 3 has three arms more.
+
+Nothing was run, and nothing was evolved.
+
+## 48. Entries 45 to 47's review packet: the files it carries, traced, and its runs from an unpacked copy (2026-11-30T21:11:23Z)
+
+**The trace,** from 21:00Z to 21:08Z, keeping no file here: `test_verdicts.py`, `test_loader.py`, `dev/dev_read_hooks.py` and `test_read.py` ran once more each, as entries 45 and 46 ran them, under an audit hook listing every file they open.
+- Each output was byte for byte its last run's: 20:00:22Z's, 20:02:30Z's, 20:00:35Z's and 20:36:02Z's, test 2 whole in 7 minutes 44 seconds.
+- They open 73 files of this repository. The packet carries those in the repository's layout, with the files this piece changes, the kept versions, the log, the nine outputs and the files its check reads.
+
+**The packet,** unpacked into a folder outside this checkout, from 21:09Z to 21:10Z, keeping no file here:
+- its check, which reads files only: 13 of 13, its output byte for byte the one the packet carries;
+- `test_verdicts.py`, `test_loader.py` and `dev/dev_read_hooks.py`: each output byte for byte its run at 20:00:22Z, 20:02:30Z and 20:00:35Z;
+- `test_read.py` on reads 14, 26, 30 and 31: 32 of 32, each of its 36 lines the second run's.
+
+No member and no rigid family was continued or evolved.
+
+## 49. Entries 45 to 48's review: its runs elsewhere, a reading of a gap in the terms, and what it found taken here (2026-11-30T21:59:33Z)
+
+**Runs outside this session.** From entries 45 to 48's review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- the packet's check, twice: 13 of 13 each time;
+- `test_verdicts.py` once: 132 of 132, its output byte for byte entry 45's;
+- `test_loader.py` once: 8 of 8, its output byte for byte entry 45's;
+- `dev/dev_read_hooks.py` once: 7 of 7, control 1 at most 5.2 × 10⁻¹⁶ against the recorded 3.8 × 10⁻¹⁶, every other line as recorded;
+- `test_read.py` on read 14: 8 of 8, its lines the second run's of entry 46;
+- read-only: M8.16.1's manifest recomputed, agreeing with its pin and its freeze record, and `run/seeds.py`'s SHA-256; every unchanged file the packet carries, and all 59 of M8.16.1's, byte for byte this repository's `main` at the commit entry 45 names; and the stored records at the 41 reads, `v0_matches` at 51 points;
+- two synthetic counterexamples. The first: the directions' unpivoted QR basis, for two real eigenvectors in eight dimensions, has 4 columns for a span of 2. The second: C3's stored real triple at `ε = 2`, `N = 16`, read as a quartet and a pair 0.1 `b_g` off the real axis, which the admission admitted.
+
+None evolved a member or a rigid family.
+
+**Console reads and runs,** keeping no file:
+- at 21:30Z, M8.16.1's stored points up to and at the 41 reads: all 147 accepted;
+- at 21:31Z, test 2's systems at C3's nine reads, fitted and admitted, and each triple's six fitted eigenvalues read. At 7 of the 9, rounding splits some into conjugate pairs, up to 1.9 × 10⁻⁴ `b_g` off the real axis; at reads 17 and 25 all six are exactly real;
+- at 21:37Z, P5's frozen points and cutoffs, through the loader;
+- at 21:41Z, `member.py` imported after the change below; at 21:42Z, the changed admission on C3's triple read as a quartet and a pair: 0.05 and 0.1 `b_g` admitted, 0.2 refused;
+- trial runs of the changed tests: at 21:43Z, `test_verdicts.py`, 136 of 136, and `dev/dev_read_hooks.py`, 7 of 7; at 21:44Z and 21:45Z, `test_read.py` on read 14, three times, 17 of 17 each.
+
+**A gap in the terms, and its reading.**
+- Mode admission asks for each stored group's `k` read pairs or quartets, and the terms fix no allowance for telling a pair's class at numerical precision.
+- The console run at 21:31Z shows rounding splitting a genuine real triple a little off the real axis, so a check with no allowance would fail genuine reads.
+- The reading adopted on 2026-11-30 judges the class at the floor's tenth of `b_g` (FROZEN VALUES), the line at which the read resolves a group.
+
+**Kept before the changes,** since they change files entries 45 to 48 name, each at the SHA-256 those entries give it: `member.py`, `readcore.py`, `test_verdicts.py`, `test_read.py` and `dev_read_hooks.py`, in `dev/entry48_as_run/`, and `DRIVER_PLAN.md` as entry 47 names it, in `dev/entry47_as_run/`.
+
+**What the review found, taken here:**
+- **`member.py`** `3aec4c4d230d14d045d0e6b5e3eae988d0bf67da320906badbd29c233bde27c9` to `9649fbed31b4edac51e6851d036685d9958614f9fc53b88b1f480e78736c1453`:
+  - `target_basis`, exactly the real span of the target eigenvectors: the leading `len(idx)` left singular vectors of their real and imaginary parts, a rank the group inventory sets. The unpivoted QR before it completed redundant columns with directions outside the span. `directions` and `excitation` both use it, and `outside_basis` takes the targets and `V0` the same way;
+  - `member_state` refuses a point outside the terms' reads before any call, and checks every point's acceptance before carrying it forward, where it checked the target's alone;
+  - `krein_signs` takes the groups and returns None at a real group or a quartet;
+  - `to_frame`'s broken pair measures its rotation on the `+δ` run alone.
+- **`readcore.py`** `55cc4694e37197dc02bc041fdf8fb08458917c5ec1d9acb956a136a8b3736bac` to `035835cbb293fbdf5964bd46f4a394a9dd2b06133040de74ad9e0cbdb6d208f2`: `pairs`, the reading above. An imaginary group's eigenvalues lie within the floor's tenth of `b_g` of the imaginary axis, a real group's within it of the real axis, and a quartet's beyond it from both, each split evenly by sign. The tenth is read from `score.FLOOR_TENTH`. `admit` applies it after the count, and needs each group's `b`.
+- **`test_verdicts.py`** `37b76306e690783ea67282a5e644ed173a439ba76e8138c5abef89a17b7375b3` to `06206aebca8a137ca11c1a112dd81eecc9ee89f11b3489622da93c5c83b5a569`: two cases of step 1, a point before the target not accepted and a frozen point the terms do not read, each with an arm. The arm on the old acceptance line now targets the new one.
+- **`test_read.py`** `72a464e51df4c5a412558ed14805235d6724b95966fe73b44bb75b90f3527c12` to `0c3927cdf4015e3d70c7dfae69c71860c015d6ed8df8b8151b0028492cc72bc2`: before the reads, the read's parts on synthetic records.
+  - The admission: C3's triple at `ε = 2`, `N = 16`, read as a quartet and a pair 0.05, 0.1 and 0.2 `b_g` off the real axis, and split by rounding at 2 × 10⁻⁴ `b_g`; C2a's first imaginary pair off its axis; and P5's quartet with its four on one side.
+  - The target basis, through `member.directions` and `member.excitation`, on a synthetic record with a real group, a conjugate pair and a quartet, and a direction outside.
+  - Three arms: the pairs check left out, its line at `b_g`, and the basis by an unpivoted QR.
+
+  Each read's targets carry their `b`, and its (R3) asks for None at every other group. `one_read` takes a step.
+- **`dev/dev_read_hooks.py`** `a8f99c6aa276524d7e96757c378267d4e97be94e34096e805f50036b3a55313e` to `31cfe78e36238aeb02b259b014cefd5074d712cc1887f67bbda30998c1501eb4`: its Krein check gains a real group, read as None.
+- **`DRIVER_PLAN.md`** `7c7620e66d67bfac7d5009c7b952beb6aecee9ff84d54f53299e207211001811` to `0a2776d52107f5801600a6e8c1b8831d823bc1183c354a6a656c6daad92de707`, its sixth version: the above, the gap and its reading, the free-field step's limit, and five points for the driver.
+- **`dev/dev_read_step_bound.py`**, new, `ac437a33378bace93cd0dd2d4958ad4b2360da155ce0f6f21e72f1eafe67d7e3`: test 2's two thinnest reads, P5 at `N = 32`, `ε = 2` and at `N = 24`, `ε = 1`, at the dry run's step bound, a lower bound on the registered step.
+
+**The runs,** into `dev/runs/`:
+- `20261130T214538Z/`, `test_verdicts.py`, its `test_verdicts.out` `a3ba807bbdaf6f74c42ef667f92f23a4dd4241c91d093c02dd8953e154eaf86f`: 136 of 136, entry 45's 132 and 4 new;
+- `20261130T214541Z/`, `dev/dev_read_hooks.py`, its `dev_read_hooks.out` `affea3ec18ffcd850acd7729a47d56d740c283c047e51c6cb2deb869f7f60cbd`: 7 of 7;
+- `20261130T214551Z/`, `test_read.py`, its `test_read.out` `60055249745d76ee47686cf6dab1269e2a7936bf21574bfbe6676217fb551629`: 333 of 333, 213 of them arms, in 491 s, at most 6.8 GB. Every read's line is the second run's of entry 46, but for (R3)'s, which now also asks for None;
+- `20261130T215403Z/`, `dev/dev_read_step_bound.py`, its `dev_read_step_bound.out` `76585fa4a8e353510f9ce61f357d613a51d37631a8d2dadd7d6b2737e70e00ed`: 16 of 16, in 250 s, at most 14.2 GB.
+  - At the step bound, P5 at `N = 32`, `ε = 2` holds 152,288 observations against 70,263. It is read within 0.05 `b_g` with a floor of 0.03, against 0.06 and 0.06 at the free-field step.
+  - At `N = 24`, `ε = 1`: 161,886 observations against 104,943, read within 0.02 with a floor of 0.03, as at the free-field step.
+
+**What they read and evolved:** stored records and synthetic systems alone. No member and no rigid family was continued or evolved.
+
+## 50. Entry 49's review packet: the files it carries, traced, and its runs from an unpacked copy (2026-11-30T22:14:38Z)
+
+**The trace,** from 22:00Z to 22:12Z, keeping no file here: `test_verdicts.py`, `test_loader.py`, `dev/dev_read_hooks.py`, `test_read.py` and `dev/dev_read_step_bound.py` ran once more each, as entries 45 and 49 ran them, under an audit hook listing every file they open.
+- Each output was byte for byte its last run's: 21:45:38Z's, 20:02:30Z's, 21:45:41Z's, 21:45:51Z's and 21:54:03Z's.
+- They open 75 files of this repository: entry 48's 73, and `dev/dev_read_step_bound.py` and `dry.py`. The packet carries those in the repository's layout, with the files entry 49 changes, the kept versions, the log, the thirteen outputs and the files its check reads.
+
+**The packet,** unpacked into a folder outside this checkout, from 22:12Z to 22:14Z, keeping no file here:
+- its check, which reads files only: 13 of 13, its output byte for byte the one the packet carries;
+- `test_verdicts.py`, `test_loader.py` and `dev/dev_read_hooks.py`: each output byte for byte its run at 21:45:38Z, 20:02:30Z and 21:45:41Z;
+- `test_read.py` on reads 14, 26, 30 and 31: 41 of 41, its parts and the four reads, each of its 45 lines the run's at 21:45:51Z.
+
+No member and no rigid family was continued or evolved.
+
+## 51. Entries 49 and 50's review: its runs elsewhere, a second reading of the gap, and what it found taken here (2026-12-01T03:30:02Z)
+
+**Runs outside this session.** From entries 49 and 50's review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- the packet's check, twice: 13 of 13 each time;
+- `test_verdicts.py` once: 136 of 136, its output byte for byte entry 49's;
+- `dev/dev_read_hooks.py` once: 7 of 7, control 1 at most 2.6 × 10⁻¹⁶ against the recorded 3.8 × 10⁻¹⁶;
+- `test_read.py` on read 14 once: 17 of 17, with the parts and their arms;
+- on a synthetic record built apart, the target projector within 7.9 × 10⁻¹⁴ of the planted target subspace, and the combined target and kernel projector within 9.3 × 10⁻¹⁵ of its own;
+- a small numerical test on a 6 × 6 real map: the target basis gave 1 column for a conjugate pair's 2-dimensional plane from the pair's representative alone, and 2 from the closed set;
+- C3's stored real triple at `ε = 2`, `N = 16`, read as six real eigenvalues, three at `γ + 100 b_g` and three at `−(γ − 100 b_g)`, which the admission admitted;
+- read-only: the archive's files against packet v1 and this repository's `main`, and the stored points up to every read, counted 93 distinct;
+- from the first review, and left out of entry 49: entry 5's `rigid.json` and `dev/dev_rigid.py`, read from `main`.
+
+None evolved a member or a rigid family.
+
+**The count in entry 49.** Its console read at 21:30Z counted 147 stored points. They are 93 distinct, 147 counted once for each read that passes through them, and all are accepted.
+
+**Console runs,** keeping no file here:
+- from 02:55Z to 02:57Z, test 2's systems at C3's, P5's and C3R's 19 reads, fitted and admitted, its output in a folder outside this checkout. Each real group's and quartet's eigenvalues right of the imaginary axis were matched to their mirror images on the left: within 1.3 × 10⁻³ `b_g` at C3, 4.8 × 10⁻⁴ at C3R, and up to 0.13 `b_g` at P5, at `N = 32`, `ε = 2`;
+- at 03:06Z, the changed admission on C3's triple with its two sides 200, 0.5 and 2 `b_g` apart: refused, admitted and refused;
+- at 03:07Z, `test_read.py` on read 14, twice, 23 of 23 each time.
+
+**A second reading of the gap,** adopted on 2026-12-01.
+- The admission's class and sign checks leave open whether a real group's or a quartet's eigenvalues right of the imaginary axis mirror those on the left. A fitted map need not keep that pairing, and a shift of all a group's real parts keeps the folded centre (R1) reads.
+- The reading: each has its own mirror image on the left within `b_g`, the registered tolerance. The run at 02:55Z rules out a line at the floor's tenth, which a genuine P5 read exceeds.
+- Both readings go to the maintainer in the request for the go, as implementation clarifications, before anything is frozen.
+
+**Kept before the changes,** since they change files entry 49 names, each at the SHA-256 entry 49 gives it: `member.py`, `readcore.py`, `test_read.py` and `DRIVER_PLAN.md`, in `dev/entry49_as_run/`.
+
+**What the review found, taken here:**
+- **`member.py`** `9649fbed31b4edac51e6851d036685d9958614f9fc53b88b1f480e78736c1453` to `83137ad3febddbb895dc0df6702178ec70b111f4acebd1608e413c50abdd38ca`: `target_basis` closes its indices under conjugation first. That is exact for the record's eigenvalues, which come from numpy's eig of a real matrix, so a group's representative cluster, as the rigid read passes it, gives the group's whole plane.
+- **`readcore.py`** `035835cbb293fbdf5964bd46f4a394a9dd2b06133040de74ad9e0cbdb6d208f2` to `8133761b39a3e6d92b73f717b9d16fd60780788d0787c9b99620d93e216e632d`: `mirror`, the second reading, which `pairs` applies to real groups and quartets. `pairs`'s docstring now words the tenth as the registered floor's factor, borrowed as the axis allowance.
+- **`test_read.py`** `0c3927cdf4015e3d70c7dfae69c71860c015d6ed8df8b8151b0028492cc72bc2` to `c75f098e3f1aecabe5e0c7bb921cfb00d6b9a6e537c2f5eb05c6c91a540dcbee`. The parts gain:
+  - C3's triple with its two sides 0.5 and 200 `b_g` apart;
+  - P5's quartet with its left pair moved toward the axis by 0.5 and 2 `b_g`;
+  - a conjugate pair's representative alone;
+  - the share case, on each group's representative cluster;
+  - three arms: the mirror left out, its line at a tenth of `b_g`, and the indices not closed under conjugation.
+- **`DRIVER_PLAN.md`** `0a2776d52107f5801600a6e8c1b8831d823bc1183c354a6a656c6daad92de707` to `5e87e8b7f6e9f25a7250706c8c49cb17b8321fcda0defeffa51ac0f69c20fa9f`, its seventh version: the closing; the second reading and the disclosure; the class allowance's wording; the memory figure; and the target indices' assumptions, for the driver's tests.
+
+**The runs,** into `dev/runs/`:
+- `20261201T030758Z/`, `test_read.py`, its `test_read.out` `d0bb907392cf90cae95ec1eb77a4717e16230f35b71829eb227853b41966e343`: 339 of 339, 216 of them arms, in 817 s, at most 6.8 GB. Every read's line is entry 49's;
+- `20261201T032136Z/`, `dev/dev_read_step_bound.py`, its `dev_read_step_bound.out` `76585fa4a8e353510f9ce61f357d613a51d37631a8d2dadd7d6b2737e70e00ed`: 16 of 16, byte for byte entry 49's, in 442 s, at most 14.2 GB.
+
+`test_verdicts.py` and `dev/dev_read_hooks.py` reach none of the changed code, and did not run again.
+
+**What they read and evolved:** stored records and synthetic systems alone. No member and no rigid family was continued or evolved.
+
+## 52. Entry 51's review packet: the files it carries, traced, and its runs from an unpacked copy (2026-12-01T03:35:18Z)
+
+**The trace,** at 03:31Z, keeping no file here: `test_verdicts.py`, `test_loader.py`, `dev/dev_read_hooks.py`, and `test_read.py` on one read of each member, 2, 7, 14, 23, 28, 33 and 38, ran under an audit hook listing every file they open.
+- Each output was its last run's: the first three byte for byte their runs at 21:45:38Z, 20:02:30Z and 21:45:41Z, and `test_read.py` 71 of 71, its parts and seven reads line for line the run at 03:07:58Z.
+- They open 73 files of this repository, all among entry 50's 75. Entry 51's changes import no file of this repository that entry 50's runs did not, `readcore.py` adding only the standard library's `itertools`, so the packet carries entry 50's 75, in the repository's layout, with the files entry 51 changes, the kept versions, the log, the fifteen outputs and the files its check reads.
+
+**The packet,** unpacked into a folder outside this checkout, from 03:32Z to 03:35Z, keeping no file here:
+- its check, which reads files only: 14 of 14, its output byte for byte the one the packet carries;
+- `test_verdicts.py`, `test_loader.py` and `dev/dev_read_hooks.py`: each output byte for byte its run at 21:45:38Z, 20:02:30Z and 21:45:41Z;
+- `test_read.py` on reads 14, 26, 30 and 31: 47 of 47, its parts and the four reads, each of its 51 lines the run's at 03:07:58Z.
+
+No member and no rigid family was continued or evolved.
+
+## 53. Entries 51 and 52's review: its runs elsewhere, and the member path closed (2026-12-01T03:42:22Z)
+
+**Runs outside this session.** From entries 51 and 52's review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- the packet's check, twice: 14 of 14 each time;
+- `test_verdicts.py` once: 136 of 136, its output byte for byte entry 49's;
+- `dev/dev_read_hooks.py` once: 7 of 7, control 1 at most 5.2 × 10⁻¹⁶;
+- `test_read.py` on read 14 once: 23 of 23, with the parts and their arms;
+- the mirror matching exercised directly. Every one of the 720 orderings of six matchable eigenvalues was admitted. A set where each eigenvalue right of the axis has a near candidate, but no one-to-one matching exists, was refused. A mirror distance of exactly `b_g` was admitted, and one a floating-point step beyond it refused;
+- the closing in `target_basis` on a 10 × 10 real map. An imaginary pair's representative gave its whole plane, 2 columns; a real group's gave its 1 dimension; a quartet's first-quadrant member gave its right-half pair, 2 dimensions; and a duplicated index changed nothing;
+- read-only: the archive's files against packet v2 and this repository's `main`; the kept versions and the log; the adjudication, the changed code, the plan and entry 51; and the saved outputs of entry 51's two runs, at the SHA-256s entry 51 names.
+
+None evolved a member or a rigid family.
+
+**The member path, closed.** Both reviews of the third packet are GO with no finding, so DRIVER_PLAN.md's items 1 and 2 and its tests 2 and 3 are closed. Both readings of the admission go to the maintainer in the request for the go, as the plan states, before anything is frozen.

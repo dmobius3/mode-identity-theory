@@ -1,0 +1,21 @@
+read 30, P5 at N = 32, eps = 2: the step bound 0.022380 against the free-field 0.048507, 152288 observations against 70263
+read 30, P5 at N = 32, eps = 2: dimension 1268 = 4m + 4, kernel 6, k = 1, 152288 observations every h0 = 0.022380, 3 slow groups
+PASS  read 30, P5 at N = 32, eps = 2: recovered: rank 785; every group with its multiplicity, the worst 0.05 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 0.0001; the rotation measured within 6e-11
+PASS  read 30, P5 at N = 32, eps = 2: floor: at most 0.03 b_g
+PASS  read 30, P5 at N = 32, eps = 2: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 30, P5 at N = 32, eps = 2: arm refused, the mode fraction off: admission failed, rank
+PASS  read 30, P5 at N = 32, eps = 2: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 30, P5 at N = 32, eps = 2: arm refused, the broken pair: admission failed, rank
+PASS  read 30, P5 at N = 32, eps = 2: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 30, P5 at N = 32, eps = 2: arm refused, the projection left out: admission failed, rank
+read 27, P5 at N = 24, eps = 1: the step bound 0.041521 against the free-field 0.064051, 161886 observations against 104943
+read 27, P5 at N = 24, eps = 1: dimension 556 = 4m + 4, kernel 6, k = 1, 161886 observations every h0 = 0.041521, 3 slow groups
+PASS  read 27, P5 at N = 24, eps = 1: recovered: rank 497; every group with its multiplicity, the worst 0.02 b_g from its value; 1 fitted inside the circle set apart, their fraction at most 7e-05; the rotation measured within 4e-11
+PASS  read 27, P5 at N = 24, eps = 1: floor: at most 0.03 b_g
+PASS  read 27, P5 at N = 24, eps = 1: (R3): 2 imaginary groups, each definite with its planted sign, and None at every other
+PASS  read 27, P5 at N = 24, eps = 1: arm refused, the mode fraction off: admission failed, rank
+PASS  read 27, P5 at N = 24, eps = 1: arm refused, demodulation at the continuum: admission failed, rank
+PASS  read 27, P5 at N = 24, eps = 1: arm refused, the broken pair: admission failed, rank
+PASS  read 27, P5 at N = 24, eps = 1: arm refused, the flipped form: every imaginary group refused by its sign
+PASS  read 27, P5 at N = 24, eps = 1: arm refused, the projection left out: admission failed, rank
+16 of 16 checks pass

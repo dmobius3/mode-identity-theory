@@ -25,11 +25,13 @@ The code that qualifies the time arm, the prototype's `timearm.py` and `fftcubic
 
 - `terms/`: the terms as merged on OpenWave, byte for byte, with their SHA-256.
 - `prototype/`: the time arm's prototype: its method, `DESIGN.md`, its code and pins, its development log and its registered run's [`record/`](prototype/record/).
-- `readcore.py`: the read that does not touch the instrument. It covers the one-step map fitted at the data's numerical rank, the mode fraction, the slow circle, mode admission, the floor, the Krein test and the ratio of successive differences.
+- `readcore.py`: the read that does not touch the instrument. It covers the one-step map fitted at the data's numerical rank, the mode fraction, the slow circle, mode admission with its pairs and quartets, the floor, the Krein test and the ratio of successive differences.
 - `loader.py`: M8.16.1's stored records and frozen values, each by its pin, Theorem 4.2's leading order at a point, and the scoring's reference there.
-- `member.py`: the member path on the pinned instrument: a slot at a cutoff, a member's linear record, the perturbation's directions with the charges the rotating frame conserves removed, the `±δ` pairs under the time arm, and their read in the member's rotating frame.
+- `member.py`: the member path on the pinned instrument: a slot at a cutoff; a member's state at its point, continued from M8.16.1's seed and held to its stored record; its linear record; the perturbation's directions with the charges the rotating frame conserves removed; the `±δ` pairs under the time arm, with the read's hooks; and their read in the member's rotating frame.
 - `score.py`: (R1) to (R3), the outcomes and the verdict, as pure functions on records (`DRIVER_PLAN.md`, items 3 and 5).
 - `test_verdicts.py`: every verdict path that needs no driver, on synthetic records (the terms' test 4).
+- `test_read.py`: the read on synthetic linear systems, one for each of the 41 reads with its stored spectrum in the slot's dimension, and the read's parts on synthetic records (the terms' test 2).
+- `test_loader.py`: the loader on the stored records (the terms' test 3).
 - `qcontrols.py`: the controls on this task's states: the prototype's controls 1 to 9 in a context for each part the verdict scores apart, each round-off control on its ceiling, control 6 new and control 9 recomposed, the terms' split held before any rigid family is read, and a failure's dependants skipped or, for the driver, its context ended (`DRIVER_PLAN.md`, item 4).
 - `dry.py`: the dry run, every round-off control's floor with the cubic off, the members' charges coverage at each slot and cutoff, and the ceilings from them, each table checked whole (the terms' test 1).
 - `DRIVER_PLAN.md`: the plan for the driver, the guard, the freeze and the tests before the freeze, which the code follows.
@@ -45,6 +47,11 @@ The code that qualifies the time arm, the prototype's `timearm.py` and `fftcubic
 - `dev/entry25_as_run/`: the `qcontrols.py`, `dry.py` and two smoke scripts entry 25 names, kept (`DEVLOG.md`, entry 26).
 - `dev/entry27_as_run/`: the `qcontrols.py`, `dry.py` and two development scripts entry 27 names, kept (`DEVLOG.md`, entry 28).
 - `dev/entry42_as_run/`: the `test_verdicts.py`, `dry.py` and `DRIVER_PLAN.md` entry 42 names, kept (`DEVLOG.md`, entry 44).
+- `dev/entry45_as_run/`: the `member.py`, `test_verdicts.py` and `test_loader.py` entry 45's first runs used, kept (`DEVLOG.md`, entry 45).
+- `dev/entry46_as_run/`: the `test_read.py` entry 46's first run used, kept (`DEVLOG.md`, entry 46).
+- `dev/entry47_as_run/`: the `DRIVER_PLAN.md` entry 47 names, kept (`DEVLOG.md`, entry 49).
+- `dev/entry48_as_run/`: the `member.py`, `readcore.py`, `test_verdicts.py`, `test_read.py` and `dev_read_hooks.py` entries 45 to 48 name, kept (`DEVLOG.md`, entry 49).
+- `dev/entry49_as_run/`: the `member.py`, `readcore.py`, `test_read.py` and `DRIVER_PLAN.md` entry 49 names, kept (`DEVLOG.md`, entry 51).
 
 ## Notes
 
