@@ -1,0 +1,29 @@
+dev_timing_jobs: seed 7301919; 90 s alone and 300 s together per measurement; Now drawing from 'AC Power' -InternalBattery-0 (id=6881379) 80%; AC attached; not charging present: true; lowpowermode         0
+busy processes at the start: mds_stores 48%, mediaanalysisd 82%, other processes 46%
+per step with the FFT cubic and per diagnostics call, median over 20-step chunks; first and last thirds of the steps:
+  alone R2 24: step 37.27 ms (37.43, 37.09), diagnostics 20.44 ms, 106 chunks
+  alone R3 24: step 56.65 ms (57.51, 56.56), diagnostics 30.21 ms, 70 chunks
+  alone R4 24: step 57.25 ms (57.24, 57.17), diagnostics 30.76 ms, 70 chunks
+  alone R5 24: step 77.23 ms (75.44, 77.37), diagnostics 45.39 ms, 51 chunks
+  alone R4 16: step 6.46 ms (6.47, 6.53), diagnostics 3.98 ms, 627 chunks
+  together R2 24: step 48.54 ms (45.55, 48.62), diagnostics 26.23 ms, 271 chunks
+  together R3 24: step 74.41 ms (70.16, 74.96), diagnostics 39.40 ms, 177 chunks
+  together R4 24: step 74.99 ms (70.56, 75.29), diagnostics 40.35 ms, 176 chunks
+  together R5 24: step 98.15 ms (94.07, 98.10), diagnostics 53.15 ms, 134 chunks
+  together R4 16 0: step 7.18 ms (7.11, 7.23), diagnostics 4.49 ms, 1746 chunks
+  together R4 16 1: step 7.22 ms (7.17, 7.22), diagnostics 4.57 ms, 1742 chunks
+  together R4 16 2: step 7.13 ms (7.05, 7.15), diagnostics 4.53 ms, 1750 chunks
+  together R4 16 3: step 7.17 ms (7.13, 7.18), diagnostics 4.50 ms, 1762 chunks
+  alone again R4 24: step 57.52 ms (57.44, 57.55), diagnostics 31.51 ms, 69 chunks
+together over alone:
+  R2/24, one job each: step 1.30, diagnostics 1.28
+  R3/24, one job each: step 1.31, diagnostics 1.30
+  R4/24, one job each: step 1.31, diagnostics 1.31
+  R5/24, one job each: step 1.27, diagnostics 1.17
+  R4/24 alone, again at the end over the first time: step 1.00, diagnostics 1.02
+  R4/16, job 1 of four: step 1.11, diagnostics 1.13
+  R4/16, job 2 of four: step 1.12, diagnostics 1.15
+  R4/16, job 3 of four: step 1.10, diagnostics 1.14
+  R4/16, job 4 of four: step 1.11, diagnostics 1.13
+end: Now drawing from 'AC Power' -InternalBattery-0 (id=6881379) 81%; charging; 1:43 remaining present: true; lowpowermode         0
+busy processes at the end: opendirectoryd 19%, locationd 38%, airportd 14%, mds_stores 50%, mediaanalysisd 92%, other processes 13%

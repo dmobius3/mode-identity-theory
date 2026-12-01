@@ -1,0 +1,8 @@
+[
+ {
+  "check": "read",
+  "where": "P5 eps=1 N=24",
+  "passed": true,
+  "why": "every group passes"
+ }
+]

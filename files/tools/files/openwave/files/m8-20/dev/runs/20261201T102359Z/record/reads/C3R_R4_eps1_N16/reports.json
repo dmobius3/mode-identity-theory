@@ -1,0 +1,33 @@
+{
+ "point": "C3R_R4 eps=1 N=16",
+ "standin": true,
+ "step1": {
+  "ok": true,
+  "field": null,
+  "why": "a stand-in: no member is continued or evolved before the freeze",
+  "seed": null,
+  "solved": []
+ },
+ "control1": {
+  "worst": 1e-14
+ },
+ "control7": {
+  "worst": 1e-12
+ },
+ "verlet": {
+  "centres": [
+   [
+    0.001525793519789484,
+    0.0152335433054065
+   ],
+   [
+    0.0006912027418245923,
+    0.006845682731049669
+   ],
+   [
+    0.0006074187871962899,
+    0.00020733968066980593
+   ]
+  ]
+ }
+}

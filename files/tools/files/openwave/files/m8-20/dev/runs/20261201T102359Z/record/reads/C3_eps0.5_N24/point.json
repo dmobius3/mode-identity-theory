@@ -1,0 +1,31 @@
+{
+ "member": "C3",
+ "slot": "R4",
+ "N": 24,
+ "eps": 0.5,
+ "ladder": false,
+ "admission": {
+  "ok": true,
+  "why": ""
+ },
+ "past_cbar": false,
+ "reads": [
+  {
+   "f": 1,
+   "hw": 0.1,
+   "centres": [
+    [
+     0.0049206814449532545,
+     0.0
+    ]
+   ],
+   "floors": [
+    4.969038834245076e-15
+   ],
+   "krein": [
+    null
+   ]
+  }
+ ],
+ "h0": 0.01
+}

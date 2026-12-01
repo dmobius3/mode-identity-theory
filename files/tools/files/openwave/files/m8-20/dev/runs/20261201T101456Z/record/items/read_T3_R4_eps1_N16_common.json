@@ -1,0 +1,8 @@
+[
+ {
+  "check": "arm: the Krein form flipped",
+  "where": "T3_R4 eps=1 N=16",
+  "passed": true,
+  "why": "a stand-in: no member is continued or evolved before the freeze"
+ }
+]

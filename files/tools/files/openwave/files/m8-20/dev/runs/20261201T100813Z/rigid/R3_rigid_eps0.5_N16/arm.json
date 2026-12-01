@@ -1,0 +1,5 @@
+{
+ "arm": "broken",
+ "red": true,
+ "why": "its admission fails: match: 0.0532335+0j lies outside half the gap of its nearest group"
+}

@@ -1,0 +1,15 @@
+Every import (DRIVER_PLAN.md, test 6), on a temporary tree in the repository's layout; nothing solved.
+   M8.16.1's manifest on the copy hashes to its MANIFEST_PIN: True
+   the freeze on the copy: the manifest pinned, FROZEN.json written with seed 7301515, the block built: 219 files in its manifest, 12 in its table of the instrument
+1. PASS: driver.py, write_guard.py, freeze_block.py, the seeds load only files in the manifest, each named in the block with its SHA-256
+      driver.py: 25 files, 11 of the instrument's: driver.py, dry.py, freeze_block.py, guard.py, loader.py, member.py, prototype/controls.py, prototype/fftcubic.py, prototype/pin.py, prototype/timearm.py, qcontrols.py, readcore.py, score.py, write_guard.py
+      write_guard.py: 23 files, 11 of the instrument's: dry.py, guard.py, loader.py, member.py, prototype/controls.py, prototype/fftcubic.py, prototype/pin.py, prototype/timearm.py, qcontrols.py, readcore.py, score.py, write_guard.py
+      freeze_block.py: 24 files, 11 of the instrument's: dry.py, freeze_block.py, guard.py, loader.py, member.py, prototype/controls.py, prototype/fftcubic.py, prototype/pin.py, prototype/timearm.py, qcontrols.py, readcore.py, score.py, write_guard.py
+      the seeds: 18 files, 11 of the instrument's: m8-16-1/run/seeds.py, loader.py, member.py, prototype/fftcubic.py, prototype/pin.py, prototype/timearm.py, readcore.py
+2. PASS: the member path loads M8.16.1's run/seeds.py, equal to the manifest's line, its row in the block and M8.16.1's own manifest line
+3. PASS: timearm.py, fftcubic.py, pin.py, controls.py loaded and named; the instrument's twelve in the block, each its pin and its file
+arms, each of which must turn its claim red:
+   A1. dev/runs/extra.py imported by a copy of write_guard.py: RED, ['write_guard_a1: dev/runs/extra.py is not in the manifest']
+   A2. the block without m8-16-1/run/seeds.py's row: RED
+   A3. the block without m8-16-1/instrument/__init__.py's row: RED
+0 failed

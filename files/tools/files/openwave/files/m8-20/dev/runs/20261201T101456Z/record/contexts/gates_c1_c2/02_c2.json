@@ -1,0 +1,322 @@
+{
+ "control": 2,
+ "context": "gates_c1_c2",
+ "result": {
+  "passed": true,
+  "worst_energy": 1.43131821296331e-14,
+  "worst_gradient": 5.551115123125787e-16,
+  "rows": [
+   {
+    "slot": "R1",
+    "N": 8,
+    "state": 0,
+    "energy": 7.771561172376103e-16,
+    "gradient": 5.551115123125784e-16
+   },
+   {
+    "slot": "R1",
+    "N": 8,
+    "state": 1,
+    "energy": 2.220446049250313e-16,
+    "gradient": 5.551115123125785e-16
+   },
+   {
+    "slot": "R1",
+    "N": 8,
+    "state": "lowest",
+    "energy": 6.661338147750945e-16,
+    "gradient": 5.551115123125786e-16
+   },
+   {
+    "slot": "R1",
+    "N": 12,
+    "state": 0,
+    "energy": 5.840061552644019e-15,
+    "gradient": 1.289283597120658e-16
+   },
+   {
+    "slot": "R1",
+    "N": 12,
+    "state": 1,
+    "energy": 6.204548038530716e-15,
+    "gradient": 7.788259608254981e-17
+   },
+   {
+    "slot": "R1",
+    "N": 12,
+    "state": "lowest",
+    "energy": 6.661338147750939e-16,
+    "gradient": 8.326672684688677e-17
+   },
+   {
+    "slot": "R2",
+    "N": 8,
+    "state": 0,
+    "energy": 4.640583483195514e-15,
+    "gradient": 1.3036535325864983e-16
+   },
+   {
+    "slot": "R2",
+    "N": 8,
+    "state": 1,
+    "energy": 2.7697725607052373e-15,
+    "gradient": 8.07349100919746e-17
+   },
+   {
+    "slot": "R2",
+    "N": 8,
+    "state": "lowest",
+    "energy": 1.883337750488371e-15,
+    "gradient": 8.472338674989008e-17
+   },
+   {
+    "slot": "R2",
+    "N": 12,
+    "state": 0,
+    "energy": 3.1778647973833774e-15,
+    "gradient": 1.717932312448084e-16
+   },
+   {
+    "slot": "R2",
+    "N": 12,
+    "state": 1,
+    "energy": 4.796391011554928e-15,
+    "gradient": 1.3175615569487816e-16
+   },
+   {
+    "slot": "R2",
+    "N": 12,
+    "state": "lowest",
+    "energy": 4.8912551561686176e-15,
+    "gradient": 3.583146553108529e-16
+   },
+   {
+    "slot": "R3",
+    "N": 8,
+    "state": 0,
+    "energy": 3.3306690738754696e-16,
+    "gradient": 2.2204460492503136e-16
+   },
+   {
+    "slot": "R3",
+    "N": 8,
+    "state": 1,
+    "energy": 2.220446049250313e-16,
+    "gradient": 2.359223927328458e-16
+   },
+   {
+    "slot": "R3",
+    "N": 8,
+    "state": "lowest",
+    "energy": 7.771561172376096e-16,
+    "gradient": 5.551115123125787e-16
+   },
+   {
+    "slot": "R3",
+    "N": 12,
+    "state": 0,
+    "energy": 5.362588655107833e-15,
+    "gradient": 6.246384171639415e-17
+   },
+   {
+    "slot": "R3",
+    "N": 12,
+    "state": 1,
+    "energy": 1.43131821296331e-14,
+    "gradient": 1.249147680392004e-16
+   },
+   {
+    "slot": "R3",
+    "N": 12,
+    "state": "lowest",
+    "energy": 7.771561172376096e-16,
+    "gradient": 1.665334536937736e-16
+   },
+   {
+    "slot": "R4",
+    "N": 8,
+    "state": 0,
+    "energy": 5.795890935770992e-15,
+    "gradient": 1.8059935249085179e-16
+   },
+   {
+    "slot": "R4",
+    "N": 8,
+    "state": 1,
+    "energy": 5.495258214773527e-15,
+    "gradient": 1.8865112259056504e-16
+   },
+   {
+    "slot": "R4",
+    "N": 8,
+    "state": "lowest",
+    "energy": 3.423657430934627e-15,
+    "gradient": 2.83759957662e-16
+   },
+   {
+    "slot": "R4",
+    "N": 12,
+    "state": 0,
+    "energy": 1.5958189125950484e-15,
+    "gradient": 1.747529023840154e-16
+   },
+   {
+    "slot": "R4",
+    "N": 12,
+    "state": 1,
+    "energy": 8.743831280370797e-15,
+    "gradient": 2.3071889677925174e-16
+   },
+   {
+    "slot": "R4",
+    "N": 12,
+    "state": "lowest",
+    "energy": 6.708584736108453e-15,
+    "gradient": 1.1444263577963575e-17
+   },
+   {
+    "slot": "R5",
+    "N": 8,
+    "state": 0,
+    "energy": 7.495073088718063e-15,
+    "gradient": 4.532681612376424e-17
+   },
+   {
+    "slot": "R5",
+    "N": 8,
+    "state": 1,
+    "energy": 8.345948639789634e-15,
+    "gradient": 5.2900743960637265e-17
+   },
+   {
+    "slot": "R5",
+    "N": 8,
+    "state": "lowest",
+    "energy": 9.972789122250949e-16,
+    "gradient": 2.4719333511505395e-16
+   },
+   {
+    "slot": "R5",
+    "N": 12,
+    "state": 0,
+    "energy": 3.902844927201753e-15,
+    "gradient": 1.807932416697552e-16
+   },
+   {
+    "slot": "R5",
+    "N": 12,
+    "state": 1,
+    "energy": 9.246966747532375e-15,
+    "gradient": 7.656357301071569e-17
+   },
+   {
+    "slot": "R5",
+    "N": 12,
+    "state": "lowest",
+    "energy": 1.9911363094289043e-15,
+    "gradient": 9.840852861838328e-17
+   }
+  ],
+  "stencil": "five-point, exact for the quartic polynomial V(c + s d), s = 0.5"
+ },
+ "params": {
+  "seed": 7301818,
+  "slots": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "rigid": [
+   "R1",
+   "R3"
+  ],
+  "kinds": [
+   "strang"
+  ],
+  "cubic_tol": 1e-11,
+  "ceiling": 1e-10,
+  "charge_tol": 1e-10,
+  "ratio": [
+   3.5,
+   4.5
+  ],
+  "hw_read": 0.25,
+  "drift": 0.01,
+  "quarter": 0.25,
+  "margin": 0.8,
+  "floor": 10.0,
+  "N1": [
+   8,
+   12
+  ],
+  "NA": [
+   12
+  ],
+  "NB": null,
+  "N10": [
+   16,
+   24,
+   32
+  ],
+  "cost_slot": "R4",
+  "states1": 2,
+  "dirs2": 2,
+  "TA": 5.0,
+  "nobsA": 200,
+  "kappa": 0.5,
+  "ladder": 6,
+  "T9": 100.0,
+  "dtobs9": 0.2,
+  "t5": 50.0,
+  "T6": 30.0,
+  "eps6": 1e-05,
+  "rank6": 1e-08,
+  "time6": 300,
+  "cost_steps": {
+   "fft": 20,
+   "dense": 3
+  },
+  "fe": {
+   "N": 12,
+   "level": 2,
+   "nq": 3,
+   "amp2": 1e-06,
+   "T": 20.0,
+   "every": 100
+  },
+  "rigid_N": [
+   16
+  ],
+  "drift_allowance": 2.0
+ },
+ "env": {
+  "python": "3.13.13",
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "platform": "macOS-15.8.2-arm64-arm-64bit-Mach-O",
+  "blas_threads": 1,
+  "git_head": "5fdebb4faad5d2a689f888a677674c06af98f2f5",
+  "uncommitted": "",
+  "new_code": {
+   "controls.py": "86e167e4a9a33db6eea834a3eee071f613d2a28109250d77557269f9fb54805c",
+   "fecheck.py": "824ed3919394211f5d438d9a017bc2e41c4c151cd5101c5be901c90e10609b6a",
+   "fftcubic.py": "cf31a82c65d8d2730d125d74aa2b3397e36b829ed6ae1553c1266278e3e25b93",
+   "timearm.py": "975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015"
+  },
+  "pins": {
+   "pin.py": "cebb5b688e15285ca868ce2c2a08184c35a812c6a871fc70ccce11ebb1a1164d",
+   "INSTRUMENT.sha256": "765dc9c1045f7da71b4c6986b9717c5245942d32fb164908510dbcc607f32ada",
+   "FE.sha256": "3f5f91471577ab46f5e7f798368bdf02a3d1d1614d6b05a9ce5c3e5b339ea78f"
+  },
+  "qualification": {
+   "qcontrols.py": "10a856b4640324d474645feda81b4ff8dcd69233ae41633b42dbb2dead37d7cb",
+   "dry.py": "5ec051e77761a66c6427a78eb32f26dc00cb6eafd357559c1c9dec1bf242aa05",
+   "score.py": "086a7edee12537eeec46a57de7257f5c237f31092e9260991d5b7288133b110f",
+   "readcore.py": "8133761b39a3e6d92b73f717b9d16fd60780788d0787c9b99620d93e216e632d",
+   "loader.py": "a97384c43de539938460617f00a26679bbe052fc32115aa442624f8ec430470d",
+   "member.py": "83137ad3febddbb895dc0df6702178ec70b111f4acebd1608e413c50abdd38ca"
+  }
+ }
+}

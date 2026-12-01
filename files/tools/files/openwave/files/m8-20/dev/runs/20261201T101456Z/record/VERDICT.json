@@ -1,0 +1,36 @@
+{
+ "slots": {
+  "R1": {
+   "verdict": "NOT QUALIFIED",
+   "check": "the common gates",
+   "where": "not complete"
+  },
+  "R2": {
+   "verdict": "NOT QUALIFIED",
+   "check": "the common gates",
+   "where": "not complete"
+  },
+  "R3": {
+   "verdict": "NOT QUALIFIED",
+   "check": "the common gates",
+   "where": "not complete"
+  },
+  "R4": {
+   "verdict": "NOT QUALIFIED",
+   "check": "the common gates",
+   "where": "not complete"
+  },
+  "R5": {
+   "verdict": "NOT QUALIFIED",
+   "check": "the common gates",
+   "where": "not complete"
+  }
+ },
+ "stopped": null,
+ "text": "NOT QUALIFIED in R1 (the common gates, not complete); R2 (the common gates, not complete); R3 (the common gates, not complete); R4 (the common gates, not complete); R5 (the common gates, not complete).",
+ "registered": false,
+ "stopped_by": "context/gates_rigid_16: a harness error, KeyError: '16'",
+ "slots_stopped": [],
+ "on_allowance": [],
+ "reports": []
+}

@@ -1,0 +1,156 @@
+{
+ "written": "2026-12-01T10:34:17Z",
+ "stop": null,
+ "passed": true,
+ "items": [
+  {
+   "check": "control 1",
+   "where": "gates_c1_c2",
+   "passed": true,
+   "why": "passed"
+  },
+  {
+   "check": "control 2",
+   "where": "gates_c1_c2",
+   "passed": true,
+   "why": "passed"
+  },
+  {
+   "check": "arm: the broken pair",
+   "where": "C3 eps=2 N=16",
+   "passed": true,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  },
+  {
+   "check": "arm: the Krein form flipped",
+   "where": "T3_R4 eps=1 N=16",
+   "passed": true,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  },
+  {
+   "check": "control 3",
+   "where": "gates_R1_R3",
+   "passed": true,
+   "why": "passed"
+  },
+  {
+   "check": "control 4",
+   "where": "gates_R1_R3",
+   "passed": true,
+   "why": "passed"
+  },
+  {
+   "check": "control 7",
+   "where": "gates_R1_R3",
+   "passed": true,
+   "why": "passed"
+  },
+  {
+   "check": "control 8",
+   "where": "gates_R1_R3",
+   "passed": true,
+   "why": "passed"
+  },
+  {
+   "check": "control 9",
+   "where": "gates_R1_R3",
+   "passed": true,
+   "why": "passed",
+   "on_allowance": []
+  },
+  {
+   "check": "control 5",
+   "where": "gates_rigid_16",
+   "passed": true,
+   "why": "passed"
+  },
+  {
+   "check": "control 6",
+   "where": "gates_rigid_16",
+   "passed": true,
+   "why": "passed"
+  },
+  {
+   "check": "control 9",
+   "where": "gates_rigid_16",
+   "passed": true,
+   "why": "passed",
+   "on_allowance": [
+    {
+     "slot": "R3",
+     "N": 16,
+     "step": 5,
+     "h": 0.002468916302825977
+    }
+   ]
+  },
+  {
+   "check": "arm: the kick at half its factor",
+   "where": "R1 N=16",
+   "passed": true,
+   "why": "frequencies [0, 1] lie outside b + 2|e(h0)|"
+  }
+ ],
+ "owed": [
+  [
+   "control 1",
+   "gates_c1_c2"
+  ],
+  [
+   "control 2",
+   "gates_c1_c2"
+  ],
+  [
+   "control 3",
+   "gates_R1_R3"
+  ],
+  [
+   "control 4",
+   "gates_R1_R3"
+  ],
+  [
+   "control 7",
+   "gates_R1_R3"
+  ],
+  [
+   "control 8",
+   "gates_R1_R3"
+  ],
+  [
+   "control 9",
+   "gates_R1_R3"
+  ],
+  [
+   "control 5",
+   "gates_rigid_16"
+  ],
+  [
+   "control 6",
+   "gates_rigid_16"
+  ],
+  [
+   "control 9",
+   "gates_rigid_16"
+  ],
+  [
+   "arm: the kick at half its factor",
+   "R1 N=16"
+  ],
+  [
+   "arm: the broken pair",
+   "C3 eps=2 N=16"
+  ],
+  [
+   "arm: the Krein form flipped",
+   "T3_R4 eps=1 N=16"
+  ]
+ ],
+ "on_allowance": [
+  {
+   "slot": "R3",
+   "N": 16,
+   "step": 5,
+   "h": 0.002468916302825977
+  }
+ ]
+}

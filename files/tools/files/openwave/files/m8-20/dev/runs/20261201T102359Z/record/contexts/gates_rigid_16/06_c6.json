@@ -1,0 +1,422 @@
+{
+ "control": 6,
+ "context": "gates_rigid_16",
+ "result": {
+  "rows": [
+   {
+    "slot": "R1",
+    "kind": "strang",
+    "N": 16,
+    "h0": 0.07814180648088069,
+    "wbar": 20.47559522944327,
+    "factor": 1.0,
+    "steps": [
+     1,
+     8,
+     16,
+     32
+    ],
+    "reads": {
+     "1": {
+      "h": 0.07814180648088069,
+      "steps": 384,
+      "expected": [
+       3.7416573867739413,
+       3.872983346207417
+      ],
+      "cmax": 0.49962509649554276,
+      "full": {
+       "frequencies": [
+        3.7417254778671865,
+        3.8731811457570466
+       ],
+       "rank": 8,
+       "read": true
+      },
+      "nine_tenths": {
+       "frequencies": [
+        3.7417254860943583,
+        3.873181148617246
+       ],
+       "rank": 8,
+       "read": true
+      }
+     },
+     "8": {
+      "h": 0.009767725810110086,
+      "steps": 3072,
+      "expected": [
+       3.7416573867739413,
+       3.872983346207417
+      ],
+      "cmax": 0.5000013864602317,
+      "full": {
+       "frequencies": [
+        3.741658436552713,
+        3.872986424117105
+       ],
+       "rank": 8,
+       "read": true
+      },
+      "nine_tenths": {
+       "frequencies": [
+        3.741658442197359,
+        3.8729864311601485
+       ],
+       "rank": 8,
+       "read": true
+      }
+     },
+     "16": {
+      "h": 0.004883862905055043,
+      "steps": 6144,
+      "expected": [
+       3.7416573867739413,
+       3.872983346207417
+      ],
+      "cmax": 0.5000058610116656,
+      "full": {
+       "frequencies": [
+        3.7416576401085386,
+        3.8729841136666465
+       ],
+       "rank": 8,
+       "read": true
+      },
+      "nine_tenths": {
+       "frequencies": [
+        3.7416576451653643,
+        3.8729841219604375
+       ],
+       "rank": 8,
+       "read": true
+      }
+     },
+     "32": {
+      "h": 0.0024419314525275216,
+      "steps": 12288,
+      "expected": [
+       3.7416573867739413,
+       3.872983346207417
+      ],
+      "cmax": 0.5000069801418697,
+      "full": {
+       "frequencies": [
+        3.7416574411232837,
+        3.872983535888477
+       ],
+       "rank": 8,
+       "read": true
+      },
+      "nine_tenths": {
+       "frequencies": [
+        3.7416574458384613,
+        3.8729835448700585
+       ],
+       "rank": 8,
+       "read": true
+      }
+     }
+    },
+    "read": true,
+    "frequencies": [
+     {
+      "exact": 3.7416573867739413,
+      "at_h0_32": 3.7416574411232837,
+      "rel_err": 1.4525472736237699e-08,
+      "floor": 4.7151775817155794e-09,
+      "resolved": true,
+      "value": true,
+      "ratio": 4.002528601464362,
+      "d1": 7.964441741670214e-07,
+      "d2": 1.989852549399984e-07,
+      "window": true,
+      "above_floors": true,
+      "eligible": true,
+      "in_range": true
+     },
+     {
+      "exact": 3.872983346207417,
+      "at_h0_32": 3.872983535888477,
+      "rel_err": 4.897543914764275e-08,
+      "floor": 8.981581256506388e-09,
+      "resolved": true,
+      "value": true,
+      "ratio": 3.998853852984626,
+      "d1": 2.3104504585091945e-06,
+      "d2": 5.777781693083739e-07,
+      "window": true,
+      "above_floors": true,
+      "eligible": true,
+      "in_range": true
+     }
+    ],
+    "hw": [
+     0.17170096683980135,
+     0.0858505095266571,
+     0.042925258028108766
+    ],
+    "ok": true
+   },
+   {
+    "slot": "R3",
+    "kind": "strang",
+    "N": 16,
+    "h0": 0.07900532169043126,
+    "wbar": 20.25180033149317,
+    "factor": 1.0,
+    "steps": [
+     1,
+     8,
+     16,
+     32
+    ],
+    "reads": {
+     "1": {
+      "h": 0.07900532169043126,
+      "steps": 380,
+      "expected": [
+       5.830951894845301,
+       5.916079783099616
+      ],
+      "cmax": 0.4996109025857084,
+      "full": {
+       "frequencies": [
+        5.8309966694522615,
+        5.916212724167
+       ],
+       "rank": 7,
+       "read": true
+      },
+      "nine_tenths": {
+       "frequencies": [
+        5.830996668197209,
+        5.916212723972788
+       ],
+       "rank": 7,
+       "read": true
+      }
+     },
+     "8": {
+      "h": 0.009875665211303907,
+      "steps": 3040,
+      "expected": [
+       5.830951894845301,
+       5.916079783099616
+      ],
+      "cmax": 0.49999613831742545,
+      "full": {
+       "frequencies": [
+        5.8309525946833745,
+        5.916081844210308
+       ],
+       "rank": 7,
+       "read": true
+      },
+      "nine_tenths": {
+       "frequencies": [
+        5.830952592485743,
+        5.916081844461464
+       ],
+       "rank": 7,
+       "read": true
+      }
+     },
+     "16": {
+      "h": 0.004937832605651954,
+      "steps": 6080,
+      "expected": [
+       5.830951894845301,
+       5.916079783099616
+      ],
+      "cmax": 0.5000006802322721,
+      "full": {
+       "frequencies": [
+        5.830952071893013,
+        5.916080298537299
+       ],
+       "rank": 7,
+       "read": true
+      },
+      "nine_tenths": {
+       "frequencies": [
+        5.830952069656066,
+        5.916080298808498
+       ],
+       "rank": 7,
+       "read": true
+      }
+     },
+     "32": {
+      "h": 0.002468916302825977,
+      "steps": 12160,
+      "expected": [
+       5.830951894845301,
+       5.916079783099616
+      ],
+      "cmax": 0.5000018081025215,
+      "full": {
+       "frequencies": [
+        5.8309519411616435,
+        5.916079912190102
+       ],
+       "rank": 7,
+       "read": true
+      },
+      "nine_tenths": {
+       "frequencies": [
+        5.83095193891991,
+        5.916079912493796
+       ],
+       "rank": 7,
+       "read": true
+      }
+     }
+    },
+    "read": true,
+    "frequencies": [
+     {
+      "exact": 5.830951894845301,
+      "at_h0_32": 5.8309519411616435,
+      "rel_err": 7.943187252502069e-09,
+      "floor": 2.2417339096136857e-09,
+      "resolved": true,
+      "value": true,
+      "ratio": 3.9989664477998663,
+      "d1": 5.227903612237128e-07,
+      "d2": 1.3073136972963084e-07,
+      "window": true,
+      "above_floors": true,
+      "eligible": true,
+      "in_range": true
+     },
+     {
+      "exact": 5.916079783099616,
+      "at_h0_32": 5.916079912190102,
+      "rel_err": 2.1820274673303096e-08,
+      "floor": 3.036939588696441e-10,
+      "resolved": true,
+      "value": true,
+      "ratio": 4.000735663510635,
+      "d1": 1.5456730091401027e-06,
+      "d2": 3.8634719690122665e-07,
+      "window": true,
+      "above_floors": true,
+      "eligible": true,
+      "in_range": true
+     }
+    ],
+    "hw": [
+     0.17359830662124562,
+     0.08679918010325935,
+     0.04339959337826755
+    ],
+    "ok": true
+   }
+  ],
+  "passed": true,
+  "by_kind": {
+   "strang": true
+  }
+ },
+ "params": {
+  "seed": 7301818,
+  "slots": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "rigid": [
+   "R1",
+   "R3"
+  ],
+  "kinds": [
+   "strang"
+  ],
+  "cubic_tol": 1e-11,
+  "ceiling": 1e-10,
+  "charge_tol": 1e-10,
+  "ratio": [
+   3.5,
+   4.5
+  ],
+  "hw_read": 0.25,
+  "drift": 0.01,
+  "quarter": 0.25,
+  "margin": 0.8,
+  "floor": 10.0,
+  "N1": [
+   8,
+   12
+  ],
+  "NA": [
+   12
+  ],
+  "NB": 16,
+  "N10": [
+   16,
+   24,
+   32
+  ],
+  "cost_slot": "R4",
+  "states1": 2,
+  "dirs2": 2,
+  "TA": 5.0,
+  "nobsA": 200,
+  "kappa": 0.5,
+  "ladder": 6,
+  "T9": 100.0,
+  "dtobs9": 0.2,
+  "t5": 50.0,
+  "T6": 30.0,
+  "eps6": 1e-05,
+  "rank6": 1e-08,
+  "time6": 300,
+  "cost_steps": {
+   "fft": 20,
+   "dense": 3
+  },
+  "fe": {
+   "N": 12,
+   "level": 2,
+   "nq": 3,
+   "amp2": 1e-06,
+   "T": 20.0,
+   "every": 100
+  },
+  "rigid_N": [
+   16
+  ],
+  "drift_allowance": 2.0
+ },
+ "env": {
+  "python": "3.13.13",
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "platform": "macOS-15.8.2-arm64-arm-64bit-Mach-O",
+  "blas_threads": 1,
+  "git_head": "5fdebb4faad5d2a689f888a677674c06af98f2f5",
+  "uncommitted": "",
+  "new_code": {
+   "controls.py": "86e167e4a9a33db6eea834a3eee071f613d2a28109250d77557269f9fb54805c",
+   "fecheck.py": "824ed3919394211f5d438d9a017bc2e41c4c151cd5101c5be901c90e10609b6a",
+   "fftcubic.py": "cf31a82c65d8d2730d125d74aa2b3397e36b829ed6ae1553c1266278e3e25b93",
+   "timearm.py": "975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015"
+  },
+  "pins": {
+   "pin.py": "cebb5b688e15285ca868ce2c2a08184c35a812c6a871fc70ccce11ebb1a1164d",
+   "INSTRUMENT.sha256": "765dc9c1045f7da71b4c6986b9717c5245942d32fb164908510dbcc607f32ada",
+   "FE.sha256": "3f5f91471577ab46f5e7f798368bdf02a3d1d1614d6b05a9ce5c3e5b339ea78f"
+  },
+  "qualification": {
+   "qcontrols.py": "10a856b4640324d474645feda81b4ff8dcd69233ae41633b42dbb2dead37d7cb",
+   "dry.py": "5ec051e77761a66c6427a78eb32f26dc00cb6eafd357559c1c9dec1bf242aa05",
+   "score.py": "086a7edee12537eeec46a57de7257f5c237f31092e9260991d5b7288133b110f",
+   "readcore.py": "8133761b39a3e6d92b73f717b9d16fd60780788d0787c9b99620d93e216e632d",
+   "loader.py": "a97384c43de539938460617f00a26679bbe052fc32115aa442624f8ec430470d",
+   "member.py": "83137ad3febddbb895dc0df6702178ec70b111f4acebd1608e413c50abdd38ca"
+  }
+ }
+}

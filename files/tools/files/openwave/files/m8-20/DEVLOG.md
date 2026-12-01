@@ -1305,3 +1305,261 @@ None evolved a member or a rigid family, and no registered seed was drawn.
 **What they read and evolved:** as entry 56's runs. No member's direction is drawn, no member or rigid family was continued or evolved, and no registered seed was drawn.
 
 **For the driver.** The first round's three findings are closed by the second review, and the second's narrow case and its NITs are taken above; the review that raised the case sees this change before it closes the guard. Both reviews call for the driver, piece 4, to be built against this guard.
+
+
+## 59. Entry 58's patch review: its runs elsewhere, the guard and the freeze closed, and one obligation for the driver (2026-12-01T05:44:34Z)
+
+**Runs outside this session.** From entry 58's patch, on other machines, as reported to this session. Their outputs are not in this folder:
+- the four patched files rebuilt from entry 56's versions by the patch's diffs, each applied without fuzz and each at the SHA-256 the patch gives, and the patch's test output at its SHA-256;
+- `test_guard.py`'s pin tests once: 11 of 11;
+- on a temporary tree, with the development seed alone: a linked folder, a linked file, the seeds file as a link and the seeds file absent, each refused by `frozen` with `PermissionError`, under Python and again under `python -O`; then the tree restored, its freeze valid again at all 41 reads;
+- a stray sourceless `.pyc`, imported by `python3 -I -B` from a folder on the import path where no `.py` of its name is;
+- read-only: commit `5fdebb4f` on `main`, its files at the patch's SHA-256s; the diffs from entry 56's versions, line for line; `dev/entry56_as_run/`, byte for byte the second packet's; the three outputs at entry 58's SHA-256s; entries 1 to 56, unchanged; and the log, the plan and both READMEs.
+
+Neither the whole of `test_guard.py` nor tests 5 and 6 was rerun elsewhere. None evolved a member or a rigid family, and no registered seed was drawn.
+
+**One obligation for the driver,** from the review: every module file the run loads from the repository, after its imports and before its first registered read, held to the manifest, the instrument's table or `run/seeds.py`'s row, as test 6 holds the imports. Python can import a sourceless `.pyc` outside `__pycache__`, which `guard.aside` sets aside, and the import path holds M8.16.1's folder, of which the freezes hold only the instrument and the seeds file. Test 6 finds nothing loaded from either now, and a clean clone of `main` holds neither; a check at run time closes the whole kind of gap in one place.
+- **`DRIVER_PLAN.md`** `7a0d95a490d129552e06b5e6055a3e98896c3b1e3041f715f198d59e8142a385` to `ce376e7ce9e2ae2c62e4fae424f4838f960d206dd343b824110199b3b47913e8`, its eleventh version: that obligation, under item 10.
+
+Nothing was run here, and nothing was evolved.
+
+**The guard and the freeze, closed.** Both reviews of entry 58's patch are GO, the one NIT taken above, so DRIVER_PLAN.md's items 7 to 9, `test_guard.py`'s tests without the driver, and tests 5 and 6 as far as they go before it are closed. The driver, piece 4, is what remains before the request for the go.
+
+## 60. The driver: items 6 and 10, `test_driver.py`, tests 5 and 6 completed, and the plumbing pass (2026-12-01T11:11:28Z)
+
+**Under DRIVER_PLAN.md's items 6 and 10, its tests 4 to 6 and the guard's tests that need the driver,** the fourth piece.
+- **`driver.py`** `b3117bb693304efb5522c8991b23e749cbc8083cb2a2cdcc70b567dbe1ba95d3`, new, after M8.16.1's `run/driver.py` in its outputs, gate record, resume and transcript:
+  - **the freeze,** checked before anything runs: `require_debug`; `guard.frozen`; `require_seeds_file`; the freeze block, its SHA-256 the one the operator gives on the command line, and its pins and `FROZEN.json` in full the tree's (`check_block`); and every module file of this repository loaded so far, held to the manifest, the instrument's table or `run/seeds.py`'s row, a sourceless compiled file refused (`check_loaded`). Every task runs through `call`, whose job checks the freeze, the seeds file and its loaded modules before the task and its loaded modules again after it;
+  - **the schedule and the obligations,** from the pinned code and `FROZEN.json` at the start, each written once, and every read's reference by `loader.reference`, before any task;
+  - **THE RUN's order:** the common gates, among them control 5's continuum runs as tasks of their own, the two unmutated reads and the arms; the gate record, `GATE.json`, written once; then each slot's context and its reads, cheapest first. A read without a ladder is scored once its `N = 16` dependency is, from that score's file held to its logged SHA-256;
+  - **the read,** `read_member`: step 1, `member.member_state`, its failure an item of its own; then `read_state`, steps 2 to 8 on the state it is given, with control 1 at the point and the runs, control 7 on the runs, Verlet's cross-check at `N = 16`, and an arm's judgment where one follows;
+  - **the arms,** item 6: the broken pair and the flipped form judged in their unmutated read's job, the kick a task of its own after the rigid context at `N = 16`;
+  - **the items, the stops and the verdict:** each item routed to its part, `score.stops` read after each task, `score.verdict` at the end with control 9's allowance-only steps kept, and the transcript;
+  - **the record:** every output written once and staged with its SHA-256, committed to `RUNLOG.json` in one save with the items and the done-mark it completes; a resume holds every logged output to its SHA-256 and moves a partial one to `interrupted/`; a task's own exception a recorded stop, a job that dies an interruption;
+  - **the jobs:** four single-thread jobs by default, each task in a fresh spawned process, reads started within a memory budget;
+  - **the development entry,** `run_dev`, on a development seed and floors and no freeze, which may take development tasks of a phase of their own, which the gate record does not wait for and the verdict does not read. A development run's verdict is marked so.
+  The version the smoke and the first pass ran, kept as `dev/entry60_as_run/driver.py` `a7e32ac913f677ade994501057dd61f72423d565d73edfb14179409ff27782bb`, differs in `task_context` alone, the fix below.
+- **`test_driver.py`** `495717c0a40aa13fc14cd4dd67ad36b00a706d8a9abeb8f96e834b9d88fabce2`, new: 39 checks on stand-ins for the tasks, test 4's stops and resume through the driver, the integration tests, the obligations carried under item 10, and the guard's tests that need the driver. No member is continued or evolved, no rigid family read, and no instrument call made. It drives `run_dev` and `run_registered`, the latter on a frozen temporary tree, rather than `main`, which only reads the block's SHA-256 and the jobs.
+- **`test_constants.py`** `16c012a3c51b5c7bcc996aad58c71b82e823309217721b090f7bb510909c1da7` to `04385d965f9afa10065a75718a35fa7960b21ac47f216a76824bbee71c6ac4db`: the driver's literals on its lists, its job layout's under a list of its own, "the driver's job layout, which changes the order and the wall time alone".
+- **`dev/dev_plumbing.py`** `58e1d6caac1651bd6975f0b39fb6bcbc17aa49a726019e73bd134aedb43aee7b` to `9e4cd6aec1373a622b863a499e6b9b14af02c025c21fb995d9badc66b598e7d9`, new, the plumbing pass below: as the smoke and the first pass ran it, kept in `dev/entry60_as_run/`, and as the second ran it, which records a stop among its claims and reports a rigid point whose task did not finish.
+- **`DRIVER_PLAN.md`** `ce376e7ce9e2ae2c62e4fae424f4838f960d206dd343b824110199b3b47913e8` to `4fcc5bc1939485d1e6f945061d6f2506844e3f46eb3ad5b1b41d2188fe478b83`, its twelfth version: the driver as built under items 6 and 10, its tests, the plumbing pass and the timing run. Entry 59's version is kept in `dev/entry59_as_run/`.
+
+**Console reads,** keeping no file here:
+- at 10:02Z, M8.16.1's stored record of C1, `run/out/C1.json`: its keys, its point at `‖φ‖² = 0.5` and `N = 16`, and its pin among the loader's;
+- at 10:04Z, this folder's manifest, 213 files; the full dry run's ceilings table, its members' charge ceilings at `R2`, `R4` and `R5` and `N` = 16, 24 and 32; and entry 27's floors, their rigid table at `N = 16` and their members' charges at `N = 12`;
+- at 10:06Z, the instrument's real form of a complex vector, its real parts before its imaginary ones.
+
+**Console runs,** keeping no file here:
+- `test_driver.py` at 06:03Z, then a smoke of `run_dev` on stand-ins: every slot QUALIFIED but `R4`, whose reads were not complete. A console read of its temporary record at 06:03Z found P5 at `ε = 1` and `N = 24` unscored, its `N = 16` dependency scored after it. At 06:03Z again, with the scoring repeated until no read's score can be made: QUALIFIED in all five;
+- `test_driver.py` as the tests: at 06:06Z, stopped by a `TypeError` after five checks, one failing: a read left out of the run left the common gates incomplete, since control 1 at every member was then owed in common. With control 1 at a member owed in its slot, and a failed one a common item as well, at 06:07Z: one check failed on a `KeyError` in the stops' reading after a common failure, which `score.stops` reports with every slot, and the next stopped on that run's missing gate record; a console run of the case at 06:08Z showed where. With the run's stop read first, 30 of 30 at 06:08Z. With the jobs, the registered path and the loaded modules: 34 of 35 at 06:12Z, `guard.frozen` called 42 times for 73 tasks, since the stand-ins took the tasks' places with their checks; with the checks in `call`, around every task, 34 of 35 at 06:15Z, the kick's seed refusal not reached, since its probe ran the stand-in; with the probe on the real task, 35 of 35 at 06:17Z;
+- `test_constants.py` at 06:20Z: one failure, the driver's literals on no list; at 06:21Z, after their entries, no failure, exit 0. `test_imports.py` at 06:21Z: no failure, exit 0;
+- after `read_state` was split from `read_member`: `test_constants.py` at 10:10Z twice, one failure, claim 3: five literals unlisted and three entries stale, since the read's two lines had moved to `read_state` and the order's line had changed; after the three entries moved, no failure, exit 0. `test_driver.py` at 10:11Z, 38 of 38. `test_imports.py` at 10:13Z, no failure, exit 0; and `test_guard.py`, 60 of 60;
+- after the first plumbing pass's fix, below: `test_driver.py` at 10:21Z, 39 of 39; `test_constants.py` and `test_imports.py` at 10:23Z, each no failure, exit 0.
+
+**The tests,** into `dev/runs/`, on the files as above:
+- `20261201T103646Z/`, `test_driver.py`, its `test_driver.out` `193d3ff476c4f7a471d3aaf63f1acd995a4595c292c5dc48b20815cb4e15b363`: 39 of 39, exit 0;
+- `20261201T103918Z/`, `test_constants.py`, its `test_constants.out` `eed36107b386637b34a143a603eb3d4759ed674c4657df9f42ebb765a696bc82`: its five claims pass and its six arms are red, no failure, exit 0;
+- `20261201T103925Z/`, `test_imports.py`, its `test_imports.out` `31d173b5b5a222723e2a6f7b7e1abad85503a0dfcde07f6e3a8274dd4d8af622`: its three claims pass and its three arms are red, no failure, exit 0, the freeze's manifest on the copy 219 files, this folder's untracked development outputs among them (entry 55);
+- `20261201T103932Z/`, `test_guard.py`, its `test_guard.out` `9b8d2109da9cb3c434a6ca3637ea4d72ee68ba0e146876cea662f5f4754343d8`: 60 of 60, exit 0.
+
+**The runs,** into `dev/runs/`:
+- `20261201T100813Z/`, `dev/dev_plumbing.py`, its `smoke.out` `0854e8f221071af06231537d5bc41aaa99e4723faf6e3a50a30612ae4d956f3a`, in its smoke mode, on the versions kept in `dev/entry60_as_run/`, `dev/dev_plumbing.py` `58e1d6caac1651bd6975f0b39fb6bcbc17aa49a726019e73bd134aedb43aee7b` and `driver.py` `a7e32ac913f677ade994501057dd61f72423d565d73edfb14179409ff27782bb`: two rigid reads alone over 5 time units, `R3` at `‖φ‖² = 0.5` and `N = 16` with the broken pair, and `R1` at 2 and `N = 24`, in 91 and 18 seconds, with no exception. Both frequencies admitted at every step, Krein + and definite; `R3`'s record held to C1's; the broken pair red. Over so short a run `R3`'s ratios were not eligible, a difference within ten floors of its finer read, and Verlet's read at `h₀` failed its admission, an eigenvalue 1.9 × 10⁻³ off the imaginary axis; `R1` at 24 had no `N = 16` score to depend on. Its `console.out` is its `smoke.out`, byte for byte.
+- `20261201T101456Z/`, `dev/dev_plumbing.py`, the first plumbing pass, at four jobs, on the same two versions. It stopped at 10:20:07Z on a harness error in the rigid families' context, `KeyError: '16'`: `task_context` took the rigid cutoff's table from the floors, and `qcontrols.run_context` took it again, so the second lookup failed. The gate record was written, the common gates not passed; the verdict, marked a development run's, read every slot NOT QUALIFIED, the common gates not complete; and the record's 43 logged outputs stood at their SHA-256s. The script then stopped on a rigid point the stopped run had not logged, exit 1. Its console output, `console.out` `fcc245b77ca11d08a4073d2763dcc885f2014f2a4c99cad5865125076237c872`, stays out of the repository, since its traceback names local paths; its record's transcript, `record/driver.out` `47b9a99b3c6033714c0ba46f43713273153c034809b0f3b0d03525c25c144acf`, carries the stop. The stand-ins of the common gates' two reads had run; the slots had not begun.
+- **The fix:** `task_context` passes the floors whole, as `qcontrols.run` does, and `test_driver.py` checks that it does. The plumbing script now records a stop among its claims, and reports a rigid point whose task did not finish rather than failing on it.
+- `20261201T102359Z/`, `dev/dev_plumbing.py`, its `dev_plumbing.out` `fd142d011d2282fb63bed275302764357d0119b64d2bfd6c4c1ff81ac45a5bb8`, the second plumbing pass, at four jobs, with `driver.py` and `dev/dev_plumbing.py` as above, in 23.4 minutes of wall time. Its `console.out` `a8d55b13f82e0ded5ca7fe23dfaafcb5604896c116f30d937889155c15950db9` holds the driver's events and the controls' log, then the summary. It met every claim: no exception and no stop recorded; 341 outputs logged, each at its SHA-256 at the end; the gate record written, the common gates passed; the verdict marked a development run's; and 27 module files held in the script's own process at the end, each job's held before and after its task, 68 tasks in all.
+  - **The contexts:** every control of the six passed, 25 in all. Control 5 took its twelve continuum runs from their tasks' outputs. Control 9's drift in `R3` at `h₀/32` passed on the allowance alone: 2.79 × 10⁻¹⁴, 1.82 floors, against an oscillation of 1.55 × 10⁻¹³, 10.1 floors, above the line of 10⁻² of it. That step is kept in control 9's item, the gate record and the verdict, with its slot, cutoff and step. The controls' rigid state is drawn from this run's seed, so it differs from entry 27's, where the same step stood at 1.06 floors.
+  - **The arms:** the kick at half its factor, read by `qcontrols.c6`, left both frequencies outside `b + 2|e(h₀)|`: 3.676 and 3.747 against Theorem 3.7's 3.742 and 3.873, the unmutated read 3.74173 and 3.87318. The broken pair and the flipped form in the gates are the stand-ins' own, planted red.
+  - **The stand-ins:** the 41 reads, each in its form, each item passing, step 1's naming it a stand-in. The verdict, marked a development run's, reads QUALIFIED in all five slots, which on stand-ins qualifies nothing.
+  - **The record:** `record/driver.out` `758f523b4cd9c5991b8dc719121a207114d5992d94eee6c309576e78769086ea`, `record/GATE.json` `dbb919c95fb66bf105c0843ed3bf674488cf216b21bceefc17062af07f90f508` and `record/VERDICT.json` `41e7a85497bf643b1dcb30a34b16a2a70519c3ede7279903c82507291c5cb27a`, with the log, `record/RUNLOG.json`, holding every output's SHA-256.
+
+**The rigid families through the driver's read,** `rigid_readings.json` `3c33f7d676fcad5cbe3dd580004828229dd9d29e3d6cd4a75d6e5b77556c8920`, in `R1` and `R3` at `‖φ‖²` = 0.5 and 2, at `N = 16` with the ladder and at 24 at `h₀`, over 30 time units, their directions on `E₀` and their circle 1.5 times the larger frequency, as entry 5 read them. Each point was scored by `score.score_point` against Theorem 3.7's two values on `E₀`, `b` a thousandth of each, each `N = 24` point against its `N = 16` point's score.
+- **At `N = 16`:** both frequencies admitted at every step, Krein + and definite; at `h₀` within 2.3 × 10⁻⁵ to 3.8 × 10⁻⁴ relative, at `h₀/32` within 2.2 × 10⁻⁸ to 3.7 × 10⁻⁷; the ratios of successive differences 4.0001 to 4.0006, every one eligible. Every score passes, its errors at `h₀/32` 1.3 × 10⁻⁷ to 1.8 × 10⁻⁶ against bounds of 3.7 × 10⁻³ to 6.6 × 10⁻³.
+- **At `N = 24`,** at `h₀`: within 9.6 × 10⁻⁶ to 1.25 × 10⁻⁴ relative, Krein + and definite. Every score passes, its errors 5.6 × 10⁻⁵ to 6.1 × 10⁻⁴ against bounds of 3.9 × 10⁻³ to 7.7 × 10⁻³.
+- **In `R3`** the instrument's record held to M8.16.1's stored record of C1 at all four points, within 10⁻¹⁰, its `λ` and every group.
+- **Beside the reads:** the largest floor 2.5 × 10⁻³ of its `b`; control 1 at the points and the runs' snapshots at most 4.9 × 10⁻¹⁵; control 7's drift at most 2.6 × 10⁻¹⁴; the runs' energy errors at most 1.1 × 10⁻⁶; the directions' shares in the target eigenspaces 0.834 to 0.999. Verlet's cross-check at `h₀`, at `N = 16`, admitted at every point, within 8.1 × 10⁻⁴ to 2.6 × 10⁻³ relative, reported and unscored.
+- **The two arms at development points,** each red: the broken pair in `R3` at 2, its admission failing; the flipped form in `R1` at 0.5, (R3) refusing it at both groups.
+- **Against entry 5,** at the same points and steps: each error between 0.98 and 1.20 times entry 5's. The draws differ, and the driver sets `h₀` from the largest energy of the runs' starting states.
+
+These are development readings at the split's points, for one last update of the terms' known outcomes before the request for the go (the answer of 2026-12-01).
+
+**What they read and evolved:** no member was continued or evolved, stand-ins taking the members' places. The two passes evolved the development multi-level states at `N` = 8 and 12 and the controls' rigid states at `‖φ‖² = 0.5` and `N = 16`, and with the smoke, the rigid families above, all from development seed 7301818. They read the seven stored records, which the stand-ins take their form from, M8.16.1's stored record of C1, entry 27's floors and the full dry run's ceilings. The tests read the seven stored records, M8.16.1's `run/FROZEN.json`, `run/seeds.py` and instrument, and the full dry run's floors, write `FROZEN.json` only on temporary trees, and evolve nothing, with development seeds 7301313 to 7301717. No registered seed was drawn.
+
+## 61. The timing run at four jobs at once, and the cost's wall time on it (2026-12-01T11:11:28Z)
+
+**A first start,** `20261201T104810Z/`, at 10:48Z, on the script as first written, rebuilt as it ran and kept, `dev/entry61_as_run/dev_timing_jobs.py` `5bfa7f47eb0cf6d0fa102b1b2fdba9fd7b545b2c594047279cb541ea0ef8e56c`, was stopped at 10:49Z before any measurement ended: its line of the machine's other load named every busy process, applications among them, which a public log should not. Its console output, `console.out` `94671aeaa7bce7da1817edb77748d4849b0634badf6a58608a3f418ffcf77e03`, stays out of the repository. The script now names system processes alone and sums the rest.
+
+**Under DRIVER_PLAN.md's cost,** whose wall times took a job's time at four jobs to be its time alone (entry 30). **`dev/dev_timing_jobs.py`** `d00f0b86f297fbf274ad981bec560e7597e5c2c1f45af622f94a879e718c8683`, new, development seed 7301919, ran into `dev/runs/`: `20261201T105002Z/`, `dev/dev_timing_jobs.py`, its `dev_timing_jobs.out` `8bda2ff7dd67dcd694fe2900fe101b2e8ca8689c10bc6acb2801e51c34c1528d`, with `dev_timing_jobs.json` `befe00a9f40406d79deea580c5ce9c7b8ce339116ec72dff845d8f375bf54581` and its `console.out` `8bda2ff7dd67dcd694fe2900fe101b2e8ca8689c10bc6acb2801e51c34c1528d`, on mains power with Low Power Mode off, as `pmset` read them at its start and end. The machine's other load, as `ps` read it: at the start, Spotlight's indexer, `mds_stores`, at 48 per cent of a core, the media analysis daemon, `mediaanalysisd`, at 82, and other processes at 46 together; at the end, those two at 50 and 92, three more system processes at 14 to 38, and the others at 13. Its `console.out` is its `dev_timing_jobs.out`, byte for byte. On the prototype's `controls.py`, read only, each job measured as entry 30's `dev_timing.py` measured: the step of the splitting with the FFT cubic, in chunks of 20 steps, and the diagnostics call, five after each chunk, on a development multi-level state at the design's § 5 step, continuously for 90 seconds alone and 300 together, each job a single-thread process.
+- **`R2`, `R3`, `R4` and `R5` at `N = 24`,** each alone, then the four at once, one job each: a job's step took 1.27 to 1.31 times its time alone, and a diagnostics call 1.17 to 1.31: per step, `R2` 37.27 ms alone and 48.54 together, `R3` 56.65 and 74.41, `R4` 57.25 and 74.99, `R5` 77.23 and 98.15.
+- **`R4` at `N = 16`,** alone, then four jobs of it at once: 1.10 to 1.12 for a step and 1.13 to 1.15 for a diagnostics call, 6.46 ms per step alone and 7.13 to 7.22 together.
+- **Over the 300 seconds together,** the steps' first and last thirds: at `N = 24` each job's step slowed by 4 to 7 per cent from the first third to the last, `R4`'s from 1.23 to 1.32 times its time alone; at `N = 16`, by at most 2 per cent. `R4` at `N = 24`, alone again at the end, took 1.00 of its first time alone, so the machine's other load held between.
+
+**The cost on it** (INFERRED): most of the registered run's work is at `N = 24`, where the factor is about 1.3 and still rose over five minutes; at `N = 16` it is about 1.1. As built, the driver spreads control 5's continuum runs over the jobs, and the slots wait for the gate record. On entry 30's per-step times, the gates then take about 30 hours of wall time, the longest continuum run, `R3`'s at `h₀/32` and `N = 24`, about 26 core-hours, with control 6 at that cutoff after it, and the slots about 68 hours after them: about 98 hours at a job's time alone. At about 1.3, some 125 hours, a little over five days. A job's time over hours of sustained load is not measured.
+
+**What it read and evolved:** development multi-level states in `R2` to `R5`, from development seed 7301919. No member or rigid family was continued or evolved, and no registered seed was drawn.
+
+## 62. Entries 60 and 61's review packet: the files it carries, traced, and its check from an unpacked copy (2026-12-01T11:13:45Z)
+
+**The trace,** from 10:37Z to 10:42Z, keeping no file here: `test_constants.py`, `test_imports.py`, `test_guard.py` and `test_driver.py`, and `dev/dev_plumbing.py` in its smoke mode with its outputs in a temporary folder, ran under an audit hook listing every file they open.
+- Tests 5 and 6 and the guard's tests gave their formal runs' outputs, byte for byte. `test_driver.py` gave its formal run's but for one line, which names the time a planted stop was recorded. The smoke read as entry 60's smoke, and evolved the rigid families at its two development points again, from development seed 7301818.
+- They open 279 files, and the passes read entry 27's floors besides: 280 in all. The packet carries the 201 of them the repository holds or this piece adds, with the new and changed files, the kept versions, the log and every run folder entries 60 and 61 name, in the repository's layout, and leaves out the prototype's 79 untracked development outputs and the two console outputs entries 60 and 61 keep out.
+
+**The check,** which reads files only, on this checkout: at 10:53Z its checks of the code alone, which failed twice on errors of the check's own, reading the job context's `'dev'` key as the phase and a keyword for its value, then passed; at 11:11Z, whole, 6 of 14, its test of the rigid scores looking for words entry 60 does not use; held to entry 60's own words, 14 of 14 at 11:12Z, twice, the second its saved output.
+
+**The packet,** unpacked into a folder outside this checkout at 11:12Z, keeping no file here: its check, 14 of 14, its output byte for byte the one the packet carries.
+
+No member was continued or evolved, and no registered seed was drawn.
+
+## 63. Entries 60 to 62's review: its runs elsewhere, two readings of the terms, and what it found taken here (2026-12-01T14:59:43Z)
+
+**Runs outside this session.** From entries 60 to 62's review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- the packet's check, twice: 14 of 14 each time, its eight arms each refused, one output byte for byte the packet's;
+- `test_constants.py` once: its output byte for byte entry 60's;
+- `test_imports.py` once: entry 60's but for its manifest's count, 141 files for 219;
+- `test_driver.py`, begun once and stopped by the machine's time limit after its first twelve checks, each passing;
+- on the packet's stand-ins, with development seeds alone:
+  - a run interrupted right after the save that held a failed control 4 at the common gates, before its stop was recorded: the resume was accepted and started another context, though its verdict at the end was NOT QUALIFIED;
+  - a run with every read passing, interrupted after its last read's save and before that read's score: the resume left 39 of 41 reads scored and gave `R4` NOT QUALIFIED, its reads not complete;
+  - the harness error at C3, `ε = 1`, `N = 16`, after the common gates passed: QUALIFIED in `R1` and `R3`;
+  - a finished run started again: refused, `VERDICT.json` written once;
+  - a development read with `member.member_state` replaced by a sentinel that refuses: the sentinel reached, before any continuation;
+- the obligations and references recomputed: 16 common, 33 in `R2`, 121 in `R4` and 25 in `R5`, 195 in all, and every read's reference built before the first task;
+- `driver.read_cost` at the 41 reads: the largest estimates 15.69 GB, C2a in `R5` at `ε = 2` and `N = 32`, then P5 and C3R there at 15.40 and 12.44;
+- in a temporary folder of the unpacked packet: a module compiled, its source changed at the same size and time, imported under `python3 -I -B`: the stale cache ran, and `check_loaded` accepted it; the probe and its cache then removed;
+- read-only: the archive's SHA-256; `old/` against `main` at `5fdebb4f`; the SHA-256s of entries 60 and 61; the second plumbing pass's 341 logged outputs, and `test_driver.py`'s output, at their SHA-256s; `dev/entry60_as_run/driver.py` against `driver.py`, differing in `task_context`'s call alone; and the code.
+
+Neither the whole of `test_driver.py`, the plumbing pass nor the timing run was rerun elsewhere. None evolved a member or a rigid family, no registered seed was drawn, and no freeze was written but on temporary trees.
+
+**What the review found, taken here:**
+- **The freeze in every job.** Each job held the freeze it found on disk, which a `FROZEN.json` rewritten and re-pinned between tasks would pass, and a resume compared the log's manifest but not its block. Each job now holds the tree, `FROZEN.json` and both pins to the published block the run started on, and to the manifest its log records, at its start and again at its end, before its outputs are taken (`held_freeze`); a resume compares the log's block as well.
+- **A failed common item and its stop** were two saves, so an interruption between them let a resume run past the failure. The stops are now put into the log before the save that holds the items that show them, a score's as well, and a start reads them from the items as well as the log.
+- **A resume with nothing left to run** concluded before scoring the reads done and not scored. Each round of the scheduler now scores them before it starts a task, and the verdict lists any read never scored, with why.
+- **A harness stop** left `R1` and `R3` QUALIFIED, since the scorer did not see it. At a harness stop every slot is NOT QUALIFIED, as the terms give a stop of the whole run, the error its own outcome with its task.
+- **A registered start on a record without its log** was taken for a fresh one. It is refused unless `record/` holds only what a first start leaves before its first save.
+- **A finished run started again** was refused on its verdict. It now returns the verdict as recorded and writes nothing. A run stopped, or with its verdict written, is finalized with no task run, and the transcript is the log's events, every start's.
+- **The read saved no normalized direction,** which THE READ's step 3 asks for. `fixed.json` now holds each, before any evolution. Verlet's runs' diagnostics were computed and dropped; they are kept (the reading below).
+- **A value of control 1 or control 7 that is not a number** could vanish in a maximum. Each value is held finite and nonnegative before the largest is taken, and one that is not fails its control, its place named. Control 1 at the point is read first, and where it fails, nothing is evolved.
+- **A development run given no stand-in** reached `member.member_state`. It is refused before it, and a development seed is held against a freeze where one exists.
+- **A stale compiled cache** ran in its source's place under `-B`, while `check_loaded` hashed the source. The driver now points `sys.pycache_prefix` at an empty folder before this repository's first import, so every module runs from its source, and `check_loaded` refuses a cache beside a loaded source or at its `__cached__`.
+- **Four jobs were a default, not a limit.** `run_registered` refuses any count but one to four, an int as given, the terms' run format.
+- **The memory budget** held a read beside others, but no other task beside a read, and no task alone. It now holds every task, and one estimated beyond the budget alone is refused before any task starts. It is an estimate, not a measured bound.
+- **A task out of memory or disk,** which the layout can cause, was a harness error. It is now an interruption, which a resume takes up again.
+- **For the request for the go:** control 1 at a member, owed in its slot, scopes a common gate's obligation by slot, so it goes to the maintainer with the admission's two readings; and entry 61's 98 to 125 hours overtake the terms' COMPUTE, about 93, for the same last update of the terms.
+
+**Two readings of the terms, adopted on 2026-12-01,** which go to the maintainer with the admission's two:
+- **Verlet's runs under controls 1 and 7.** Control 1 is owed "at three snapshots of every run of every member", control 7 "along every member's runs", and Verlet's cross-check "is reported and stops nothing". The reading: control 1 checks the FFT cubic at the states a run reaches, so Verlet's three snapshots join control 1 at the member, a common gate. Verlet's frequencies, its charges' drift and its energy errors are reported with its cross-check, unscored, since only a failure by the splitting stops a slot.
+- **The kick's read incomplete.** The kick's named check is "some frequency outside `b_g + 2|e_g(h₀)|`"; the broken pair's names its admission's failure as well, and the kick's does not. The reading: a kick read that does not read every exact frequency does not reach that check, so the arm is not red; its item fails, and the run stops as at an arm left green.
+
+**Not repeated:** the plumbing pass and the timing run. The changes are to the driver's orchestration, which the tests drive on stand-ins, and to `read_state`'s record and reductions, which a test drives on fakes of `member.py`'s calls; the read's numbers are unchanged.
+
+**Kept before the changes,** since they change files entry 60 names, each at the SHA-256 entry 60 gives it, the versions entry 62's packet carried: `driver.py`, `test_driver.py`, `test_constants.py` and `DRIVER_PLAN.md`, in `dev/entry62_as_run/`.
+
+**The changes:**
+- **`driver.py`** `b3117bb693304efb5522c8991b23e749cbc8083cb2a2cdcc70b567dbe1ba95d3` to `3e82c76a451c951503377c74e4c202b15e4374e7dc57d07f278f009a5eef4a2e`, each finding in the function its place names: `held_freeze`, which `job_start` and `job_end` call, and the job context's block and manifest; `Run.open`, with the record's states and its refusal of a record without its log, and `drive`, which takes them; `read_stops`, which no longer saves, and the saves of `complete_task`, `score_task` and `gate_step` that carry its stops; `execute`, which refuses a start past a recorded stop and a task beyond the budget alone, scores first in each round (`score_ready`), and holds every task to the budget; `conclude`, with the harness verdict, the reads never scored (`unscored_reads`) and the transcript from the log; `read_state`, with the saved directions, control 1 first, Verlet's hooks and `worst_of`, and `charge_changes` in `charge_drift`'s place; `kick_judgment`; `task_read`'s refusal and `dev_seed`; `require_jobs`; `exhausted`; and `stale_caches` with the cache folder. `BrokenProcessPool` is imported by name, since Python loads `concurrent.futures.process` only once a pool is made, and a poll before one failed on the name (below).
+- **`test_driver.py`** `495717c0a40aa13fc14cd4dd67ad36b00a706d8a9abeb8f96e834b9d88fabce2` to `eb77ac7131208ff8845f293adf9dc3cb96b7475f9d7eb9ee3a85fb4fe69a3139`: 30 checks more, 69 in all, each boundary above driven, as DRIVER_PLAN.md's tests list them, and `read_state` on fakes of `member.py`'s calls; the harness test reads all five slots, and a start on its stopped run writes nothing.
+- **`test_constants.py`** `04385d965f9afa10065a75718a35fa7960b21ac47f216a76824bbee71c6ac4db` to `4eb3803a4a771c6adc5e409da558a5c12e7929a7218bd764fdd882636ff2c9c4`: the budget's reason, the running tasks by their estimates.
+- **`DRIVER_PLAN.md`** `4fcc5bc1939485d1e6f945061d6f2506844e3f46eb3ad5b1b41d2188fe478b83` to `0340f0fa6469ad4aac564ac268d047016f4903cf49920216bba784782df3ef35`, its thirteenth version: the two readings under items 2 and 6, and control 1 at a member owed in its slot among what goes to the maintainer; item 10's notes as built; the tests; the cost, against the terms' COMPUTE, with the budget an estimate; the plumbing pass not repeated; and the next review.
+- **`README.md`:** the driver's and its tests' lines, and `dev/entry62_as_run/`. **The tracker's `README.md`:** its line on the request for the go names the code's readings of the terms.
+
+**Console runs,** keeping no file here:
+- at 14:36Z, `test_constants.py`, on the driver as first changed: no failure, exit 0;
+- at 14:42Z, `test_driver.py`: 43 checks passed and one failed, the test's own, which took another read's control 7 item for the planted one; then it stopped on an `AttributeError` in `Jobs.poll`, called before any pool was made. The driver now imports `BrokenProcessPool` by name, and the test selects the planted read;
+- at 14:45Z, `test_driver.py`: 69 of 69, in 4.9 minutes;
+- at 14:49Z, while it ran, the imports a job makes, once each way: 1.35 seconds from their sources, as the cache folder makes them, against 0.53 from caches, about 0.8 seconds more for each of the registered run's tasks.
+
+**The tests,** into `dev/runs/`, on the files as above:
+- `20261201T145059Z/`, `test_driver.py`, its `test_driver.out` `d85d85bdbb62d23bcee09110e01f36a1d2718bf4b3fb83ee4fe701fa901e9f47`: 69 of 69, exit 0;
+- `20261201T145550Z/`, `test_constants.py`, its `test_constants.out` `efb49232fe61facc821e5395d25483ab797aaf1e885052c5bef214ea23111ab1`: its five claims pass and its six arms are red, no failure, exit 0;
+- `20261201T145603Z/`, `test_imports.py`, its `test_imports.out` `9ccfb9fffb61adb3edabff0e8abe00822cac24a9af99ff8bbd16c29ca85adf63`: its three claims pass and its three arms are red, no failure, exit 0, the freeze's manifest on the copy 224 files, entry 60's 219 with entry 61's kept script and the four kept here;
+- `20261201T145614Z/`, `test_guard.py`, its `test_guard.out` `5175d884da83b202018138e07027e7f562a3ecb7c4ea695e7224ad26aae43876`: 60 of 60, exit 0.
+
+**What they read and evolved:** as entry 60's tests: the seven stored records, M8.16.1's `run/FROZEN.json`, `run/seeds.py` and instrument, and the full dry run's floors. They write `FROZEN.json` only on temporary trees, run a module of their own in a temporary folder, and evolve nothing, with the development seeds entry 60 names. No member is continued or evolved, no rigid family read, and no registered seed was drawn.
+
+## 64. Entry 63's review packet: the files it carries, traced, and its check from an unpacked copy (2026-12-01T15:08:56Z)
+
+**The trace,** from 15:00Z to 15:07Z, keeping no file here: `test_constants.py`, `test_imports.py`, `test_guard.py` and `test_driver.py` ran under an audit hook listing every file they open.
+- Tests 5 and 6 and the guard's tests gave their formal runs' outputs, byte for byte. `test_driver.py` gave its formal run's but for three lines: two name the time a stop was recorded, and one counts the tasks its two spawned jobs started beside another, 37 here and 41 in the formal run, which turns on which job finishes first.
+- They open 283 files. The packet carries the 204 of them the repository holds or this piece adds, with the two `README.md` files and entry 63's four outputs, 210 in the repository's layout, and leaves out the prototype's 79 untracked development outputs. The plumbing pass's and the timing run's folders, which entry 62's packet carried, are not carried again.
+
+**The check,** which reads files only, on this checkout: at 14:59Z, 14 of 14, its seven arms each red on its own check alone; at 15:07Z again, its saved output.
+
+**The packet,** unpacked into a folder outside this checkout at 15:08Z, keeping no file here: its check, 14 of 14, its output byte for byte the one the packet carries.
+
+No member was continued or evolved, and no registered seed was drawn.
+
+## 65. Entries 63 and 64's review: its runs elsewhere, a freeze that changes in a job, and what it found taken here (2026-12-01T15:54:34Z)
+
+**Runs outside this session.** From entries 63 and 64's review packet, on other machines, as reported to this session. Their outputs are not in this folder:
+- the packet's check, twice: 14 of 14 each time, its seven arms each refused, one output byte for byte the packet's; and once with `--help`, which stopped on its two required arguments before any check ran;
+- `test_constants.py` once: its output byte for byte entry 63's;
+- `test_imports.py` once: entry 63's but for its manifest's count, 145 files for 224, the prototype's 79 untracked outputs the packet leaves out;
+- of `test_driver.py`'s functions, `test_stop_commit`, `test_score_resume`, `test_finalize` and `test_harness`: 11 of 11; `test_read_state`: 5 of 5; and `test_caches`: 2 of 2;
+- on `test_driver.py`'s fakes of `member.py`'s calls, two probes: a run that finished with a value of control 1 at 10⁻⁸ before another in the same call crossed `C̄`, after which control 1 read 10⁻¹⁵, the failure lost; and a charge that was not a number at a first step before a later step crossed `C̄`, after which control 7 read nothing;
+- read-only: the archive's SHA-256; `old/` against the first packet's files with entry 62 added; `dev/entry62_as_run/` against the first packet's files; the files changed since; entry 63's SHA-256s; the archived outputs of `test_driver.py` and `test_guard.py` at their SHA-256s; and the code, the terms, the plan and entry 63.
+
+Neither the whole of `test_driver.py` or `test_guard.py`, the plumbing pass nor the timing run was rerun elsewhere. None evolved a member or a rigid family, and no registered seed was drawn.
+
+**What the review found, taken here:**
+- **A run past `C̄` lost what had been measured before it.** `member.pair_runs` leaves each finished run's hooks as it goes, and `read_state`, at `C̄`, broke off before reading them. A failing value of control 1 on a finished run could vanish, and with it a common gate's stop, the point failing in its slot alone; and control 7's values from earlier steps were cleared. Now every finished run's values of controls 1 and 7 are kept, at `C̄` too, each record marked complete or not (`control_item`): a failure among them stands, control 1's a common gate's, and a control that did not fail, its runs not all finished, is not asked, so it is no pass. Verlet past `C̄` leaves control 1's coverage whole, the splitting's runs being finished, and is reported.
+- **Control 7's reduction** now goes as it reads, keeping the largest change and the places of any that are not a number (`charge_changes`, `merged`), where it held a labelled list of every observation's changes. On the driver's own cost estimate that list reached about 0.87 GB at P5 at `N = 16` and `ε = 1`, which the memory budget does not count. The runs' starting states are named once, for `H(0)` and the charges' norms alike, as `pair_runs` builds them, so that the runs of a step cut short at `C̄` are normalized as the others.
+- **A freeze that no longer holds in a job,** the question entry 63's packet put: the review answered it two ways, a harness stop or an interruption; decided on 2026-12-01, an interruption. The job returns a marker rather than raise, since an exception class of the driver's own, raised in a spawned job of the registered run, would come back as `__mp_main__`'s, which the run could not unpickle. The run logs the event, takes none of the task's outputs, and is interrupted. Nothing computed under a changed tree is taken, every resume holds the whole freeze again, and the tasks are deterministic in the seed, so a rerun cannot change an outcome. The registered run is to run in a clone of its own, never the working checkout.
+- **The interpreter's flags:** the registered run refuses an interpreter without `-I` and `-B` (`require_flags`). Without `-B`, Python writes each cache into the empty prefix folder, which `check_loaded` then refuses, naming a path outside the repository; without `-I`, `PYTHONPATH` or the user's site can put a module ahead of numpy, where `check_loaded` does not look.
+- **The Verlet reading's wording,** in the plan: a failure of control 1 at Verlet's snapshots stops the whole run, though the cross-check itself stops nothing, the consequence the maintainer rules on.
+- **A smoke of the read** on real rigid states, since `read_state` had met only fakes since its change: below.
+
+**Kept before the changes,** since they change files entry 63 names, each at the SHA-256 entry 63 gives it, in `dev/entry63_as_run/`: `DRIVER_PLAN.md`; and `driver.py`, `test_driver.py` and `test_constants.py`, which had been changed here before they were kept, restored byte for byte from entry 64's packet.
+
+**The changes:**
+- **`driver.py`** `3e82c76a451c951503377c74e4c202b15e4374e7dc57d07f278f009a5eef4a2e` to `efaf83c93bc7a64ff4e9d0d8f62c692c49a9409a95f2415743b02f7292d26548`: `read_state`, the runs' starting states and every finished run's values at `C̄`; `charge_changes` reduced as it reads, and `merged`; `control_item`, which `read_items` now asks of both controls; `call`, its marker; `execute`, the interruption it gives; `require_flags`, which `run_registered` calls after `require_debug`; and the docstrings.
+- **`test_driver.py`** `eb77ac7131208ff8845f293adf9dc3cb96b7475f9d7eb9ee3a85fb4fe69a3139` to `86e44f1402a48812712dec72040e0a05bfcfd359f6bb5017d785150a54660a9d`: 6 checks more, 75 in all. The fakes cross `C̄` partway through a step, and give a failing value of control 1 or a charge that is not a number at a run of their choosing: a run that finished before a later one crossed, its failing value a common gate's; an earlier step's charge kept beside a later step's `C̄`; the same with every value passing, neither control asked; and Verlet past `C̄`, stopping nothing. A source changed during a task now interrupts the run, and on the restored tree a resume runs the task again and qualifies; a job whose freeze no longer holds returns the marker; and the interpreter's flags are held.
+- **`test_constants.py`** `4eb3803a4a771c6adc5e409da558a5c12e7929a7218bd764fdd882636ff2c9c4` to `803a4a2c37c3cf952b171f0b07eba100b791093788b9fcd7fe84598a39332595`: the imaginary unit's anchor, the line of the runs' starting states.
+- **`DRIVER_PLAN.md`** `0340f0fa6469ad4aac564ac268d047016f4903cf49920216bba784782df3ef35` to `3b2151de613d6d7c93fb2d4fcac657ac00d65f27124dab6b7aa82f5fe3241839`, its fourteenth version: the Verlet reading's wording; controls 1 and 7 at `C̄`; the freeze in every job, its interruption, the interpreter's flags and the clone the run is to run in; the tests; and the next review, a focused patch.
+- **`README.md`:** `dev/entry63_as_run/`.
+
+**Console runs,** keeping no file here:
+- at 15:42Z, `test_constants.py`, its anchor moved: no failure, exit 0;
+- at 15:44Z, `test_driver.py`: 75 of 75, in 3.0 minutes;
+- at 15:48Z, the size of control 7's labelled list at the 41 reads, from `driver.read_cost`'s observations and six charges each: about 0.87 GB at P5 at `N = 16` and `ε = 1`, 0.70 at C3R in `R4` there, 0.62 at C2a in `R5`, 176 bytes a value, an upper estimate, since the step bound is a lower one.
+
+**The tests,** into `dev/runs/`, on the files as above:
+- `20261201T154725Z/`, `test_driver.py`, its `test_driver.out` `47da9afcb62f9f5a45488eb6d3cd0c25481ce4594c38dc8f8cda996afe282636`: 75 of 75, exit 0;
+- `20261201T155027Z/`, `test_constants.py`, its `test_constants.out` `7e570fffeed191fb1cb2837e3221869c3fcf35eabe45ebcda0875b14a405abbc`: its five claims pass and its six arms are red, no failure, exit 0, its output entry 63's but for the moved anchor's line;
+- `20261201T155034Z/`, `test_imports.py`, its `test_imports.out` `2e483ea4e5f9dde24fe6d35a518bf35af57232cf5932537df848675d521b46f9`: its three claims pass and its three arms are red, no failure, exit 0, the freeze's manifest on the copy 228 files, entry 63's 224 with the four kept here;
+- `20261201T155040Z/`, `test_guard.py`, its `test_guard.out` `c1e83df675fa72c2fb5a411ddd432d20a14d6ed4d67541732c9b27dc3943d16a`: 60 of 60, exit 0.
+
+**The smoke,** into `dev/runs/`: `20261201T155147Z/`, `dev/dev_plumbing.py`, its `smoke.out` `c1f9112d2aeaa22771ee5982c9d73c001c9be19eb46d5fd6fbf37d42aa4a37f5`, in its smoke mode, `dev/dev_plumbing.py` `9e4cd6aec1373a622b863a499e6b9b14af02c025c21fb995d9badc66b598e7d9` as entry 60 gives it and `driver.py` as above, development seed 7301818: two rigid reads alone over 5 time units, `R3` at `‖φ‖² = 0.5` and `N = 16` with the broken pair, and `R1` at 2 and `N = 24`, in 90 and 18 seconds, with no exception. Its output is entry 60's smoke's but for one line, the first read's time, 90 seconds for 91: every reading the same. Its record holds what this version adds: in `R3`, both normalized directions in `fixed.json`, 42 coefficients each as [real, imaginary], control 1's 61 values with their places, Verlet's 12 among them, and Verlet's charges' drift and energy errors reported beside its failed admission; in `R1`, its one direction, 94 coefficients. Its `console.out` is its `smoke.out`, byte for byte.
+
+**What they read and evolved:** the tests as entry 63's. The smoke evolved the rigid families at its two development points again, as entry 60's smoke did, and read M8.16.1's stored record of C1. No member was continued or evolved, and no registered seed was drawn.
+
+## 66. Entry 65's patch: its diffs from entry 63's versions, checked on the second packet (2026-12-01T15:57:03Z)
+
+**The patch,** `PATCH_v3.md`, one file, built from this checkout at 15:56Z: the changes and their regressions; every changed file and new output by SHA-256; the six files' diffs from entry 63's versions, which entry 64's packet carries; `test_driver.py`'s output and the smoke's in full; and the other three tests' outputs as their diffs from entry 63's.
+
+**Checked,** on copies of entry 64's packet unpacked outside this checkout, keeping no file here: at 15:56Z, each of the six diffs applied without fuzz or offset and each output's diff applied to entry 63's output, every result at the SHA-256 the patch gives, with the two outputs given in full: 11 of 11. Two earlier builds, at 15:55Z and 15:56Z, were checked the same way and replaced before any went out: the first gave the three tests' outputs by their claims and last lines, the second counted its new checks loosely.
+
+No member was continued or evolved, and no registered seed was drawn.
+
+## 67. Entry 66's patch review: its runs elsewhere, two wordings taken, and the driver closed (2026-12-01T16:13:42Z)
+
+**Runs outside this session.** From entry 66's patch, on other machines, as reported to this session. Their outputs are not in this folder:
+- the six changed files rebuilt from entry 64's packet by the patch's diffs, twice, each applied without fuzz and each at the SHA-256 the patch gives; the two outputs it gives in full at theirs; and the other three rebuilt from entry 63's outputs by their diffs, each at its SHA-256;
+- of `test_driver.py`'s functions, `test_read_state`: 9 of 9; and `test_held_freeze`, stopped by the machine's time limit after its first two checks, each passing;
+- `driver.require_flags` probed: refused without `-I`, refused without `-B`, taken with both;
+- under `python3 -I -B` on Python 3.13, `subprocess._args_from_interpreter_flags()` read: `['-B', '-I']`, so the spawned jobs inherit both flags;
+- read-only: the runs' starting states against `member.pair_runs`, in their order, scale, positions and velocities; the smoke's output against entry 60's, one line apart; test 6's count, 224 files and the four kept; the changed text, for dashes and the names it must not carry; and the code.
+
+Neither the whole of `test_driver.py` or `test_guard.py` nor the smoke was rerun elsewhere, and `dev/entry63_as_run/`, which the patch does not carry, was taken as entry 65 states it. None evolved a member or a rigid family, and no registered seed was drawn.
+
+**What the review found, taken here:**
+- **The Verlet reading** now says, in the text the maintainer rules on, what the plan said only in its notes on the driver: a Verlet run cut short at `C̄` leaves no snapshot, so control 1 holds Verlet's finished runs alone, and the cross-check is reported.
+- **Entry 65 said more than a seed gives:** "the tasks are deterministic in the seed, so a rerun cannot change an outcome". A fixed seed fixes the run's draws and choices, not its floating-point results bit for bit in every execution: a resumed task uses the same frozen inputs and seed, with no new draw or numerical choice. The plan says so now.
+- **The interruption policy,** a freeze that no longer holds in a job, goes to the maintainer with the readings, as the review advised.
+
+**Kept before the change,** since it changes a file entry 65 names, at the SHA-256 entry 65 gives it: `DRIVER_PLAN.md`, in `dev/entry65_as_run/`.
+
+**The changes:**
+- **`DRIVER_PLAN.md`** `3b2151de613d6d7c93fb2d4fcac657ac00d65f27124dab6b7aa82f5fe3241839` to `015d3fe405ceb48645aea983796c5054304c9b723c9bf18ef4a15fe8e12be70b`, its fifteenth version: the two wordings and the disclosure above, and its title.
+- **`README.md`:** `dev/entry65_as_run/`.
+
+Nothing was run here, and nothing was evolved. No code changed, so the tests' runs of entry 65 stand.
+
+**The driver, closed.** Both reviews of entry 66's patch are GO, their two wordings taken above, so DRIVER_PLAN.md's items 6 and 10, the driver's tests and tests 5 and 6 are closed, and with them the build's four pieces. Before the freeze come the request for the go, with the terms' last update of their known outcomes, the development pass's rigid readings and the cost among them, and the five readings and the interruption policy for the maintainer; then test 1's rerun, the pin and the go.

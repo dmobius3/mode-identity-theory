@@ -1,0 +1,16 @@
+[      0.0 s] gates_R1_R3: control 3
+[      0.0 s]   R1 N=12: worst 1.30e-16
+[      0.0 s]   R3 N=12: worst 1.39e-16
+[      0.0 s] gates_R1_R3: control 3 pass
+[      0.0 s] gates_R1_R3: control 4
+[      1.6 s]   R1/12/strang: reversibility 1.41e-15 (floor 2.4e-15)
+[      3.9 s]   R3/12/strang: reversibility 1.73e-15 (floor 2.1e-15)
+[      3.9 s] gates_R1_R3: control 4 pass
+[      3.9 s] gates_R1_R3: control 7
+[      3.9 s] gates_R1_R3: control 7 pass
+[      3.9 s] gates_R1_R3: control 8
+[      3.9 s] gates_R1_R3: control 8 pass
+[      3.9 s] gates_R1_R3: control 9
+[     15.6 s]   R1/12/strang: energy [5.93e-04, 1.40e-04, 3.46e-05, 8.62e-06, 2.15e-06, 5.38e-07] (ok)
+[     31.8 s]   R3/12/strang: energy [5.38e-04, 1.27e-04, 3.13e-05, 7.81e-06, 1.95e-06, 4.87e-07] (ok)
+[     31.8 s] gates_R1_R3: control 9 pass

@@ -31,8 +31,9 @@ Claims, derived before the run:
      lists, each entry with its function, its line's anchor and its reason, and no entry is stale. The lists: FROZEN
      VALUES; registered elsewhere in the terms, the section named; held from M8.16.1, each equal to its FROZEN.json;
      QREG's, on claim 4's table; the seeds' scheme; a formula's own constant; a lookup or float guard; a record's shape
-     or the command line; the dry run's step bound; an unscored report. No seed is a code literal. Where the terms
-     tabulate an entry's values, the members' amplitudes and cutoffs, they are checked against the text.
+     or the command line; the dry run's step bound; an unscored report; the driver's job layout. No seed is a code
+     literal. Where the terms tabulate an entry's values, the members' amplitudes and cutoffs, they are checked against
+     the text.
   4. The registered parameters. Every key of qcontrols.QREG, the prototype's REG with the terms' changes, is on its
      table with its value and its kind: a FROZEN VALUES item; registered elsewhere in the terms; the prototype's schedule,
      which its controls hold; replaced, where the prototype's controls read it and qcontrols sets the row's verdict on
@@ -340,10 +341,10 @@ def claim1_2(F, text):
 
 
 # ------------------------------------------------------------------------------------------------------------ claim 3
-FV, TERMSREG, HELD, QTAB, SEEDS, FORM, LOOK, SHAPE, DRY, UNSC = (
+FV, TERMSREG, HELD, QTAB, SEEDS, FORM, LOOK, SHAPE, DRY, UNSC, JOB = (
     'FROZEN VALUES', 'registered elsewhere in the terms', 'held from M8.16.1', "QREG's, on claim 4's table",
     "the seeds' scheme", "a formula's own constant", 'a lookup or float guard', "a record's shape or the command line",
-    "the dry run's step bound", 'an unscored report')
+    "the dry run's step bound", 'an unscored report', "the driver's job layout, which changes the order and the wall time alone")
 LISTS = [
     # (module, function, the line's anchor, value or None for every literal on the line, list, reason)
     ('score', '<module>', 'LADDER = (1, 8, 16, 32)', None, FV, 'the ladder, h0 to h0/32'),
@@ -458,6 +459,31 @@ LISTS = [
     ('write_guard', '<module>', 'if len(sys.argv) != 3:', None, SHAPE, 'the command line: the floors and the go'),
     ('freeze_block', 'instrument', 'if len(rows) != 12 or set(rows) != present:', None, TERMSREG,
      "the instrument's 12 files, § THE INSTRUMENT AND THE ARM"),
+    ('driver', '<module>', 'JOBS = 4', None, JOB, 'four single-thread jobs, on the four performance cores'),
+    ('driver', '<module>', 'MEMORY_BUDGET = 18e9', None, JOB, "what the running tasks may take together, by their estimates, of the machine's 24 GB"),
+    ('driver', '<module>', 'FIT_FACTOR = 10.0', None, JOB, "a read's peak over its fit's data, 9.2 measured (entry 49), rounded up"),
+    ('driver', '<module>', 'CONTEXT_MEMORY = 1e9', None, JOB, 'what a context or a continuum run is taken to need'),
+    ('driver', 'read_cost', 'return dict(steps=obs * sum(ladder) * F_member', 8, FORM, "a float's 8 bytes"),
+    ('driver', 'read_cost', 'return dict(steps=obs * sum(ladder) * F_member', 4, FORM,
+     "the read's 4m real rows: position and velocity, each with its two halves"),
+    ('driver', 'plan_tasks', 'cost=2 ** j', None, JOB, 'the continuum runs longest first: each halving doubles the steps'),
+    ('driver', 'order', "return ({'gate': 0, 'slot': 1, 'dev': 2}[t['phase']], {'continuum': 0,", None, JOB,
+     "THE RUN's order: the gates, the slots, then a development run's own tasks; within a phase the continuum runs, "
+     "the contexts, the kick, then the reads and any other task"),
+    ('driver', 'read_state', "if N == 16 and point['admission']['ok'] and not point['past_cbar']:", None, TERMSREG,
+     "Verlet's cross-check at h0 at N = 16, § THE INSTRUMENT AND THE ARM"),
+    ('driver', 'read_state', 'starts = [(c0 + s * scale * dc, 1j * w * c0 + s * scale * dv)', None, FORM,
+     "the imaginary unit: the carrier's velocity i w phi"),
+    ('driver', 'runs_energy', 'out.append([float(abs(S.D.energy(cs[:, i], vs[:, i]) - E0)', None, UNSC,
+     "the members' energy errors at each run's middle observation, reported unscored, § THE CONTROLS 9"),
+    ('driver', 'arm_judgment', "far = [i for i, (c, g, t) in enumerate(zip(cb, ref['groups'], targets))", None, TERMSREG,
+     "the broken pair's line, b_g + 2|e_g(h0)|, § MUTATION ARMS"),
+    ('driver', 'kick_judgment', "far = [i for i, (f, x) in enumerate(zip(arm['full']['frequencies'], exp))", None, TERMSREG,
+     "the kick's line, b_g + 2|e_g(h0)| of Theorem 3.7's values, § MUTATION ARMS"),
+    ('driver', 'task_kick', 'Pc = dict(P, NB=16)', None, TERMSREG, 'the kick arm on the rigid read in R1 at N = 16, § MUTATION ARMS'),
+    ('driver', 'task_kick', "factor=0.5, slots=('R1',)", None, TERMSREG, 'the kick with a wrong factor, -(h/2) grad V4, § MUTATION ARMS'),
+    ('driver', 'score_read', 'key = label(stem, 16, eps)', None, TERMSREG,
+     "(R1) without a ladder: the N = 16 read's error and step, § THE REFERENCES AND THE TOLERANCE"),
 ]
 HELD_CHECKS = [   # each held value against M8.16.1's FROZEN.json
     ('SEED_REL = 1e-12', lambda: mb.SEED_REL == get(ld.FROZEN, 'values', 'solve', 'seed_check'), 'values.solve.seed_check'),
@@ -714,7 +740,7 @@ def main():
             f"the text's" + ''.join(f'\n      unlisted: {u}' for u in unlisted) + ''.join(f'\n      stale or unequal: {s}' for s in stale))
         if absent:
             say(f"      absent: {', '.join(absent)}, the driver's piece (DRIVER_PLAN.md item 10): the scan is incomplete")
-        for k in (FV, TERMSREG, HELD, QTAB, SEEDS, FORM, LOOK, SHAPE, DRY, UNSC):
+        for k in (FV, TERMSREG, HELD, QTAB, SEEDS, FORM, LOOK, SHAPE, DRY, UNSC, JOB):
             n = len(by.get(k, []))
             say(f"      {k}: {n} literal{'' if n == 1 else 's'}")
         say('      the lists other than FROZEN VALUES, each with its reason:')

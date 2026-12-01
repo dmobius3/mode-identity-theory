@@ -1,0 +1,42 @@
+development run started: 6 contexts, 41 reads, 4 jobs
+continuum/16/R1/5: started
+continuum/16/R3/5: started
+continuum/16/R1/4: started
+continuum/16/R3/4: started
+continuum/16/R1/4: done
+continuum/16/R1/3: started
+continuum/16/R3/4: done
+continuum/16/R3/3: started
+continuum/16/R1/3: done
+continuum/16/R1/2: started
+continuum/16/R1/2: done
+continuum/16/R3/2: started
+continuum/16/R1/5: done
+continuum/16/R1/1: started
+continuum/16/R1/1: done
+continuum/16/R3/1: started
+continuum/16/R3/2: done
+continuum/16/R1/0: started
+continuum/16/R3/3: done
+continuum/16/R1/0: done
+continuum/16/R3/0: started
+context/gates_R1_R3: started
+continuum/16/R3/1: done
+context/gates_c1_c2: started
+context/gates_c1_c2: done
+read/C3 eps=2 N=16: started
+read/C3 eps=2 N=16: done
+read/T3_R4 eps=1 N=16: started
+read/T3_R4 eps=1 N=16: done
+rigid/R1_rigid eps=0.5 N=24: started
+continuum/16/R3/0: done
+rigid/R1_rigid eps=2 N=24: started
+context/gates_R1_R3: done
+rigid/R3_rigid eps=0.5 N=24: started
+continuum/16/R3/5: done
+rigid/R1_rigid eps=0.5 N=24: done
+context/gates_rigid_16: started
+rigid/R3_rigid eps=2 N=24: started
+STOP: context/gates_rigid_16: a harness error, KeyError: '16'
+gate record written: the common gates did not pass
+verdict of a development run, on development inputs: NOT QUALIFIED in R1 (the common gates, not complete); R2 (the common gates, not complete); R3 (the common gates, not complete); R4 (the common gates, not complete); R5 (the common gates, not complete).

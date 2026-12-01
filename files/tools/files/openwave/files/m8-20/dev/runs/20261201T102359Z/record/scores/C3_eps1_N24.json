@@ -1,0 +1,42 @@
+{
+ "point": "C3 eps=1 N=24",
+ "member": "C3",
+ "slot": "R4",
+ "N": 24,
+ "eps": 1.0,
+ "h0": 0.01,
+ "outcomes": [],
+ "groups": [
+  {
+   "group": 0,
+   "index": 0,
+   "cls": "real",
+   "size": 3,
+   "bound": 0.001997553546561492,
+   "error": 4.9690377523607665e-06,
+   "floor": 9.938075504720341e-15,
+   "resolved": true,
+   "value": true,
+   "deviation": 0.019730364482558452,
+   "stored_dev": 0.02023036448255851,
+   "r2": true,
+   "by_read": {
+    "1": {
+     "centre": [
+      0.009741993652757021,
+      0.0
+     ],
+     "error": 4.9690377523607665e-06,
+     "deviation": 0.019730364482558452,
+     "stored_dev": 0.02023036448255851,
+     "floor": 9.938075504720341e-15,
+     "krein": null
+    }
+   }
+  }
+ ],
+ "next_order_floor": [
+  4.9690377523607665e-06
+ ],
+ "passed": true
+}

@@ -1,0 +1,1925 @@
+{
+ "started": "2026-12-01T10:24:06Z",
+ "registered": false,
+ "manifest_sha256": null,
+ "block_sha256": null,
+ "outputs": {
+  "SCHEDULE.json": "d4ce998a1abd8c91e9abd8b573ce84bc812251d0913f737c0c399f002901feaf",
+  "OWED.json": "cf9b2cf7164430e61905f8740b8d8d6db4f1e73b4211878c269b1d905b6564c2",
+  "REFERENCES.json": "7dc710769568a3c8648a84ee048a9209a965f5bedee06b13c74632d4d8a3c94f",
+  "continuum/16/R1_4/continuum.json": "b07ba0bf9de431b81d731075cb2304a7067bb629b15ee6f0cf8bbd06a12e7abc",
+  "continuum/16/R3_4/continuum.json": "4d2c9dcb062d0fae7fa282c47776359274b8b1fe5e6cf67609cfe81e18b041bd",
+  "continuum/16/R1_3/continuum.json": "efc4587cd0caccdbdec175b99e3098349fa0ee76d6e2f906b3fa21c3953903e7",
+  "continuum/16/R1_2/continuum.json": "e6b33bf4cc037d19c235261627721e9dec6ae06370cdfa29bda82b5b41978818",
+  "continuum/16/R1_5/continuum.json": "d4244dd1941ce9d3bfb4dce2beb487355636d3d74fd0012013aa3580eecd845c",
+  "continuum/16/R1_1/continuum.json": "e4e5e886bb9fca1cb6c4e4cbb79c376a86c184506ae371aecf5a06dc190abcd3",
+  "continuum/16/R3_2/continuum.json": "02e205925e63c318e0c7d5d0c54f8bdac0ba6402e278fb8dd8a139d1b49ae848",
+  "continuum/16/R3_3/continuum.json": "e754da49b12943f3a9fb697e8e72c5cdc8c8eec42f0bef079281e1f9a364fa6b",
+  "continuum/16/R1_0/continuum.json": "eb5b08a32ddb058a40506075712ff443dca3128a3f9095690ab1cfa16578b063",
+  "continuum/16/R3_0/continuum.json": "1586929d5241de33b3b13998126e79c650663de9f3547216a6d5f0a208018f43",
+  "contexts/gates_c1_c2/01_c1.json": "d115ae1688209efe250dc1f81c090d0ae795b753f31a9a923ddf703d380b62a8",
+  "contexts/gates_c1_c2/02_c2.json": "135b24f58b2cd055ec8a12c29348911f4d8678e083d3f3dda91a3747a45e9500",
+  "contexts/gates_c1_c2/run.log": "0f9ff6a1e9a0f268bc8ed18c2ecf4e97605a7f8bb9116524030140b6d673cb3d",
+  "items/context_gates_c1_c2_common.json": "3b44b2390c0184104e83b0584f010745aad3fd1430d6fcc79e68d04b57e591fd",
+  "continuum/16/R3_1/continuum.json": "5655d32a29184b87ec0e5d819faf102ef9996c106e6ac561bc594fa1cafe322a",
+  "reads/C3_eps2_N16/fixed.json": "ac19f8970c4a2990b2814d10a6fa970db1ea14482283fd0826ccdb5240a11a25",
+  "reads/C3_eps2_N16/point.json": "3436f9ed1d68f9d99b626b8c91fc08855e6e3e7261d507c1e30ac6026b5e1921",
+  "reads/C3_eps2_N16/reports.json": "afe3a82b31746e12c3651fd69c891f41b464c08cb54be7c83ee962de846056dc",
+  "reads/C3_eps2_N16/arm.json": "311d007bc8072de357946dada96a40d7168d7acf307ad536886885be38165fb8",
+  "items/read_C3_eps2_N16_common.json": "00bc7cdef761141ff1b751c7129a0bc86f6cfaf5d133e909e2f30157f8b928fd",
+  "reads/T3_R4_eps1_N16/fixed.json": "75e11804893ade29d331418ec1ef8d5ce3873c9e41d36269b1f6dd41c346b14d",
+  "reads/T3_R4_eps1_N16/point.json": "fb02c116acaf6f8159fd4842535c6833f6840fb1c64db9d92adeed1c923c7551",
+  "reads/T3_R4_eps1_N16/reports.json": "86937f7ac857fcb1f928fb5fccc4f6a3231178b1bde81c61d052dfe06c5e0e37",
+  "reads/T3_R4_eps1_N16/arm.json": "eb38b5c6fd2065266186231c65703acf76888a86b1e45575a0c758f9cb151cf1",
+  "items/read_T3_R4_eps1_N16_common.json": "78fce38e313639363040d8ac2df0a68d5270b61352b6e78b7a2cabb5f0047293",
+  "contexts/gates_R1_R3/03_c3.json": "e2968694b3616237078b9ae9e4047660e2e4b3586e08d2bd55c4b0017fe9a91e",
+  "contexts/gates_R1_R3/04_c4.json": "978884a357ee83ca106e5060be817e2c9a90dcf8b1e53050dcc3403c6cd78c1b",
+  "contexts/gates_R1_R3/07_c7.json": "22d50fa82cb668c4bc28539aa1ec79babf94749025fbed0931c231eaf5cb7edc",
+  "contexts/gates_R1_R3/08_c8.json": "a175b7b0b784b732eaeb2a69074919611adeab40263f8fb521127a406e764bfb",
+  "contexts/gates_R1_R3/09_c9.json": "c47abfda0b400d89e000f09b37cf20b5559472fa88fedebedbfbce7df610f3f4",
+  "contexts/gates_R1_R3/run.log": "f262af33e87a0ec899df4d1e8945ab59ae55d93ecbc79ebe780d7b447458c89c",
+  "items/context_gates_R1_R3_common.json": "2083bdc29f16435849799a75e58a710fd6daeee87a33c0dd6e831e91a24fc211",
+  "continuum/16/R3_5/continuum.json": "a51fb2ed34edc8fe7f1f28941e535ec9c89e6a2874f3189a93a96a78e43140f0",
+  "rigid/R1_rigid_eps0.5_N24/reference.json": "15901680faeb779b42ff22e0a6fdac592f5f7aa849178ad6ea7ff20ea2ca6386",
+  "rigid/R1_rigid_eps0.5_N24/fixed.json": "f5348ec3fa725b4f52444e134dc2a532979c0b1355090298b64414c8d9a5fe2e",
+  "rigid/R1_rigid_eps0.5_N24/point.json": "4e6259dcd8845216a9e5ba13d0def02ad5b906fa862bfda3926536564ac9ff19",
+  "rigid/R1_rigid_eps0.5_N24/reports.json": "541ba07e128b1045e7915b35f19b8c6bb2bbb00cd9536393dd4bf10bf7a4c416",
+  "rigid/R1_rigid_eps2_N24/reference.json": "9e32311643d3ad1d2f74b9b33c40bf5132a48553a8897f264b3b595c33235604",
+  "rigid/R1_rigid_eps2_N24/fixed.json": "81f3c6d678e17bf07bc76d86f1ff14615e135527acbc994f804a4f7dc6b4e040",
+  "rigid/R1_rigid_eps2_N24/point.json": "41157044c06c414fac24b4ae4a2c370cfdc96fb294c7a45c1a1af630890a50f5",
+  "rigid/R1_rigid_eps2_N24/reports.json": "3b80a89be41d59fa86ddc395b48993b41d5c08f08a35254e28b1bac511ea92a7",
+  "rigid/R3_rigid_eps0.5_N24/reference.json": "7e7e34d33dcc58302836f78cd0c3510e7d6d42bccb6dcaf82c5920f1b7b172ba",
+  "rigid/R3_rigid_eps0.5_N24/fixed.json": "55bae719f117da9243ad160ba4dc4d47a88893d6da4161f3ccc0fbf562bb4d9e",
+  "rigid/R3_rigid_eps0.5_N24/point.json": "e78ebedc682cbe00d34d81d8d3958463cecfb8cbc1bed95db24d8289ea7f050f",
+  "rigid/R3_rigid_eps0.5_N24/reports.json": "ccebb65eec398896d56692e38bf687cccf6048e04e4a2f9742574dca594f1a10",
+  "rigid/R1_rigid_eps0.5_N16/reference.json": "bd0116f343c79a5aee7cb658e5c3274844be11a228e240d1ab2e51539abdddc2",
+  "rigid/R1_rigid_eps0.5_N16/fixed.json": "0624a425b8650e68fc00c24e50eb791072f816922dc6a72c0e373e1501fe848e",
+  "rigid/R1_rigid_eps0.5_N16/point.json": "dda26db60520fce0d6fd1ca5b3a525c079bb869990b2b562e3aaefac16151b61",
+  "rigid/R1_rigid_eps0.5_N16/reports.json": "3b7f2949af325f0b7f31110afd4e0ba08101cd9a157b4cb30bcb6bc929c693d5",
+  "rigid/R1_rigid_eps0.5_N16/arm.json": "5111169341ba4cf3fac14ef200a11bb7b733135229ebc2ad83632a08a91448a0",
+  "contexts/gates_rigid_16/05_c5.json": "21186de4f57af18451ae64a5b4708014c5d3030b3104c285cd2d849d29e66a60",
+  "contexts/gates_rigid_16/06_c6.json": "2388525727965a04a3cba735f39c8a3d1a927374024b7576ed8da5aef11c3b45",
+  "contexts/gates_rigid_16/09_c9.json": "2db7853a779816e1595aeb86ade699e71c7743984c12414135670a702d6477f6",
+  "contexts/gates_rigid_16/run.log": "a60fbd12eb48bbd8402934973fdcc85d0fb19bab8306ad9fa6b28c6acc7579c3",
+  "items/context_gates_rigid_16_common.json": "1c776880b8d6cfb6c72bc1725465da1e27de2b4b21c07b8ca519bd91ea1fcefd",
+  "rigid/R3_rigid_eps2_N24/reference.json": "31c62a38d8ac233f6c8365e867288c5a1d8946365efa8cb45e2e3b73ed8e3a60",
+  "rigid/R3_rigid_eps2_N24/fixed.json": "5a12255ea9e1b33806d5f8249850c2b30da493b15292db49c57a4043fbb5ec05",
+  "rigid/R3_rigid_eps2_N24/point.json": "ab71e82bff1832999aaf4026941c1d400615fa2e01e4dfdf87e3c92c708e2b28",
+  "rigid/R3_rigid_eps2_N24/reports.json": "595fdcb0a0701115c09928f6055d80fe70afc0ce98ede35adfaf7e088838ab6d",
+  "arms/kick/kick.json": "d4f73111e4e30e719841fd7a1dd591ac9b67f79779eca6dd172fd508fdf9ca14",
+  "items/arm_kick_common.json": "9aa806bd97ba3b5fc694c3b77645663de1cbaa68927693c9b02eb6cabbce8e1c",
+  "GATE.json": "dbb919c95fb66bf105c0843ed3bf674488cf216b21bceefc17062af07f90f508",
+  "items/read_C3_eps2_N16_slot_R4.json": "2f03df3369c119a3b4933e757e774eb1af072f3130dfaad9b4099df9ffa5e2ae",
+  "items/read_T3_R4_eps1_N16_slot_R4.json": "9badd171d8892c1d6f034e174607d3a22bd3da4d4872e8791b8cedcd0fba6995",
+  "contexts/R2/03_c3.json": "5248972c0c218053462fb344d4cb4c842f7106a7d8d92c1cd7062acb927a33ed",
+  "contexts/R2/04_c4.json": "13ce988b63731f8fa6c9694674c949cb37aa2b44133f7422ea5d7a58c9367e91",
+  "contexts/R2/07_c7.json": "de2396bed37ba7bb9a72cb35dfe8d09c89512a246aec78893b77826747b97f5f",
+  "contexts/R2/08_c8.json": "02bd8f8a0468523d322ff269ff06a8a23e57bcf0ecb4268a1b94eb722397b756",
+  "contexts/R2/09_c9.json": "ea4925bd8008f19f7451d7277eac3794896bcfe52d76a0ae5086ca139cfb07b8",
+  "contexts/R2/run.log": "331cec2ca659bf0c6ac703508053a7d487d4fcea1a777f622f846f4b759b1daf",
+  "items/context_R2_R2.json": "5acee2bee4d82cd0e0f064f63b1044124282fa5aeef01db30dbde3a684804168",
+  "scores/C3_eps2_N16.json": "7e3421df27e70a90917c723102c26783dc1471da7582435162286107a06c4f09",
+  "items/score_read_C3_eps2_N16_R4.json": "ca1d897f4177b29a7d22b1959daf4ef929932643b88b84e34eb46fbfdbbc9995",
+  "scores/T3_R4_eps1_N16.json": "6c9580dd74ea1f0cffb59cc231e3430a9cd76fcd486962f14b399330141baab7",
+  "items/score_read_T3_R4_eps1_N16_R4.json": "f284480dde1fc2c7378be5f99f2b86e08f08e1127ee4bbb35260f1a875c1b1fe",
+  "contexts/R4/03_c3.json": "be8a8159fff2eb63031128e54ea6018b0494f46545842f48dc85a2ee8d758483",
+  "contexts/R4/04_c4.json": "3d413b076667b486bd5dbf072a26b45063cf5a0cc8033363f6b77baaa57eba0b",
+  "contexts/R4/07_c7.json": "6858afaf051f93cfdfe45f4ce030939f0d6a932796f46363e595f9b833ea1a27",
+  "contexts/R4/08_c8.json": "f82dffe6cdc7e13049e0834250111ce06063ef54c5a12ee09ce0552fa8023b64",
+  "contexts/R4/09_c9.json": "3204cf21aadd4c7b9334210efc45a6c9e2949b4051ae32787b810d93dffb6d2b",
+  "contexts/R4/run.log": "ccbad81ad36da9626bb26287339f9dc0d28e966d0c03d3a44fbe48580a2a712a",
+  "items/context_R4_R4.json": "2f09df6727e750b715d684c2f4a28d04efe1bd1494c2eb782cbeea541880ae65",
+  "contexts/R5/03_c3.json": "6594fa176290ca04b44db3edca0c61f0d861633473a91a1e03348cbf13a2192d",
+  "contexts/R5/04_c4.json": "51000cc61a47d26d43ec16447c725d2a5f97de89e118100f753ac00689748631",
+  "contexts/R5/07_c7.json": "f0c46bec467bbd658befbdb15ff448d3e16657f4e8993c408e5e3a86370b10fb",
+  "contexts/R5/08_c8.json": "cb1b9cb6a8557073b6e69baf431fd2b4b2b973b70025ef3c7bd94ca4119416cf",
+  "contexts/R5/09_c9.json": "b73ace38bc838906c1a9f6d89dd60684ca68308a09248c8ef8a00664b58c5d33",
+  "contexts/R5/run.log": "a52e7245b2b36149abef90348082c22d57f75059a597e461bf1f090d264dc623",
+  "items/context_R5_R5.json": "15b15427f61368958364f903ce926989e28ebd4702033390f496692eff58c4af",
+  "reads/C2b_eps2_N32/fixed.json": "bd1ed6183e6a1bbcab5c6c154c4e815377f06d12af2171abd9dae36ec03343bc",
+  "reads/C2b_eps2_N32/point.json": "78e202be6d99d682814cd678c551dade4a9cc512e273d57676bbac37c6187784",
+  "reads/C2b_eps2_N32/reports.json": "3d9e1f54883ae4058db5ba079097880eae915030317e3f354b3d4218e55b923c",
+  "items/read_C2b_eps2_N32_R2.json": "cc3209e0fd9e7ab35548418e9b40aa3c665c1613766b5709049b73137810ab81",
+  "reads/C2b_eps1_N24/fixed.json": "ef946be40c41abfc5c09e2405e6fc6907f577d87f5da8751846cd9360a78c883",
+  "reads/C2b_eps1_N24/point.json": "81d625532baa3cf5eed025aa3c3d85286f8138de3d4f75526116a7acc8a47ae4",
+  "reads/C2b_eps1_N24/reports.json": "8c92dd5a41b353d9d3aad17cb07ace296d8b9dde5bb230c1cbfc28aa66196d7a",
+  "items/read_C2b_eps1_N24_R2.json": "0f29a95a1de5bf17eb08cbd96861338f37a877d4695a572357a019508aa2dc75",
+  "reads/T3_R4_eps2_N24/fixed.json": "ad42a8225767ffb3706be6c0c0cc4a7c7f6abd0b8cdd497ad3382918d6882677",
+  "reads/T3_R4_eps2_N24/point.json": "45a57b0e569d81a43700d5d8bdc566b3a15361c6d13777fe0816b311832de00e",
+  "reads/T3_R4_eps2_N24/reports.json": "832050e0397951b2941fa3ce01208a4c722617ecbc469ff1df2fb277bd4884e7",
+  "items/read_T3_R4_eps2_N24_R4.json": "aefdb34e24f638e01e8ce4f6df653463ec27522bcee53cf2a5acd01145c335af",
+  "reads/C3_eps2_N32/fixed.json": "2c0e9e3e4b1e7e2ea36a8e64d05d669c92bc1f30049ead32dc3dc53f9dee0887",
+  "reads/C3_eps2_N32/point.json": "50084a26e0e186ff2d8ef8c730d5a0c286abc9231568ed9ecdf13a232cdc757d",
+  "reads/C3_eps2_N32/reports.json": "b5cd968be0cab264ffdd4477859b9da5fc01914c67cb20bd9555b7becaa3c939",
+  "items/read_C3_eps2_N32_R4.json": "1ac3fedca33a3875b657b893f33e6efe4ffefb0487ccbcbcfeaa7e0de001bd6a",
+  "scores/C3_eps2_N32.json": "f816bd70d9683a64475f386e3fc67f42bb7921bbf3af8bd4ad94961234241fec",
+  "items/score_read_C3_eps2_N32_R4.json": "c6a85807b94dc560820565f5d108f3b98f8bc5d7dbe6e22a4cd36a671772d144",
+  "reads/T3_R4_eps2_N32/fixed.json": "5dbba69298e9f9ab157190350869463ac227a34237d562e510b176d076abd3ed",
+  "reads/T3_R4_eps2_N32/point.json": "cb6b317ff909f9fde20f34322cc30e7a34ad7f6c899fafa6054479dce7ba787f",
+  "reads/T3_R4_eps2_N32/reports.json": "a613a633b46b90b490f5021f9096f66adfba2822839dc65186e2cbcf0e96663e",
+  "items/read_T3_R4_eps2_N32_R4.json": "adc9c64b502fccf5cba9037200b4c953bac62401b944d68f0550b1a3892deb06",
+  "reads/C3_eps1_N24/fixed.json": "298d9fc2f5d39ffac0100ed5bc20ceb3581b4b6a4d3cb982fd497fc7d5344357",
+  "reads/C3_eps1_N24/point.json": "406d947c73770096bf38e176cdbf1f77b543debf30d55984611e8281cd9647d1",
+  "reads/C3_eps1_N24/reports.json": "8db2ac9809de2c50cb95c01c9738b0de26bb10b24010d9caffa64d40396858e9",
+  "items/read_C3_eps1_N24_R4.json": "6278864db4be317618edf3b3f5410ffd817843b6e306ccd0956d7522c3fbf790",
+  "reads/T3_R4_eps1_N24/fixed.json": "b8561846564ee2df20b431e8cce1dab93ae06c8419164aab06e0f3a01616e0f3",
+  "reads/T3_R4_eps1_N24/point.json": "f1b74feadf5629b835bf340f5c6f93166d309cb68a5c268c0d8b795f545abf26",
+  "reads/T3_R4_eps1_N24/reports.json": "3a36bd0cd9527babec6a5883e16e389f5711c709d174a91f1e7251dc2335599a",
+  "items/read_T3_R4_eps1_N24_R4.json": "c85aa73dbf5f5c98ab672e68aa0c7882614940d43aa16176158d55e7354910ab",
+  "scores/T3_R4_eps1_N24.json": "cc2e689523352f439c635ca948ad4696bc7af720dc7e6081391c30d1ae7286e0",
+  "items/score_read_T3_R4_eps1_N24_R4.json": "2a14a382378e3d47e31ef10b007ac7032fdeac24f3e54a48a92e01e478f41c9d",
+  "reads/C2b_eps0.25_N24/fixed.json": "425e66e5985738ef453d7d148741eb94c3fbed27c8cb6cb7259ab090e4631519",
+  "reads/C2b_eps0.25_N24/point.json": "5a6c3e7ac36e45361daa63dd16088561b480092bd3da246bfd1c8a9dd23db086",
+  "reads/C2b_eps0.25_N24/reports.json": "a51a1ea6c81d51629f6cd93947ffc3e3887771e298cdbd7cf8e197ab851c2c04",
+  "items/read_C2b_eps0.25_N24_R2.json": "e49b36375c4198ea0fc054e3dc10ae58a8e47c4f8cc71bb92b39e065c00ca059",
+  "reads/C3_eps0.5_N24/fixed.json": "72dfea1b78fbce3cdb0478615e78b848601b05eafe40fba8346c6330d2573720",
+  "reads/C3_eps0.5_N24/point.json": "6cbb4f79176a1e9ced4509d9ee16aff8eb0a58da5f7c404b721157987fb4528b",
+  "reads/C3_eps0.5_N24/reports.json": "056618c2b071ba73344cfc0cdbbf133220dfa5ffa9d763c061acdb478c520f9b",
+  "items/read_C3_eps0.5_N24_R4.json": "41f38f18ef6105dcd80f77eb56f3dfdf9d60be64fd249dc3baab8c5e8f9f3f35",
+  "reads/C2a_eps2_N24/fixed.json": "62888c962284fbcd9c2d5f58028010dbc41d3749d55dff868c5bdc8e4b35c903",
+  "reads/C2a_eps2_N24/point.json": "bceabc11eb46b607ffca81a57bc5c41ca61b1c47d3e40f459a6838a4fb6ada2d",
+  "reads/C2a_eps2_N24/reports.json": "fd46ebdeec6c064a222cf3bd41c1c3e76768ebb1158c8cd3b0a0745a71680549",
+  "items/read_C2a_eps2_N24_R4.json": "fdf2bbd5796b9e60825132e7ad4c79e7dbcd9d8e575e274c93ac762a3164db7f",
+  "reads/C2a_eps2_N32/fixed.json": "ab7c9dad0cda50c0a6d4969ce3af4aa9811127ae445557a553ec966b639673fd",
+  "reads/C2a_eps2_N32/point.json": "9aab6cfbf0d52b1d5cd9c331a30b8159dc4afe209be961e024f9b9293a9e744c",
+  "reads/C2a_eps2_N32/reports.json": "565aec44e0a1f85735c598d9882944ce887d98734873323f83d9edfcf686b74b",
+  "items/read_C2a_eps2_N32_R4.json": "78a2c7407b58e641dc20db6eabde27a483d6f9ddba1bbad7f1d8db41dc84d18a",
+  "reads/C3_eps0.25_N24/fixed.json": "6b24c9e3b7ef92351c0427c56cb1e4ef76a571b97accfd18492e57fcd9178ad5",
+  "reads/C3_eps0.25_N24/point.json": "856df8e07917c68ab5fe7dcddb8d6f861ab8acff4ad82fed12653798dc2fd1a8",
+  "reads/C3_eps0.25_N24/reports.json": "8bc57bf1100de9890d70f5ced21287babd2cc7545b8c6bd159903c2703ec4ca1",
+  "items/read_C3_eps0.25_N24_R4.json": "2478469dfaffb9205cbdac327da1e4c87dfd6713f3cb3947bb672c094a0caa90",
+  "reads/C2a_eps1_N24/fixed.json": "67b0a5cc50e8f863a56cb120843eeb21a104a880868a3f51b4998a190e235efb",
+  "reads/C2a_eps1_N24/point.json": "dce9c77d53d6951700ccfc8eef52987983f1a639c1dfe3b9abc1e6918b7a090e",
+  "reads/C2a_eps1_N24/reports.json": "6d771e9948e78719bd10252657c218eb67baa3d248ed350c65885f102a7376c7",
+  "items/read_C2a_eps1_N24_R4.json": "58633097ec9c64a0ab552f82c12bc65f423c37e7c41ec34291c08305215e7fa5",
+  "reads/C2a_R5_eps2_N24/fixed.json": "1d0785ea4de5b6fce0cc96462dc8486bbedd743b5dc80ea4effd98d175107d16",
+  "reads/C2a_R5_eps2_N24/point.json": "b769a9917269e8a1d4218118c34b628a19beacbf5222308664e8f8993e8c70c0",
+  "reads/C2a_R5_eps2_N24/reports.json": "441fb8c7b7c05a23a5ae7fa1705cd55bc48d061b685b7be892e6d19c6cbb7cea",
+  "items/read_C2a_R5_eps2_N24_R5.json": "bc30dec3a1ca78d876b8740db993ad3b5475610773c4232a8c45bf8cdd3fe562",
+  "reads/C3R_R4_eps2_N24/fixed.json": "0ed8be062577c2877606852da492914cfe2a653cf9e33d2f348730fd43e5aea7",
+  "reads/C3R_R4_eps2_N24/point.json": "6a173adec7cb05de37d70953a66848515e6a7befc42b24a701f4ace5eb01bcf8",
+  "reads/C3R_R4_eps2_N24/reports.json": "0eeb13a8936bc9c1f14b3b692eca23d0456c20fd4102f4978e30cbcf5f46a09c",
+  "items/read_C3R_R4_eps2_N24_R4.json": "4f206112801a33206dfa9cacd234a3e44afc5337b6444cff666270ed1000d175",
+  "reads/P5_eps2_N24/fixed.json": "978f846087e0776413a1ef29663be6880f55eb7a3e3a2106be68831418101efb",
+  "reads/P5_eps2_N24/point.json": "842d7b337293976359e0cb071ec0021a6b068f1e6cfcfd1370d0ef0155c0b344",
+  "reads/P5_eps2_N24/reports.json": "72985344118945693f4e498cacd7e8886f646a37ecaaf367d0603b42e6740ba9",
+  "items/read_P5_eps2_N24_R4.json": "7c68102d810ebad09f4749867ce27ff81f3d45a0ea77fb3f0a07cf592bf960fc",
+  "reads/C2a_R5_eps1_N24/fixed.json": "66ff9e73b67390416939df3d693e3c5ed08a67a7ff907deecef44f4ca0cfbce6",
+  "reads/C2a_R5_eps1_N24/point.json": "7cda28d90490a4b2071637281be7b2a524211b4e6ea37bfa6391db85f3575058",
+  "reads/C2a_R5_eps1_N24/reports.json": "62269e8ed96771bb3ae1a634e2268219d6f21d1dbcd360ff3d356a2102db5f3c",
+  "items/read_C2a_R5_eps1_N24_R5.json": "1fcab75981195c46ac9245fd18efe8a49bfaecf00d3dd460a63989c3ace90e58",
+  "reads/C3R_R4_eps2_N32/fixed.json": "6d8cf8785e2f8056650b67d76b051a8c57e4c13945883d53909b69bc08ea92b8",
+  "reads/C3R_R4_eps2_N32/point.json": "963f77cb83b31e05c6c06ccd47af33044bcf3d14feb250ac3b8edb0e4e8106a8",
+  "reads/C3R_R4_eps2_N32/reports.json": "4ea666326de201b5542495c07176553e014dcf97c9fab8dc4dcda16032b173d3",
+  "items/read_C3R_R4_eps2_N32_R4.json": "7b3f042df4183849e48b838164994af218ba713dffa45eb9743b84e10e4eb99b",
+  "reads/C3R_R4_eps1_N24/fixed.json": "0fa95c784939a50fe44d13a5a3cb935bdb12b0419c2fe7bf36e805aa2ee2da15",
+  "reads/C3R_R4_eps1_N24/point.json": "82c240b6628f1906ddc6601d9c1f205caf1ed961f5948cffe75b77eaebd3ddb2",
+  "reads/C3R_R4_eps1_N24/reports.json": "e62775be4386f6216aa86f2da09436ebf82edadd9ca88acaedcedd3beac8af76",
+  "items/read_C3R_R4_eps1_N24_R4.json": "3329d0363cc2b509686292a38377c79a0b602510fcbe070dd6558fd4bb08b509",
+  "reads/P5_eps1_N24/fixed.json": "abc309ce0674237e5387c1f825f0adb2d52f0bb12f1a1f4c7477f5c3e473f0a5",
+  "reads/P5_eps1_N24/point.json": "fd143674994f7100597912a48847ea77524ed88030d17f34039942f54c0df497",
+  "reads/P5_eps1_N24/reports.json": "c6d633bff21dfc46dc684412fee73a48f3b355f62c042d4b98954c60163cd646",
+  "items/read_P5_eps1_N24_R4.json": "1b14a924a8d5859f1fb9a832684adb86e51c8d0383f593ceb2437ee8362b7bd4",
+  "reads/C2b_eps2_N16/fixed.json": "a245690a84cdf55bb7902e5c1680216d374d0254533c0816fa3bc4be11823822",
+  "reads/C2b_eps2_N16/point.json": "c4c61b2a7186713b30c909d6a72cd3b330945ed04d3918611cb16d3d0a791604",
+  "reads/C2b_eps2_N16/reports.json": "4a7746155780ccd099890334b2b938282da0d1d89938206c9001f5b42bfb8117",
+  "items/read_C2b_eps2_N16_R2.json": "ecbe1773e8ca121cd0be63064dd022e3d273ae5c53fb63bd9f1a108c5bef3f4e",
+  "scores/C2b_eps2_N16.json": "63e2768dba88847fe2bb328c4b52750120ff6ec652bca0d6e32ffb4ab0514410",
+  "items/score_read_C2b_eps2_N16_R2.json": "9b1220ac644e6c73d2cd3531b87caef4670f58136b6a98ba2eed12710ba415a9",
+  "scores/C2b_eps2_N32.json": "bc908c97b154338cbb9fb9fe8511169d5db994098570bc6a5bf6155e1d998a30",
+  "items/score_read_C2b_eps2_N32_R2.json": "3ad49441f9a7b9232d9d444a2f6d899bc1f10359200b456315d743be968035ca",
+  "reads/C2b_eps1_N16/fixed.json": "0e56a083522d38c34ef6806dec5242769a9ebd1729c73b16b2d43ba256b97952",
+  "reads/C2b_eps1_N16/point.json": "a0fd0fc1ed530304de57975fe65473dbc30b221c9a8987a5c77fc8c180ce5224",
+  "reads/C2b_eps1_N16/reports.json": "2c1d869fdea11820d14b74186479bc8845ea3223bf078b6ada44df9955ce7a88",
+  "items/read_C2b_eps1_N16_R2.json": "1fd8b630226b7c2db2f25010162b1c1074e0fb4c1b35fb712a128212d33c8d01",
+  "scores/C2b_eps1_N16.json": "c7020f229a0febab5ac745cc015226283f50c57e621f75f0bee3bfde824ed1b7",
+  "items/score_read_C2b_eps1_N16_R2.json": "e7cbdda1a164de83c2d729fcaf612c9f7d974695b9c47b2626a52560c7a9efb7",
+  "scores/C2b_eps1_N24.json": "9b14b748e8309b87242d6f88a1900f49936deb91c9e2a122db3a4f2a7ce3933c",
+  "items/score_read_C2b_eps1_N24_R2.json": "12bdbea67435488c188d936d69978022d386e89eb07955512847b97108d7b04c",
+  "reads/C2b_eps2_N24/fixed.json": "aa64419dbae7f615fff3b19b81737f12bf4842444d145c3b2e89008640e10792",
+  "reads/C2b_eps2_N24/point.json": "97ac781b18e699ecc63d51435e4defbab7f7a27fc056c9b0d3c0d80b0fd03f7b",
+  "reads/C2b_eps2_N24/reports.json": "1572f9a53787883e87b3a7236a5a4156ac71d7f4d3797a312c20edddc07d9fc1",
+  "items/read_C2b_eps2_N24_R2.json": "cc3629c09f75d7d35e84637ca8295e407caf834bbf4b9d1f855c6e012c14952f",
+  "scores/C2b_eps2_N24.json": "42c9199b47d6143856194654d5b9405a260037843a4089c7dc893e1498c5b20b",
+  "items/score_read_C2b_eps2_N24_R2.json": "fd98f7c49f9870acb1cf597bbfadf9895ebc25c67a28d71fcff9ca81d9d357e0",
+  "reads/T3_R4_eps2_N16/fixed.json": "52cb3cbee9bd5ee9c808ba4a03ea841f3de0e3439cee082287b0759772dc53a6",
+  "reads/T3_R4_eps2_N16/point.json": "6548fd48ab1134d57aff04056bc64401e1653d2da27b46b3d661ad8c09b27575",
+  "reads/T3_R4_eps2_N16/reports.json": "59bf5a38976490e04eccd5857e3e531eeaaddfb51fa2a8c55e34462ba57094d9",
+  "items/read_T3_R4_eps2_N16_R4.json": "0ad9d68854daa22ebc68bf8ee4aa42d0e11113b13824ee12829a89be1d08662c",
+  "scores/T3_R4_eps2_N16.json": "0d4596e1948e454c6e7d95e308993061b26b0057f3e7bda9ef363d76ab38af77",
+  "items/score_read_T3_R4_eps2_N16_R4.json": "dbe764a856664626660edcf23c5e7cc7f6152f30f86f4eff051b2c7ebceb8251",
+  "scores/T3_R4_eps2_N24.json": "3cb5fdd9f9eeebf95adb212bb9d88a4726d40a9c4bb24b25fdd365615c388d5f",
+  "items/score_read_T3_R4_eps2_N24_R4.json": "cb12df54df1156b54459588dfddf1b38316cda4bbd42d3363eb3331eb9106744",
+  "scores/T3_R4_eps2_N32.json": "0d683a23177aabafaf5448cb85a2b4116152361597cb05b218b3bf11ce1f7975",
+  "items/score_read_T3_R4_eps2_N32_R4.json": "6610031df83c3ca795372c88af338ac5fa6954ef2050a45e791bc1a2e4eb59dc",
+  "reads/C3_eps1_N16/fixed.json": "0a07bf062129c959e4574ee868fb378f2cafb8dfdfe24743435c071ac55f778d",
+  "reads/C3_eps1_N16/point.json": "8df08a7474abcddac0c166be0ab56e8005c7ee52110ee6af4441f7a775b32ac8",
+  "reads/C3_eps1_N16/reports.json": "09f5fe499b727d683ee4ee4bd91640344edbad3113954253a5e224aedeef5954",
+  "items/read_C3_eps1_N16_R4.json": "aa6d9f4a35912c4c36babf0af427f51d0238f70279b9cae493f70552248cfd08",
+  "scores/C3_eps1_N16.json": "54b6cca211ffd5587471ceab5e6bcbe127527b99edfbc4e89a055922cbfdd948",
+  "items/score_read_C3_eps1_N16_R4.json": "f0a78c1e26eb9693eb19975b0c31090f902e0fc64d6e8370ab14481555a989d3",
+  "scores/C3_eps1_N24.json": "ee3098ac5de10b45cb52754c47bd5fea0dccd71c4b99d3e4e21a69926afb148d",
+  "items/score_read_C3_eps1_N24_R4.json": "97934010f5cb9f155b16ba7bfead955de8b1ae30ceffda5a3c80815c7297b871",
+  "reads/C3_eps2_N24/fixed.json": "ffaaf591a09aa47c9d10198681f1e8542adeab69e2c10db3fa99fba91b214cc0",
+  "reads/C3_eps2_N24/point.json": "eba2393762c23f1c5484759d8e10f396ced6a96aa44b4c05488ca2d1c84880de",
+  "reads/C3_eps2_N24/reports.json": "74c2cd446eaf84b2ebe3221ea4b953413f4df9790603eb4cdbd3eda5eef0e693",
+  "items/read_C3_eps2_N24_R4.json": "d772b081ea3c2783c921e17cce4fd7eb03d489c1c89773d8d69c8e83dee8c606",
+  "scores/C3_eps2_N24.json": "4d6d9cc7900bdac8417d3e0058e31098278a0a80b353af8a1c45398942976a02",
+  "items/score_read_C3_eps2_N24_R4.json": "707ccd71675cc8d9356b1ca9fc232dbbf6f7a75dc99140b306e3c012d25ae904",
+  "reads/C2b_eps0.25_N16/fixed.json": "6dabd538551baa732e7653c3813b64598ffae827d57068d99860a1d68c784663",
+  "reads/C2b_eps0.25_N16/point.json": "31b24d9ec4bd6028a459fe8e23bbfa2054f40e38942e57afe95c7780e4363904",
+  "reads/C2b_eps0.25_N16/reports.json": "8f572e9033c4ae1454a30c375770d4006e91a794e7753c2e0e30d55921b9d288",
+  "items/read_C2b_eps0.25_N16_R2.json": "1f55f0981ffb7aef566416912ffd7c67d5da61d891f11199cf77f3aff2532c19",
+  "scores/C2b_eps0.25_N16.json": "05974f82393e31c624d20a58b8a3e6a4958bd41f63eb1187450b949e05d1ba9f",
+  "items/score_read_C2b_eps0.25_N16_R2.json": "776cac9ad5ed5ca6c8bae99d1eec4447f1070105b010062034e514dfdc370bdc",
+  "scores/C2b_eps0.25_N24.json": "82d8d309e822b891400e42743025c29a99fe0e4db20a6fe7816f5427a143932f",
+  "items/score_read_C2b_eps0.25_N24_R2.json": "7e2fd1a93e3a18bbc2cf8345a5c9b688c4593a67c144c2741bee1e479e6435ed",
+  "reads/C3_eps0.5_N16/fixed.json": "5e11f42a5d60781c2a7e571066c4e03a527fcc3eb6ebd5992f1bc5435af70bc8",
+  "reads/C3_eps0.5_N16/point.json": "8a1a21e04088477191b1a5d1229d59ec2f8748344796d61b20281d85c6ad39e6",
+  "reads/C3_eps0.5_N16/reports.json": "c59166b28e92bf031512049538e34d7bad55761bf9b38890f18cbbef4340c506",
+  "items/read_C3_eps0.5_N16_R4.json": "2685e1f39a4fe639c5346ed615c6e57db8e8bfa0a76039b2b4224640cf10d2d7",
+  "scores/C3_eps0.5_N16.json": "c089476a91f691e5cc5a09011c7c7c7a6f117700a49c1a50492b8037a6ec141c",
+  "items/score_read_C3_eps0.5_N16_R4.json": "5be16f406f4e73bc0cdadc49a1ee8aeb9fe681e832baa4a85d326f8dfeebf22a",
+  "scores/C3_eps0.5_N24.json": "35495e03e38d13dd134f4e9357653232334b9e9a066fb3f2786e276fd111c3dd",
+  "items/score_read_C3_eps0.5_N24_R4.json": "9665bb48e9f81546bf68719363b3a8d1e0c5c83a47495249dc6b604927651f6a",
+  "reads/C2a_eps2_N16/fixed.json": "6f5cb3963c1c814d9fe7b69e6ead27e573488c8e4fa09b6cf5f6014a8eaa70b2",
+  "reads/C2a_eps2_N16/point.json": "7733af0af3a56a1e5d63340379c5dd859cc28d8893e3bd1b5802b645bf44c9f7",
+  "reads/C2a_eps2_N16/reports.json": "a811f9e9111d4fd399bcd8d9c2839c920b0d4e0d48fcd501ec21b686ecd1b11d",
+  "items/read_C2a_eps2_N16_R4.json": "98a543646dd0f6b79ae6bfcf3c75e705d67db6d29fe30b1260d10dd1f80f4950",
+  "scores/C2a_eps2_N16.json": "a16763cd8bd314d284fcaeaeae170864b8f63dd62a9a5352628f82a1c6399225",
+  "items/score_read_C2a_eps2_N16_R4.json": "c95e2739f07ace298e1eab8ed33572e719aa52dcb8dd89ebb554d703071299fe",
+  "scores/C2a_eps2_N24.json": "881c9afa3ebec4d90e7b7027f34d6096c8d9bd40906f31cc5888584d96134a9c",
+  "items/score_read_C2a_eps2_N24_R4.json": "0c2c645a96d42f36d3ea1d82efdd21f905ce4cdd259931989deae48c45f92553",
+  "scores/C2a_eps2_N32.json": "a2c57bbe2acc41f9edf36ed086cd126b8f97cd681d520c343a61ab90ecf47273",
+  "items/score_read_C2a_eps2_N32_R4.json": "50707818b5e095516907c57861052514d5398b10bfba060954e8fa037e0b3bec",
+  "reads/C2a_eps1_N16/fixed.json": "de8600cc3ec83ff6b39e8d00757d9818927bdd151a9e44fed27725f3f7f65958",
+  "reads/C2a_eps1_N16/point.json": "1d841934c0a3205b09c6471e53f5f6dece40a090587488964e192a9b454505c1",
+  "reads/C2a_eps1_N16/reports.json": "526d94b713a51df9dd0f808e349906fb10a9ddd923d389c92ccdf4467df19c31",
+  "items/read_C2a_eps1_N16_R4.json": "a6167d3f0e93528406415de51cec20c09eecd5fec75cf9adaa14ac46f12e9562",
+  "scores/C2a_eps1_N16.json": "26cb8c475231d2aad991bfc874df1df86a2db6e5c4afe3b2bac951e4fda36702",
+  "items/score_read_C2a_eps1_N16_R4.json": "53b47728b61147ef52ca662732c8b6695be7fb13c1e3968979e494d578cfd481",
+  "scores/C2a_eps1_N24.json": "a529f0d6f63dcf9047b6ca7b206ecae783505e50a200c1cb8ed037f044ae1734",
+  "items/score_read_C2a_eps1_N24_R4.json": "ef3a2a906410879d46a405b36823f1416a08708923a89b03b49300a8785ab77c",
+  "reads/C3_eps0.25_N16/fixed.json": "6334f65ea888cb44d0df36c4205fcfa5fb54840c64e493ab232618690349c2d3",
+  "reads/C3_eps0.25_N16/point.json": "5e2447d867c8cbd7cd93216d6d29b0f83454a179a8f38a38a2098e39cf6eb0e9",
+  "reads/C3_eps0.25_N16/reports.json": "b6aa9e41fbf495c22079500c46b3f9bd46ad29b4e9a8b9338e29d3465e45e4d4",
+  "items/read_C3_eps0.25_N16_R4.json": "e151c38e3d75a0161a94373e93e692ace4482248c194e641b6d64d4b1d2ce226",
+  "scores/C3_eps0.25_N16.json": "579943d65499c0e9a506b0d9e4cb09adb0080efa4571700e1265718874fabb9a",
+  "items/score_read_C3_eps0.25_N16_R4.json": "3b9710ae04bbecdf6cc43ca1a417067285a131755472544107bb5841befbb02d",
+  "scores/C3_eps0.25_N24.json": "c336b1c3b186f9c09bd4d98239b7899ee69c14ab09bbdb878e7786fae75abc52",
+  "items/score_read_C3_eps0.25_N24_R4.json": "bf1ee679d2bd8e7dd39ab8bb5a67672ecad46411d996eca4a69be0a39e40a13b",
+  "reads/C2a_R5_eps2_N16/fixed.json": "34b9e8c0c5fc2a4125ccb06850fb078f16862b1f7072bd0522eb551ccfa11af8",
+  "reads/C2a_R5_eps2_N16/point.json": "4bb1d57da7f2819bbd5704b1b9f22fa9cfcbff020aa847eeea01d0e98ecb80d9",
+  "reads/C2a_R5_eps2_N16/reports.json": "df2eb6b3018cd3b1e0bd4181f8701e6f835f0f8d2320d63de7828ec316119fcf",
+  "items/read_C2a_R5_eps2_N16_R5.json": "14be292a0b8f1ee19503212675187e9068899683afe345ae4c8ffae6ef7aee0f",
+  "scores/C2a_R5_eps2_N16.json": "61cc06b7e0d2a1c1bf10ac50993914ed24ef911e9668bdc6991862ccf6057708",
+  "items/score_read_C2a_R5_eps2_N16_R5.json": "acdff878c9e4704cd148fe3e0f62709090aabb7c0c46b90f82d2118e3e584bbe",
+  "scores/C2a_R5_eps2_N24.json": "f76115bc37549ab8d359d8b8a8f084e451edcbf72d49980931522cea30004772",
+  "items/score_read_C2a_R5_eps2_N24_R5.json": "dc5c6a2b101336ad96634e0df5fa1368325a66d35edb94eaa9fb44a8df6f0f4e",
+  "reads/C3R_R4_eps2_N16/fixed.json": "6cc0734dc2dd0d55eab635577fb2e80e21a15bdf271c90973b95bd54824f1c3d",
+  "reads/C3R_R4_eps2_N16/point.json": "e386230e6bcbaed1db83f8dae78eca9b89ecc53748bb2321d38b75f51de858c3",
+  "reads/C3R_R4_eps2_N16/reports.json": "ef1468f051206b492f2490e2e4d9f5d40c6d930a2c8786a1ba3dd26bedca52da",
+  "items/read_C3R_R4_eps2_N16_R4.json": "c37e8a28720fee0d355821c1fd033682fdff98209cb19c801d93a9cb56462eb4",
+  "scores/C3R_R4_eps2_N16.json": "5a3b30f3050f7a7fccbdc5420b4394d61db7f75c4d97e817291764959fc0e6f3",
+  "items/score_read_C3R_R4_eps2_N16_R4.json": "952ab444971284b21a9a7f4b4f6f446e4f45fe007f1b221c5c099db582cea71f",
+  "scores/C3R_R4_eps2_N24.json": "07157b6fca321d8e963a972f6f08456ea23a852317bf02fc249003ffe7f3af37",
+  "items/score_read_C3R_R4_eps2_N24_R4.json": "576b1284d22455864a5d216357269900af3c7c8d8bca0d33922930d30268547b",
+  "scores/C3R_R4_eps2_N32.json": "9d57a2d818cc5dca3775577b62712021c5239e0fb05d843ca77a480c8919ccaf",
+  "items/score_read_C3R_R4_eps2_N32_R4.json": "219e3a8a829bd6a89aa9f60036139809fc57fb199433367ee96df683a721f522",
+  "reads/P5_eps2_N16/fixed.json": "da63e513ebb5da46b7f1f294864c0e716553aea44607fa6e201066e180e21b31",
+  "reads/P5_eps2_N16/point.json": "2cbbd0d78d12fe2355a62c0ba640635cb182b7a2655a7f650c3d416e5aef4229",
+  "reads/P5_eps2_N16/reports.json": "6eabe57127a5b0e3491bc35481ef93b057d0fd22546e067e9a998ab704f6c76b",
+  "items/read_P5_eps2_N16_R4.json": "cfc59b957e4ffa669fe433f70b4192bfc6cf1bb550b22fd858f5915dbc9834e5",
+  "scores/P5_eps2_N16.json": "caaf1ab2f295244801f1d26d9d31a75927ffb3967ebe936223b7daa29a0b5cc4",
+  "items/score_read_P5_eps2_N16_R4.json": "d94c66a783aac20fb5b84c6058c43f26ccb6601bbf4e542cab4b1d94b68cae22",
+  "scores/P5_eps2_N24.json": "83ddd62728fa7ff39321415770c557e27846778c6edc2efb96f7344a7955907b",
+  "items/score_read_P5_eps2_N24_R4.json": "513a12e48f6ed7ba186f1528a5fe1e6a2f743c24ac9cee6244e2a71fed49e507",
+  "reads/C2a_R5_eps1_N16/fixed.json": "0f4156b3f88cef64b2e6280589c87f3eab2a2fca90c63db4003be09a75107c77",
+  "reads/C2a_R5_eps1_N16/point.json": "dc3efa2a25f2b3ab3829da2cc3a52c764e3a94a70e886d5de217fa04f6016795",
+  "reads/C2a_R5_eps1_N16/reports.json": "4489f71a2200e275fd71941961cae60cb54f762433c1a7753d996674ee1d7d1b",
+  "items/read_C2a_R5_eps1_N16_R5.json": "5d09d0639c729ac32aabe36081464603667a1fb6c5e8aae6cef5ff2b47dda782",
+  "scores/C2a_R5_eps1_N16.json": "1dd6d72c59dadb052408f6aec174e59fa21d3a9ce67aeea57a630ab460257690",
+  "items/score_read_C2a_R5_eps1_N16_R5.json": "4878744f1b58f00fda7edf58476c2e6639d85e08609f7df62df1d051ff4743ff",
+  "scores/C2a_R5_eps1_N24.json": "440954d824c55d9dbb47d4183f75faf505d89b60e578f17c8ab946cc7af088c9",
+  "items/score_read_C2a_R5_eps1_N24_R5.json": "7468366fde7870b4d77a126ef2585da648d2c9861fd3b2a0e9dc76605eb6b403",
+  "reads/C3R_R4_eps1_N16/fixed.json": "57ce6b2e5398750124d55cd541bee7b4bc60190d83f91f3b5a6cd085764bd0ad",
+  "reads/C3R_R4_eps1_N16/point.json": "dc6448e3bc19526cd031f1023ad8049cfb6c52cff88b37dc5e4bea6104533c4b",
+  "reads/C3R_R4_eps1_N16/reports.json": "7ae8e8f8afaa4c84a13f89b7cabb3a72c464f2831b3e0554198c5c18f11de2f8",
+  "items/read_C3R_R4_eps1_N16_R4.json": "8db9f835bc38c6dc5cda170e7cee11741255f5fccb2a21c367c026c948d3759f",
+  "scores/C3R_R4_eps1_N16.json": "5a94ee812e62b5fdf3a3532771bfa51000614dbc61bf2daa26f32d4150cafa35",
+  "items/score_read_C3R_R4_eps1_N16_R4.json": "6084ba28988063d090fa29e6aee8c07006594caea761948e2baa2ae740d70d20",
+  "scores/C3R_R4_eps1_N24.json": "9549227b0ebc268d956693558468b3641d7aecf9080a74a74d424dbdbcd33c04",
+  "items/score_read_C3R_R4_eps1_N24_R4.json": "3f72b1ce760e07b4992ed2e25b4bbafdad132ebcf2de8e84d8acab391e9b5e15",
+  "reads/P5_eps1_N16/fixed.json": "a2981ad5458cf0a943a7ec91c7466bd904103a93853bb79b0cc7935784e36572",
+  "reads/P5_eps1_N16/point.json": "a955a2fc8f736d8977371738f05473b760eb772243f875f308a8c2732dc5c3a8",
+  "reads/P5_eps1_N16/reports.json": "ec9bc3d3d185f2dc0392f6bef2a4cea57e9994faa9e92b6e9de2eb22207e0db8",
+  "items/read_P5_eps1_N16_R4.json": "1958f26dfc4dba334592720197d82a703c532f48e0127e80b728abfeeea85337",
+  "scores/P5_eps1_N16.json": "6c15007c6dac99652f9efa9608ea15f895c5d11065bf27779aa2993ef65bd793",
+  "items/score_read_P5_eps1_N16_R4.json": "d9dd7e3ef0cc3ba39d3c77cad7fcbc105e2b19330f21f13ce8120229b41a3916",
+  "scores/P5_eps1_N24.json": "446882d43d680872575dd93017901e0c28df0ff0dfea9f820c2cbcf7146d9935",
+  "items/score_read_P5_eps1_N24_R4.json": "24bae55d6161dd060b9f46cfc418aec0d30e7ab4b81f42d8dd59843508088daf",
+  "rigid/R1_rigid_eps2_N16/reference.json": "f50774848dcb4d23cf3ba9cb910094da92e0c5d309e3c068148a9a9124b0806c",
+  "rigid/R1_rigid_eps2_N16/fixed.json": "412e4a8b9495dc3c9c21e86c2433dbe5128b641e08b87bf18446f1ea05704730",
+  "rigid/R1_rigid_eps2_N16/point.json": "d74017536c4744728aa6d69f6753a480ca3a6820216f862e00deb95883b0348b",
+  "rigid/R1_rigid_eps2_N16/reports.json": "1584235abfd83a4565970943b7c61458624a43072ab6a022dd8a73d3fa2eeb64",
+  "reads/C2a_R5_eps2_N32/fixed.json": "4d076bfe84607d5681233b179e0e2096a30b755fb51f4f3dc2b2caad65e6919e",
+  "reads/C2a_R5_eps2_N32/point.json": "d3d16b79ca6d9a1a6fe7a9cfd72f5297f736cb0c19c7bd566f0ab920de2302d1",
+  "reads/C2a_R5_eps2_N32/reports.json": "a3364928ca2c4de560a332c13ac3d1c95ef78b51930f500f29e98eb612bc63e1",
+  "items/read_C2a_R5_eps2_N32_R5.json": "3c95327306d15909728da14a5cef22be36a3fa6608a0d7436a2a498ccfaac05a",
+  "scores/C2a_R5_eps2_N32.json": "258d9c7512c3e7a5ada5097b5d489e741e3bbe0a4e63ee5f6232a6b581ef8f96",
+  "items/score_read_C2a_R5_eps2_N32_R5.json": "55528d133beaacd25d6ad327d6b6cfcf7006658ca21b3207e7b51c7cab726c7d",
+  "reads/P5_eps2_N32/fixed.json": "4fd4e5f727246534e25e6a6d9e6ac663677a3d06d2b8c29600faebc34b49d344",
+  "reads/P5_eps2_N32/point.json": "4823947edd0dd79a6c740e559651b540d2e6651a9cb283691929236e12ae47d4",
+  "reads/P5_eps2_N32/reports.json": "4cfd1032a01ea275ed5d1334faadc4caabebcadb7905bcba90c5d25b8e6f9a73",
+  "items/read_P5_eps2_N32_R4.json": "e75ea6c4d86347d45b89dfa824ac614a4273e866f5443a114798f0d76ac18a6e",
+  "scores/P5_eps2_N32.json": "e85846adc0aa20fa9e95199f869e49973d8a6716898ddbc5e288361f4f8127cf",
+  "items/score_read_P5_eps2_N32_R4.json": "4fc910552de1267d99eff7020c30293e42c8e25eddd26bfb6b159b6fa787ec2a",
+  "rigid/R3_rigid_eps0.5_N16/reference.json": "d95922cf3bac73559b672bf59a21602d0664bef86666f696fc4a1dbc365ebe2a",
+  "rigid/R3_rigid_eps0.5_N16/fixed.json": "b53d6749c4c99440204f11191796b7fdc391976429d357a279494418ae68a578",
+  "rigid/R3_rigid_eps0.5_N16/point.json": "fc7f2f8cf577e3d262b5c26e00521c92705fe13fa326d959fb211f88df7ccf54",
+  "rigid/R3_rigid_eps0.5_N16/reports.json": "ad93d9793a85a722f7130823b5acb3cf935ed2153ddb15ca417b8ac85e42c7dc",
+  "rigid/R3_rigid_eps2_N16/reference.json": "9230baddad5151294e48d120d55f175416f43a3ac8d850d6bb815fe417fb7dc1",
+  "rigid/R3_rigid_eps2_N16/fixed.json": "fe9da1d44d47655d25185a95af8c440fb7b24096457746d864dc6323dc600505",
+  "rigid/R3_rigid_eps2_N16/point.json": "499e897ce25d56b8414c0373215c216911d78d3d86d6ecbf455590a997bcc665",
+  "rigid/R3_rigid_eps2_N16/reports.json": "18b51844cff93c04ac799ae6b80d924bb2e0a0ee58ac99f2e80b157127aa5329",
+  "rigid/R3_rigid_eps2_N16/arm.json": "6ed4dd7d573e0544347d12919e89d727beaaf0beea59df0eac633d5465b733fb",
+  "VERDICT.json": "41e7a85497bf643b1dcb30a34b16a2a70519c3ede7279903c82507291c5cb27a",
+  "driver.out": "758f523b4cd9c5991b8dc719121a207114d5992d94eee6c309576e78769086ea"
+ },
+ "tasks": {
+  "continuum/16/R1/4": {
+   "t": "2026-12-01T10:25:43Z",
+   "files": [
+    "continuum/16/R1_4/continuum.json"
+   ]
+  },
+  "continuum/16/R3/4": {
+   "t": "2026-12-01T10:26:30Z",
+   "files": [
+    "continuum/16/R3_4/continuum.json"
+   ]
+  },
+  "continuum/16/R1/3": {
+   "t": "2026-12-01T10:26:32Z",
+   "files": [
+    "continuum/16/R1_3/continuum.json"
+   ]
+  },
+  "continuum/16/R1/2": {
+   "t": "2026-12-01T10:26:58Z",
+   "files": [
+    "continuum/16/R1_2/continuum.json"
+   ]
+  },
+  "continuum/16/R1/5": {
+   "t": "2026-12-01T10:27:19Z",
+   "files": [
+    "continuum/16/R1_5/continuum.json"
+   ]
+  },
+  "continuum/16/R1/1": {
+   "t": "2026-12-01T10:27:34Z",
+   "files": [
+    "continuum/16/R1_1/continuum.json"
+   ]
+  },
+  "continuum/16/R3/2": {
+   "t": "2026-12-01T10:27:38Z",
+   "files": [
+    "continuum/16/R3_2/continuum.json"
+   ]
+  },
+  "continuum/16/R3/3": {
+   "t": "2026-12-01T10:27:42Z",
+   "files": [
+    "continuum/16/R3_3/continuum.json"
+   ]
+  },
+  "continuum/16/R1/0": {
+   "t": "2026-12-01T10:27:46Z",
+   "files": [
+    "continuum/16/R1_0/continuum.json"
+   ]
+  },
+  "continuum/16/R3/0": {
+   "t": "2026-12-01T10:27:53Z",
+   "files": [
+    "continuum/16/R3_0/continuum.json"
+   ]
+  },
+  "context/gates_c1_c2": {
+   "t": "2026-12-01T10:27:55Z",
+   "files": [
+    "contexts/gates_c1_c2/01_c1.json",
+    "contexts/gates_c1_c2/02_c2.json",
+    "contexts/gates_c1_c2/run.log"
+   ]
+  },
+  "continuum/16/R3/1": {
+   "t": "2026-12-01T10:27:56Z",
+   "files": [
+    "continuum/16/R3_1/continuum.json"
+   ]
+  },
+  "read/C3 eps=2 N=16": {
+   "t": "2026-12-01T10:27:56Z",
+   "files": [
+    "reads/C3_eps2_N16/fixed.json",
+    "reads/C3_eps2_N16/point.json",
+    "reads/C3_eps2_N16/reports.json",
+    "reads/C3_eps2_N16/arm.json"
+   ]
+  },
+  "read/T3_R4 eps=1 N=16": {
+   "t": "2026-12-01T10:27:58Z",
+   "files": [
+    "reads/T3_R4_eps1_N16/fixed.json",
+    "reads/T3_R4_eps1_N16/point.json",
+    "reads/T3_R4_eps1_N16/reports.json",
+    "reads/T3_R4_eps1_N16/arm.json"
+   ]
+  },
+  "context/gates_R1_R3": {
+   "t": "2026-12-01T10:28:19Z",
+   "files": [
+    "contexts/gates_R1_R3/03_c3.json",
+    "contexts/gates_R1_R3/04_c4.json",
+    "contexts/gates_R1_R3/07_c7.json",
+    "contexts/gates_R1_R3/08_c8.json",
+    "contexts/gates_R1_R3/09_c9.json",
+    "contexts/gates_R1_R3/run.log"
+   ]
+  },
+  "continuum/16/R3/5": {
+   "t": "2026-12-01T10:29:01Z",
+   "files": [
+    "continuum/16/R3_5/continuum.json"
+   ]
+  },
+  "rigid/R1_rigid eps=0.5 N=24": {
+   "t": "2026-12-01T10:29:04Z",
+   "files": [
+    "rigid/R1_rigid_eps0.5_N24/reference.json",
+    "rigid/R1_rigid_eps0.5_N24/fixed.json",
+    "rigid/R1_rigid_eps0.5_N24/point.json",
+    "rigid/R1_rigid_eps0.5_N24/reports.json"
+   ]
+  },
+  "rigid/R1_rigid eps=2 N=24": {
+   "t": "2026-12-01T10:29:48Z",
+   "files": [
+    "rigid/R1_rigid_eps2_N24/reference.json",
+    "rigid/R1_rigid_eps2_N24/fixed.json",
+    "rigid/R1_rigid_eps2_N24/point.json",
+    "rigid/R1_rigid_eps2_N24/reports.json"
+   ]
+  },
+  "rigid/R3_rigid eps=0.5 N=24": {
+   "t": "2026-12-01T10:31:44Z",
+   "files": [
+    "rigid/R3_rigid_eps0.5_N24/reference.json",
+    "rigid/R3_rigid_eps0.5_N24/fixed.json",
+    "rigid/R3_rigid_eps0.5_N24/point.json",
+    "rigid/R3_rigid_eps0.5_N24/reports.json"
+   ]
+  },
+  "rigid/R1_rigid eps=0.5 N=16": {
+   "t": "2026-12-01T10:33:40Z",
+   "files": [
+    "rigid/R1_rigid_eps0.5_N16/reference.json",
+    "rigid/R1_rigid_eps0.5_N16/fixed.json",
+    "rigid/R1_rigid_eps0.5_N16/point.json",
+    "rigid/R1_rigid_eps0.5_N16/reports.json",
+    "rigid/R1_rigid_eps0.5_N16/arm.json"
+   ]
+  },
+  "context/gates_rigid_16": {
+   "t": "2026-12-01T10:34:14Z",
+   "files": [
+    "contexts/gates_rigid_16/05_c5.json",
+    "contexts/gates_rigid_16/06_c6.json",
+    "contexts/gates_rigid_16/09_c9.json",
+    "contexts/gates_rigid_16/run.log"
+   ]
+  },
+  "rigid/R3_rigid eps=2 N=24": {
+   "t": "2026-12-01T10:34:15Z",
+   "files": [
+    "rigid/R3_rigid_eps2_N24/reference.json",
+    "rigid/R3_rigid_eps2_N24/fixed.json",
+    "rigid/R3_rigid_eps2_N24/point.json",
+    "rigid/R3_rigid_eps2_N24/reports.json"
+   ]
+  },
+  "arm/kick": {
+   "t": "2026-12-01T10:34:17Z",
+   "files": [
+    "arms/kick/kick.json"
+   ]
+  },
+  "context/R2": {
+   "t": "2026-12-01T10:34:24Z",
+   "files": [
+    "contexts/R2/03_c3.json",
+    "contexts/R2/04_c4.json",
+    "contexts/R2/07_c7.json",
+    "contexts/R2/08_c8.json",
+    "contexts/R2/09_c9.json",
+    "contexts/R2/run.log"
+   ]
+  },
+  "context/R4": {
+   "t": "2026-12-01T10:34:36Z",
+   "files": [
+    "contexts/R4/03_c3.json",
+    "contexts/R4/04_c4.json",
+    "contexts/R4/07_c7.json",
+    "contexts/R4/08_c8.json",
+    "contexts/R4/09_c9.json",
+    "contexts/R4/run.log"
+   ]
+  },
+  "context/R5": {
+   "t": "2026-12-01T10:34:53Z",
+   "files": [
+    "contexts/R5/03_c3.json",
+    "contexts/R5/04_c4.json",
+    "contexts/R5/07_c7.json",
+    "contexts/R5/08_c8.json",
+    "contexts/R5/09_c9.json",
+    "contexts/R5/run.log"
+   ]
+  },
+  "read/C2b eps=2 N=32": {
+   "t": "2026-12-01T10:34:54Z",
+   "files": [
+    "reads/C2b_eps2_N32/fixed.json",
+    "reads/C2b_eps2_N32/point.json",
+    "reads/C2b_eps2_N32/reports.json"
+   ]
+  },
+  "read/C2b eps=1 N=24": {
+   "t": "2026-12-01T10:34:55Z",
+   "files": [
+    "reads/C2b_eps1_N24/fixed.json",
+    "reads/C2b_eps1_N24/point.json",
+    "reads/C2b_eps1_N24/reports.json"
+   ]
+  },
+  "read/T3_R4 eps=2 N=24": {
+   "t": "2026-12-01T10:34:56Z",
+   "files": [
+    "reads/T3_R4_eps2_N24/fixed.json",
+    "reads/T3_R4_eps2_N24/point.json",
+    "reads/T3_R4_eps2_N24/reports.json"
+   ]
+  },
+  "read/C3 eps=2 N=32": {
+   "t": "2026-12-01T10:34:57Z",
+   "files": [
+    "reads/C3_eps2_N32/fixed.json",
+    "reads/C3_eps2_N32/point.json",
+    "reads/C3_eps2_N32/reports.json"
+   ]
+  },
+  "read/T3_R4 eps=2 N=32": {
+   "t": "2026-12-01T10:34:58Z",
+   "files": [
+    "reads/T3_R4_eps2_N32/fixed.json",
+    "reads/T3_R4_eps2_N32/point.json",
+    "reads/T3_R4_eps2_N32/reports.json"
+   ]
+  },
+  "read/C3 eps=1 N=24": {
+   "t": "2026-12-01T10:34:59Z",
+   "files": [
+    "reads/C3_eps1_N24/fixed.json",
+    "reads/C3_eps1_N24/point.json",
+    "reads/C3_eps1_N24/reports.json"
+   ]
+  },
+  "read/T3_R4 eps=1 N=24": {
+   "t": "2026-12-01T10:35:00Z",
+   "files": [
+    "reads/T3_R4_eps1_N24/fixed.json",
+    "reads/T3_R4_eps1_N24/point.json",
+    "reads/T3_R4_eps1_N24/reports.json"
+   ]
+  },
+  "read/C2b eps=0.25 N=24": {
+   "t": "2026-12-01T10:35:01Z",
+   "files": [
+    "reads/C2b_eps0.25_N24/fixed.json",
+    "reads/C2b_eps0.25_N24/point.json",
+    "reads/C2b_eps0.25_N24/reports.json"
+   ]
+  },
+  "read/C3 eps=0.5 N=24": {
+   "t": "2026-12-01T10:35:02Z",
+   "files": [
+    "reads/C3_eps0.5_N24/fixed.json",
+    "reads/C3_eps0.5_N24/point.json",
+    "reads/C3_eps0.5_N24/reports.json"
+   ]
+  },
+  "read/C2a eps=2 N=24": {
+   "t": "2026-12-01T10:35:03Z",
+   "files": [
+    "reads/C2a_eps2_N24/fixed.json",
+    "reads/C2a_eps2_N24/point.json",
+    "reads/C2a_eps2_N24/reports.json"
+   ]
+  },
+  "read/C2a eps=2 N=32": {
+   "t": "2026-12-01T10:35:04Z",
+   "files": [
+    "reads/C2a_eps2_N32/fixed.json",
+    "reads/C2a_eps2_N32/point.json",
+    "reads/C2a_eps2_N32/reports.json"
+   ]
+  },
+  "read/C3 eps=0.25 N=24": {
+   "t": "2026-12-01T10:35:05Z",
+   "files": [
+    "reads/C3_eps0.25_N24/fixed.json",
+    "reads/C3_eps0.25_N24/point.json",
+    "reads/C3_eps0.25_N24/reports.json"
+   ]
+  },
+  "read/C2a eps=1 N=24": {
+   "t": "2026-12-01T10:35:06Z",
+   "files": [
+    "reads/C2a_eps1_N24/fixed.json",
+    "reads/C2a_eps1_N24/point.json",
+    "reads/C2a_eps1_N24/reports.json"
+   ]
+  },
+  "read/C2a_R5 eps=2 N=24": {
+   "t": "2026-12-01T10:35:07Z",
+   "files": [
+    "reads/C2a_R5_eps2_N24/fixed.json",
+    "reads/C2a_R5_eps2_N24/point.json",
+    "reads/C2a_R5_eps2_N24/reports.json"
+   ]
+  },
+  "read/C3R_R4 eps=2 N=24": {
+   "t": "2026-12-01T10:35:08Z",
+   "files": [
+    "reads/C3R_R4_eps2_N24/fixed.json",
+    "reads/C3R_R4_eps2_N24/point.json",
+    "reads/C3R_R4_eps2_N24/reports.json"
+   ]
+  },
+  "read/P5 eps=2 N=24": {
+   "t": "2026-12-01T10:35:09Z",
+   "files": [
+    "reads/P5_eps2_N24/fixed.json",
+    "reads/P5_eps2_N24/point.json",
+    "reads/P5_eps2_N24/reports.json"
+   ]
+  },
+  "read/C2a_R5 eps=1 N=24": {
+   "t": "2026-12-01T10:35:10Z",
+   "files": [
+    "reads/C2a_R5_eps1_N24/fixed.json",
+    "reads/C2a_R5_eps1_N24/point.json",
+    "reads/C2a_R5_eps1_N24/reports.json"
+   ]
+  },
+  "read/C3R_R4 eps=2 N=32": {
+   "t": "2026-12-01T10:35:11Z",
+   "files": [
+    "reads/C3R_R4_eps2_N32/fixed.json",
+    "reads/C3R_R4_eps2_N32/point.json",
+    "reads/C3R_R4_eps2_N32/reports.json"
+   ]
+  },
+  "read/C3R_R4 eps=1 N=24": {
+   "t": "2026-12-01T10:35:12Z",
+   "files": [
+    "reads/C3R_R4_eps1_N24/fixed.json",
+    "reads/C3R_R4_eps1_N24/point.json",
+    "reads/C3R_R4_eps1_N24/reports.json"
+   ]
+  },
+  "read/P5 eps=1 N=24": {
+   "t": "2026-12-01T10:35:13Z",
+   "files": [
+    "reads/P5_eps1_N24/fixed.json",
+    "reads/P5_eps1_N24/point.json",
+    "reads/P5_eps1_N24/reports.json"
+   ]
+  },
+  "read/C2b eps=2 N=16": {
+   "t": "2026-12-01T10:35:14Z",
+   "files": [
+    "reads/C2b_eps2_N16/fixed.json",
+    "reads/C2b_eps2_N16/point.json",
+    "reads/C2b_eps2_N16/reports.json"
+   ]
+  },
+  "read/C2b eps=1 N=16": {
+   "t": "2026-12-01T10:35:15Z",
+   "files": [
+    "reads/C2b_eps1_N16/fixed.json",
+    "reads/C2b_eps1_N16/point.json",
+    "reads/C2b_eps1_N16/reports.json"
+   ]
+  },
+  "read/C2b eps=2 N=24": {
+   "t": "2026-12-01T10:35:16Z",
+   "files": [
+    "reads/C2b_eps2_N24/fixed.json",
+    "reads/C2b_eps2_N24/point.json",
+    "reads/C2b_eps2_N24/reports.json"
+   ]
+  },
+  "read/T3_R4 eps=2 N=16": {
+   "t": "2026-12-01T10:35:17Z",
+   "files": [
+    "reads/T3_R4_eps2_N16/fixed.json",
+    "reads/T3_R4_eps2_N16/point.json",
+    "reads/T3_R4_eps2_N16/reports.json"
+   ]
+  },
+  "read/C3 eps=1 N=16": {
+   "t": "2026-12-01T10:35:18Z",
+   "files": [
+    "reads/C3_eps1_N16/fixed.json",
+    "reads/C3_eps1_N16/point.json",
+    "reads/C3_eps1_N16/reports.json"
+   ]
+  },
+  "read/C3 eps=2 N=24": {
+   "t": "2026-12-01T10:35:19Z",
+   "files": [
+    "reads/C3_eps2_N24/fixed.json",
+    "reads/C3_eps2_N24/point.json",
+    "reads/C3_eps2_N24/reports.json"
+   ]
+  },
+  "read/C2b eps=0.25 N=16": {
+   "t": "2026-12-01T10:35:20Z",
+   "files": [
+    "reads/C2b_eps0.25_N16/fixed.json",
+    "reads/C2b_eps0.25_N16/point.json",
+    "reads/C2b_eps0.25_N16/reports.json"
+   ]
+  },
+  "read/C3 eps=0.5 N=16": {
+   "t": "2026-12-01T10:35:21Z",
+   "files": [
+    "reads/C3_eps0.5_N16/fixed.json",
+    "reads/C3_eps0.5_N16/point.json",
+    "reads/C3_eps0.5_N16/reports.json"
+   ]
+  },
+  "read/C2a eps=2 N=16": {
+   "t": "2026-12-01T10:35:22Z",
+   "files": [
+    "reads/C2a_eps2_N16/fixed.json",
+    "reads/C2a_eps2_N16/point.json",
+    "reads/C2a_eps2_N16/reports.json"
+   ]
+  },
+  "read/C2a eps=1 N=16": {
+   "t": "2026-12-01T10:35:23Z",
+   "files": [
+    "reads/C2a_eps1_N16/fixed.json",
+    "reads/C2a_eps1_N16/point.json",
+    "reads/C2a_eps1_N16/reports.json"
+   ]
+  },
+  "read/C3 eps=0.25 N=16": {
+   "t": "2026-12-01T10:35:24Z",
+   "files": [
+    "reads/C3_eps0.25_N16/fixed.json",
+    "reads/C3_eps0.25_N16/point.json",
+    "reads/C3_eps0.25_N16/reports.json"
+   ]
+  },
+  "read/C2a_R5 eps=2 N=16": {
+   "t": "2026-12-01T10:35:25Z",
+   "files": [
+    "reads/C2a_R5_eps2_N16/fixed.json",
+    "reads/C2a_R5_eps2_N16/point.json",
+    "reads/C2a_R5_eps2_N16/reports.json"
+   ]
+  },
+  "read/C3R_R4 eps=2 N=16": {
+   "t": "2026-12-01T10:35:26Z",
+   "files": [
+    "reads/C3R_R4_eps2_N16/fixed.json",
+    "reads/C3R_R4_eps2_N16/point.json",
+    "reads/C3R_R4_eps2_N16/reports.json"
+   ]
+  },
+  "read/P5 eps=2 N=16": {
+   "t": "2026-12-01T10:35:28Z",
+   "files": [
+    "reads/P5_eps2_N16/fixed.json",
+    "reads/P5_eps2_N16/point.json",
+    "reads/P5_eps2_N16/reports.json"
+   ]
+  },
+  "read/C2a_R5 eps=1 N=16": {
+   "t": "2026-12-01T10:35:29Z",
+   "files": [
+    "reads/C2a_R5_eps1_N16/fixed.json",
+    "reads/C2a_R5_eps1_N16/point.json",
+    "reads/C2a_R5_eps1_N16/reports.json"
+   ]
+  },
+  "read/C3R_R4 eps=1 N=16": {
+   "t": "2026-12-01T10:35:30Z",
+   "files": [
+    "reads/C3R_R4_eps1_N16/fixed.json",
+    "reads/C3R_R4_eps1_N16/point.json",
+    "reads/C3R_R4_eps1_N16/reports.json"
+   ]
+  },
+  "read/P5 eps=1 N=16": {
+   "t": "2026-12-01T10:35:31Z",
+   "files": [
+    "reads/P5_eps1_N16/fixed.json",
+    "reads/P5_eps1_N16/point.json",
+    "reads/P5_eps1_N16/reports.json"
+   ]
+  },
+  "rigid/R1_rigid eps=2 N=16": {
+   "t": "2026-12-01T10:37:26Z",
+   "files": [
+    "rigid/R1_rigid_eps2_N16/reference.json",
+    "rigid/R1_rigid_eps2_N16/fixed.json",
+    "rigid/R1_rigid_eps2_N16/point.json",
+    "rigid/R1_rigid_eps2_N16/reports.json"
+   ]
+  },
+  "read/C2a_R5 eps=2 N=32": {
+   "t": "2026-12-01T10:37:27Z",
+   "files": [
+    "reads/C2a_R5_eps2_N32/fixed.json",
+    "reads/C2a_R5_eps2_N32/point.json",
+    "reads/C2a_R5_eps2_N32/reports.json"
+   ]
+  },
+  "read/P5 eps=2 N=32": {
+   "t": "2026-12-01T10:37:28Z",
+   "files": [
+    "reads/P5_eps2_N32/fixed.json",
+    "reads/P5_eps2_N32/point.json",
+    "reads/P5_eps2_N32/reports.json"
+   ]
+  },
+  "rigid/R3_rigid eps=0.5 N=16": {
+   "t": "2026-12-01T10:43:44Z",
+   "files": [
+    "rigid/R3_rigid_eps0.5_N16/reference.json",
+    "rigid/R3_rigid_eps0.5_N16/fixed.json",
+    "rigid/R3_rigid_eps0.5_N16/point.json",
+    "rigid/R3_rigid_eps0.5_N16/reports.json"
+   ]
+  },
+  "rigid/R3_rigid eps=2 N=16": {
+   "t": "2026-12-01T10:47:30Z",
+   "files": [
+    "rigid/R3_rigid_eps2_N16/reference.json",
+    "rigid/R3_rigid_eps2_N16/fixed.json",
+    "rigid/R3_rigid_eps2_N16/point.json",
+    "rigid/R3_rigid_eps2_N16/reports.json",
+    "rigid/R3_rigid_eps2_N16/arm.json"
+   ]
+  }
+ },
+ "items": [
+  [
+   "common",
+   "items/context_gates_c1_c2_common.json"
+  ],
+  [
+   "common",
+   "items/read_C3_eps2_N16_common.json"
+  ],
+  [
+   "common",
+   "items/read_T3_R4_eps1_N16_common.json"
+  ],
+  [
+   "common",
+   "items/context_gates_R1_R3_common.json"
+  ],
+  [
+   "common",
+   "items/context_gates_rigid_16_common.json"
+  ],
+  [
+   "common",
+   "items/arm_kick_common.json"
+  ],
+  [
+   "R4",
+   "items/read_C3_eps2_N16_slot_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_T3_R4_eps1_N16_slot_R4.json"
+  ],
+  [
+   "R2",
+   "items/context_R2_R2.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3_eps2_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_T3_R4_eps1_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/context_R4_R4.json"
+  ],
+  [
+   "R5",
+   "items/context_R5_R5.json"
+  ],
+  [
+   "R2",
+   "items/read_C2b_eps2_N32_R2.json"
+  ],
+  [
+   "R2",
+   "items/read_C2b_eps1_N24_R2.json"
+  ],
+  [
+   "R4",
+   "items/read_T3_R4_eps2_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C3_eps2_N32_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3_eps2_N32_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_T3_R4_eps2_N32_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C3_eps1_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_T3_R4_eps1_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_T3_R4_eps1_N24_R4.json"
+  ],
+  [
+   "R2",
+   "items/read_C2b_eps0.25_N24_R2.json"
+  ],
+  [
+   "R4",
+   "items/read_C3_eps0.5_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C2a_eps2_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C2a_eps2_N32_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C3_eps0.25_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C2a_eps1_N24_R4.json"
+  ],
+  [
+   "R5",
+   "items/read_C2a_R5_eps2_N24_R5.json"
+  ],
+  [
+   "R4",
+   "items/read_C3R_R4_eps2_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_P5_eps2_N24_R4.json"
+  ],
+  [
+   "R5",
+   "items/read_C2a_R5_eps1_N24_R5.json"
+  ],
+  [
+   "R4",
+   "items/read_C3R_R4_eps2_N32_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C3R_R4_eps1_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_P5_eps1_N24_R4.json"
+  ],
+  [
+   "R2",
+   "items/read_C2b_eps2_N16_R2.json"
+  ],
+  [
+   "R2",
+   "items/score_read_C2b_eps2_N16_R2.json"
+  ],
+  [
+   "R2",
+   "items/score_read_C2b_eps2_N32_R2.json"
+  ],
+  [
+   "R2",
+   "items/read_C2b_eps1_N16_R2.json"
+  ],
+  [
+   "R2",
+   "items/score_read_C2b_eps1_N16_R2.json"
+  ],
+  [
+   "R2",
+   "items/score_read_C2b_eps1_N24_R2.json"
+  ],
+  [
+   "R2",
+   "items/read_C2b_eps2_N24_R2.json"
+  ],
+  [
+   "R2",
+   "items/score_read_C2b_eps2_N24_R2.json"
+  ],
+  [
+   "R4",
+   "items/read_T3_R4_eps2_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_T3_R4_eps2_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_T3_R4_eps2_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_T3_R4_eps2_N32_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C3_eps1_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3_eps1_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3_eps1_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C3_eps2_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3_eps2_N24_R4.json"
+  ],
+  [
+   "R2",
+   "items/read_C2b_eps0.25_N16_R2.json"
+  ],
+  [
+   "R2",
+   "items/score_read_C2b_eps0.25_N16_R2.json"
+  ],
+  [
+   "R2",
+   "items/score_read_C2b_eps0.25_N24_R2.json"
+  ],
+  [
+   "R4",
+   "items/read_C3_eps0.5_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3_eps0.5_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3_eps0.5_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C2a_eps2_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C2a_eps2_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C2a_eps2_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C2a_eps2_N32_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C2a_eps1_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C2a_eps1_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C2a_eps1_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_C3_eps0.25_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3_eps0.25_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3_eps0.25_N24_R4.json"
+  ],
+  [
+   "R5",
+   "items/read_C2a_R5_eps2_N16_R5.json"
+  ],
+  [
+   "R5",
+   "items/score_read_C2a_R5_eps2_N16_R5.json"
+  ],
+  [
+   "R5",
+   "items/score_read_C2a_R5_eps2_N24_R5.json"
+  ],
+  [
+   "R4",
+   "items/read_C3R_R4_eps2_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3R_R4_eps2_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3R_R4_eps2_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3R_R4_eps2_N32_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_P5_eps2_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_P5_eps2_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_P5_eps2_N24_R4.json"
+  ],
+  [
+   "R5",
+   "items/read_C2a_R5_eps1_N16_R5.json"
+  ],
+  [
+   "R5",
+   "items/score_read_C2a_R5_eps1_N16_R5.json"
+  ],
+  [
+   "R5",
+   "items/score_read_C2a_R5_eps1_N24_R5.json"
+  ],
+  [
+   "R4",
+   "items/read_C3R_R4_eps1_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3R_R4_eps1_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_C3R_R4_eps1_N24_R4.json"
+  ],
+  [
+   "R4",
+   "items/read_P5_eps1_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_P5_eps1_N16_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_P5_eps1_N24_R4.json"
+  ],
+  [
+   "R5",
+   "items/read_C2a_R5_eps2_N32_R5.json"
+  ],
+  [
+   "R5",
+   "items/score_read_C2a_R5_eps2_N32_R5.json"
+  ],
+  [
+   "R4",
+   "items/read_P5_eps2_N32_R4.json"
+  ],
+  [
+   "R4",
+   "items/score_read_P5_eps2_N32_R4.json"
+  ]
+ ],
+ "gate": {
+  "file": "GATE.json",
+  "sha256": "dbb919c95fb66bf105c0843ed3bf674488cf216b21bceefc17062af07f90f508"
+ },
+ "stops": [],
+ "events": [
+  {
+   "t": "2026-12-01T10:24:06Z",
+   "event": "development run started: 6 contexts, 41 reads, 4 jobs"
+  },
+  {
+   "t": "2026-12-01T10:24:07Z",
+   "event": "continuum/16/R1/5: started"
+  },
+  {
+   "t": "2026-12-01T10:24:07Z",
+   "event": "continuum/16/R3/5: started"
+  },
+  {
+   "t": "2026-12-01T10:24:07Z",
+   "event": "continuum/16/R1/4: started"
+  },
+  {
+   "t": "2026-12-01T10:24:07Z",
+   "event": "continuum/16/R3/4: started"
+  },
+  {
+   "t": "2026-12-01T10:25:43Z",
+   "event": "continuum/16/R1/4: done"
+  },
+  {
+   "t": "2026-12-01T10:25:43Z",
+   "event": "continuum/16/R1/3: started"
+  },
+  {
+   "t": "2026-12-01T10:26:30Z",
+   "event": "continuum/16/R3/4: done"
+  },
+  {
+   "t": "2026-12-01T10:26:30Z",
+   "event": "continuum/16/R3/3: started"
+  },
+  {
+   "t": "2026-12-01T10:26:32Z",
+   "event": "continuum/16/R1/3: done"
+  },
+  {
+   "t": "2026-12-01T10:26:32Z",
+   "event": "continuum/16/R1/2: started"
+  },
+  {
+   "t": "2026-12-01T10:26:58Z",
+   "event": "continuum/16/R1/2: done"
+  },
+  {
+   "t": "2026-12-01T10:26:58Z",
+   "event": "continuum/16/R3/2: started"
+  },
+  {
+   "t": "2026-12-01T10:27:19Z",
+   "event": "continuum/16/R1/5: done"
+  },
+  {
+   "t": "2026-12-01T10:27:19Z",
+   "event": "continuum/16/R1/1: started"
+  },
+  {
+   "t": "2026-12-01T10:27:34Z",
+   "event": "continuum/16/R1/1: done"
+  },
+  {
+   "t": "2026-12-01T10:27:34Z",
+   "event": "continuum/16/R3/1: started"
+  },
+  {
+   "t": "2026-12-01T10:27:38Z",
+   "event": "continuum/16/R3/2: done"
+  },
+  {
+   "t": "2026-12-01T10:27:38Z",
+   "event": "continuum/16/R1/0: started"
+  },
+  {
+   "t": "2026-12-01T10:27:42Z",
+   "event": "continuum/16/R3/3: done"
+  },
+  {
+   "t": "2026-12-01T10:27:42Z",
+   "event": "continuum/16/R3/0: started"
+  },
+  {
+   "t": "2026-12-01T10:27:46Z",
+   "event": "continuum/16/R1/0: done"
+  },
+  {
+   "t": "2026-12-01T10:27:46Z",
+   "event": "context/gates_R1_R3: started"
+  },
+  {
+   "t": "2026-12-01T10:27:53Z",
+   "event": "continuum/16/R3/0: done"
+  },
+  {
+   "t": "2026-12-01T10:27:53Z",
+   "event": "context/gates_c1_c2: started"
+  },
+  {
+   "t": "2026-12-01T10:27:55Z",
+   "event": "context/gates_c1_c2: done"
+  },
+  {
+   "t": "2026-12-01T10:27:55Z",
+   "event": "read/C3 eps=2 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:27:56Z",
+   "event": "continuum/16/R3/1: done"
+  },
+  {
+   "t": "2026-12-01T10:27:56Z",
+   "event": "read/C3 eps=2 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:27:56Z",
+   "event": "read/T3_R4 eps=1 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:27:56Z",
+   "event": "rigid/R1_rigid eps=0.5 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:27:58Z",
+   "event": "read/T3_R4 eps=1 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:27:58Z",
+   "event": "rigid/R1_rigid eps=2 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:28:19Z",
+   "event": "context/gates_R1_R3: done"
+  },
+  {
+   "t": "2026-12-01T10:28:19Z",
+   "event": "rigid/R3_rigid eps=0.5 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:29:01Z",
+   "event": "continuum/16/R3/5: done"
+  },
+  {
+   "t": "2026-12-01T10:29:01Z",
+   "event": "context/gates_rigid_16: started"
+  },
+  {
+   "t": "2026-12-01T10:29:04Z",
+   "event": "rigid/R1_rigid eps=0.5 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:29:04Z",
+   "event": "rigid/R3_rigid eps=2 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:29:48Z",
+   "event": "rigid/R1_rigid eps=2 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:29:48Z",
+   "event": "rigid/R1_rigid eps=0.5 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:31:44Z",
+   "event": "rigid/R3_rigid eps=0.5 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:31:44Z",
+   "event": "rigid/R1_rigid eps=2 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:33:40Z",
+   "event": "rigid/R1_rigid eps=0.5 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:33:40Z",
+   "event": "rigid/R3_rigid eps=0.5 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:34:14Z",
+   "event": "context/gates_rigid_16: done"
+  },
+  {
+   "t": "2026-12-01T10:34:14Z",
+   "event": "arm/kick: started"
+  },
+  {
+   "t": "2026-12-01T10:34:15Z",
+   "event": "rigid/R3_rigid eps=2 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:34:15Z",
+   "event": "rigid/R3_rigid eps=2 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:34:17Z",
+   "event": "arm/kick: done"
+  },
+  {
+   "t": "2026-12-01T10:34:17Z",
+   "event": "gate record written: the common gates passed"
+  },
+  {
+   "t": "2026-12-01T10:34:17Z",
+   "event": "context/R2: started"
+  },
+  {
+   "t": "2026-12-01T10:34:24Z",
+   "event": "context/R2: done"
+  },
+  {
+   "t": "2026-12-01T10:34:24Z",
+   "event": "context/R4: started"
+  },
+  {
+   "t": "2026-12-01T10:34:36Z",
+   "event": "context/R4: done"
+  },
+  {
+   "t": "2026-12-01T10:34:36Z",
+   "event": "context/R5: started"
+  },
+  {
+   "t": "2026-12-01T10:34:53Z",
+   "event": "context/R5: done"
+  },
+  {
+   "t": "2026-12-01T10:34:53Z",
+   "event": "read/C2b eps=2 N=32: started"
+  },
+  {
+   "t": "2026-12-01T10:34:54Z",
+   "event": "read/C2b eps=2 N=32: done"
+  },
+  {
+   "t": "2026-12-01T10:34:54Z",
+   "event": "read/C2b eps=1 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:34:55Z",
+   "event": "read/C2b eps=1 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:34:55Z",
+   "event": "read/T3_R4 eps=2 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:34:56Z",
+   "event": "read/T3_R4 eps=2 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:34:56Z",
+   "event": "read/C3 eps=2 N=32: started"
+  },
+  {
+   "t": "2026-12-01T10:34:57Z",
+   "event": "read/C3 eps=2 N=32: done"
+  },
+  {
+   "t": "2026-12-01T10:34:57Z",
+   "event": "read/T3_R4 eps=2 N=32: started"
+  },
+  {
+   "t": "2026-12-01T10:34:58Z",
+   "event": "read/T3_R4 eps=2 N=32: done"
+  },
+  {
+   "t": "2026-12-01T10:34:58Z",
+   "event": "read/C3 eps=1 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:34:59Z",
+   "event": "read/C3 eps=1 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:34:59Z",
+   "event": "read/T3_R4 eps=1 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:00Z",
+   "event": "read/T3_R4 eps=1 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:00Z",
+   "event": "read/C2b eps=0.25 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:01Z",
+   "event": "read/C2b eps=0.25 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:01Z",
+   "event": "read/C3 eps=0.5 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:02Z",
+   "event": "read/C3 eps=0.5 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:02Z",
+   "event": "read/C2a eps=2 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:03Z",
+   "event": "read/C2a eps=2 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:03Z",
+   "event": "read/C2a eps=2 N=32: started"
+  },
+  {
+   "t": "2026-12-01T10:35:04Z",
+   "event": "read/C2a eps=2 N=32: done"
+  },
+  {
+   "t": "2026-12-01T10:35:04Z",
+   "event": "read/C3 eps=0.25 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:05Z",
+   "event": "read/C3 eps=0.25 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:05Z",
+   "event": "read/C2a eps=1 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:06Z",
+   "event": "read/C2a eps=1 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:06Z",
+   "event": "read/C2a_R5 eps=2 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:07Z",
+   "event": "read/C2a_R5 eps=2 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:07Z",
+   "event": "read/C3R_R4 eps=2 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:08Z",
+   "event": "read/C3R_R4 eps=2 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:08Z",
+   "event": "read/P5 eps=2 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:09Z",
+   "event": "read/P5 eps=2 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:09Z",
+   "event": "read/C2a_R5 eps=1 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:10Z",
+   "event": "read/C2a_R5 eps=1 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:10Z",
+   "event": "read/C3R_R4 eps=2 N=32: started"
+  },
+  {
+   "t": "2026-12-01T10:35:11Z",
+   "event": "read/C3R_R4 eps=2 N=32: done"
+  },
+  {
+   "t": "2026-12-01T10:35:11Z",
+   "event": "read/C3R_R4 eps=1 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:12Z",
+   "event": "read/C3R_R4 eps=1 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:12Z",
+   "event": "read/P5 eps=1 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:13Z",
+   "event": "read/P5 eps=1 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:13Z",
+   "event": "read/C2b eps=2 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:14Z",
+   "event": "read/C2b eps=2 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:14Z",
+   "event": "read/C2b eps=1 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:15Z",
+   "event": "read/C2b eps=1 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:15Z",
+   "event": "read/C2b eps=2 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:16Z",
+   "event": "read/C2b eps=2 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:16Z",
+   "event": "read/T3_R4 eps=2 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:17Z",
+   "event": "read/T3_R4 eps=2 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:17Z",
+   "event": "read/C3 eps=1 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:18Z",
+   "event": "read/C3 eps=1 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:18Z",
+   "event": "read/C3 eps=2 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:35:19Z",
+   "event": "read/C3 eps=2 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:35:19Z",
+   "event": "read/C2b eps=0.25 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:20Z",
+   "event": "read/C2b eps=0.25 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:20Z",
+   "event": "read/C3 eps=0.5 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:21Z",
+   "event": "read/C3 eps=0.5 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:21Z",
+   "event": "read/C2a eps=2 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:22Z",
+   "event": "read/C2a eps=2 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:22Z",
+   "event": "read/C2a eps=1 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:23Z",
+   "event": "read/C2a eps=1 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:23Z",
+   "event": "read/C3 eps=0.25 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:24Z",
+   "event": "read/C3 eps=0.25 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:24Z",
+   "event": "read/C2a_R5 eps=2 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:25Z",
+   "event": "read/C2a_R5 eps=2 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:25Z",
+   "event": "read/C3R_R4 eps=2 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:27Z",
+   "event": "read/C3R_R4 eps=2 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:27Z",
+   "event": "read/P5 eps=2 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:28Z",
+   "event": "read/P5 eps=2 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:28Z",
+   "event": "read/C2a_R5 eps=1 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:29Z",
+   "event": "read/C2a_R5 eps=1 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:29Z",
+   "event": "read/C3R_R4 eps=1 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:30Z",
+   "event": "read/C3R_R4 eps=1 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:35:30Z",
+   "event": "read/P5 eps=1 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:35:31Z",
+   "event": "read/P5 eps=1 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:37:26Z",
+   "event": "rigid/R1_rigid eps=2 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:37:26Z",
+   "event": "read/C2a_R5 eps=2 N=32: started"
+  },
+  {
+   "t": "2026-12-01T10:37:27Z",
+   "event": "read/C2a_R5 eps=2 N=32: done"
+  },
+  {
+   "t": "2026-12-01T10:37:27Z",
+   "event": "read/P5 eps=2 N=32: started"
+  },
+  {
+   "t": "2026-12-01T10:37:28Z",
+   "event": "read/P5 eps=2 N=32: done"
+  },
+  {
+   "t": "2026-12-01T10:43:44Z",
+   "event": "rigid/R3_rigid eps=0.5 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:47:30Z",
+   "event": "rigid/R3_rigid eps=2 N=16: done"
+  }
+ ],
+ "scored": {
+  "C3 eps=2 N=16": "scores/C3_eps2_N16.json",
+  "T3_R4 eps=1 N=16": "scores/T3_R4_eps1_N16.json",
+  "C3 eps=2 N=32": "scores/C3_eps2_N32.json",
+  "T3_R4 eps=1 N=24": "scores/T3_R4_eps1_N24.json",
+  "C2b eps=2 N=16": "scores/C2b_eps2_N16.json",
+  "C2b eps=2 N=32": "scores/C2b_eps2_N32.json",
+  "C2b eps=1 N=16": "scores/C2b_eps1_N16.json",
+  "C2b eps=1 N=24": "scores/C2b_eps1_N24.json",
+  "C2b eps=2 N=24": "scores/C2b_eps2_N24.json",
+  "T3_R4 eps=2 N=16": "scores/T3_R4_eps2_N16.json",
+  "T3_R4 eps=2 N=24": "scores/T3_R4_eps2_N24.json",
+  "T3_R4 eps=2 N=32": "scores/T3_R4_eps2_N32.json",
+  "C3 eps=1 N=16": "scores/C3_eps1_N16.json",
+  "C3 eps=1 N=24": "scores/C3_eps1_N24.json",
+  "C3 eps=2 N=24": "scores/C3_eps2_N24.json",
+  "C2b eps=0.25 N=16": "scores/C2b_eps0.25_N16.json",
+  "C2b eps=0.25 N=24": "scores/C2b_eps0.25_N24.json",
+  "C3 eps=0.5 N=16": "scores/C3_eps0.5_N16.json",
+  "C3 eps=0.5 N=24": "scores/C3_eps0.5_N24.json",
+  "C2a eps=2 N=16": "scores/C2a_eps2_N16.json",
+  "C2a eps=2 N=24": "scores/C2a_eps2_N24.json",
+  "C2a eps=2 N=32": "scores/C2a_eps2_N32.json",
+  "C2a eps=1 N=16": "scores/C2a_eps1_N16.json",
+  "C2a eps=1 N=24": "scores/C2a_eps1_N24.json",
+  "C3 eps=0.25 N=16": "scores/C3_eps0.25_N16.json",
+  "C3 eps=0.25 N=24": "scores/C3_eps0.25_N24.json",
+  "C2a_R5 eps=2 N=16": "scores/C2a_R5_eps2_N16.json",
+  "C2a_R5 eps=2 N=24": "scores/C2a_R5_eps2_N24.json",
+  "C3R_R4 eps=2 N=16": "scores/C3R_R4_eps2_N16.json",
+  "C3R_R4 eps=2 N=24": "scores/C3R_R4_eps2_N24.json",
+  "C3R_R4 eps=2 N=32": "scores/C3R_R4_eps2_N32.json",
+  "P5 eps=2 N=16": "scores/P5_eps2_N16.json",
+  "P5 eps=2 N=24": "scores/P5_eps2_N24.json",
+  "C2a_R5 eps=1 N=16": "scores/C2a_R5_eps1_N16.json",
+  "C2a_R5 eps=1 N=24": "scores/C2a_R5_eps1_N24.json",
+  "C3R_R4 eps=1 N=16": "scores/C3R_R4_eps1_N16.json",
+  "C3R_R4 eps=1 N=24": "scores/C3R_R4_eps1_N24.json",
+  "P5 eps=1 N=16": "scores/P5_eps1_N16.json",
+  "P5 eps=1 N=24": "scores/P5_eps1_N24.json",
+  "C2a_R5 eps=2 N=32": "scores/C2a_R5_eps2_N32.json",
+  "P5 eps=2 N=32": "scores/P5_eps2_N32.json"
+ },
+ "deferred": {
+  "read/C3 eps=2 N=16": {
+   "R4": [
+    {
+     "check": "step 1",
+     "where": "C3 eps=2 N=16",
+     "passed": true,
+     "why": "a stand-in: no member is continued or evolved before the freeze"
+    },
+    {
+     "check": "control 1 at the member",
+     "where": "C3 eps=2 N=16",
+     "passed": true,
+     "why": "worst normalized discrepancy 1e-14"
+    },
+    {
+     "check": "control 7 at the member",
+     "where": "C3 eps=2 N=16",
+     "passed": true,
+     "why": "worst drift 1e-12 against its ceiling 1e-10"
+    },
+    {
+     "check": "Verlet's cross-check",
+     "where": "C3 eps=2 N=16",
+     "passed": true,
+     "scored": false,
+     "why": "reported, unscored"
+    }
+   ]
+  },
+  "read/T3_R4 eps=1 N=16": {
+   "R4": [
+    {
+     "check": "step 1",
+     "where": "T3_R4 eps=1 N=16",
+     "passed": true,
+     "why": "a stand-in: no member is continued or evolved before the freeze"
+    },
+    {
+     "check": "control 1 at the member",
+     "where": "T3_R4 eps=1 N=16",
+     "passed": true,
+     "why": "worst normalized discrepancy 1e-14"
+    },
+    {
+     "check": "control 7 at the member",
+     "where": "T3_R4 eps=1 N=16",
+     "passed": true,
+     "why": "worst drift 1e-12 against its ceiling 1e-10"
+    },
+    {
+     "check": "Verlet's cross-check",
+     "where": "T3_R4 eps=1 N=16",
+     "passed": true,
+     "scored": false,
+     "why": "reported, unscored"
+    }
+   ]
+  }
+ },
+ "deferred_done": true,
+ "verdict": "VERDICT.json",
+ "transcript": "driver.out"
+}

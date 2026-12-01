@@ -1,0 +1,15 @@
+{
+ "arm": "krein",
+ "red": true,
+ "flipped": [
+  [
+   -1,
+   true
+  ],
+  [
+   -1,
+   true
+  ]
+ ],
+ "why": "(R3) refuses the flipped form at groups [0, 1]"
+}

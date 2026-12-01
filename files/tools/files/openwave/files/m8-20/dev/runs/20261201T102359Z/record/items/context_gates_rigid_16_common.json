@@ -1,0 +1,28 @@
+[
+ {
+  "check": "control 5",
+  "where": "gates_rigid_16",
+  "passed": true,
+  "why": "passed"
+ },
+ {
+  "check": "control 6",
+  "where": "gates_rigid_16",
+  "passed": true,
+  "why": "passed"
+ },
+ {
+  "check": "control 9",
+  "where": "gates_rigid_16",
+  "passed": true,
+  "why": "passed",
+  "on_allowance": [
+   {
+    "slot": "R3",
+    "N": 16,
+    "step": 5,
+    "h": 0.002468916302825977
+   }
+  ]
+ }
+]

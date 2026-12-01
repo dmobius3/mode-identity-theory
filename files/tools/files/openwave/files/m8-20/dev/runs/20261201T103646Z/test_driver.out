@@ -1,0 +1,40 @@
+PASS  the green parent: every slot QUALIFIED on stand-ins that pass: QUALIFIED in R1, R2, R3, R4, R5.
+PASS  a development run's verdict marked so, in VERDICT.json and the transcript: verdict of a development run, on development inputs: QUALIFIED in R1, R2, R3, R4, R5.
+PASS  THE RUN's order: the gate tasks, the two unmutated reads among them, before the gate record; every slot's task after it: the gate record at event 63, the first slot task at 64
+PASS  integration 1: the obligations, from the frozen schedule and never from the run: {'common': 16, 'R2': 33, 'R4': 121, 'R5': 25}
+PASS  integration 1: a read the run left out is still owed, and its slot is not complete: {'verdict': 'NOT QUALIFIED', 'check': 'its reads', 'where': 'not complete'}
+PASS  integration 2: every reference, by loader.reference at every read, written before any task started: 41 references, the run started at event 0, the first task at 1
+PASS  integration 3: each point's h0, fixed before its evolution and passed apart: a record whose h0 differs fails its read: the record: its h0, 0.01001, is not the 0.01 fixed before its evolution
+PASS  integration 3: read_state writes fixed.json, h0 among it, before its first evolution; read_member evolves nothing before it hands its state to read_state: by their source, line order
+PASS  integration 4: the N = 16 dependency is its recorded score, read from its file: the score at scores/C3_eps1_N16.json
+PASS  integration 4: a dependency score that differs from its logged SHA-256 is refused: scores/C3_eps1_N16.json differs from the SHA-256 the run logged
+PASS  integration 4: and a resume over it is refused, never rebuilt: the run does not resume: scores/C3_eps1_N16.json differs from the SHA-256 it logged
+PASS  integration 5: each result routed to its own slot: a read failed in R2, which R4 and R5 do not inherit: QUALIFIED in R1, R3, R4, R5. NOT QUALIFIED in R2 (read, C2b eps=0.25 N=16).
+PASS  integration 6: the recorded outcomes, unchanged on a resume: the items reloaded, no finished task run again: 72 tasks done before the interruption, 206 items kept; rerun []; QUALIFIED in R1, R2, R3, R4, R5.
+PASS  integration 7: control 9's allowance-only steps reach its item, the gate record and the verdict, with slot, cutoff and step: 3 steps
+PASS  integration 7: and through a resume: 3 steps after the resume
+PASS  integration 7: a row beyond both lines takes the same path: its item fails, its steps kept, and the run stops: The run stopped at a common gate. NOT QUALIFIED in R1 (control 9, gates_rigid_24); R2 (control 9, gates_rigid_24); R3 (control 9, gates_rigid_24); R4 (control 9, gates_rigid_24); R5 (control 9, gates_rigid_24).
+PASS  the stops: a common gate fails, the run stops, every slot NOT QUALIFIED with it named, and no slot runs: The run stopped at a common gate. NOT QUALIFIED in R1 (control 4, gates_R1_R3); R2 (control 4, gates_R1_R3); R3 (control 4, gates_R1_R3); R4 (control 4, gates_R1_R3); R5 (control 4, gates_R1_R3).
+PASS  the stops: a slot's control fails: that slot NOT QUALIFIED, its reads never run; the other slots qualify: QUALIFIED in R1, R3, R4, R5. NOT QUALIFIED in R2 (control 3, R2).
+PASS  the stops: a slot's read fails: that slot's reads not yet started do not run, and the others go on: C2a_R5 eps=2 N=16 failed: 4 of 5 R5 reads ran, 1 not run
+PASS  the stops: control 1 at a member fails during the slots: the run stops, every slot NOT QUALIFIED, those read included: The run stopped at a common gate. NOT QUALIFIED in R1 (control 1 at the member, C2a eps=1 N=24); R2 (control 1 at the member, C2a eps=1 N=24); R3 (control 1 at the member, C2a eps=1 N=24); R4 (control 1 at the member, C2a eps=1 N=24); R5 (control 1 at the member, C2a eps=1 N=24).
+PASS  step 1's failure, an item of its own named in the verdict, apart from the time arm's checks: {'verdict': 'NOT QUALIFIED', 'check': 'step 1', 'where': 'C2b eps=1 N=16'}
+PASS  the arms: the broken pair left green stops the run as at a common gate: The run stopped at a common gate. NOT QUALIFIED in R1 (arm: the broken pair, C3 eps=2 N=16); R2 (arm: the broken pair, C3 eps=2 N=16); R3 (arm: the broken pair, C3 eps=2 N=16); R4 (arm: the broken pair, C3 eps=2 N=16); R5 (arm: the broken pair, C3 eps=2 N=16).
+PASS  the arms: the kick left green stops the run: The run stopped at a common gate. NOT QUALIFIED in R1 (arm: the kick at half its factor, R1 N=16); R2 (arm: the kick at half its factor, R1 N=16); R3 (arm: the kick at half its factor, R1 N=16); R4 (arm: the kick at half its factor, R1 N=16); R5 (arm: the kick at half its factor, R1 N=16).
+PASS  the arms: an unmutated read that does not complete leaves its arm failed, and the run stops: The run stopped at a common gate. NOT QUALIFIED in R1 (arm: the Krein form flipped, T3_R4 eps=1 N=16); R2 (arm: the Krein form flipped, T3_R4 eps=1 N=16); R3 (arm: the Krein form flipped, T3_R4 eps=1 N=16); R4 (arm: the Krein form flipped, T3_R4 eps=1 N=16); R5 (arm: the Krein form flipped, T3_R4 eps=1 N=16).
+PASS  a task's own exception is a harness error: the run stops with it recorded, every slot NOT QUALIFIED, and a resume is refused: read/C3 eps=1 N=16: a harness error, RuntimeError: a planted harness error; resume: PermissionError("a resume past a recorded stop: {'t': '2026-12-01T10:37:39Z', 'stop': 'read/C3 eps=1 N=16: a harness error, RuntimeError
+PASS  the two unmutated reads: run with the gates, before the gate record, kept, and scored with R4 once the gates pass: their items in ['R4', 'common']
+PASS  the two unmutated reads: not repeated on a resume once recorded: 11 calls on the resume, none of them the two reads
+PASS  the gate record's flag: a slot's read before the gate record is refused; an unmutated read the arms follow proceeds: C2b eps=2 N=24: refused True; C3 eps=2 N=16: refused False
+PASS  the gate record's file: a GATE.json that differs from its logged SHA-256 refuses every slot's read: GATE.json differs from the SHA-256 the run logged
+PASS  the jobs: two spawned jobs run the schedule to the same verdict, each task in a fresh process: 15 tasks started beside another; QUALIFIED in R1, R2, R3, R4, R5.
+PASS  the jobs: no read starts beside another beyond the memory budget: 0 reads overlapped
+PASS  the registered path, on a frozen tree and the stand-ins: every slot QUALIFIED, the freeze checked again in every job, its verdict the registered run's: guard.frozen called 74 times for 73 tasks
+PASS  the published block: a block whose SHA-256 is not the one given, and one whose pins are not the tree's, refused before anything runs: FREEZE_BLOCK.md is not the published freeze block: its SHA-256 differs from the one given; the freeze block's pins or FROZEN.json differ from the tree's
+PASS  the seeds apart at every draw: a development seed refused in the registered run, by a read and by a control: the registered run takes the registered seed alone; the registered run takes the registered seed alone
+PASS  a resume on a changed tree is refused, by the freeze before the log is read: the running tree differs from the frozen manifest
+PASS  run_dev's development tasks: each run and its output logged with its SHA-256; the gate record written before they start, so it waits for none; no item from them, the verdict the parent's: gate record at event 63, the notes at [148, 150]
+PASS  a development task of the gates' phase, and one with a task's id, refused before anything runs: a development task is of the 'dev' phase, with an id of its own; a development task is of the 'dev' phase, with an id of its own
+PASS  the context task: qcontrols.run_context given the floors whole and told to stop on failure; it takes the rigid cutoff's table from them once, and twice is refused: 1 call; taken twice: KeyError '16'
+PASS  the loaded modules: each held to the manifest, the instrument or the seeds; one from outside the freeze, a sourceless compiled file, and one the tree holds changed, each refused: 28 held; a module loaded from outside the freeze: framework/files/wor; a sourceless compiled module is loaded: tools/files/openwave; a loaded module differs from the freeze: member.py
+39 of 39 checks pass

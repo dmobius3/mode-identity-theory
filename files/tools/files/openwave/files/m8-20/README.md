@@ -38,10 +38,12 @@ The code that qualifies the time arm, the prototype's `timearm.py` and `fftcubic
 - `pin_manifest.py`, `write_guard.py` and `freeze_block.py`: the freeze, each file written once: the manifest's pin before the go, `FROZEN.json` and its pin after it, and the freeze block (`DRIVER_PLAN.md`, item 9).
 - `test_guard.py`: the guard's and the freeze's refusals, each beside its green parent and under `python -O` too, and the seeds' scheme.
 - `test_constants.py`: every constant: FROZEN VALUES against the code and a test `FROZEN.json`, and every numeric literal of the qualification's code on a list with its reason (the terms' test 5).
-- `test_imports.py`: every import: each file the freeze's tools load, and the seeds as the member path loads them, in the manifest and named in the freeze block (the terms' test 6).
+- `test_imports.py`: every import: each file the driver and the freeze's tools load, and the seeds as the member path loads them, in the manifest and named in the freeze block (the terms' test 6).
+- `driver.py`: the registered run: the freeze checked before anything runs and again in every job, before and after its task, the schedule and what the run owes from the frozen code, THE RUN's order with its gate record, each member's read and the arms, the items, the stops and the verdict, every output written once and logged with its SHA-256, the resume and the finalization, and one to four single-thread jobs (`DRIVER_PLAN.md`, items 6 and 10).
+- `test_driver.py`: the driver on stand-ins: the terms' test 4 through the driver, its stops, resume and finalization at each boundary its review found, the driver's integration tests, and the guard's tests that need the driver; and the read's steps 2 to 8 on fakes of `member.py`'s calls.
 - `DRIVER_PLAN.md`: the plan for the driver, the guard, the freeze and the tests before the freeze, which the code follows.
 - `dev/`: the development runs so far, on synthetic systems, on the stored records, and on the rigid families at points the terms leave unregistered. They never run a member the terms read (`DEVLOG.md`, entry 1). They run no point the terms register with the cubic on, but for entry 25's smoke at `‖φ‖² = 1` and `N = 12`, which lay outside the terms' rule (entries 26 and 28).
-- `dev/runs/`: each logged run's outputs, under the time it started. Five outputs whose tracebacks name local paths stay out of the repository; `DEVLOG.md` keeps their SHA-256s (entries 4, 6, 18 and 24).
+- `dev/runs/`: each logged run's outputs, under the time it started. Seven outputs stay out of the repository, six whose tracebacks name local paths and one that names an application; `DEVLOG.md` keeps their SHA-256s (entries 4, 6, 18, 24, 60 and 61).
 - `dev/entry4_as_run/`: entry 4's two scripts, rebuilt as they ran (`DEVLOG.md`, entry 6).
 - `dev/entry10_as_run/`: entry 10's two earlier smoke scripts, rebuilt as they ran (`DEVLOG.md`, entry 12).
 - `dev/entry15_as_run/`: entry 15's first script, as it ran, and the two files it names, kept (`DEVLOG.md`, entry 17).
@@ -59,6 +61,12 @@ The code that qualifies the time arm, the prototype's `timearm.py` and `fftcubic
 - `dev/entry49_as_run/`: the `member.py`, `readcore.py`, `test_read.py` and `DRIVER_PLAN.md` entry 49 names, kept (`DEVLOG.md`, entry 51).
 - `dev/entry54_as_run/`: the `guard.py`, `pin_manifest.py`, `write_guard.py`, `test_guard.py` and `DRIVER_PLAN.md` entry 54 names, kept (`DEVLOG.md`, entry 56).
 - `dev/entry56_as_run/`: the `guard.py`, `pin_manifest.py`, `test_guard.py` and `DRIVER_PLAN.md` entry 56 names, kept (`DEVLOG.md`, entry 58).
+- `dev/entry59_as_run/`: the `DRIVER_PLAN.md` entry 59 names, kept (`DEVLOG.md`, entry 60).
+- `dev/entry60_as_run/`: the `driver.py` and `dev/dev_plumbing.py` entry 60's first plumbing pass ran, kept (`DEVLOG.md`, entry 60).
+- `dev/entry61_as_run/`: the `dev/dev_timing_jobs.py` entry 61's first start ran, rebuilt as it ran (`DEVLOG.md`, entry 61).
+- `dev/entry62_as_run/`: the `driver.py`, `test_driver.py`, `test_constants.py` and `DRIVER_PLAN.md` entry 62's review packet carried, kept (`DEVLOG.md`, entry 63).
+- `dev/entry63_as_run/`: the `driver.py`, `test_driver.py`, `test_constants.py` and `DRIVER_PLAN.md` entry 63 names, the second review packet's, kept (`DEVLOG.md`, entry 65).
+- `dev/entry65_as_run/`: the `DRIVER_PLAN.md` entry 65 names, its fourteenth version, kept (`DEVLOG.md`, entry 67).
 
 ## Notes
 

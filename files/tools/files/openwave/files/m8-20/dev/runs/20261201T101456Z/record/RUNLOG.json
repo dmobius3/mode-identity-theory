@@ -1,0 +1,429 @@
+{
+ "started": "2026-12-01T10:15:03Z",
+ "registered": false,
+ "manifest_sha256": null,
+ "block_sha256": null,
+ "outputs": {
+  "SCHEDULE.json": "d4ce998a1abd8c91e9abd8b573ce84bc812251d0913f737c0c399f002901feaf",
+  "OWED.json": "cf9b2cf7164430e61905f8740b8d8d6db4f1e73b4211878c269b1d905b6564c2",
+  "REFERENCES.json": "7dc710769568a3c8648a84ee048a9209a965f5bedee06b13c74632d4d8a3c94f",
+  "continuum/16/R1_4/continuum.json": "b07ba0bf9de431b81d731075cb2304a7067bb629b15ee6f0cf8bbd06a12e7abc",
+  "continuum/16/R3_4/continuum.json": "4d2c9dcb062d0fae7fa282c47776359274b8b1fe5e6cf67609cfe81e18b041bd",
+  "continuum/16/R1_3/continuum.json": "efc4587cd0caccdbdec175b99e3098349fa0ee76d6e2f906b3fa21c3953903e7",
+  "continuum/16/R1_2/continuum.json": "e6b33bf4cc037d19c235261627721e9dec6ae06370cdfa29bda82b5b41978818",
+  "continuum/16/R1_5/continuum.json": "d4244dd1941ce9d3bfb4dce2beb487355636d3d74fd0012013aa3580eecd845c",
+  "continuum/16/R1_1/continuum.json": "e4e5e886bb9fca1cb6c4e4cbb79c376a86c184506ae371aecf5a06dc190abcd3",
+  "continuum/16/R3_2/continuum.json": "02e205925e63c318e0c7d5d0c54f8bdac0ba6402e278fb8dd8a139d1b49ae848",
+  "continuum/16/R3_3/continuum.json": "e754da49b12943f3a9fb697e8e72c5cdc8c8eec42f0bef079281e1f9a364fa6b",
+  "continuum/16/R1_0/continuum.json": "eb5b08a32ddb058a40506075712ff443dca3128a3f9095690ab1cfa16578b063",
+  "continuum/16/R3_1/continuum.json": "5655d32a29184b87ec0e5d819faf102ef9996c106e6ac561bc594fa1cafe322a",
+  "contexts/gates_c1_c2/01_c1.json": "d115ae1688209efe250dc1f81c090d0ae795b753f31a9a923ddf703d380b62a8",
+  "contexts/gates_c1_c2/02_c2.json": "135b24f58b2cd055ec8a12c29348911f4d8678e083d3f3dda91a3747a45e9500",
+  "contexts/gates_c1_c2/run.log": "e9addb5ea06465e2f58f4d8dfa1dd1c84161056b239d42ffd1cd1959a3499929",
+  "items/context_gates_c1_c2_common.json": "3b44b2390c0184104e83b0584f010745aad3fd1430d6fcc79e68d04b57e591fd",
+  "reads/C3_eps2_N16/fixed.json": "ac19f8970c4a2990b2814d10a6fa970db1ea14482283fd0826ccdb5240a11a25",
+  "reads/C3_eps2_N16/point.json": "3436f9ed1d68f9d99b626b8c91fc08855e6e3e7261d507c1e30ac6026b5e1921",
+  "reads/C3_eps2_N16/reports.json": "afe3a82b31746e12c3651fd69c891f41b464c08cb54be7c83ee962de846056dc",
+  "reads/C3_eps2_N16/arm.json": "311d007bc8072de357946dada96a40d7168d7acf307ad536886885be38165fb8",
+  "items/read_C3_eps2_N16_common.json": "00bc7cdef761141ff1b751c7129a0bc86f6cfaf5d133e909e2f30157f8b928fd",
+  "reads/T3_R4_eps1_N16/fixed.json": "75e11804893ade29d331418ec1ef8d5ce3873c9e41d36269b1f6dd41c346b14d",
+  "reads/T3_R4_eps1_N16/point.json": "fb02c116acaf6f8159fd4842535c6833f6840fb1c64db9d92adeed1c923c7551",
+  "reads/T3_R4_eps1_N16/reports.json": "86937f7ac857fcb1f928fb5fccc4f6a3231178b1bde81c61d052dfe06c5e0e37",
+  "reads/T3_R4_eps1_N16/arm.json": "eb38b5c6fd2065266186231c65703acf76888a86b1e45575a0c758f9cb151cf1",
+  "items/read_T3_R4_eps1_N16_common.json": "78fce38e313639363040d8ac2df0a68d5270b61352b6e78b7a2cabb5f0047293",
+  "continuum/16/R3_0/continuum.json": "1586929d5241de33b3b13998126e79c650663de9f3547216a6d5f0a208018f43",
+  "contexts/gates_R1_R3/03_c3.json": "e2968694b3616237078b9ae9e4047660e2e4b3586e08d2bd55c4b0017fe9a91e",
+  "contexts/gates_R1_R3/04_c4.json": "978884a357ee83ca106e5060be817e2c9a90dcf8b1e53050dcc3403c6cd78c1b",
+  "contexts/gates_R1_R3/07_c7.json": "22d50fa82cb668c4bc28539aa1ec79babf94749025fbed0931c231eaf5cb7edc",
+  "contexts/gates_R1_R3/08_c8.json": "a175b7b0b784b732eaeb2a69074919611adeab40263f8fb521127a406e764bfb",
+  "contexts/gates_R1_R3/09_c9.json": "c47abfda0b400d89e000f09b37cf20b5559472fa88fedebedbfbce7df610f3f4",
+  "contexts/gates_R1_R3/run.log": "6c409e6746b00a48942897df3892d4bd2d0272a74851bb5ba298cbee62a5bd3b",
+  "items/context_gates_R1_R3_common.json": "2083bdc29f16435849799a75e58a710fd6daeee87a33c0dd6e831e91a24fc211",
+  "continuum/16/R3_5/continuum.json": "a51fb2ed34edc8fe7f1f28941e535ec9c89e6a2874f3189a93a96a78e43140f0",
+  "rigid/R1_rigid_eps0.5_N24/reference.json": "15901680faeb779b42ff22e0a6fdac592f5f7aa849178ad6ea7ff20ea2ca6386",
+  "rigid/R1_rigid_eps0.5_N24/fixed.json": "f5348ec3fa725b4f52444e134dc2a532979c0b1355090298b64414c8d9a5fe2e",
+  "rigid/R1_rigid_eps0.5_N24/point.json": "4e6259dcd8845216a9e5ba13d0def02ad5b906fa862bfda3926536564ac9ff19",
+  "rigid/R1_rigid_eps0.5_N24/reports.json": "541ba07e128b1045e7915b35f19b8c6bb2bbb00cd9536393dd4bf10bf7a4c416",
+  "GATE.json": "51f0159d53aedebca33766f85dbee9f6664f63c3cb95c1f2f2e93b36f7b21614",
+  "VERDICT.json": "c472a9766ecf5f6f52cc01774493a3df8ddfb2b6f55ab98fdf9a9d4aae759612",
+  "driver.out": "47b9a99b3c6033714c0ba46f43713273153c034809b0f3b0d03525c25c144acf"
+ },
+ "tasks": {
+  "continuum/16/R1/4": {
+   "t": "2026-12-01T10:16:46Z",
+   "files": [
+    "continuum/16/R1_4/continuum.json"
+   ]
+  },
+  "continuum/16/R3/4": {
+   "t": "2026-12-01T10:17:33Z",
+   "files": [
+    "continuum/16/R3_4/continuum.json"
+   ]
+  },
+  "continuum/16/R1/3": {
+   "t": "2026-12-01T10:17:36Z",
+   "files": [
+    "continuum/16/R1_3/continuum.json"
+   ]
+  },
+  "continuum/16/R1/2": {
+   "t": "2026-12-01T10:18:02Z",
+   "files": [
+    "continuum/16/R1_2/continuum.json"
+   ]
+  },
+  "continuum/16/R1/5": {
+   "t": "2026-12-01T10:18:18Z",
+   "files": [
+    "continuum/16/R1_5/continuum.json"
+   ]
+  },
+  "continuum/16/R1/1": {
+   "t": "2026-12-01T10:18:33Z",
+   "files": [
+    "continuum/16/R1_1/continuum.json"
+   ]
+  },
+  "continuum/16/R3/2": {
+   "t": "2026-12-01T10:18:41Z",
+   "files": [
+    "continuum/16/R3_2/continuum.json"
+   ]
+  },
+  "continuum/16/R3/3": {
+   "t": "2026-12-01T10:18:49Z",
+   "files": [
+    "continuum/16/R3_3/continuum.json"
+   ]
+  },
+  "continuum/16/R1/0": {
+   "t": "2026-12-01T10:18:49Z",
+   "files": [
+    "continuum/16/R1_0/continuum.json"
+   ]
+  },
+  "continuum/16/R3/1": {
+   "t": "2026-12-01T10:18:54Z",
+   "files": [
+    "continuum/16/R3_1/continuum.json"
+   ]
+  },
+  "context/gates_c1_c2": {
+   "t": "2026-12-01T10:18:56Z",
+   "files": [
+    "contexts/gates_c1_c2/01_c1.json",
+    "contexts/gates_c1_c2/02_c2.json",
+    "contexts/gates_c1_c2/run.log"
+   ]
+  },
+  "read/C3 eps=2 N=16": {
+   "t": "2026-12-01T10:18:57Z",
+   "files": [
+    "reads/C3_eps2_N16/fixed.json",
+    "reads/C3_eps2_N16/point.json",
+    "reads/C3_eps2_N16/reports.json",
+    "reads/C3_eps2_N16/arm.json"
+   ]
+  },
+  "read/T3_R4 eps=1 N=16": {
+   "t": "2026-12-01T10:18:58Z",
+   "files": [
+    "reads/T3_R4_eps1_N16/fixed.json",
+    "reads/T3_R4_eps1_N16/point.json",
+    "reads/T3_R4_eps1_N16/reports.json",
+    "reads/T3_R4_eps1_N16/arm.json"
+   ]
+  },
+  "continuum/16/R3/0": {
+   "t": "2026-12-01T10:19:01Z",
+   "files": [
+    "continuum/16/R3_0/continuum.json"
+   ]
+  },
+  "context/gates_R1_R3": {
+   "t": "2026-12-01T10:19:21Z",
+   "files": [
+    "contexts/gates_R1_R3/03_c3.json",
+    "contexts/gates_R1_R3/04_c4.json",
+    "contexts/gates_R1_R3/07_c7.json",
+    "contexts/gates_R1_R3/08_c8.json",
+    "contexts/gates_R1_R3/09_c9.json",
+    "contexts/gates_R1_R3/run.log"
+   ]
+  },
+  "continuum/16/R3/5": {
+   "t": "2026-12-01T10:20:07Z",
+   "files": [
+    "continuum/16/R3_5/continuum.json"
+   ]
+  },
+  "rigid/R1_rigid eps=0.5 N=24": {
+   "t": "2026-12-01T10:20:07Z",
+   "files": [
+    "rigid/R1_rigid_eps0.5_N24/reference.json",
+    "rigid/R1_rigid_eps0.5_N24/fixed.json",
+    "rigid/R1_rigid_eps0.5_N24/point.json",
+    "rigid/R1_rigid_eps0.5_N24/reports.json"
+   ]
+  }
+ },
+ "items": [
+  [
+   "common",
+   "items/context_gates_c1_c2_common.json"
+  ],
+  [
+   "common",
+   "items/read_C3_eps2_N16_common.json"
+  ],
+  [
+   "common",
+   "items/read_T3_R4_eps1_N16_common.json"
+  ],
+  [
+   "common",
+   "items/context_gates_R1_R3_common.json"
+  ]
+ ],
+ "gate": {
+  "file": "GATE.json",
+  "sha256": "51f0159d53aedebca33766f85dbee9f6664f63c3cb95c1f2f2e93b36f7b21614"
+ },
+ "stops": [
+  {
+   "t": "2026-12-01T10:20:08Z",
+   "stop": "context/gates_rigid_16: a harness error, KeyError: '16'"
+  }
+ ],
+ "events": [
+  {
+   "t": "2026-12-01T10:15:04Z",
+   "event": "development run started: 6 contexts, 41 reads, 4 jobs"
+  },
+  {
+   "t": "2026-12-01T10:15:05Z",
+   "event": "continuum/16/R1/5: started"
+  },
+  {
+   "t": "2026-12-01T10:15:05Z",
+   "event": "continuum/16/R3/5: started"
+  },
+  {
+   "t": "2026-12-01T10:15:05Z",
+   "event": "continuum/16/R1/4: started"
+  },
+  {
+   "t": "2026-12-01T10:15:05Z",
+   "event": "continuum/16/R3/4: started"
+  },
+  {
+   "t": "2026-12-01T10:16:46Z",
+   "event": "continuum/16/R1/4: done"
+  },
+  {
+   "t": "2026-12-01T10:16:46Z",
+   "event": "continuum/16/R1/3: started"
+  },
+  {
+   "t": "2026-12-01T10:17:33Z",
+   "event": "continuum/16/R3/4: done"
+  },
+  {
+   "t": "2026-12-01T10:17:33Z",
+   "event": "continuum/16/R3/3: started"
+  },
+  {
+   "t": "2026-12-01T10:17:36Z",
+   "event": "continuum/16/R1/3: done"
+  },
+  {
+   "t": "2026-12-01T10:17:36Z",
+   "event": "continuum/16/R1/2: started"
+  },
+  {
+   "t": "2026-12-01T10:18:02Z",
+   "event": "continuum/16/R1/2: done"
+  },
+  {
+   "t": "2026-12-01T10:18:02Z",
+   "event": "continuum/16/R3/2: started"
+  },
+  {
+   "t": "2026-12-01T10:18:18Z",
+   "event": "continuum/16/R1/5: done"
+  },
+  {
+   "t": "2026-12-01T10:18:18Z",
+   "event": "continuum/16/R1/1: started"
+  },
+  {
+   "t": "2026-12-01T10:18:33Z",
+   "event": "continuum/16/R1/1: done"
+  },
+  {
+   "t": "2026-12-01T10:18:33Z",
+   "event": "continuum/16/R3/1: started"
+  },
+  {
+   "t": "2026-12-01T10:18:41Z",
+   "event": "continuum/16/R3/2: done"
+  },
+  {
+   "t": "2026-12-01T10:18:41Z",
+   "event": "continuum/16/R1/0: started"
+  },
+  {
+   "t": "2026-12-01T10:18:49Z",
+   "event": "continuum/16/R3/3: done"
+  },
+  {
+   "t": "2026-12-01T10:18:49Z",
+   "event": "continuum/16/R1/0: done"
+  },
+  {
+   "t": "2026-12-01T10:18:49Z",
+   "event": "continuum/16/R3/0: started"
+  },
+  {
+   "t": "2026-12-01T10:18:49Z",
+   "event": "context/gates_R1_R3: started"
+  },
+  {
+   "t": "2026-12-01T10:18:54Z",
+   "event": "continuum/16/R3/1: done"
+  },
+  {
+   "t": "2026-12-01T10:18:54Z",
+   "event": "context/gates_c1_c2: started"
+  },
+  {
+   "t": "2026-12-01T10:18:56Z",
+   "event": "context/gates_c1_c2: done"
+  },
+  {
+   "t": "2026-12-01T10:18:56Z",
+   "event": "read/C3 eps=2 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:18:57Z",
+   "event": "read/C3 eps=2 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:18:57Z",
+   "event": "read/T3_R4 eps=1 N=16: started"
+  },
+  {
+   "t": "2026-12-01T10:18:58Z",
+   "event": "read/T3_R4 eps=1 N=16: done"
+  },
+  {
+   "t": "2026-12-01T10:18:58Z",
+   "event": "rigid/R1_rigid eps=0.5 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:19:01Z",
+   "event": "continuum/16/R3/0: done"
+  },
+  {
+   "t": "2026-12-01T10:19:01Z",
+   "event": "rigid/R1_rigid eps=2 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:19:21Z",
+   "event": "context/gates_R1_R3: done"
+  },
+  {
+   "t": "2026-12-01T10:19:21Z",
+   "event": "rigid/R3_rigid eps=0.5 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:20:07Z",
+   "event": "continuum/16/R3/5: done"
+  },
+  {
+   "t": "2026-12-01T10:20:07Z",
+   "event": "rigid/R1_rigid eps=0.5 N=24: done"
+  },
+  {
+   "t": "2026-12-01T10:20:07Z",
+   "event": "context/gates_rigid_16: started"
+  },
+  {
+   "t": "2026-12-01T10:20:07Z",
+   "event": "rigid/R3_rigid eps=2 N=24: started"
+  },
+  {
+   "t": "2026-12-01T10:20:08Z",
+   "event": "STOP: context/gates_rigid_16: a harness error, KeyError: '16'"
+  },
+  {
+   "t": "2026-12-01T10:20:08Z",
+   "event": "gate record written: the common gates did not pass"
+  }
+ ],
+ "scored": {},
+ "deferred": {
+  "read/C3 eps=2 N=16": {
+   "R4": [
+    {
+     "check": "step 1",
+     "where": "C3 eps=2 N=16",
+     "passed": true,
+     "why": "a stand-in: no member is continued or evolved before the freeze"
+    },
+    {
+     "check": "control 1 at the member",
+     "where": "C3 eps=2 N=16",
+     "passed": true,
+     "why": "worst normalized discrepancy 1e-14"
+    },
+    {
+     "check": "control 7 at the member",
+     "where": "C3 eps=2 N=16",
+     "passed": true,
+     "why": "worst drift 1e-12 against its ceiling 1e-10"
+    },
+    {
+     "check": "Verlet's cross-check",
+     "where": "C3 eps=2 N=16",
+     "passed": true,
+     "scored": false,
+     "why": "reported, unscored"
+    }
+   ]
+  },
+  "read/T3_R4 eps=1 N=16": {
+   "R4": [
+    {
+     "check": "step 1",
+     "where": "T3_R4 eps=1 N=16",
+     "passed": true,
+     "why": "a stand-in: no member is continued or evolved before the freeze"
+    },
+    {
+     "check": "control 1 at the member",
+     "where": "T3_R4 eps=1 N=16",
+     "passed": true,
+     "why": "worst normalized discrepancy 1e-14"
+    },
+    {
+     "check": "control 7 at the member",
+     "where": "T3_R4 eps=1 N=16",
+     "passed": true,
+     "why": "worst drift 1e-12 against its ceiling 1e-10"
+    },
+    {
+     "check": "Verlet's cross-check",
+     "where": "T3_R4 eps=1 N=16",
+     "passed": true,
+     "scored": false,
+     "why": "reported, unscored"
+    }
+   ]
+  }
+ },
+ "deferred_done": false,
+ "verdict": "VERDICT.json",
+ "transcript": "driver.out"
+}
