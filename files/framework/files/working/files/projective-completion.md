@@ -87,7 +87,7 @@ The width remains a modulus of the partition: $`A_F`$ and $`L(G)`$ are independe
 In the round $`Y`$, every great $`F`$ is totally geodesic, with $`A_{ij}=0`$, $`K=1/R^2`$ and area $`2\pi R^2`$. Among smooth embedded projective planes in $`Y`$ it is area-minimizing. One proof uses Pu's inequality [Pu]: the inclusion induces a nontrivial map of fundamental groups (otherwise the plane lifts to a closed embedded non-orientable surface in $`S^3`$, which is impossible), so each essential loop has length at least the ambient systole $`\pi R`$. Hence
 
 ```math
-\operatorname{Area}(F)\ge \frac{2}{\pi}\operatorname{sys}(F)^2\ge 2\pi R^2.
+\mathrm{Area}(F)\ge \frac{2}{\pi}\mathrm{sys}(F)^2\ge 2\pi R^2.
 ```
 
 The round plane attains both inequalities. The result concerns embedded projective planes at fixed ambient radius, not arbitrary topology, arbitrary metrics of the ambient universe, or the minimum area of an unconstrained band. See also [BBEN].
@@ -96,7 +96,7 @@ The round great sphere itself is minimal but unstable under unrestricted normal 
 
 ```math
 \mathcal J=-\Delta_{\mathcal L}-2/R^2,
-\qquad \operatorname{spec}(\mathcal J)=\{[l(l+1)-2]/R^2:l=1,3,5,\ldots\}.
+\qquad \mathrm{spec}(\mathcal J)=\{[l(l+1)-2]/R^2:l=1,3,5,\ldots\}.
 ```
 
 The index is zero; the three-dimensional kernel is precisely the infinitesimal rotations changing the plane's pose in $`Y`$. The remaining spectrum is positive. This establishes stability of the closed plane against normal shape variations in the fixed ambient metric, without a fixed edge. It establishes neither stability of a marked interface nor the stability of a gravitationally coupled vacuum. The existing radius restriction and the postulate bridge's bar remain relevant.
@@ -221,7 +221,7 @@ L^2(X;E_\rho)=\widehat\bigoplus_{k\ge0} E_{\rho,k},\qquad
 \lambda_k=k(k+2)/R^2.
 ```
 
-The dimension of a block is $`(k+1)\operatorname{mult}(\rho,\operatorname{Sym}^k\mathbb C^2|_{2I})`$. The free index and multiplicity index can be written in either paper's consistent left/right convention (inversion relates the two conventions). A full classical KG state consists of field and velocity data in the product energy space, not merely a projective field ray. A projective representation of a normalized collective field would require a specified global phase redundancy; the present independent slot action has separate phase symmetries, so a single ray is not automatically the physical state space.
+The dimension of a block is $`(k+1)\mathrm{mult}(\rho,\mathrm{Sym}^k\mathbb C^2|_{2I})`$. The free index and multiplicity index can be written in either paper's consistent left/right convention (inversion relates the two conventions). A full classical KG state consists of field and velocity data in the product energy space, not merely a projective field ray. A projective representation of a normalized collective field would require a specified global phase redundancy; the present independent slot action has separate phase symmetries, so a single ray is not automatically the physical state space.
 
 Restrict via the immersion $`i:F\to X`$. The central parity $`\rho(-I)=\epsilon_\rho I`$ determines the pulled-back bundle's sign on the projective plane. On the spherical lift choose a fixed unit normal $`\nu`$ to its spanning three-plane. Its frame changes relative to the deck derivative under the antipodal map. Thus the value trace has parity $`\epsilon_\rho`$, while the transverse trace has parity $`-\epsilon_\rho`$. Intrinsically the two target bundles are $`i^*E_\rho`$ and $`\mathcal L\otimes i^*E_\rho`$. This is the same class switch as in the existing carrier sampler, now retaining both traces. A parity label is not a Lorentz spinor index or a statistics assignment.
 
@@ -292,7 +292,7 @@ Changing the clock without this chain rule changes the equation. A candidate rel
 
 ### VII.1. What the existing M8 results establish
 
-The [Surviving Ray](../../bedrock/files/surviving-ray.md), Theorem 5.1, treats a density-type cubic self-interaction of a **single block in a single sector** at level 6. The four-dimensional space of spin-3 equivariant cubic maps reduces, for that interaction, to $`\operatorname{span}\{M_0,M_6\}`$, with $`M_0`$ radial and the nonradial coefficient nonzero. Modulo the radial direction the selected map is the ray $`[M_6]`$. The theorem follows from the invariant-degree filter (density ranks 0 and 6 survive in that window), multiplicity-free branching and the nonzero coefficient. It does not project the entire state space onto a line. A different invariant quartic gives a different interaction plane. The rank-six density multipole and a critical state ray are different objects; neither is the universal field.
+The [Surviving Ray](../../bedrock/files/surviving-ray.md), Theorem 5.1, treats a density-type cubic self-interaction of a **single block in a single sector** at level 6. The four-dimensional space of spin-3 equivariant cubic maps reduces, for that interaction, to $`\mathrm{span}\{M_0,M_6\}`$, with $`M_0`$ radial and the nonradial coefficient nonzero. Modulo the radial direction the selected map is the ray $`[M_6]`$. The theorem follows from the invariant-degree filter (density ranks 0 and 6 survive in that window), multiplicity-free branching and the nonzero coefficient. It does not project the entire state space onto a line. A different invariant quartic gives a different interaction plane. The rank-six density multipole and a critical state ray are different objects; neither is the universal field.
 
 [Standing-Wave Branches](../../dynamics/files/standing-wave-branches.md) supplies the dynamical setting, not a claim that every available branch is physically occupied. Its adopted independent-slot action gives the following lowest levels:
 
@@ -326,7 +326,7 @@ The universal target is a catalogue of allowed interactions on a declared field 
 
 ### VII.3. A complementary-sector control (new preliminary deduction)
 
-The level-six branch pair is particularly useful because it exposes a collective cancellation exactly. In the notation of Surviving Ray, $`V_3|_{2I}=\sigma_3\oplus\sigma_4`$, corresponding to $`R_4,R_5`$, with complementary orthogonal projectors $`P_3+P_4=I_7`$. Use isometric intertwiners in the paper's right-deck convention for this calculation, or invert to the standing-wave convention. For the same free-index coefficient vector $`u`$ in both sectors, the respective densities sum pointwise to $`\|u\|^2`$, by unitarity of $`D^3(g)`$. In particular the rank-six right multipoles of the complementary projectors cancel. Their integrated masses, with geometric volume $`V=\operatorname{Vol}(X)`$, are
+The level-six branch pair is particularly useful because it exposes a collective cancellation exactly. In the notation of Surviving Ray, $`V_3|_{2I}=\sigma_3\oplus\sigma_4`$, corresponding to $`R_4,R_5`$, with complementary orthogonal projectors $`P_3+P_4=I_7`$. Use isometric intertwiners in the paper's right-deck convention for this calculation, or invert to the standing-wave convention. For the same free-index coefficient vector $`u`$ in both sectors, the respective densities sum pointwise to $`\|u\|^2`$, by unitarity of $`D^3(g)`$. In particular the rank-six right multipoles of the complementary projectors cancel. Their integrated masses, with geometric volume $`V=\mathrm{Vol}(X)`$, are
 
 ```math
 m_4=\int_X |\varphi_4|^2=\frac{3V}{7}\|u\|^2,\qquad
@@ -353,7 +353,7 @@ The frequency signs are independent; the same-sign choice gives a common frequen
 
 **Candidate constrained-ground-state lemma.** For this two-slot model only, with $`g_4>0`$ and both prescribed charges nonzero in magnitude ratio $`3:4`$, the matched construction attains the standard joint fixed-charge energy lower bound. The proof below is a preliminary analytical argument for review, not an adjudicated M8 theorem.
 
-Let $`N_i=c^{-2}\int_X\operatorname{Im}(\psi_i^*\dot\psi_i)`$, $`m_i=\int_X|\psi_i|^2`$, $`m=m_4+m_5`$ and $`Q=|N_4|+|N_5|`$. The kinetic Cauchy-Schwarz bound in each slot, the spectral bound at $`\lambda_*`$ and Jensen for the sum give
+Let $`N_i=c^{-2}\int_X\mathrm{Im}(\psi_i^*\dot\psi_i)`$, $`m_i=\int_X|\psi_i|^2`$, $`m=m_4+m_5`$ and $`Q=|N_4|+|N_5|`$. The kinetic Cauchy-Schwarz bound in each slot, the spectral bound at $`\lambda_*`$ and Jensen for the sum give
 
 ```math
 \mathcal E\ge \frac{c^2}{2}\sum_{i=4,5}\frac{N_i^2}{m_i}
@@ -361,7 +361,7 @@ Let $`N_i=c^{-2}\int_X\operatorname{Im}(\psi_i^*\dot\psi_i)`$, $`m_i=\int_X|\psi
 \ge \frac{c^2Q^2}{2m}+\frac{\lambda_*}{2}m+\frac{g_4}{4V}m^2.
 ```
 
-The last inequality is equality when $`m_i/m=|N_i|/Q`$. The final expression is strictly convex for $`m>0`$ and has one minimum satisfying $`c^2Q^2/m^2=\lambda_*+g_4m/V`$. Choose $`\|u\|^2=m/V`$ and $`\omega_i=\operatorname{sgn}(N_i)c^2Q/m`$. The complementary pair has the required mass ratio, each field lies in its lowest eigenspace, its combined density is constant, and $`\dot\psi_i=i\omega_i\psi_i`$ saturates the kinetic inequalities and realizes the prescribed charges. All inequalities are equalities. This proves attainment and minimality for the proposed classical action if the stated space and normalizations are used. It also characterizes the equality conditions: lowest-level fields, constant combined density, the specified ratio, and the indicated velocities.
+The last inequality is equality when $`m_i/m=|N_i|/Q`$. The final expression is strictly convex for $`m>0`$ and has one minimum satisfying $`c^2Q^2/m^2=\lambda_*+g_4m/V`$. Choose $`\|u\|^2=m/V`$ and $`\omega_i=\mathrm{sgn}(N_i)c^2Q/m`$. The complementary pair has the required mass ratio, each field lies in its lowest eigenspace, its combined density is constant, and $`\dot\psi_i=i\omega_i\psi_i`$ saturates the kinetic inequalities and realizes the prescribed charges. All inequalities are equalities. This proves attainment and minimality for the proposed classical action if the stated space and normalizations are used. It also characterizes the equality conditions: lowest-level fields, constant combined density, the specified ratio, and the indicated velocities.
 
 **The equality cases (preliminary deduction, numerically checked).** In the convention of [Standing-Wave Branches](../../dynamics/files/standing-wave-branches.md), §2.4, write the lowest-level fields as $`\varphi_4(x)=P_3D^3(x/R)\,u_4`$ and $`\varphi_5(x)=P_4D^3(x/R)\,u_5`$, with $`u_4,u_5\in V_3`$ free; the matched pair is $`u_4=u_5`$. Under conjugation each projector has spin components only at 0 and 6, with $`(P_3)_6=-(P_4)_6\neq0`$ (that paper's Lemma 3.1 and its proof). The varying part of the combined density is then a matrix coefficient of the irreducible spin-6 representation, so the density is constant exactly when
 
