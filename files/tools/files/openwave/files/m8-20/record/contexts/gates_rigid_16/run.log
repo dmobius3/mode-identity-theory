@@ -1,0 +1,6 @@
+[      0.0 s] gates_rigid_16: control 5
+[    144.3 s]   R1 strang: matched 7.08e-13; continuum at t5 [1.21e-02, 3.03e-03, 7.56e-04, 1.89e-04, 4.73e-05, 1.18e-05] (ok)
+[    371.5 s]   R3 strang: matched 1.81e-12; continuum at t5 [9.47e-03, 2.36e-03, 5.89e-04, 1.47e-04, 3.68e-05, 9.21e-06] (ok)
+[    371.5 s] gates_rigid_16: control 5 pass
+[    371.5 s] gates_rigid_16: control 6
+[    814.0 s]   R1 N=16: control 6 pass

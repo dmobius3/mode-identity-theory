@@ -1,0 +1,481 @@
+{
+ "started": "2026-12-01T21:45:31Z",
+ "registered": true,
+ "manifest_sha256": "e110ac2c17a36d2b722d65226fb94d0b2aa5c928e88c2eb08a1efc240b94f568",
+ "block_sha256": "4e9e9a831603a4e6804039d80c88c6beabab25751bec226f90ee9dd91ff604e2",
+ "outputs": {
+  "SCHEDULE.json": "7d55e667e4c8369988d21bcbc039f47bce5e06bcc7410dd813f96fe4a2122a29",
+  "OWED.json": "a3d0c9923ef9526694fc342969c3f3e3f0a36457a1dbfad945e0ccaf7709a9a7",
+  "REFERENCES.json": "7dc710769568a3c8648a84ee048a9209a965f5bedee06b13c74632d4d8a3c94f",
+  "continuum/16/R1_5/continuum.json": "757777ddfa651e9437bc15cbcd756c08923f8da93149bd57a75c609e904d0dc4",
+  "continuum/16/R3_5/continuum.json": "54fc8fb12fc7d11e743a4a84c88d0e7ca9fb9248d70279a78d77077aca9ecf23",
+  "continuum/16/R1_4/continuum.json": "4d1d58e238f3a85b508b78d13555b138799b434e4f4e60e45184b29c5591f8e4",
+  "continuum/16/R3_4/continuum.json": "eba756c6fa5cefccf5f728d0a0c47a782f3942d6993f52af70ac2525a6ce4dfb",
+  "continuum/24/R1_4/continuum.json": "88beb91b7a59f6c96ba520c556a2492fecb05aa47fa82a4bc5260e107fef01f1",
+  "continuum/16/R1_3/continuum.json": "01da1928bed2b4e0f670fc76b41495ed08f7f4dda75691393936cd783d7e5682",
+  "continuum/16/R3_3/continuum.json": "c40a03e7d0e14dcfb479668c4226ab4ff9112a4bed874ff5148e5653e7172b85",
+  "continuum/24/R3_4/continuum.json": "d7c2a375bdf1b45d41a19e9a3b9bb8b2d2a3b4a3707f62f8e53e5fed85b131e1",
+  "continuum/24/R1_3/continuum.json": "343f97d620a5be655bfe4f9e346e5c5e364798f5e6f277e657aa18c65ff2cf84",
+  "continuum/16/R1_2/continuum.json": "1e714d02b7e25fcb65149edbe82484bd939d49299b26588b8283dbe1eba9734a",
+  "continuum/16/R3_2/continuum.json": "2bebc61eba0372041a62fea7f40da3adf61d65957587ca1db894c441f2880fa4",
+  "continuum/24/R1_5/continuum.json": "a5d5a7d7b85318cf9516fc911e9df0b1b9aed95afc6a5cebb99810e7207d7d94",
+  "continuum/24/R1_2/continuum.json": "23c30fec4a44e8befd319882e4b7055ac2db6fdb0c515dec8093e0a6fc97813f",
+  "continuum/16/R1_1/continuum.json": "8ea62c668fc22c357731c5f3f1639016f80ff4d1b2d7ecf70f824eb53d998a0d",
+  "continuum/16/R3_1/continuum.json": "6f424f5ef0c89da9e5d11486cf97c013b6d614178fa5ff7e450981f6a6ce030f",
+  "continuum/24/R1_1/continuum.json": "0d18734bb8b562947e150405655714c0fcd53df24a904156cb5551ce474d591d",
+  "continuum/24/R3_2/continuum.json": "316005971600219cfcbf80534be8bbec4aa0a1371e62c190be788e025e3e7e0c",
+  "continuum/16/R1_0/continuum.json": "d16df5ee0c42f6cc5afc0afbc16a94b5da582000bafea0895a279366d3d2596c",
+  "continuum/16/R3_0/continuum.json": "b767c406fcba9010940a10c43452528124693c66cadc2ecd2ada71c7fea150b2",
+  "continuum/24/R3_1/continuum.json": "ada66bc970a7dd5586a118de7f5048b58ceb34383eca2fbf4b373b47a66c4389",
+  "continuum/24/R1_0/continuum.json": "f748fdae73b093b857fb8867ddad4f059d1b1c7bfab697bb12129f8c46208c3b",
+  "continuum/24/R3_3/continuum.json": "b6ec9adf71f3ad059dd34f961261b84c079f6fd647f44e96135994063911bba3",
+  "contexts/gates_c1_c2/01_c1.json": "d3bdb91b35ccbfff4da69d88e2cab77bd7c2383b9a8aa0ac507660cf85d53443",
+  "contexts/gates_c1_c2/02_c2.json": "3b5f73f212cc244670907df8e7297f98fb9bda91bed36317330fd9c8a54dbf96",
+  "contexts/gates_c1_c2/run.log": "ca55c52468ff5f8ddeebf468ca06a884d31afe69781dd4679ee2834884ef70ac",
+  "items/context_gates_c1_c2_common.json": "3b44b2390c0184104e83b0584f010745aad3fd1430d6fcc79e68d04b57e591fd",
+  "continuum/24/R3_0/continuum.json": "31a92b9d3802ae566177ada93c859cd181ddc8febf18391fc7654f6f77aafb49",
+  "reads/C3_eps2_N16/fixed.json": "16efe4f2d698da88109d710b669b053b7b97d3a46ad7f1ffd5a3c886dc768114",
+  "reads/C3_eps2_N16/point.json": "69c839b7a99a136cb14d9b104723a480dc6a8cce8428596cbbc7f4bf5b592e5a",
+  "reads/C3_eps2_N16/reports.json": "f56846975577871313326b9b63bf7cb93a72c00483f0887186889cca34ec1e9d",
+  "reads/C3_eps2_N16/arm.json": "ce24d66ed7b71663e427074e475db17ae689953773a4ecd898c15d831404fc66",
+  "items/read_C3_eps2_N16_common.json": "2e17a16b172acc2559b931aaec609aa235c751f219e4c8481447b74145a622c4",
+  "GATE.json": "efe221da40f5f45a451c9467da574824ccbebdfc3df2e54fbba90c56fe216b7b",
+  "VERDICT.json": "a0be33fbfa8d2b5cbe96188cd1f076ee29b9b65fd8d4aef1c1ced241899c75c4",
+  "driver.out": "e728308e35e99fe974176ae64fc881185874620e7b9debcaa14f4fb47227b876"
+ },
+ "tasks": {
+  "continuum/16/R1/5": {
+   "t": "2026-12-01T23:07:17Z",
+   "files": [
+    "continuum/16/R1_5/continuum.json"
+   ]
+  },
+  "continuum/16/R3/5": {
+   "t": "2026-12-01T23:42:04Z",
+   "files": [
+    "continuum/16/R3_5/continuum.json"
+   ]
+  },
+  "continuum/16/R1/4": {
+   "t": "2026-12-01T23:49:11Z",
+   "files": [
+    "continuum/16/R1_4/continuum.json"
+   ]
+  },
+  "continuum/16/R3/4": {
+   "t": "2026-12-02T00:40:57Z",
+   "files": [
+    "continuum/16/R3_4/continuum.json"
+   ]
+  },
+  "continuum/24/R1/4": {
+   "t": "2026-12-02T11:03:02Z",
+   "files": [
+    "continuum/24/R1_4/continuum.json"
+   ]
+  },
+  "continuum/16/R1/3": {
+   "t": "2026-12-02T11:22:51Z",
+   "files": [
+    "continuum/16/R1_3/continuum.json"
+   ]
+  },
+  "continuum/16/R3/3": {
+   "t": "2026-12-02T11:52:06Z",
+   "files": [
+    "continuum/16/R3_3/continuum.json"
+   ]
+  },
+  "continuum/24/R3/4": {
+   "t": "2026-12-02T17:07:47Z",
+   "files": [
+    "continuum/24/R3_4/continuum.json"
+   ]
+  },
+  "continuum/24/R1/3": {
+   "t": "2026-12-02T17:33:35Z",
+   "files": [
+    "continuum/24/R1_3/continuum.json"
+   ]
+  },
+  "continuum/16/R1/2": {
+   "t": "2026-12-02T17:44:39Z",
+   "files": [
+    "continuum/16/R1_2/continuum.json"
+   ]
+  },
+  "continuum/16/R3/2": {
+   "t": "2026-12-02T17:59:42Z",
+   "files": [
+    "continuum/16/R3_2/continuum.json"
+   ]
+  },
+  "continuum/24/R1/5": {
+   "t": "2026-12-02T20:18:57Z",
+   "files": [
+    "continuum/24/R1_5/continuum.json"
+   ]
+  },
+  "continuum/24/R1/2": {
+   "t": "2026-12-02T20:54:36Z",
+   "files": [
+    "continuum/24/R1_2/continuum.json"
+   ]
+  },
+  "continuum/16/R1/1": {
+   "t": "2026-12-02T21:00:17Z",
+   "files": [
+    "continuum/16/R1_1/continuum.json"
+   ]
+  },
+  "continuum/16/R3/1": {
+   "t": "2026-12-02T21:08:14Z",
+   "files": [
+    "continuum/16/R3_1/continuum.json"
+   ]
+  },
+  "continuum/24/R1/1": {
+   "t": "2026-12-02T22:37:26Z",
+   "files": [
+    "continuum/24/R1_1/continuum.json"
+   ]
+  },
+  "continuum/24/R3/2": {
+   "t": "2026-12-03T00:34:45Z",
+   "files": [
+    "continuum/24/R3_2/continuum.json"
+   ]
+  },
+  "continuum/16/R1/0": {
+   "t": "2026-12-03T00:37:43Z",
+   "files": [
+    "continuum/16/R1_0/continuum.json"
+   ]
+  },
+  "continuum/16/R3/0": {
+   "t": "2026-12-03T00:41:57Z",
+   "files": [
+    "continuum/16/R3_0/continuum.json"
+   ]
+  },
+  "continuum/24/R3/1": {
+   "t": "2026-12-03T00:47:35Z",
+   "files": [
+    "continuum/24/R3_1/continuum.json"
+   ]
+  },
+  "continuum/24/R1/0": {
+   "t": "2026-12-03T01:28:49Z",
+   "files": [
+    "continuum/24/R1_0/continuum.json"
+   ]
+  },
+  "continuum/24/R3/3": {
+   "t": "2026-12-03T01:35:19Z",
+   "files": [
+    "continuum/24/R3_3/continuum.json"
+   ]
+  },
+  "context/gates_c1_c2": {
+   "t": "2026-12-03T01:42:50Z",
+   "files": [
+    "contexts/gates_c1_c2/01_c1.json",
+    "contexts/gates_c1_c2/02_c2.json",
+    "contexts/gates_c1_c2/run.log"
+   ]
+  },
+  "continuum/24/R3/0": {
+   "t": "2026-12-03T01:56:04Z",
+   "files": [
+    "continuum/24/R3_0/continuum.json"
+   ]
+  },
+  "read/C3 eps=2 N=16": {
+   "t": "2026-12-03T01:58:18Z",
+   "files": [
+    "reads/C3_eps2_N16/fixed.json",
+    "reads/C3_eps2_N16/point.json",
+    "reads/C3_eps2_N16/reports.json",
+    "reads/C3_eps2_N16/arm.json"
+   ]
+  }
+ },
+ "items": [
+  [
+   "common",
+   "items/context_gates_c1_c2_common.json"
+  ],
+  [
+   "common",
+   "items/read_C3_eps2_N16_common.json"
+  ]
+ ],
+ "gate": {
+  "file": "GATE.json",
+  "sha256": "efe221da40f5f45a451c9467da574824ccbebdfc3df2e54fbba90c56fe216b7b"
+ },
+ "stops": [
+  {
+   "t": "2026-12-03T01:58:18Z",
+   "stop": "arm: the broken pair at C3 eps=2 N=16: the unmutated read did not complete at h0"
+  }
+ ],
+ "events": [
+  {
+   "t": "2026-12-01T21:45:32Z",
+   "event": "registered run started: 7 contexts, 41 reads, 4 jobs"
+  },
+  {
+   "t": "2026-12-01T21:45:33Z",
+   "event": "continuum/16/R1/5: started"
+  },
+  {
+   "t": "2026-12-01T21:45:33Z",
+   "event": "continuum/16/R3/5: started"
+  },
+  {
+   "t": "2026-12-01T21:45:33Z",
+   "event": "continuum/24/R1/5: started"
+  },
+  {
+   "t": "2026-12-01T21:45:33Z",
+   "event": "continuum/24/R3/5: started"
+  },
+  {
+   "t": "2026-12-01T23:07:17Z",
+   "event": "continuum/16/R1/5: done"
+  },
+  {
+   "t": "2026-12-01T23:07:17Z",
+   "event": "continuum/16/R1/4: started"
+  },
+  {
+   "t": "2026-12-01T23:42:04Z",
+   "event": "continuum/16/R3/5: done"
+  },
+  {
+   "t": "2026-12-01T23:42:04Z",
+   "event": "continuum/16/R3/4: started"
+  },
+  {
+   "t": "2026-12-01T23:49:11Z",
+   "event": "continuum/16/R1/4: done"
+  },
+  {
+   "t": "2026-12-01T23:49:11Z",
+   "event": "continuum/24/R1/4: started"
+  },
+  {
+   "t": "2026-12-02T00:40:57Z",
+   "event": "continuum/16/R3/4: done"
+  },
+  {
+   "t": "2026-12-02T00:40:57Z",
+   "event": "continuum/24/R3/4: started"
+  },
+  {
+   "t": "2026-12-02T11:03:02Z",
+   "event": "continuum/24/R1/4: done"
+  },
+  {
+   "t": "2026-12-02T11:03:02Z",
+   "event": "continuum/16/R1/3: started"
+  },
+  {
+   "t": "2026-12-02T11:22:51Z",
+   "event": "continuum/16/R1/3: done"
+  },
+  {
+   "t": "2026-12-02T11:22:51Z",
+   "event": "continuum/16/R3/3: started"
+  },
+  {
+   "t": "2026-12-02T11:52:06Z",
+   "event": "continuum/16/R3/3: done"
+  },
+  {
+   "t": "2026-12-02T11:52:06Z",
+   "event": "continuum/24/R1/3: started"
+  },
+  {
+   "t": "2026-12-02T17:07:47Z",
+   "event": "continuum/24/R3/4: done"
+  },
+  {
+   "t": "2026-12-02T17:07:47Z",
+   "event": "continuum/24/R3/3: started"
+  },
+  {
+   "t": "2026-12-02T17:33:35Z",
+   "event": "continuum/24/R1/3: done"
+  },
+  {
+   "t": "2026-12-02T17:33:35Z",
+   "event": "continuum/16/R1/2: started"
+  },
+  {
+   "t": "2026-12-02T17:44:39Z",
+   "event": "continuum/16/R1/2: done"
+  },
+  {
+   "t": "2026-12-02T17:44:39Z",
+   "event": "continuum/16/R3/2: started"
+  },
+  {
+   "t": "2026-12-02T17:59:42Z",
+   "event": "continuum/16/R3/2: done"
+  },
+  {
+   "t": "2026-12-02T17:59:42Z",
+   "event": "continuum/24/R1/2: started"
+  },
+  {
+   "t": "2026-12-02T20:18:57Z",
+   "event": "continuum/24/R1/5: done"
+  },
+  {
+   "t": "2026-12-02T20:18:57Z",
+   "event": "continuum/24/R3/2: started"
+  },
+  {
+   "t": "2026-12-02T20:54:36Z",
+   "event": "continuum/24/R1/2: done"
+  },
+  {
+   "t": "2026-12-02T20:54:36Z",
+   "event": "continuum/16/R1/1: started"
+  },
+  {
+   "t": "2026-12-02T21:00:17Z",
+   "event": "continuum/16/R1/1: done"
+  },
+  {
+   "t": "2026-12-02T21:00:17Z",
+   "event": "continuum/16/R3/1: started"
+  },
+  {
+   "t": "2026-12-02T21:08:14Z",
+   "event": "continuum/16/R3/1: done"
+  },
+  {
+   "t": "2026-12-02T21:08:14Z",
+   "event": "continuum/24/R1/1: started"
+  },
+  {
+   "t": "2026-12-02T22:37:26Z",
+   "event": "continuum/24/R1/1: done"
+  },
+  {
+   "t": "2026-12-02T22:37:26Z",
+   "event": "continuum/24/R3/1: started"
+  },
+  {
+   "t": "2026-12-03T00:34:45Z",
+   "event": "continuum/24/R3/2: done"
+  },
+  {
+   "t": "2026-12-03T00:34:45Z",
+   "event": "continuum/16/R1/0: started"
+  },
+  {
+   "t": "2026-12-03T00:37:43Z",
+   "event": "continuum/16/R1/0: done"
+  },
+  {
+   "t": "2026-12-03T00:37:43Z",
+   "event": "continuum/16/R3/0: started"
+  },
+  {
+   "t": "2026-12-03T00:41:57Z",
+   "event": "continuum/16/R3/0: done"
+  },
+  {
+   "t": "2026-12-03T00:41:57Z",
+   "event": "continuum/24/R1/0: started"
+  },
+  {
+   "t": "2026-12-03T00:47:35Z",
+   "event": "continuum/24/R3/1: done"
+  },
+  {
+   "t": "2026-12-03T00:47:35Z",
+   "event": "continuum/24/R3/0: started"
+  },
+  {
+   "t": "2026-12-03T01:28:49Z",
+   "event": "continuum/24/R1/0: done"
+  },
+  {
+   "t": "2026-12-03T01:28:49Z",
+   "event": "context/gates_R1_R3: started"
+  },
+  {
+   "t": "2026-12-03T01:35:19Z",
+   "event": "continuum/24/R3/3: done"
+  },
+  {
+   "t": "2026-12-03T01:35:19Z",
+   "event": "context/gates_c1_c2: started"
+  },
+  {
+   "t": "2026-12-03T01:42:50Z",
+   "event": "context/gates_c1_c2: done"
+  },
+  {
+   "t": "2026-12-03T01:42:50Z",
+   "event": "context/gates_rigid_16: started"
+  },
+  {
+   "t": "2026-12-03T01:56:04Z",
+   "event": "continuum/24/R3/0: done"
+  },
+  {
+   "t": "2026-12-03T01:56:04Z",
+   "event": "read/C3 eps=2 N=16: started"
+  },
+  {
+   "t": "2026-12-03T01:58:18Z",
+   "event": "read/C3 eps=2 N=16: done"
+  },
+  {
+   "t": "2026-12-03T01:58:18Z",
+   "event": "STOP: a common gate failed, arm: the broken pair at C3 eps=2 N=16: the unmutated read did not complete at h0"
+  },
+  {
+   "t": "2026-12-03T01:58:18Z",
+   "event": "gate record written: the common gates did not pass"
+  },
+  {
+   "t": "2026-12-03T01:58:18Z",
+   "event": "verdict: The run stopped at a common gate. NOT QUALIFIED in R1 (arm: the broken pair, C3 eps=2 N=16); R2 (arm: the broken pair, C3 eps=2 N=16); R3 (arm: the broken pair, C3 eps=2 N=16); R4 (arm: the broken pair, C3 eps=2 N=16); R5 (arm: the broken pair, C3 eps=2 N=16)."
+  }
+ ],
+ "scored": {},
+ "deferred": {
+  "read/C3 eps=2 N=16": {
+   "R4": [
+    {
+     "check": "step 1",
+     "where": "C3 eps=2 N=16",
+     "passed": true,
+     "why": "held to the stored record"
+    },
+    {
+     "check": "control 1 at the member",
+     "where": "C3 eps=2 N=16",
+     "passed": true,
+     "why": "worst normalized discrepancy 1.61e-15 against 1e-11"
+    },
+    {
+     "check": "control 7 at the member",
+     "where": "C3 eps=2 N=16",
+     "passed": true,
+     "why": "worst drift 6.75e-15 against 1e-10"
+    }
+   ]
+  }
+ },
+ "deferred_done": false,
+ "verdict": "VERDICT.json",
+ "transcript": "driver.out"
+}

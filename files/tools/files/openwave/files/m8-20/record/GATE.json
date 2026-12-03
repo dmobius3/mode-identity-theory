@@ -1,0 +1,92 @@
+{
+ "written": "2026-12-03T01:58:18Z",
+ "stop": "arm: the broken pair at C3 eps=2 N=16: the unmutated read did not complete at h0",
+ "passed": false,
+ "items": [
+  {
+   "check": "control 1",
+   "where": "gates_c1_c2",
+   "passed": true,
+   "why": "passed"
+  },
+  {
+   "check": "control 2",
+   "where": "gates_c1_c2",
+   "passed": true,
+   "why": "passed"
+  },
+  {
+   "check": "arm: the broken pair",
+   "where": "C3 eps=2 N=16",
+   "passed": false,
+   "why": "the unmutated read did not complete at h0"
+  }
+ ],
+ "owed": [
+  [
+   "control 1",
+   "gates_c1_c2"
+  ],
+  [
+   "control 2",
+   "gates_c1_c2"
+  ],
+  [
+   "control 3",
+   "gates_R1_R3"
+  ],
+  [
+   "control 4",
+   "gates_R1_R3"
+  ],
+  [
+   "control 7",
+   "gates_R1_R3"
+  ],
+  [
+   "control 8",
+   "gates_R1_R3"
+  ],
+  [
+   "control 9",
+   "gates_R1_R3"
+  ],
+  [
+   "control 5",
+   "gates_rigid_16"
+  ],
+  [
+   "control 6",
+   "gates_rigid_16"
+  ],
+  [
+   "control 9",
+   "gates_rigid_16"
+  ],
+  [
+   "control 5",
+   "gates_rigid_24"
+  ],
+  [
+   "control 6",
+   "gates_rigid_24"
+  ],
+  [
+   "control 9",
+   "gates_rigid_24"
+  ],
+  [
+   "arm: the kick at half its factor",
+   "R1 N=16"
+  ],
+  [
+   "arm: the broken pair",
+   "C3 eps=2 N=16"
+  ],
+  [
+   "arm: the Krein form flipped",
+   "T3_R4 eps=1 N=16"
+  ]
+ ],
+ "on_allowance": []
+}

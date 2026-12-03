@@ -1,0 +1,333 @@
+{
+ "control": 7,
+ "context": "gates_R1_R3",
+ "result": {
+  "passed": true,
+  "by_kind": {
+   "strang": true
+  },
+  "worst": 2.1793577112347054e-15,
+  "rows": [
+   {
+    "key": "R1/16/strang",
+    "kind": "strang",
+    "charge": "phase",
+    "initial": -0.03328727760542975,
+    "drift": 7.932221081332198e-16,
+    "floor": 1.0496171329843618e-15,
+    "vs_ten_floors": 0.07557251908396945,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R1/16/strang",
+    "kind": "strang",
+    "charge": "su2_0",
+    "initial": -0.10491798423069915,
+    "drift": 1.9722694219318597e-16,
+    "floor": 1.0496171329843618e-15,
+    "vs_ten_floors": 0.0187903699354081,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R1/16/strang",
+    "kind": "strang",
+    "charge": "su2_1",
+    "initial": -0.012381609217111383,
+    "drift": 3.845925372767126e-16,
+    "floor": 1.0496171329843618e-15,
+    "vs_ten_floors": 0.03664122137404579,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R1/16/strang",
+    "kind": "strang",
+    "charge": "su2_2",
+    "initial": -0.01775265283173483,
+    "drift": 3.845925372767126e-16,
+    "floor": 1.0496171329843618e-15,
+    "vs_ten_floors": 0.03664122137404579,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R1/16/strang",
+    "kind": "strang",
+    "charge": "sp1_J",
+    "initial": 0.26412955990568343,
+    "drift": 8.332838307662095e-16,
+    "floor": 1.0496171329843618e-15,
+    "vs_ten_floors": 0.0793893129770991,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R1/16/strang",
+    "kind": "strang",
+    "charge": "sp1_iJ",
+    "initial": 0.11166252201908845,
+    "drift": 8.973825869789948e-16,
+    "floor": 1.0496171329843618e-15,
+    "vs_ten_floors": 0.08549618320610672,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R1/24/strang",
+    "kind": "strang",
+    "charge": "phase",
+    "initial": -0.005234052904159698,
+    "drift": 2.1793577112347054e-15,
+    "floor": 2.2915305346070758e-15,
+    "vs_ten_floors": 0.09510489510489527,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R1/24/strang",
+    "kind": "strang",
+    "charge": "su2_0",
+    "initial": -0.007414070720672402,
+    "drift": 2.856575005135001e-16,
+    "floor": 2.2915305346070758e-15,
+    "vs_ten_floors": 0.012465795074490735,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R1/24/strang",
+    "kind": "strang",
+    "charge": "su2_1",
+    "initial": 0.06510039930950912,
+    "drift": 1.1370561971659333e-15,
+    "floor": 2.2915305346070758e-15,
+    "vs_ten_floors": 0.04961994527211927,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R1/24/strang",
+    "kind": "strang",
+    "charge": "su2_2",
+    "initial": -0.010105218704754169,
+    "drift": 7.775457818855278e-16,
+    "floor": 2.2915305346070758e-15,
+    "vs_ten_floors": 0.0339312861051992,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R1/24/strang",
+    "kind": "strang",
+    "charge": "sp1_J",
+    "initial": 0.1628946989145682,
+    "drift": 1.890913308277165e-15,
+    "floor": 2.2915305346070758e-15,
+    "vs_ten_floors": 0.0825174825174824,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R1/24/strang",
+    "kind": "strang",
+    "charge": "sp1_iJ",
+    "initial": -0.1207484352337198,
+    "drift": 1.810789863011185e-15,
+    "floor": 2.2915305346070758e-15,
+    "vs_ten_floors": 0.07902097902097899,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R3/16/strang",
+    "kind": "strang",
+    "charge": "phase",
+    "initial": 0.27715544221135385,
+    "drift": 9.42055475210265e-16,
+    "floor": 5.158875221389542e-16,
+    "vs_ten_floors": 0.18260869565217408,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R3/16/strang",
+    "kind": "strang",
+    "charge": "su2_0",
+    "initial": 0.0011808303723221275,
+    "drift": 2.6074749760284104e-16,
+    "floor": 5.158875221389542e-16,
+    "vs_ten_floors": 0.05054347826086958,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R3/16/strang",
+    "kind": "strang",
+    "charge": "su2_1",
+    "initial": 0.03912459072605891,
+    "drift": 1.345793536014664e-16,
+    "floor": 5.158875221389542e-16,
+    "vs_ten_floors": 0.02608695652173915,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R3/16/strang",
+    "kind": "strang",
+    "charge": "su2_2",
+    "initial": 0.020678895353691995,
+    "drift": 3.6168201280394103e-16,
+    "floor": 5.158875221389542e-16,
+    "vs_ten_floors": 0.07010869565217398,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R3/24/strang",
+    "kind": "strang",
+    "charge": "phase",
+    "initial": -0.019771732881774556,
+    "drift": 5.004669712054533e-16,
+    "floor": 7.75233151475114e-16,
+    "vs_ten_floors": 0.06455696202531645,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R3/24/strang",
+    "kind": "strang",
+    "charge": "su2_0",
+    "initial": 0.033158437899208026,
+    "drift": 2.0280360924665426e-16,
+    "floor": 7.75233151475114e-16,
+    "vs_ten_floors": 0.02616033755274261,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R3/24/strang",
+    "kind": "strang",
+    "charge": "su2_1",
+    "initial": -0.0020644485350620177,
+    "drift": 5.061912666277378e-16,
+    "floor": 7.75233151475114e-16,
+    "vs_ten_floors": 0.065295358649789,
+    "ok": true,
+    "ceiling": 1e-10
+   },
+   {
+    "key": "R3/24/strang",
+    "kind": "strang",
+    "charge": "su2_2",
+    "initial": 0.02055503944520514,
+    "drift": 4.579436337827676e-16,
+    "floor": 7.75233151475114e-16,
+    "vs_ten_floors": 0.05907172995780589,
+    "ok": true,
+    "ceiling": 1e-10
+   }
+  ]
+ },
+ "params": {
+  "seed": 4902826544250519644,
+  "slots": [
+   "R1",
+   "R3"
+  ],
+  "rigid": [
+   "R1",
+   "R3"
+  ],
+  "kinds": [
+   "strang"
+  ],
+  "cubic_tol": 1e-11,
+  "ceiling": 1e-10,
+  "charge_tol": 1e-10,
+  "ratio": [
+   3.5,
+   4.5
+  ],
+  "hw_read": 0.25,
+  "drift": 0.01,
+  "quarter": 0.25,
+  "margin": 0.8,
+  "floor": 10.0,
+  "N1": [
+   16,
+   24,
+   32
+  ],
+  "NA": [
+   16,
+   24
+  ],
+  "NB": null,
+  "N10": [
+   16,
+   24,
+   32
+  ],
+  "cost_slot": "R4",
+  "states1": 2,
+  "dirs2": 2,
+  "TA": 20.0,
+  "nobsA": 200,
+  "kappa": 1.0,
+  "ladder": 6,
+  "T9": 2000.0,
+  "dtobs9": 0.2,
+  "t5": 50.0,
+  "T6": 100.0,
+  "eps6": 1e-05,
+  "rank6": 1e-08,
+  "time6": 2000,
+  "cost_steps": {
+   "fft": 20,
+   "dense": 3
+  },
+  "fe": {
+   "N": 12,
+   "level": 2,
+   "nq": 3,
+   "amp2": 1e-06,
+   "T": 20.0,
+   "every": 100
+  },
+  "rigid_N": [
+   16,
+   24
+  ],
+  "drift_allowance": 2.0
+ },
+ "env": {
+  "python": "3.13.13",
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "platform": "macOS-15.8.2-arm64-arm-64bit-Mach-O",
+  "blas_threads": 1,
+  "git_head": "f1eb149201b77be05fa062e1c72135aaf943d0a6",
+  "uncommitted": "",
+  "new_code": {
+   "controls.py": "86e167e4a9a33db6eea834a3eee071f613d2a28109250d77557269f9fb54805c",
+   "fecheck.py": "824ed3919394211f5d438d9a017bc2e41c4c151cd5101c5be901c90e10609b6a",
+   "fftcubic.py": "cf31a82c65d8d2730d125d74aa2b3397e36b829ed6ae1553c1266278e3e25b93",
+   "timearm.py": "975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015"
+  },
+  "pins": {
+   "pin.py": "cebb5b688e15285ca868ce2c2a08184c35a812c6a871fc70ccce11ebb1a1164d",
+   "INSTRUMENT.sha256": "765dc9c1045f7da71b4c6986b9717c5245942d32fb164908510dbcc607f32ada",
+   "FE.sha256": "3f5f91471577ab46f5e7f798368bdf02a3d1d1614d6b05a9ce5c3e5b339ea78f"
+  },
+  "qualification": {
+   "qcontrols.py": "10a856b4640324d474645feda81b4ff8dcd69233ae41633b42dbb2dead37d7cb",
+   "dry.py": "5ec051e77761a66c6427a78eb32f26dc00cb6eafd357559c1c9dec1bf242aa05",
+   "score.py": "086a7edee12537eeec46a57de7257f5c237f31092e9260991d5b7288133b110f",
+   "readcore.py": "8133761b39a3e6d92b73f717b9d16fd60780788d0787c9b99620d93e216e632d",
+   "loader.py": "a97384c43de539938460617f00a26679bbe052fc32115aa442624f8ec430470d",
+   "member.py": "83137ad3febddbb895dc0df6702178ec70b111f4acebd1608e413c50abdd38ca"
+  }
+ }
+}

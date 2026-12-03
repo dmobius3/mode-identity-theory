@@ -1,0 +1,48 @@
+{
+ "slots": {
+  "R1": {
+   "verdict": "NOT QUALIFIED",
+   "check": "arm: the broken pair",
+   "where": "C3 eps=2 N=16"
+  },
+  "R2": {
+   "verdict": "NOT QUALIFIED",
+   "check": "arm: the broken pair",
+   "where": "C3 eps=2 N=16"
+  },
+  "R3": {
+   "verdict": "NOT QUALIFIED",
+   "check": "arm: the broken pair",
+   "where": "C3 eps=2 N=16"
+  },
+  "R4": {
+   "verdict": "NOT QUALIFIED",
+   "check": "arm: the broken pair",
+   "where": "C3 eps=2 N=16"
+  },
+  "R5": {
+   "verdict": "NOT QUALIFIED",
+   "check": "arm: the broken pair",
+   "where": "C3 eps=2 N=16"
+  }
+ },
+ "stopped": "run",
+ "text": "The run stopped at a common gate. NOT QUALIFIED in R1 (arm: the broken pair, C3 eps=2 N=16); R2 (arm: the broken pair, C3 eps=2 N=16); R3 (arm: the broken pair, C3 eps=2 N=16); R4 (arm: the broken pair, C3 eps=2 N=16); R5 (arm: the broken pair, C3 eps=2 N=16).",
+ "registered": true,
+ "stopped_by": "arm: the broken pair at C3 eps=2 N=16: the unmutated read did not complete at h0",
+ "slots_stopped": [
+  "R1",
+  "R2",
+  "R3",
+  "R4",
+  "R5"
+ ],
+ "on_allowance": [],
+ "unscored": [
+  {
+   "where": "C3 eps=2 N=16",
+   "why": "the run stopped"
+  }
+ ],
+ "reports": []
+}

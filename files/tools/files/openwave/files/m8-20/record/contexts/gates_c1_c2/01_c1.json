@@ -1,0 +1,653 @@
+{
+ "control": 1,
+ "context": "gates_c1_c2",
+ "result": {
+  "passed": true,
+  "worst": 4.188055026741383e-15,
+  "phased_basis_worst": 2.2341277028655486e-15,
+  "rows": [
+   {
+    "slot": "R1",
+    "N": 16,
+    "state": 0,
+    "levels": 3,
+    "m": 28,
+    "normalized": 5.03129012534427e-16,
+    "absolute": 7.135794032576914e-16,
+    "max_abs": 2.7755575615628914e-16
+   },
+   {
+    "slot": "R1",
+    "N": 16,
+    "state": 1,
+    "levels": 3,
+    "m": 28,
+    "normalized": 5.015514098021971e-16,
+    "absolute": 6.623800585410846e-16,
+    "max_abs": 2.532458630424097e-16
+   },
+   {
+    "slot": "R1",
+    "N": 16,
+    "state": "lowest",
+    "levels": 3,
+    "m": 28,
+    "normalized": 5.369956753246034e-16,
+    "absolute": 5.36995675324603e-16,
+    "max_abs": 4.47545209131181e-16
+   },
+   {
+    "slot": "R1",
+    "N": 24,
+    "state": 0,
+    "levels": 6,
+    "m": 94,
+    "normalized": 8.306139637958883e-16,
+    "absolute": 1.2300710628945648e-15,
+    "max_abs": 3.002224531865041e-16
+   },
+   {
+    "slot": "R1",
+    "N": 24,
+    "state": 1,
+    "levels": 6,
+    "m": 94,
+    "normalized": 7.662128060000433e-16,
+    "absolute": 1.28553697515385e-15,
+    "max_abs": 3.895680680159941e-16
+   },
+   {
+    "slot": "R1",
+    "N": 24,
+    "state": "lowest",
+    "levels": 6,
+    "m": 94,
+    "normalized": 7.209479905982148e-16,
+    "absolute": 7.209479905982151e-16,
+    "max_abs": 4.335559509131367e-16
+   },
+   {
+    "slot": "R1",
+    "N": 32,
+    "state": 0,
+    "levels": 9,
+    "m": 214,
+    "normalized": 9.394636540207751e-16,
+    "absolute": 1.508693425646576e-15,
+    "max_abs": 3.614224653754443e-16
+   },
+   {
+    "slot": "R1",
+    "N": 32,
+    "state": 1,
+    "levels": 9,
+    "m": 214,
+    "normalized": 9.392776360189117e-16,
+    "absolute": 1.5346134357656957e-15,
+    "max_abs": 2.887988982910422e-16
+   },
+   {
+    "slot": "R1",
+    "N": 32,
+    "state": "lowest",
+    "levels": 9,
+    "m": 214,
+    "normalized": 9.451366457995486e-16,
+    "absolute": 9.451366457995478e-16,
+    "max_abs": 4.577566798522237e-16
+   },
+   {
+    "slot": "R2",
+    "N": 16,
+    "state": 0,
+    "levels": 2,
+    "m": 22,
+    "normalized": 4.3932693426080996e-16,
+    "absolute": 7.468887381700978e-16,
+    "max_abs": 2.6945789820192466e-16
+   },
+   {
+    "slot": "R2",
+    "N": 16,
+    "state": 1,
+    "levels": 2,
+    "m": 22,
+    "normalized": 4.955464516325284e-16,
+    "absolute": 7.18104282914925e-16,
+    "max_abs": 3.510833468576701e-16
+   },
+   {
+    "slot": "R2",
+    "N": 16,
+    "state": "lowest",
+    "levels": 2,
+    "m": 22,
+    "normalized": 3.464291919025234e-16,
+    "absolute": 4.660243490259301e-16,
+    "max_abs": 2.2422936607558627e-16
+   },
+   {
+    "slot": "R2",
+    "N": 24,
+    "state": 0,
+    "levels": 5,
+    "m": 84,
+    "normalized": 7.537062938420095e-16,
+    "absolute": 1.1486240858363903e-15,
+    "max_abs": 3.554447978966673e-16
+   },
+   {
+    "slot": "R2",
+    "N": 24,
+    "state": 1,
+    "levels": 5,
+    "m": 84,
+    "normalized": 8.522099182704388e-16,
+    "absolute": 1.3304843493281846e-15,
+    "max_abs": 4.47545209131181e-16
+   },
+   {
+    "slot": "R2",
+    "N": 24,
+    "state": "lowest",
+    "levels": 5,
+    "m": 84,
+    "normalized": 1.0324543557163374e-15,
+    "absolute": 1.3241520771754327e-15,
+    "max_abs": 8.082545620880531e-16
+   },
+   {
+    "slot": "R2",
+    "N": 32,
+    "state": 0,
+    "levels": 9,
+    "m": 200,
+    "normalized": 1.0264518141466793e-15,
+    "absolute": 1.6043148699131939e-15,
+    "max_abs": 3.629274099861332e-16
+   },
+   {
+    "slot": "R2",
+    "N": 32,
+    "state": 1,
+    "levels": 9,
+    "m": 200,
+    "normalized": 8.851205969279056e-16,
+    "absolute": 1.3792361148707296e-15,
+    "max_abs": 3.9472488203928496e-16
+   },
+   {
+    "slot": "R2",
+    "N": 32,
+    "state": "lowest",
+    "levels": 9,
+    "m": 200,
+    "normalized": 9.754725092818833e-16,
+    "absolute": 1.531015610828514e-15,
+    "max_abs": 7.021666937153402e-16
+   },
+   {
+    "slot": "R3",
+    "N": 16,
+    "state": 0,
+    "levels": 4,
+    "m": 42,
+    "normalized": 8.702514437936221e-16,
+    "absolute": 1.0579846585124294e-15,
+    "max_abs": 5.552090819334005e-16
+   },
+   {
+    "slot": "R3",
+    "N": 16,
+    "state": 1,
+    "levels": 4,
+    "m": 42,
+    "normalized": 7.474044548486056e-16,
+    "absolute": 1.0708529125688081e-15,
+    "max_abs": 4.791355229691893e-16
+   },
+   {
+    "slot": "R3",
+    "N": 16,
+    "state": "lowest",
+    "levels": 4,
+    "m": 42,
+    "normalized": 5.918392717412458e-16,
+    "absolute": 5.918392717412455e-16,
+    "max_abs": 4.965068306494546e-16
+   },
+   {
+    "slot": "R3",
+    "N": 24,
+    "state": 0,
+    "levels": 8,
+    "m": 153,
+    "normalized": 1.1208722462072522e-15,
+    "absolute": 1.469771034972556e-15,
+    "max_abs": 4.445768331151997e-16
+   },
+   {
+    "slot": "R3",
+    "N": 24,
+    "state": 1,
+    "levels": 8,
+    "m": 153,
+    "normalized": 1.0144296462932829e-15,
+    "absolute": 1.4419898003798149e-15,
+    "max_abs": 6.961062950497061e-16
+   },
+   {
+    "slot": "R3",
+    "N": 24,
+    "state": "lowest",
+    "levels": 8,
+    "m": 153,
+    "normalized": 4.188055026741383e-15,
+    "absolute": 4.188055026741375e-15,
+    "max_abs": 3.22012528026176e-15
+   },
+   {
+    "slot": "R3",
+    "N": 32,
+    "state": 0,
+    "levels": 12,
+    "m": 337,
+    "normalized": 8.624824923287662e-16,
+    "absolute": 1.144906793565967e-15,
+    "max_abs": 1.9478403400799705e-16
+   },
+   {
+    "slot": "R3",
+    "N": 32,
+    "state": 1,
+    "levels": 12,
+    "m": 337,
+    "normalized": 8.555551619859432e-16,
+    "absolute": 1.1509600981731745e-15,
+    "max_abs": 2.0490308144984482e-16
+   },
+   {
+    "slot": "R3",
+    "N": 32,
+    "state": "lowest",
+    "levels": 12,
+    "m": 337,
+    "normalized": 1.0337984268284568e-15,
+    "absolute": 1.0337984268284562e-15,
+    "max_abs": 5.661048867003677e-16
+   },
+   {
+    "slot": "R4",
+    "N": 16,
+    "state": 0,
+    "levels": 4,
+    "m": 50,
+    "normalized": 9.150775167382455e-16,
+    "absolute": 1.3276393077304124e-15,
+    "max_abs": 5.314599358432774e-16
+   },
+   {
+    "slot": "R4",
+    "N": 16,
+    "state": 1,
+    "levels": 4,
+    "m": 50,
+    "normalized": 7.747108071141387e-16,
+    "absolute": 1.091053154563685e-15,
+    "max_abs": 5.578801654593729e-16
+   },
+   {
+    "slot": "R4",
+    "N": 16,
+    "state": "lowest",
+    "levels": 4,
+    "m": 50,
+    "normalized": 7.96866105193156e-16,
+    "absolute": 9.60327323806243e-16,
+    "max_abs": 6.665154349771345e-16
+   },
+   {
+    "slot": "R4",
+    "N": 24,
+    "state": 0,
+    "levels": 8,
+    "m": 138,
+    "normalized": 1.1144878620591268e-15,
+    "absolute": 1.430314645307415e-15,
+    "max_abs": 4.177767360805209e-16
+   },
+   {
+    "slot": "R4",
+    "N": 24,
+    "state": 1,
+    "levels": 8,
+    "m": 138,
+    "normalized": 1.157045898618094e-15,
+    "absolute": 1.6757414643177294e-15,
+    "max_abs": 7.499143576176368e-16
+   },
+   {
+    "slot": "R4",
+    "N": 24,
+    "state": "lowest",
+    "levels": 8,
+    "m": 138,
+    "normalized": 1.2382746316382729e-15,
+    "absolute": 1.5191350331803696e-15,
+    "max_abs": 1.1157603309187458e-15
+   },
+   {
+    "slot": "R4",
+    "N": 32,
+    "state": 0,
+    "levels": 12,
+    "m": 316,
+    "normalized": 8.578338108411161e-16,
+    "absolute": 1.190287346858905e-15,
+    "max_abs": 2.532458630424097e-16
+   },
+   {
+    "slot": "R4",
+    "N": 32,
+    "state": 1,
+    "levels": 12,
+    "m": 316,
+    "normalized": 9.763020947011124e-16,
+    "absolute": 1.3263542634612992e-15,
+    "max_abs": 2.551400245361135e-16
+   },
+   {
+    "slot": "R4",
+    "N": 32,
+    "state": "lowest",
+    "levels": 12,
+    "m": 316,
+    "normalized": 1.1719079386687096e-15,
+    "absolute": 1.4417815203071872e-15,
+    "max_abs": 6.753223014464258e-16
+   },
+   {
+    "slot": "R5",
+    "N": 16,
+    "state": 0,
+    "levels": 5,
+    "m": 61,
+    "normalized": 7.847699250106229e-16,
+    "absolute": 1.041640921852658e-15,
+    "max_abs": 3.342213888644167e-16
+   },
+   {
+    "slot": "R5",
+    "N": 16,
+    "state": 1,
+    "levels": 5,
+    "m": 61,
+    "normalized": 9.411511793536311e-16,
+    "absolute": 1.1789055060127373e-15,
+    "max_abs": 3.775166431889533e-16
+   },
+   {
+    "slot": "R5",
+    "N": 16,
+    "state": "lowest",
+    "levels": 5,
+    "m": 61,
+    "normalized": 6.930571464118486e-16,
+    "absolute": 7.75657606073691e-16,
+    "max_abs": 4.47545209131181e-16
+   },
+   {
+    "slot": "R5",
+    "N": 24,
+    "state": 0,
+    "levels": 9,
+    "m": 193,
+    "normalized": 7.01262218126271e-16,
+    "absolute": 8.976773858191053e-16,
+    "max_abs": 2.7786561842623375e-16
+   },
+   {
+    "slot": "R5",
+    "N": 24,
+    "state": 1,
+    "levels": 9,
+    "m": 193,
+    "normalized": 7.481634551271676e-16,
+    "absolute": 9.562167405632865e-16,
+    "max_abs": 2.5219801032797316e-16
+   },
+   {
+    "slot": "R5",
+    "N": 24,
+    "state": "lowest",
+    "levels": 9,
+    "m": 193,
+    "normalized": 6.821529031437124e-16,
+    "absolute": 7.719336788204305e-16,
+    "max_abs": 4.577566798522237e-16
+   },
+   {
+    "slot": "R5",
+    "N": 32,
+    "state": 0,
+    "levels": 13,
+    "m": 433,
+    "normalized": 8.260338177681718e-16,
+    "absolute": 1.1082678137934952e-15,
+    "max_abs": 1.8213770420226047e-16
+   },
+   {
+    "slot": "R5",
+    "N": 32,
+    "state": 1,
+    "levels": 13,
+    "m": 433,
+    "normalized": 8.477816774129157e-16,
+    "absolute": 1.0863632601625006e-15,
+    "max_abs": 1.962615573354719e-16
+   },
+   {
+    "slot": "R5",
+    "N": 32,
+    "state": "lowest",
+    "levels": 13,
+    "m": 433,
+    "normalized": 1.047432559648068e-15,
+    "absolute": 1.171383808530821e-15,
+    "max_abs": 6.112531465858672e-16
+   }
+  ],
+  "arms": {
+   "transform_sign": {
+    "worst": 1.1023406179682202,
+    "red": true
+   },
+   "negative_frequency": {
+    "worst": 0.8111640848976339,
+    "red": true
+   },
+   "overwritten_bin": {
+    "worst": 1.0,
+    "red": true
+   },
+   "unconjugated_A": {
+    "worst": 1.9635812202684273,
+    "red": true
+   },
+   "doubled_normalization": {
+    "worst": 0.9999399074574847,
+    "red": true
+   },
+   "aliased_grid": {
+    "worst": 0.0002513320714763158,
+    "red": true
+   }
+  },
+  "unconjugated_A_in_the_real_basis": 4.1389947811895744e-15,
+  "floors": {
+   "R1/16": {
+    "phase": 4.956226933471166e-16,
+    "right_su2": 2.37383358414602e-15
+   },
+   "R1/24": {
+    "phase": 1.058852971667437e-15,
+    "right_su2": 2.960980108490988e-15
+   },
+   "R1/32": {
+    "phase": 8.064342926246004e-16,
+    "right_su2": 3.3980528204601776e-15
+   },
+   "R2/16": {
+    "phase": 3.3703407354570843e-16,
+    "right_su2": 1.871465893355215e-15
+   },
+   "R2/24": {
+    "phase": 1.0197484463890933e-15,
+    "right_su2": 2.858295068320494e-15
+   },
+   "R2/32": {
+    "phase": 8.806811378099875e-16,
+    "right_su2": 3.714552534180201e-15
+   },
+   "R3/16": {
+    "phase": 1.1231161719195231e-15,
+    "right_su2": 2.180583224170093e-15
+   },
+   "R3/24": {
+    "phase": 1.599170620346503e-15,
+    "right_su2": 2.78465811686768e-15
+   },
+   "R3/32": {
+    "phase": 7.287693613609728e-16,
+    "right_su2": 3.3396766997381124e-15
+   },
+   "R4/16": {
+    "phase": 1.167447154277304e-15,
+    "right_su2": 1.8495806253443372e-15
+   },
+   "R4/24": {
+    "phase": 1.3836039265854618e-15,
+    "right_su2": 3.0781931242245914e-15
+   },
+   "R4/32": {
+    "phase": 7.307924998529402e-16,
+    "right_su2": 3.393471977354519e-15
+   },
+   "R5/16": {
+    "phase": 1.0171800923310925e-15,
+    "right_su2": 2.1957872259840013e-15
+   },
+   "R5/24": {
+    "phase": 9.241785083671394e-16,
+    "right_su2": 2.9659803042687158e-15
+   },
+   "R5/32": {
+    "phase": 7.917149125035721e-16,
+    "right_su2": 4.534434212927347e-15
+   }
+  }
+ },
+ "params": {
+  "seed": 4902826544250519644,
+  "slots": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "rigid": [
+   "R1",
+   "R3"
+  ],
+  "kinds": [
+   "strang"
+  ],
+  "cubic_tol": 1e-11,
+  "ceiling": 1e-10,
+  "charge_tol": 1e-10,
+  "ratio": [
+   3.5,
+   4.5
+  ],
+  "hw_read": 0.25,
+  "drift": 0.01,
+  "quarter": 0.25,
+  "margin": 0.8,
+  "floor": 10.0,
+  "N1": [
+   16,
+   24,
+   32
+  ],
+  "NA": [
+   16,
+   24
+  ],
+  "NB": null,
+  "N10": [
+   16,
+   24,
+   32
+  ],
+  "cost_slot": "R4",
+  "states1": 2,
+  "dirs2": 2,
+  "TA": 20.0,
+  "nobsA": 200,
+  "kappa": 1.0,
+  "ladder": 6,
+  "T9": 2000.0,
+  "dtobs9": 0.2,
+  "t5": 50.0,
+  "T6": 100.0,
+  "eps6": 1e-05,
+  "rank6": 1e-08,
+  "time6": 2000,
+  "cost_steps": {
+   "fft": 20,
+   "dense": 3
+  },
+  "fe": {
+   "N": 12,
+   "level": 2,
+   "nq": 3,
+   "amp2": 1e-06,
+   "T": 20.0,
+   "every": 100
+  },
+  "rigid_N": [
+   16,
+   24
+  ],
+  "drift_allowance": 2.0
+ },
+ "env": {
+  "python": "3.13.13",
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "platform": "macOS-15.8.2-arm64-arm-64bit-Mach-O",
+  "blas_threads": 1,
+  "git_head": "f1eb149201b77be05fa062e1c72135aaf943d0a6",
+  "uncommitted": "",
+  "new_code": {
+   "controls.py": "86e167e4a9a33db6eea834a3eee071f613d2a28109250d77557269f9fb54805c",
+   "fecheck.py": "824ed3919394211f5d438d9a017bc2e41c4c151cd5101c5be901c90e10609b6a",
+   "fftcubic.py": "cf31a82c65d8d2730d125d74aa2b3397e36b829ed6ae1553c1266278e3e25b93",
+   "timearm.py": "975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015"
+  },
+  "pins": {
+   "pin.py": "cebb5b688e15285ca868ce2c2a08184c35a812c6a871fc70ccce11ebb1a1164d",
+   "INSTRUMENT.sha256": "765dc9c1045f7da71b4c6986b9717c5245942d32fb164908510dbcc607f32ada",
+   "FE.sha256": "3f5f91471577ab46f5e7f798368bdf02a3d1d1614d6b05a9ce5c3e5b339ea78f"
+  },
+  "qualification": {
+   "qcontrols.py": "10a856b4640324d474645feda81b4ff8dcd69233ae41633b42dbb2dead37d7cb",
+   "dry.py": "5ec051e77761a66c6427a78eb32f26dc00cb6eafd357559c1c9dec1bf242aa05",
+   "score.py": "086a7edee12537eeec46a57de7257f5c237f31092e9260991d5b7288133b110f",
+   "readcore.py": "8133761b39a3e6d92b73f717b9d16fd60780788d0787c9b99620d93e216e632d",
+   "loader.py": "a97384c43de539938460617f00a26679bbe052fc32115aa442624f8ec430470d",
+   "member.py": "83137ad3febddbb895dc0df6702178ec70b111f4acebd1608e413c50abdd38ca"
+  }
+ }
+}

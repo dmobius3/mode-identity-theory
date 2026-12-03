@@ -1,0 +1,14 @@
+{
+ "member": "C3",
+ "slot": "R4",
+ "N": 16,
+ "eps": 2.0,
+ "ladder": true,
+ "admission": {
+  "ok": false,
+  "why": "the read at h0/1: match: stored group 0, real of size 3: an eigenvalue 2.64e-06 off the real axis, beyond a tenth of b_g"
+ },
+ "past_cbar": false,
+ "reads": [],
+ "h0": 0.05814318277992533
+}

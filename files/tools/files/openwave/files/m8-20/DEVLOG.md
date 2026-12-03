@@ -1710,3 +1710,38 @@ No member was continued or evolved, and nothing registered has run.
 - **The cost** (INFERRED, entry 61): about 98 hours at a job's time alone, and about 125 at the slowdown four jobs at once showed.
 
 The run's record of itself is its `record/RUNLOG.json`, in the clone. The run's end, or a stop, gets its own entry here, and the record lands on MIT `main` as the terms' § DEFINITION OF DONE states. If the run is interrupted, the same command resumes it, holding the whole freeze again before anything runs.
+
+## 77. The registered run: stopped at a common gate, NOT QUALIFIED in every slot, and its record (2026-12-03T03:35:37Z)
+
+**The run's end,** 2026-12-03T01:58:18Z, 28 h 12 min after its start: the driver wrote the gate record and the verdict and exited, and its background task with it. The verdict, registered: "The run stopped at a common gate. NOT QUALIFIED in R1 (arm: the broken pair, C3 eps=2 N=16); R2 (arm: the broken pair, C3 eps=2 N=16); R3 (arm: the broken pair, C3 eps=2 N=16); R4 (arm: the broken pair, C3 eps=2 N=16); R5 (arm: the broken pair, C3 eps=2 N=16)." The stop: "arm: the broken pair at C3 eps=2 N=16: the unmutated read did not complete at h0". That read's admission at `h₀` refused it: an eigenvalue of C3's real triple 2.64 × 10⁻⁶ off the real axis, 0.133 `b_g`, against the line of 0.1 `b_g`. [`record/RECORD.md`](record/RECORD.md) gives the run, the failing check and point, everything else the run did, the outcomes kept apart, a reading after the run, and the files.
+
+**The record,** copied from the run's clone into `record/`, 46 files byte for byte: the 38 outputs the run logged, each at the SHA-256 its log holds; the log itself; and seven partial outputs of the two contexts the stop cut short, not logged and not in the verdict. The run's console output, as its background task kept it, is `dev/runs/20261201T214530Z/console.out` `3ed2af10cafa0126a98a25ca19bee2440c226772a288a17d869060407fbda7ba`, 118 lines. `record/RECORD.md` `86c9e500165d453739fde5e80d26e38e43d19000eee0813b76eb839a3c646aff` is new.
+
+**Read after the run,** keeping no file here: the environment, unchanged from `FROZEN.json`'s; and no process of the run left.
+
+**Next:** the record's method note to OpenWave, for the maintainers' adjudication; after the adjudication, the dated note on this page.
+
+The registered run continued one member, C3 at `ε = 2` and `N = 16`. No other member was continued or evolved.
+
+## 78. The record's review: its runs elsewhere, and the changes taken (2026-12-03T04:04:32Z)
+
+**Runs outside this session.** From the review file of the record and its method note, on other machines, as reported to this session. Their outputs are not in this folder:
+- the two copies of the file compared; the governing terms rebuilt from earlier review files at their SHA-256, 7,999 words; and the SHA-256 of the draft `RECORD.md` and of `VERDICT.json`, `GATE.json`, C3's `point.json` and `arm.json` and its failed item, each as stated;
+- on MIT's `main` at `f1eb1492`, by a script written for the review: the manifest recomputed from the git blobs at `5f7f45d7` and at `f1eb1492`, 150 files at `e110ac2c…` both; `FROZEN_PIN`, `FREEZE_BLOCK.md`, `FROZEN.json`'s time, go and environment, and both copies of the terms, each as stated; and entries 71, 72 and 75 read;
+- the frozen code read: `readcore.pairs` and `driver.arm_judgment` word for word at `5f7f45d7`, the read's loop traced to the refusal and the arm's first line, and the broken pair's data built from the completed runs;
+- recomputed: the run's 28 h 12 min 47 s, its 25 tasks, 23 of them continuum runs, `b_g` and the split's ratios, the directions' shares and the worst values of the cut-short outputs.
+
+Neither read the 46 files themselves, the console output or the environment after the run. None evolved a member or a rigid family, and no registered seed was drawn.
+
+**What the review found, taken in the record and the method note:**
+- the adjudicated, the completed and the deferred are told apart, and work begun from work never started: the continuum tasks are control 5's inputs, no control 5 item having been written, C3's three passing items are deferred to `R4`, and control 9 in `R1` and `R3` and control 6 on the rigid families at `N = 16` had begun;
+- the finding on the arm now gives the pinned `DRIVER_PLAN.md`'s rule, item 6, and the check's second clause, which rests on the unmutated read's error; it states the other reading without granting it discrimination; and it says that under either reading the failure stands as registered;
+- the method note's code map names the fit, `readcore.Fit`, through `member.read`, and its ladder is the terms', `h₀/8` to `h₀/32`;
+- wordings: the eigenvalue off the axis as the largest distance the admission found; the split's dependence on the step left OPEN without naming a cause; the source of test 2's split, entry 49; and the run's words in quotation marks.
+
+**The changes,** none to a file the run wrote:
+- **`record/RECORD.md`,** from the version reviewed, `c4ebe51512f6954499e2f5f3336517a249d9904bdec58209a829f0b042cc29ab`, kept in the review file outside this repository, to `86c9e500165d453739fde5e80d26e38e43d19000eee0813b76eb839a3c646aff`;
+- **entry 77's next step:** the dated note after the adjudication;
+- **M8.20's page and the tracker:** the admission refused at `h₀`; and in the tracker, the one member the run continued, the other six sealed.
+
+The method note for OpenWave changed likewise.

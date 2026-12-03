@@ -1,0 +1,34 @@
+[      0.0 s] gates_c1_c2: control 1
+[      0.3 s]   R1 N=16: worst 5.37e-16
+[      3.5 s]   R1 N=24: worst 8.31e-16
+[     28.2 s]   R1 N=32: worst 9.45e-16
+[     28.4 s]   R2 N=16: worst 4.96e-16
+[     31.3 s]   R2 N=24: worst 1.03e-15
+[     55.7 s]   R2 N=32: worst 1.03e-15
+[     56.4 s]   R3 N=16: worst 8.70e-16
+[     63.3 s]   R3 N=24: worst 4.19e-15
+[    126.0 s]   R3 N=32: worst 1.03e-15
+[    126.5 s]   R4 N=16: worst 9.15e-16
+[    132.2 s]   R4 N=24: worst 1.24e-15
+[    188.9 s]   R4 N=32: worst 1.17e-15
+[    189.7 s]   R5 N=16: worst 9.41e-16
+[    208.1 s]   R5 N=24: worst 7.48e-16
+[    308.8 s]   R5 N=32: worst 1.05e-15
+[    308.8 s] gates_c1_c2: control 1 pass
+[    308.8 s] gates_c1_c2: control 2
+[    309.0 s]   R1 N=16: energy 1.94e-15, gradient 9.78e-17
+[    311.1 s]   R1 N=24: energy 3.42e-14, gradient 3.98e-16
+[    321.9 s]   R1 N=32: energy 4.61e-14, gradient 1.94e-16
+[    322.1 s]   R2 N=16: energy 2.25e-15, gradient 1.24e-16
+[    323.8 s]   R2 N=24: energy 2.54e-14, gradient 2.06e-16
+[    334.3 s]   R2 N=32: energy 5.51e-14, gradient 1.99e-16
+[    334.7 s]   R3 N=16: energy 1.84e-14, gradient 2.08e-16
+[    337.9 s]   R3 N=24: energy 2.01e-14, gradient 2.91e-16
+[    368.4 s]   R3 N=32: energy 7.10e-14, gradient 2.93e-16
+[    369.2 s]   R4 N=16: energy 1.28e-14, gradient 2.42e-16
+[    373.1 s]   R4 N=24: energy 4.51e-14, gradient 5.66e-17
+[    400.5 s]   R4 N=32: energy 4.87e-14, gradient 2.03e-16
+[    401.1 s]   R5 N=16: energy 1.82e-14, gradient 2.51e-16
+[    409.4 s]   R5 N=24: energy 9.14e-15, gradient 1.33e-16
+[    449.7 s]   R5 N=32: energy 8.60e-15, gradient 2.06e-16
+[    449.7 s] gates_c1_c2: control 2 pass
