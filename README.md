@@ -54,7 +54,7 @@ mode-identity-theory/
     │   │   ├─ galois-pair              ← E8 filling & the tautological charge
     │   │   └─ surviving-ray            ← spin-3 channel filter & its surviving ray
     │   ├─ dynamics/                  ← how the wave content moves & sources geometry
-    │   │   └─ standing-wave-branches   ← ground states & small-amplitude spectral stability
+    │   │   └─ standing-wave-branches   ← ground states & small-amp. spectral stability
     │   └─ working/                   ← research in progress: maps & open problems
     ├─ cosmos/                       ← the static three-sphere seen whole
     │   ├─ cosmological-constant        ← the spectral seed behind Λ
@@ -71,7 +71,7 @@ mode-identity-theory/
     │   ├─ the-waltz                    ← the gravity between surface & space
     │   └─ the-mirror                   ← curvature duality: gauge gap & zeros
     └─ tools/                        ← interactive, publications, & references
-        └─ openwave/                    ← MIT's M8 column on OpenWave: every task & its files
+        └─ openwave/                    ← MIT's M8 column on OpenWave: tasks & files
 ```
 
 ---
