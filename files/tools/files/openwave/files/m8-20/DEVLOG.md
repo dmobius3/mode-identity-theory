@@ -1745,3 +1745,17 @@ Neither read the 46 files themselves, the console output or the environment afte
 - **M8.20's page and the tracker:** the admission refused at `h₀`; and in the tracker, the one member the run continued, the other six sealed.
 
 The method note for OpenWave changed likewise.
+
+## 79. #771 merged: M8.20 adjudicated NOT QUALIFIED in every slot, and the after-verdict note (2026-12-03T14:53:36Z)
+
+**The merge.** The record's method note merged on OpenWave on 2026-12-03 as [#771](https://github.com/openwave-labs/openwave/pull/771), merge commit `db4c95967aa789395f4f2b08ef2489311895a37d` onto `f08908e375eae6a8cf11414a4c535c69c62a7cd1`, at 14:06:57Z. The maintainer's commit at the merge, `c7763229f5a569da6492443c9ace3a843d5352bc`, links each function in the note's equation-to-code map to its lines at MIT `5f7f45d7`, as M8.18's and M8.19's maps do; no wording changed. M8.20's roadmap row points to the adjudication.
+
+**The adjudication,** [review 6171353043](https://github.com/openwave-labs/openwave/pull/771#pullrequestreview-6171353043), 2026-12-03T14:06:50Z, kept verbatim outside this repository, body SHA-256 `e41eb9afed74892c7e44ee451f1c869a714b49a9e5d90ed055b16be19349fa76`. The record stands as filed.
+- **The verdict:** NOT QUALIFIED in `R1`, `R2`, `R3`, `R4` and `R5`, the failing check the broken pair's arm at C3, `ε = 2`, `N = 16`, its cause C3's failed admission at `h₀`. `R1` and `R3` qualify only with the common gates, which did not all pass; `R2`, `R4` and `R5` were not scored, and C3's failed admission would fail `R4` on its own.
+- **The question of the note's § 5.2,** an arm whose unmutated read did not admit at `h₀`: the arm is not red, its item fails, and the run stops as at a common gate, as `DRIVER_PLAN.md` item 6 states and `driver.arm_judgment` applies. Where the unmutated read already fails the check, the mutated read failing it too shows nothing about the check, and the check's second clause needs the error of an unmutated read that admitted. The verdict does not turn on this reading, only whether the run stopped or went on to the remaining gates, and no defect of frozen text is ratified.
+- **Noted, with no ruling needed:** the findings after the run score nothing and are taken as findings; whether C3's split shrinks with the step stays open; the partial outputs enter no verdict; no `MODELS.md` cell moves, and M8.7's gate is unchanged.
+- **Checked by the maintainer:** the terms' SHA-256; the frozen folder unchanged from `5f7f45d7` to `9ad1ccc1`; the 38 logged outputs and the 46 rows of `RECORD.md`'s table; the numbers; the code's path to the stop; and the times. Not checked: the fitted eigenvalues, which the record does not keep; one thread per job, mains power and sleep; the partial outputs beyond their hashes.
+
+**After the verdict,** as the terms' Definition of Done gives it: the dated note on this page, with this entry; the Done row and the status rows on OpenWave's roadmap follow there.
+
+No member was continued or evolved after the run, and nothing was rerun.
