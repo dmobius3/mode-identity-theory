@@ -46,32 +46,32 @@ Around 300 BC, Euclid proved that only five regular solids close perfectly in or
 
 ```
 mode-identity-theory/
-├─ main                           ← you are here
-    ├─ framework/                  ← the postulate & derivations
-    │   ├─ bedrock/                 ← standalone mathematics papers
-    │   │   ├─ first-eigenvalue       ← twisted Möbius Laplacian operator
-    │   │   ├─ coexact-gap            ← coexact gap on S³/Γ & the 2I exception
-    │   │   ├─ galois-pair            ← E8 filling & the tautological charge
-    │   │   └─ surviving-ray          ← spin-3 channel filter & its surviving ray
-    │   ├─ dynamics/                ← how the wave content moves & sources geometry
-    │   │   └─ standing-wave-branches ← ground states & small-amplitude spectral stability
-    │   └─ working/                 ← research in progress: maps & open problems
-    ├─ cosmos/                     ← the static three-sphere seen whole
-    │   ├─ cosmological-constant      ← the spectral seed behind Λ
-    │   ├─ cmb-anomalies              ← low-ℓ suppression as the Molien gap
-    │   ├─ dark-energy                ← what evolves is not Λ but perception
-    │   ├─ early-galaxies             ← early massive galaxies in a static geometry
-    │   ├─ hubble-tension             ← H₀ as an edge mode & the 8.4% lattice step
-    │   ├─ black-holes                ← black holes as topological nodes of the wave
-    │   └─ euclid-dr1                 ← the falsification gate
-    ├─ spectrum/                   ← the near boundary: matter & gauge on S³/2I
-    │   ├─ yang-mills                 ← the linearized gauge gap & three vacua
-    │   ├─ mass-spectrum              ← fermion masses as position on the lattice
-    │   ├─ fine-structure             ← α is the first realized step of Λ
-    │   ├─ the-waltz                  ← the gravity between surface & space
-    │   └─ the-mirror                 ← curvature duality: gauge gap & zeros
-    └─ tools/                      ← interactive, publications, & references
-        └─ openwave/                ← MIT's M8 column on OpenWave: every task & its files
+├─ main                             ← you are here
+    ├─ framework/                    ← the postulate & derivations
+    │   ├─ bedrock/                   ← standalone mathematics papers
+    │   │   ├─ first-eigenvalue         ← twisted Möbius Laplacian operator
+    │   │   ├─ coexact-gap              ← coexact gap on S³/Γ & the 2I exception
+    │   │   ├─ galois-pair              ← E8 filling & the tautological charge
+    │   │   └─ surviving-ray            ← spin-3 channel filter & its surviving ray
+    │   ├─ dynamics/                  ← how the wave content moves & sources geometry
+    │   │   └─ standing-wave-branches   ← ground states & small-amplitude spectral stability
+    │   └─ working/                   ← research in progress: maps & open problems
+    ├─ cosmos/                       ← the static three-sphere seen whole
+    │   ├─ cosmological-constant        ← the spectral seed behind Λ
+    │   ├─ cmb-anomalies                ← low-ℓ suppression as the Molien gap
+    │   ├─ dark-energy                  ← what evolves is not Λ but perception
+    │   ├─ early-galaxies               ← early massive galaxies in a static geometry
+    │   ├─ hubble-tension               ← H₀ as an edge mode & the 8.4% lattice step
+    │   ├─ black-holes                  ← black holes as topological nodes of the wave
+    │   └─ euclid-dr1                   ← the falsification gate
+    ├─ spectrum/                     ← the near boundary: matter & gauge on S³/2I
+    │   ├─ yang-mills                   ← the linearized gauge gap & three vacua
+    │   ├─ mass-spectrum                ← fermion masses as position on the lattice
+    │   ├─ fine-structure               ← α is the first realized step of Λ
+    │   ├─ the-waltz                    ← the gravity between surface & space
+    │   └─ the-mirror                   ← curvature duality: gauge gap & zeros
+    └─ tools/                        ← interactive, publications, & references
+        └─ openwave/                    ← MIT's M8 column on OpenWave: every task & its files
 ```
 
 ---
