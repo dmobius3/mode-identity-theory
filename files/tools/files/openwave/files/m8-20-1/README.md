@@ -1,0 +1,16 @@
+<a id="top"></a>
+| **[`<back`](/files/tools/files/openwave/)** | **[`main`](https://github.com/dmobius3/mode-identity-theory/tree/main/)** | **[`framework`](/files/framework/)** | **[`bedrock`](/files/framework/files/bedrock/)** | **[`dynamics`](/files/framework/files/dynamics/)** | **[`working`](/files/framework/files/working/)** | **[`cosmos`](/files/cosmos/)** | **[`spectrum`](/files/spectrum/)** | **[`tools`](/files/tools/)** | **[🌊](/files/tools/files/openwave/)** |
+
+---
+
+# 🏄‍♂️ M8.20.1: C3's Split and a Successor to M8.20
+
+M8.20.1 is a successor MIT may propose to [M8.20](/files/tools/files/openwave/files/m8-20/README.md), the time arm's qualification on M8.16.1's instrument, which the maintainer adjudicated NOT QUALIFIED in every slot on 2026-12-03 ([#771](https://github.com/openwave-labs/openwave/pull/771#pullrequestreview-6171353043)). Its run stopped at a common gate: at C3, `ε = 2`, `N = 16`, the fit at `h₀` put an eigenvalue of the stored real triple 2.64 × 10⁻⁶ off the real axis, 0.133 `b_g`, against the admission's line at a tenth of `b_g`, and the broken pair's arm then failed its item. Under M8.20's terms a revised arm files only under a ruling on [#512](https://github.com/openwave-labs/openwave/discussions/512). Nothing has filed under M8.20.1, and nothing here changes M8.20's verdict or its record. Its files live in this folder, as [M8 on OpenWave](/files/tools/files/openwave/README.md) sets out.
+
+## The synthetic diagnostic
+
+Before asking for that ruling, MIT ran M8.20's read, its code imported unchanged at the pin, on synthetic systems built from C3's stored groups at `N = 16`, `ε` = 2 and 0.25, with the triple degenerate exactly, and added what the qualification's test 2 lacked: the step, a linearization that varies in time, an error in the demodulation's rotation and the cubic's terms. No member was continued or evolved, and C3's stored operator was not stepped. A step that keeps the octahedral symmetry moved the triple along the real axis and left it on the axis to rounding. An equivariant drift of the linearization, fitted from directions blind to the symmetry, put it off the axis at the registered order at the size a chain from the step's error gives (INFERRED). The rotation's error and the cubic's terms reached that order only far beyond their estimated sizes: about a thousand times for the rotation's error, extrapolated linearly from its scan, and ten thousand times for the cubic, as scanned. A candidate class line at `b_g`, fixed at 2026-12-04T15:51:21Z before any of it ran, was read beside M8.20's. The record, with its code, outputs and hashes, is [`synthetic/README.md`](/files/tools/files/openwave/files/m8-20-1/synthetic/README.md), and the log is [`DEVLOG.md`](/files/tools/files/openwave/files/m8-20-1/DEVLOG.md).
+
+---
+
+| **[`<back`](/files/tools/files/openwave/)** | **[`↑top`](#top)** | **[`main`](https://github.com/dmobius3/mode-identity-theory/tree/main/)** | **[`framework`](/files/framework/)** | **[`bedrock`](/files/framework/files/bedrock/)** | **[`dynamics`](/files/framework/files/dynamics/)** | **[`working`](/files/framework/files/working/)** | **[`cosmos`](/files/cosmos/)** | **[`spectrum`](/files/spectrum/)** | **[`tools`](/files/tools/)** | **[🌊](/files/tools/files/openwave/)** |
