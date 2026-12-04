@@ -181,7 +181,9 @@ What failed is the galactic mechanism that would force ordinary disk galaxies to
 
 What the failures leave is a specification. A replacement mechanism would have to select the bosonic sector and the direction on its own rather than inheriting them; run on a coherence scale other than $`v_c^2/a_0`$, while accounting for an acceleration transition observed near $`0.38\,L_f`$; work for rising inner rotation curves rather than assuming flatness; and not predict the clean bimodality that is already absent. It would also have to be derived independently rather than fitted to the data that falsified its predecessor.
 
-*The discrepancy between the principal CMB and distance-ladder determinations is real. The lattice fixes a possible displacement scale. The physical operator that selects and realizes it remains unknown.*
+---
+
+*The tension is real; the lattice offers a scale, and nothing yet selects it.*
 
 ---
 

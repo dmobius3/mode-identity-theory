@@ -425,7 +425,7 @@ The $`R_1`$ sector spans 0.87 meV (triv), 7.3 meV (std), 66.7 meV (gal) in ascen
 
 ---
 
-*The topology permits and Ψ settles. The formula composes; where its entries land is what the data are still deciding.*
+*The topology permits, Ψ settles, and the data decide where the entries land.*
 
 ---
 

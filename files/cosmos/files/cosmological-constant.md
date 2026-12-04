@@ -118,6 +118,8 @@ The gating open problem for the coefficient itself is the stress tensor carried 
 
 The twisted Möbius problem realizes the round curvature scale $`2/R^2`$ as a stable first positive level despite an extension-dependent spectral bottom. Under the standard time-symmetric de Sitter conversion, that seed corresponds to $`\Lambda R^2 = 3`$; determining $`R`$ independently remains open. Einstein's instinct to treat Λ geometrically remains the useful one here.
 
+*Einstein first wrote Λ as geometry. The topology agrees.*
+
 ---
 
 | **[`<back`](/files/cosmos/)** | **[`↑top`](#top)** | **[`main`](https://github.com/dmobius3/mode-identity-theory/tree/main/)** | **[`framework`](/files/framework/)** | **[`bedrock`](/files/framework/files/bedrock/)** | **[`dynamics`](/files/framework/files/dynamics/)** | **[`working`](/files/framework/files/working/)** | **[`cosmos`](/files/cosmos/)** | **[`spectrum`](/files/spectrum/)** | **[`tools`](/files/tools/)** | **[🌊](/files/tools/files/openwave/)** |

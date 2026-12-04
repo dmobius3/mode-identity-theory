@@ -496,7 +496,7 @@ Gate numbers refer to [`the-mirror.test.py`](scripts/the-mirror.test.py), which 
 
 ---
 
-*The manifold is a perfect mirror of arithmetic, but not a tool for proving the Riemann hypothesis. Mirrors show you everything. They locate nothing. That's not a failure, it's the theorem.*
+*A perfect mirror of arithmetic shows everything and locates nothing. That is the theorem.*
 
 ---
 
