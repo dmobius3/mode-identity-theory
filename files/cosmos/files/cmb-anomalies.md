@@ -5,7 +5,7 @@
 
 # ♲ CMB Anomalies
 
-<img src="https://pbs.twimg.com/media/HLmA7TCXsAEUMR-?format=jpg&name=4096x4096" width="100%" alt="CMB Anamolies">
+<img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/Decoding_the_Cosmic_Background.svg?raw=true" width="100%" alt="CMB Anomalies">
 
 Four large-angle features in the CMB have persisted across COBE, WMAP, and Planck: a low-ℓ power deficit, an anomalously low quadrupole, an odd-over-even parity preference ($`R_{TT} \approx 0.81`$), and a quadrupole-octupole alignment (the "axis of evil"). Each is modest (2-3σ), sensitive to the estimator and the mask, broadly consistent with ΛCDM, and still awaiting a polarization counterpart; the interest is less any single feature than the sector that carries the tension. Cosmic topology has long been proposed as a common origin.
 
