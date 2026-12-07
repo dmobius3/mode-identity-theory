@@ -1,0 +1,109 @@
+M8.20.1 reads, the run at C3, start 2026-12-07T00:14:23Z; reads.py 12920f44daf5464b0842df138df9529ed5c28dadc78f5e216a24f67851b533af; synthetic/tier1.py bd010efc40eae9ebb51c1229e751ba91df9e6c36f875f5eca20de2e9499177de; synthetic/rule_a/readcore_rule_a.py 9f5c87308b37171f6db9dc913e222a5c625c9977796fc38d77a613cec70695ff
+stored: h0 0.05814318277992533, C-bar 9.385107416749738, n0 2690, b_g 1.987615979995781e-05, the stored centre (0.019186720402220442+0j), M8.20's split 0.1328 b_g
+the reference step 1 (6.8 s): lam 49.99999999999594, state 6f5d6e44559248822ad432eb808a232c235f8dfe680b17496659eccf92974a35, P 51dcc116d68989e0061b8dc231f2c08aa0eeba99a1fd8a1f7bc99a7735fbbb6e, control 1 at the point 3.429e-16
+A: delta 1e-05, M8.20's fixed.json at the point, 16efe4f2d698da88109d710b669b053b7b97d3a46ad7f1ffd5a3c886dc768114; H(0) 81.08732808071771, its own h0 0.05814318277992533 and C-bar 9.385107416749738 beside M8.20's 0.05814318277992533 and 9.385107416749738; directions_A.json 5e32668a700aecaeedd70036dd66562c569fb2e56df8ce63a93da7d4cd157289
+B: delta 5e-06, variant A's, at delta/2; H(0) 81.08732807140741, its own h0 0.058143182781993784 and C-bar 9.385107415672158 beside M8.20's 0.05814318277992533 and 9.385107416749738; directions_B.json fcd4ed39ffcb2522cd8ffee235ce4d77267e17d7a9e8816b3634e226a1be4824
+C: delta 1e-05, member.directions, guard.member_rng(7302222, 'directions', 'R4', 16, 'C3', 2.0, 0); H(0) 81.08732808160647, its own h0 0.05814318277972788 and C-bar 9.385107416852604 beside M8.20's 0.05814318277992533 and 9.385107416749738; directions_C.json bb17cdca4861f7cf2eabd98e6066c922c291535ec62b390dc642627401c7f8af
+reference.npz f38582daa87b95fc0db76e76903443e551cd99e451e728e0fa271422dba859ba
+reference.json 4dde4d0468c85f44c48c060ce66b40c038f9e5182abaa5ac385d6940b56f91c2
+task A h0/16: read (1926 s), tasks/A_f16.json 1a01b894785643863a5346c8fbd14aa72679faf3edcc2335a0dfce655a8d736f
+task A h0/32: read (3886 s), tasks/A_f32.json 3b9247995caf33702c6df5915ba2c68531a6fe75840534c7f856af9ae4a5aa6d
+task B h0/32: read (3893 s), tasks/B_f32.json 5a633443f3aea81582cf9feac6afc452226c7a92a4edd4d350dd4ca53dd229fa
+task B h0/16: read (1977 s), tasks/B_f16.json 1fc3fa315857e923fb67566323d70c011651b581f7f8ec8c09a1b25ac3659670
+task C h0/32: read (3908 s), tasks/C_f32.json 357c36fd55af6ecbea051f7d721604f7b24711c6a4de311d5d8360ec4f27c83c
+task A h0/8: read (991 s), tasks/A_f8.json 260dca07788421c3e5ac4bc9dd6acb8175b5ff0eee63151bab80a9f47694797d
+task B h0/8: read (1009 s), tasks/B_f8.json a6d7b09deb01bfa306e5bc799647dcf2ffadac0adb51ccf78fb4611a410e7870
+task C h0/8: read (1007 s), tasks/C_f8.json 6f6c02be28e622ea987df90dcde871bd4eaf8ab34a876eb9424be4a81d817f73
+task A h0/4: read (510 s), tasks/A_f4.json 4c83663a301ce6a2de6de6dc90db40c2090835dad6d11afbe49d9cdbd8ef131e
+task B h0/4: read (521 s), tasks/B_f4.json 81e82689d9f0a3031a8c07e6e08b59061daf185d9a7d62598b9e8b374714f87e
+task C h0/4: read (521 s), tasks/C_f4.json b01b6a1cf3d0db8f13eec90b1b1ae8b4f867bb8029f2d33333c23cb1c95328db
+task A h0/2: read (271 s), tasks/A_f2.json 4d44f448b316e9cb2f3e9d4dd9ca829ecea1d89202f1e46e0a6efeca43f1ecc9
+task B h0/2: read (275 s), tasks/B_f2.json 37527759b42a862129e60840c0f305adab32aa6051036cdeb5e715c06b41e812
+task C h0/2: read (279 s), tasks/C_f2.json 8bbb0f88502deffc2dce167c783f074efaac7df2b157eea76ff2335654add388
+task A h0/1: read (141 s), tasks/A_f1.json 2d6cd90bd36c2431ed09a4fe1048aa5aba9799acde069d162e8ac2c67fe15a9c
+task B h0/1: read (136 s), tasks/B_f1.json 438bc39b60adf14f1f40fa9b6809dec5b1c689b1484f85782bde65561265aab3
+task C h0/1: read (141 s), tasks/C_f1.json 2f8684e8e7bcc6af1000851b234bbffe4703fd83e9e6c215e0a506b31709aee4
+task C h0/16: read (2021 s), tasks/C_f16.json 8ab7157b4a962f4c9ea294848738449c306b884a38ec9a8e25a93639fc4401ae
+A h0/1: split 1.328e-01 b_g, spread 3.164e-01, mirror 2.084e-01, floor 0.012 (M8.20's unavailable), m8.20: refused at its admission, candidate: admitted (141 s)
+A h0/2: split 6.486e-05 b_g, spread 8.128e-02, mirror 5.785e-02, floor 0.00906 (M8.20's 0.00906), m8.20: admitted, candidate: admitted (271 s)
+A h0/4: split 1.537e-05 b_g, spread 3.039e-02, mirror 2.191e-02, floor 0.00343 (M8.20's 0.00343), m8.20: admitted, candidate: admitted (510 s)
+A h0/8: split 2.755e-06 b_g, spread 6.954e-03, mirror 4.976e-03, floor 0.00097 (M8.20's 0.00097), m8.20: admitted, candidate: admitted (991 s)
+A h0/16: split 3.502e-04 b_g, spread 1.389e-03, mirror 1.056e-03, floor 0.000177 (M8.20's 0.000177), m8.20: admitted, candidate: admitted (1926 s)
+A h0/32: split 1.383e-04 b_g, spread 2.460e-04, mirror 2.534e-04, floor 3.5e-05 (M8.20's 3.5e-05), m8.20: admitted, candidate: admitted (3886 s)
+B h0/1: split 1.329e-01 b_g, spread 3.164e-01, mirror 2.085e-01, floor 0.012 (M8.20's unavailable), m8.20: refused at its admission, candidate: admitted (136 s)
+B h0/2: split 6.462e-05 b_g, spread 8.129e-02, mirror 5.787e-02, floor 0.00906 (M8.20's 0.00906), m8.20: admitted, candidate: admitted (275 s)
+B h0/4: split 1.523e-05 b_g, spread 3.049e-02, mirror 2.195e-02, floor 0.00343 (M8.20's 0.00343), m8.20: admitted, candidate: admitted (521 s)
+B h0/8: split 2.777e-06 b_g, spread 7.106e-03, mirror 5.064e-03, floor 0.000972 (M8.20's 0.000972), m8.20: admitted, candidate: admitted (1009 s)
+B h0/16: split 3.084e-04 b_g, spread 1.494e-03, mirror 1.076e-03, floor 0.000187 (M8.20's 0.000187), m8.20: admitted, candidate: admitted (1977 s)
+B h0/32: split 1.071e-04 b_g, spread 3.372e-04, mirror 2.648e-04, floor 4.34e-05 (M8.20's 4.34e-05), m8.20: admitted, candidate: admitted (3893 s)
+C h0/1: split 1.028e-01 b_g, spread 3.774e-01, mirror 2.269e-01, floor 0.0479 (M8.20's unavailable), m8.20: refused at its admission, candidate: admitted (141 s)
+C h0/2: split 6.959e-02 b_g, spread 1.742e-01, mirror 1.341e-01, floor 0.0221 (M8.20's 0.0221), m8.20: admitted, candidate: admitted (279 s)
+C h0/4: split 0.000e+00 b_g, spread 6.082e-02, mirror 4.582e-02, floor 0.000717 (M8.20's 0.000717), m8.20: admitted, candidate: admitted (521 s)
+C h0/8: split 3.254e-06 b_g, spread 1.313e-02, mirror 9.397e-03, floor 0.000318 (M8.20's 0.000318), m8.20: admitted, candidate: admitted (1007 s)
+C h0/16: split 0.000e+00 b_g, spread 3.123e-03, mirror 2.301e-03, floor 0.000172 (M8.20's 0.000172), m8.20: admitted, candidate: admitted (2021 s)
+C h0/32: split 0.000e+00 b_g, spread 7.562e-04, mirror 6.153e-04, floor 3.33e-05 (M8.20's 3.33e-05), m8.20: admitted, candidate: admitted (3908 s)
+A: the saved arrays re-demodulated at the measured rotation reproduce every read exactly
+B: the saved arrays re-demodulated at the measured rotation reproduce every read exactly
+C: the saved arrays re-demodulated at the measured rotation reproduce every read exactly
+A arm at h0: m8.20: not judged (the unmutated read did not admit at h0, so the arm is not judged); candidate: red (its admission fails: rank: 8 admitted slow eigenvalues against 6 for the stored groups)
+B arm at h0: m8.20: not judged (the unmutated read did not admit at h0, so the arm is not judged); candidate: red (its admission fails: rank: 8 admitted slow eigenvalues against 6 for the stored groups)
+C arm at h0: m8.20: not judged (the unmutated read did not admit at h0, so the arm is not judged); candidate: red (its admission fails: rank: 8 admitted slow eigenvalues against 6 for the stored groups)
+A (R1) to (R3), m8.20, unscored: failed admission: the read at h0/1: match: stored group 0, real of size 3: an eigenvalue 2.64e-06 off the real axis, beyond a tenth of b_g
+A (R1) to (R3), candidate, unscored: no outcome against it
+B (R1) to (R3), m8.20, unscored: failed admission: the read at h0/1: match: stored group 0, real of size 3: an eigenvalue 2.64e-06 off the real axis, beyond a tenth of b_g
+B (R1) to (R3), candidate, unscored: no outcome against it
+C (R1) to (R3), m8.20, unscored: failed admission: the read at h0/1: match: stored group 0, real of size 3: an eigenvalue 2.04e-06 off the real axis, beyond a tenth of b_g
+C (R1) to (R3), candidate, unscored: no outcome against it
+row 3: fails
+row 4: fails
+row 5: not judged; lacks A's comparison; B's comparison; C's comparison
+row 6: does not hold
+row 7: does not hold
+row 8: does not hold
+row 9: holds
+the split at h0 against M8.20's 0.1328 b_g: A 0.1328, B 0.1329, C 0.1028
+the outcome: the ninth row holds: the complete record and a proposed registration return to #512
+arrays/A_f1.npz 0cd7c110183b9ad16bae4cf3b28adb973054191c5780ee99b367342dff8cff1d
+arrays/A_f16.npz 345ba830420ae66b2ee8ee7af735bb17514ba66c309573c4cc42d107a5d94a83
+arrays/A_f2.npz 52b1ad316aa9d364f095e20b4cbb65f337871330069898b395afa5adc78c8fe0
+arrays/A_f32.npz 617cae855a3cfe189c8d7b5738e331456540e7dc1e72f4d08cce567816b1841f
+arrays/A_f4.npz a28aed6e9c9cec0a8473206a1e40c944f73d80af1ebbe9ea47195d4cd5fb1a80
+arrays/A_f8.npz 369e7a82ec6c875243bbef1d24b68d600e0d3e281f9fc19030792d0992ffafc1
+arrays/B_f1.npz ccb4fed4f6a966fbed002ef8a73b88e73ca754889dd33c45558595a2aaa4d004
+arrays/B_f16.npz d6cf195ba974b86eff95e5f45c085038184d822832c89e8e2d9b27200960f794
+arrays/B_f2.npz 2dc87b87600f1ad1f33296f5c472b326891762d9fa4eb64ebeddd467621f05f6
+arrays/B_f32.npz 017ef42d7314ff6eda0a74fde5af33beda3801ebd9206a2a6b254da1e4d944b0
+arrays/B_f4.npz b5cf6ea6776cf1d5eee7e764e8ca63ef889729693c48f997f9d8f3a4b168818d
+arrays/B_f8.npz cd145967cd04800aeef34b55bee681d52152b0818204adfd4d76b3c5f8e20722
+arrays/C_f1.npz d9946bc7c8cfc512134c4bd4b2465d0d4076872487bf94bb5debe893f5e593b5
+arrays/C_f16.npz 53d04c6f93bd7bbe5acab55331c6f80d47296ec682bbd3902511f5c053f856a7
+arrays/C_f2.npz e15a57152f957af67246517bf13afc46969e1dddee55d900a813bea79a479932
+arrays/C_f32.npz 12643c406befdf1d71c51d4762c0a16a291b9082f90a8923e6658ecc8bfe0c3b
+arrays/C_f4.npz 1345afc54af99612582b2da481f566286697588433048958df1cb7131b585f36
+arrays/C_f8.npz 23e2414401efeec014b7a6bbcf663e89f573233b82ffc00f2d74e48e311e4326
+directions_A.json 5e32668a700aecaeedd70036dd66562c569fb2e56df8ce63a93da7d4cd157289
+directions_B.json fcd4ed39ffcb2522cd8ffee235ce4d77267e17d7a9e8816b3634e226a1be4824
+directions_C.json bb17cdca4861f7cf2eabd98e6066c922c291535ec62b390dc642627401c7f8af
+redemod.json 4b014cbb5f390d3f809e91f965dff5e7a073375d9f1911c116586035f478628e
+reference.json 4dde4d0468c85f44c48c060ce66b40c038f9e5182abaa5ac385d6940b56f91c2
+reference.npz f38582daa87b95fc0db76e76903443e551cd99e451e728e0fa271422dba859ba
+result.json a54c99406c1152759f06c887f450933be9eb7f735222dd9ef96cdd72f2dec2e5
+scores.json 95558ee770702680b1cdde36c5cb646cad64019627d501a0286d8bbe1587dab9
+tasks/A_f1.json 2d6cd90bd36c2431ed09a4fe1048aa5aba9799acde069d162e8ac2c67fe15a9c
+tasks/A_f16.json 1a01b894785643863a5346c8fbd14aa72679faf3edcc2335a0dfce655a8d736f
+tasks/A_f2.json 4d44f448b316e9cb2f3e9d4dd9ca829ecea1d89202f1e46e0a6efeca43f1ecc9
+tasks/A_f32.json 3b9247995caf33702c6df5915ba2c68531a6fe75840534c7f856af9ae4a5aa6d
+tasks/A_f4.json 4c83663a301ce6a2de6de6dc90db40c2090835dad6d11afbe49d9cdbd8ef131e
+tasks/A_f8.json 260dca07788421c3e5ac4bc9dd6acb8175b5ff0eee63151bab80a9f47694797d
+tasks/B_f1.json 438bc39b60adf14f1f40fa9b6809dec5b1c689b1484f85782bde65561265aab3
+tasks/B_f16.json 1fc3fa315857e923fb67566323d70c011651b581f7f8ec8c09a1b25ac3659670
+tasks/B_f2.json 37527759b42a862129e60840c0f305adab32aa6051036cdeb5e715c06b41e812
+tasks/B_f32.json 5a633443f3aea81582cf9feac6afc452226c7a92a4edd4d350dd4ca53dd229fa
+tasks/B_f4.json 81e82689d9f0a3031a8c07e6e08b59061daf185d9a7d62598b9e8b374714f87e
+tasks/B_f8.json a6d7b09deb01bfa306e5bc799647dcf2ffadac0adb51ccf78fb4611a410e7870
+tasks/C_f1.json 2f8684e8e7bcc6af1000851b234bbffe4703fd83e9e6c215e0a506b31709aee4
+tasks/C_f16.json 8ab7157b4a962f4c9ea294848738449c306b884a38ec9a8e25a93639fc4401ae
+tasks/C_f2.json 8bbb0f88502deffc2dce167c783f074efaac7df2b157eea76ff2335654add388
+tasks/C_f32.json 357c36fd55af6ecbea051f7d721604f7b24711c6a4de311d5d8360ec4f27c83c
+tasks/C_f4.json b01b6a1cf3d0db8f13eec90b1b1ae8b4f867bb8029f2d33333c23cb1c95328db
+tasks/C_f8.json 6f6c02be28e622ea987df90dcde871bd4eaf8ab34a876eb9424be4a81d817f73

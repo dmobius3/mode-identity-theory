@@ -1,0 +1,593 @@
+{
+ "A": {
+  "m8.20": {
+   "scored": true,
+   "point": {
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "ladder": true,
+    "admission": {
+     "ok": false,
+     "why": "the read at h0/1: match: stored group 0, real of size 3: an eigenvalue 2.64e-06 off the real axis, beyond a tenth of b_g"
+    },
+    "past_cbar": false,
+    "reads": [],
+    "h0": 0.05814318277992533
+   },
+   "result": {
+    "point": "C3 eps=2 N=16",
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "h0": 0.05814318277992533,
+    "outcomes": [
+     {
+      "kind": "failed admission",
+      "why": "the read at h0/1: match: stored group 0, real of size 3: an eigenvalue 2.64e-06 off the real axis, beyond a tenth of b_g"
+     }
+    ],
+    "groups": [],
+    "passed": false
+   },
+   "not_made": "failed admission: (R1)'s value, floor and resolution at h0/32, its ratio, window and eligibility at h0/8, h0/16 and h0/32, and (R2) at h0/32 not made"
+  },
+  "candidate": {
+   "scored": true,
+   "point": {
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "ladder": true,
+    "admission": {
+     "ok": true,
+     "why": ""
+    },
+    "past_cbar": false,
+    "reads": [
+     {
+      "f": 1,
+      "hw": 1.1184768164524552,
+      "centres": [
+       [
+        0.019236088255107288,
+        8.820415505410703e-07
+       ]
+      ],
+      "floors": [
+       2.3886316137368684e-07
+      ],
+      "krein": [
+       null
+      ]
+     },
+     {
+      "f": 8,
+      "hw": 0.13978341117436122,
+      "centres": [
+       [
+        0.019187493782491717,
+        1.8250440358552885e-11
+       ]
+      ],
+      "floors": [
+       1.9272521198834436e-08
+      ],
+      "krein": [
+       null
+      ]
+     },
+     {
+      "f": 16,
+      "hw": 0.0698915523322828,
+      "centres": [
+       [
+        0.019186913267284132,
+        2.320247902773201e-09
+       ]
+      ],
+      "floors": [
+       3.5121038755122154e-09
+      ],
+      "krein": [
+       null
+      ]
+     },
+     {
+      "f": 32,
+      "hw": 0.03494575701294856,
+      "centres": [
+       [
+        0.01918676836031564,
+        9.162496284505497e-10
+       ]
+      ],
+      "floors": [
+       6.964896973335326e-10
+      ],
+      "krein": [
+       null
+      ]
+     }
+    ],
+    "h0": 0.05814318277992533
+   },
+   "result": {
+    "point": "C3 eps=2 N=16",
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "h0": 0.05814318277992533,
+    "outcomes": [],
+    "groups": [
+     {
+      "group": 0,
+      "index": 0,
+      "cls": "real",
+      "size": 3,
+      "bound": 1.987615979995781e-05,
+      "error": 4.7966846970130637e-08,
+      "floor": 6.964896973335326e-10,
+      "resolved": true,
+      "value": true,
+      "deviation": 0.034684337748393586,
+      "stored_dev": 0.0346867505934839,
+      "r2": true,
+      "by_read": {
+       "1": {
+        "centre": [
+         0.019236088255107288,
+         8.820415505410703e-07
+        ],
+        "error": 4.93757318523397e-05,
+        "deviation": 0.03220300898335708,
+        "stored_dev": 0.0346867505934839,
+        "floor": 2.3886316137368684e-07,
+        "krein": null
+       },
+       "8": {
+        "centre": [
+         0.019187493782491717,
+         1.8250440358552885e-11
+        ],
+        "error": 7.733802714906651e-07,
+        "deviation": 0.03464784064915568,
+        "stored_dev": 0.0346867505934839,
+        "floor": 1.9272521198834436e-08,
+        "krein": null
+       },
+       "16": {
+        "centre": [
+         0.019186913267284132,
+         2.320247902773201e-09
+        ],
+        "error": 1.9287901996490413e-07,
+        "deviation": 0.03467704725734019,
+        "stored_dev": 0.0346867505934839,
+        "floor": 3.5121038755122154e-09,
+        "krein": null
+       },
+       "32": {
+        "centre": [
+         0.01918676836031564,
+         9.162496284505497e-10
+        ],
+        "error": 4.7966846970130637e-08,
+        "deviation": 0.034684337748393586,
+        "stored_dev": 0.0346867505934839,
+        "floor": 6.964896973335326e-10,
+        "krein": null
+       }
+      },
+      "ratio": 4.0059669406842335,
+      "d1": 5.805197717819075e-07,
+      "d2": 1.4491376997802999e-07,
+      "window": true,
+      "above_floors": true,
+      "eligible": true,
+      "in_range": true
+     }
+    ],
+    "passed": true
+   }
+  }
+ },
+ "B": {
+  "m8.20": {
+   "scored": true,
+   "point": {
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "ladder": true,
+    "admission": {
+     "ok": false,
+     "why": "the read at h0/1: match: stored group 0, real of size 3: an eigenvalue 2.64e-06 off the real axis, beyond a tenth of b_g"
+    },
+    "past_cbar": false,
+    "reads": [],
+    "h0": 0.05814318277992533
+   },
+   "result": {
+    "point": "C3 eps=2 N=16",
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "h0": 0.05814318277992533,
+    "outcomes": [
+     {
+      "kind": "failed admission",
+      "why": "the read at h0/1: match: stored group 0, real of size 3: an eigenvalue 2.64e-06 off the real axis, beyond a tenth of b_g"
+     }
+    ],
+    "groups": [],
+    "passed": false
+   },
+   "not_made": "failed admission: (R1)'s value, floor and resolution at h0/32, its ratio, window and eligibility at h0/8, h0/16 and h0/32, and (R2) at h0/32 not made"
+  },
+  "candidate": {
+   "scored": true,
+   "point": {
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "ladder": true,
+    "admission": {
+     "ok": true,
+     "why": ""
+    },
+    "past_cbar": false,
+    "reads": [
+     {
+      "f": 1,
+      "hw": 1.1184768039142043,
+      "centres": [
+       [
+        0.019236088471071684,
+        8.823143872746685e-07
+       ]
+      ],
+      "floors": [
+       2.385711804141503e-07
+      ],
+      "krein": [
+       null
+      ]
+     },
+     {
+      "f": 8,
+      "hw": 0.13978340961611324,
+      "centres": [
+       [
+        0.019187494003242007,
+        1.840101209772075e-11
+       ]
+      ],
+      "floors": [
+       1.9327276145021385e-08
+      ],
+      "krein": [
+       null
+      ]
+     },
+     {
+      "f": 16,
+      "hw": 0.0698915515514664,
+      "centres": [
+       [
+        0.0191869134875623,
+        2.0477172042964485e-09
+       ]
+      ],
+      "floors": [
+       3.7225587770790507e-09
+      ],
+      "krein": [
+       null
+      ]
+     },
+     {
+      "f": 32,
+      "hw": 0.03494575662224507,
+      "centres": [
+       [
+        0.019186768580512187,
+        7.097265840181808e-10
+       ]
+      ],
+      "floors": [
+       8.631538878829944e-10
+      ],
+      "krein": [
+       null
+      ]
+     }
+    ],
+    "h0": 0.05814318277992533
+   },
+   "result": {
+    "point": "C3 eps=2 N=16",
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "h0": 0.05814318277992533,
+    "outcomes": [],
+    "groups": [
+     {
+      "group": 0,
+      "index": 0,
+      "cls": "real",
+      "size": 3,
+      "bound": 1.987615979995781e-05,
+      "error": 4.8183519042174954e-08,
+      "floor": 8.631538878829944e-10,
+      "resolved": true,
+      "value": true,
+      "deviation": 0.03468432666995619,
+      "stored_dev": 0.0346867505934839,
+      "r2": true,
+      "by_read": {
+       "1": {
+        "centre": [
+         0.019236088471071684,
+         8.823143872746685e-07
+        ],
+        "error": 4.9375952656925345e-05,
+        "deviation": 0.032202998136787314,
+        "stored_dev": 0.0346867505934839,
+        "floor": 2.385711804141503e-07,
+        "krein": null
+       },
+       "8": {
+        "centre": [
+         0.019187494003242007,
+         1.840101209772075e-11
+        ],
+        "error": 7.736010217837463e-07,
+        "deviation": 0.034647829542870975,
+        "stored_dev": 0.0346867505934839,
+        "floor": 1.9327276145021385e-08,
+        "krein": null
+       },
+       "16": {
+        "centre": [
+         0.0191869134875623,
+         2.0477172042964485e-09
+        ],
+        "error": 1.9309619982282883e-07,
+        "deviation": 0.03467703617476524,
+        "stored_dev": 0.0346867505934839,
+        "floor": 3.7225587770790507e-09,
+        "krein": null
+       },
+       "32": {
+        "centre": [
+         0.019186768580512187,
+         7.097265840181808e-10
+        ],
+        "error": 4.8183519042174954e-08,
+        "deviation": 0.03468432666995619,
+        "stored_dev": 0.0346867505934839,
+        "floor": 8.631538878829944e-10,
+        "krein": null
+       }
+      },
+      "ratio": 4.005978185910353,
+      "d1": 5.805192266499273e-07,
+      "d2": 1.449132271093496e-07,
+      "window": true,
+      "above_floors": true,
+      "eligible": true,
+      "in_range": true
+     }
+    ],
+    "passed": true
+   }
+  }
+ },
+ "C": {
+  "m8.20": {
+   "scored": true,
+   "point": {
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "ladder": true,
+    "admission": {
+     "ok": false,
+     "why": "the read at h0/1: match: stored group 0, real of size 3: an eigenvalue 2.04e-06 off the real axis, beyond a tenth of b_g"
+    },
+    "past_cbar": false,
+    "reads": [],
+    "h0": 0.05814318277992533
+   },
+   "result": {
+    "point": "C3 eps=2 N=16",
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "h0": 0.05814318277992533,
+    "outcomes": [
+     {
+      "kind": "failed admission",
+      "why": "the read at h0/1: match: stored group 0, real of size 3: an eigenvalue 2.04e-06 off the real axis, beyond a tenth of b_g"
+     }
+    ],
+    "groups": [],
+    "passed": false
+   },
+   "not_made": "failed admission: (R1)'s value, floor and resolution at h0/32, its ratio, window and eligibility at h0/8, h0/16 and h0/32, and (R2) at h0/32 not made"
+  },
+  "candidate": {
+   "scored": true,
+   "point": {
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "ladder": true,
+    "admission": {
+     "ok": true,
+     "why": ""
+    },
+    "past_cbar": false,
+    "reads": [
+     {
+      "f": 1,
+      "hw": 1.1184768082375098,
+      "centres": [
+       [
+        0.019236272429990632,
+        6.813174061496136e-07
+       ]
+      ],
+      "floors": [
+       9.52201666522258e-07
+      ],
+      "krein": [
+       null
+      ]
+     },
+     {
+      "f": 8,
+      "hw": 0.13978341022906465,
+      "centres": [
+       [
+        0.019187450392218728,
+        2.1555812011872827e-11
+       ]
+      ],
+      "floors": [
+       6.326978411199999e-09
+      ],
+      "krein": [
+       null
+      ]
+     },
+     {
+      "f": 16,
+      "hw": 0.06989155194017284,
+      "centres": [
+       [
+        0.019186903005340962,
+        0.0
+       ]
+      ],
+      "floors": [
+       3.422845742304359e-09
+      ],
+      "krein": [
+       null
+      ]
+     },
+     {
+      "f": 32,
+      "hw": 0.03494575687243903,
+      "centres": [
+       [
+        0.01918676555525095,
+        0.0
+       ]
+      ],
+      "floors": [
+       6.622738968797756e-10
+      ],
+      "krein": [
+       null
+      ]
+     }
+    ],
+    "h0": 0.05814318277992533
+   },
+   "result": {
+    "point": "C3 eps=2 N=16",
+    "member": "C3",
+    "slot": "R4",
+    "N": 16,
+    "eps": 2.0,
+    "h0": 0.05814318277992533,
+    "outcomes": [],
+    "groups": [
+     {
+      "group": 0,
+      "index": 0,
+      "cls": "real",
+      "size": 3,
+      "bound": 1.987615979995781e-05,
+      "error": 4.515303050900421e-08,
+      "floor": 6.622738968797756e-10,
+      "resolved": true,
+      "value": true,
+      "deviation": 0.03468447887545771,
+      "stored_dev": 0.0346867505934839,
+      "r2": true,
+      "by_read": {
+       "1": {
+        "centre": [
+         0.019236272429990632,
+         6.813174061496136e-07
+        ],
+        "error": 4.955671144805341e-05,
+        "deviation": 0.03219373053558187,
+        "stored_dev": 0.0346867505934839,
+        "floor": 9.52201666522258e-07,
+        "krein": null
+       },
+       "8": {
+        "centre": [
+         0.019187450392218728,
+         2.1555812011872827e-11
+        ],
+        "error": 7.299899986043946e-07,
+        "deviation": 0.03465002368015493,
+        "stored_dev": 0.0346867505934839,
+        "floor": 6.326978411199999e-09,
+        "krein": null
+       },
+       "16": {
+        "centre": [
+         0.019186903005340962,
+         0.0
+        ],
+        "error": 1.8260312052015282e-07,
+        "deviation": 0.034677563551200184,
+        "stored_dev": 0.0346867505934839,
+        "floor": 3.422845742304359e-09,
+        "krein": null
+       },
+       "32": {
+        "centre": [
+         0.01918676555525095,
+         0.0
+        ],
+        "error": 4.515303050900421e-08,
+        "deviation": 0.03468447887545771,
+        "stored_dev": 0.0346867505934839,
+        "floor": 6.622738968797756e-10,
+        "krein": null
+       }
+      },
+      "ratio": 3.982441031111813,
+      "d1": 5.473868781904101e-07,
+      "d2": 1.374500900111486e-07,
+      "window": true,
+      "above_floors": true,
+      "eligible": true,
+      "in_range": true
+     }
+    ],
+    "passed": true
+   }
+  }
+ }
+}

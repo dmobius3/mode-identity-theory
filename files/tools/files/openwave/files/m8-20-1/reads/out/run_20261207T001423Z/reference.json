@@ -1,0 +1,131 @@
+{
+ "mode": "run",
+ "step1": {
+  "seed": {
+   "Q": 1.2237762237762266,
+   "crit": 2.048844727541276e-16,
+   "k": 4,
+   "r": 4,
+   "sigma_sv": [
+    1.3466065024294718e-17,
+    1.3466065024294718e-17,
+    0.0,
+    0.0
+   ]
+  },
+  "solved": [
+   {
+    "eps": 0.25,
+    "eps_reached": 0.24999995678244602,
+    "lam": 48.249999956782446,
+    "accepted": true
+   },
+   {
+    "eps": 0.5,
+    "eps_reached": 0.49999993544442134,
+    "lam": 48.49999993544442,
+    "accepted": true
+   },
+   {
+    "eps": 1.0,
+    "eps_reached": 0.999999743942972,
+    "lam": 48.99999974394297,
+    "accepted": true
+   },
+   {
+    "eps": 2.0,
+    "eps_reached": 1.9999999999959428,
+    "lam": 49.99999999999594,
+    "accepted": true
+   }
+  ]
+ },
+ "lam": 49.99999999999594,
+ "state_sha": "6f5d6e44559248822ad432eb808a232c235f8dfe680b17496659eccf92974a35",
+ "P_sha": "51dcc116d68989e0061b8dc231f2c08aa0eeba99a1fd8a1f7bc99a7735fbbb6e",
+ "P_shape": [
+  200,
+  200
+ ],
+ "m": 50,
+ "targets": [
+  {
+   "c": [
+    0.019186720402220442,
+    0.0
+   ],
+   "cls": "real",
+   "size": 3,
+   "b": 1.987615979995781e-05,
+   "idx": [
+    122,
+    123,
+    124
+   ]
+  }
+ ],
+ "control1_point": 3.4285407736030718e-16,
+ "control1_tol": 1e-11,
+ "variants": {
+  "A": {
+   "delta": 1e-05,
+   "source": "M8.20's fixed.json at the point, 16efe4f2d698da88109d710b669b053b7b97d3a46ad7f1ffd5a3c886dc768114",
+   "file": "directions_A.json",
+   "sha": "5e32668a700aecaeedd70036dd66562c569fb2e56df8ce63a93da7d4cd157289",
+   "scale": 9.14023325885509e-05,
+   "H0": 81.08732808071771,
+   "h0": 0.05814318277992533,
+   "cbar": 9.385107416749738,
+   "wbar": 27.518273398552587
+  },
+  "B": {
+   "delta": 5e-06,
+   "source": "variant A's, at delta/2",
+   "file": "directions_B.json",
+   "sha": "fcd4ed39ffcb2522cd8ffee235ce4d77267e17d7a9e8816b3634e226a1be4824",
+   "scale": 4.570116629427545e-05,
+   "H0": 81.08732807140741,
+   "h0": 0.058143182781993784,
+   "cbar": 9.385107415672158,
+   "wbar": 27.51827339757362
+  },
+  "C": {
+   "delta": 1e-05,
+   "source": "member.directions, guard.member_rng(7302222, 'directions', 'R4', 16, 'C3', 2.0, 0)",
+   "file": "directions_C.json",
+   "sha": "bb17cdca4861f7cf2eabd98e6066c922c291535ec62b390dc642627401c7f8af",
+   "scale": 9.14023325885509e-05,
+   "H0": 81.08732808160647,
+   "h0": 0.05814318277972788,
+   "cbar": 9.385107416852604,
+   "wbar": 27.518273398646038
+  }
+ },
+ "k": 3,
+ "m820": {
+  "H0": 81.08732808071771,
+  "h0": 0.05814318277992533,
+  "cbar": 9.385107416749738,
+  "wbar": 27.518273398552587
+ },
+ "layout": {
+  "reference.npz": {
+   "c0": "the carrier c0, complex128 [m]",
+   "lam": "lambda, a float64 scalar",
+   "P": "the projection P (member.omega_complement), float64 [4m, 4m]",
+   "spacing": "the observations' spacing, h0, a float64 scalar"
+  },
+  "arrays/<variant>_f<f>.npz": {
+   "half_c": "(c+ - c-)/2, complex128 [pair, coefficient, observation]",
+   "half_v": "(v+ - v-)/2, the same",
+   "mean_c": "(c+ + c-)/2, the same",
+   "mean_v": "(v+ + v-)/2, the same",
+   "scale": "the pairs' scale, member.DELTA (||c0||^2 + omega^2 ||c0||^2)^(1/2), a float64 scalar",
+   "pairs": "the number of finished pairs kept, an int64 scalar",
+   "pos_c": "at h0 only: c+, the same",
+   "pos_v": "at h0 only: v+, the same"
+  },
+  "pairs": "each finished pair in its direction's order; the observations h0 apart, the start the first"
+ },
+ "seconds": 6.562826871871948
+}
