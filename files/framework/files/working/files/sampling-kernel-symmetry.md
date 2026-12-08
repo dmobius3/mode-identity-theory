@@ -32,6 +32,8 @@ Three verdicts, posted before the chase:
 
 Proof obligations, posted with the question so the chase cannot drift into "Hermitian means symmetric means done": the argument must exhibit the actual **space** the kernel acts on, the actual **pairing**, and the actual **kernel**, and must state which framework page supplies each. Two fences. First, the [first-eigenvalue pillar](../../bedrock/files/first-eigenvalue.md) supplies a *model* of self-adjoint discipline (its proved realizations of the twisted Laplacian: the Friedrichs extension with bottom $`0`$ and the sector-regular bridging family; first positive level $`2/R^2`$); it does not supply the sampling kernel, and no descent map from the spatial operator to the temporal sampling structure exists or is claimed here. Self-adjointness of the spatial operator does not automatically descend. Second, the target shape is the adjoint identity, $`\langle A, K I\rangle = \langle K A, I\rangle`$: two orientations of one underlying sampling form, with direction appearing only when a state is supplied. If that shape cannot be realized on a concrete space, the honest verdict is SUPPORTED or FAILED, not a gestured DERIVED.
 
+*Added 2026-12-07: the first fence's $`2/R^2`$ is the first positive level in the narrow band, $`W \le \pi R/2`$, under Friedrichs and under bridging with $`\delta_0 > 2R/e`$ ([first eigenvalue](../../bedrock/files/first-eigenvalue.md), Theorem 1.2); for $`\delta_0 < 2R/e`$ a deformed antisymmetric level lies below it. The verdict is unchanged.*
+
 ---
 
 ## II. The Construction

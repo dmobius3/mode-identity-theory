@@ -169,7 +169,7 @@ where $`\mathcal L_M`$ is the orientation line bundle of $`M`$.
 - The theorem covers bands on the projective placement. For a band in $`S^3`$ the coordinates are ordinary functions, not sections of $`\mathcal L`$, so the literal $`S^3`$ reading is untouched.
 - The special case of domains in the round $`\mathbb{RP}^2(R)`$ uses the three coordinates of the covering $`S^2`$ in the same way.
 - For a band whose only singular points are corners of its edge, the Friedrichs realization's bottom is also its first positive level: a nontrivial flat line bundle has no parallel section, so the bottom is positive.
-- The conic band is covered: its Friedrichs bottom is $`0`$, and bridging's is negative ([first eigenvalue](../../bedrock/files/first-eigenvalue.md) Theorem 1.1). It keeps $`2/R^2`$ as its first positive level, so an exact $`2/R^2`$ on the conic band carries the first-positive selection with it.
+- The conic band is covered: its Friedrichs bottom is $`0`$, and bridging's is negative ([first eigenvalue](../../bedrock/files/first-eigenvalue.md) Theorem 1.1). Under Friedrichs it keeps $`2/R^2`$ as its first positive level, so an exact $`2/R^2`$ on the conic band carries the first-positive selection with it.
 
 **Evidence alongside it.** The canonical smooth family is the tube of half-width $`W`$ around a projective line (first eigenvalue §7). By Theorem 2 its first twisted level sits below $`2/R^2`$ at every width. At the sampled widths:
 
