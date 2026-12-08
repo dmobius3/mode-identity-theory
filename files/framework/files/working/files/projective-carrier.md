@@ -455,7 +455,7 @@ With the exact $`2/R^2`$ kept as the first positive level of the Friedrichs real
 | 1b. The realization (every reading) | Open. Ruled 2026-09-30: the framework's two-lap sentence binds as topology only |
 | 1c. The boundary regime (every placed reading) | Decided 2026-10-01: the temporal edge is prescribed boundary data. Note (2026-10-05), on Proposition 8 |
 | 1d. The sampler (A, A′) | Decided 2026-09-29: the transverse derivative, normalized at unit radius ($`R\partial_\nu`$), for every block |
-| 1e. The cone extension (twisted sector: every reading; untwisted sector: A, A′, B′) | Decided 2026-09-29: Friedrichs in both sectors |
+| 1e. The cone extension (twisted sector: every reading; untwisted sector: A, A′, B′) | Decided 2026-09-29: Friedrichs in both sectors. Note (2026-12-07), on the quoted scaling-law sentence |
 | 1f. The physical layer, and the pose relative to $`2I`$ (A, A′) | Decided 2026-10-02: the physical layer is $`\mathbb{RP}^3`$. The carrier's physical domain is $`\mathbb{RP}^3`$, where it embeds, and $`S^3/2I`$ is its observable domain, where the sampler's target bundles live, reached through the sixty-sheeted covering. Decided 2026-10-02: the pose is free. Note (2026-11-11), on the first self-intersection width |
 | 1g. Which edge is time (wherever 1b makes $`M(W)`$ the carrier: A, A′, B′, C) | Decided 2026-09-29: time runs on the abstract boundary circle |
 

@@ -12,7 +12,9 @@ uncommitted edits is checked by the local rule alone. P1, P3 to P6, P9 and P10 r
 P8, P11 to P14 and P22 read projective-carrier.md and the pages that point into it; P15 to P21 hold the four pages
 together. The pages quote other pages, so rerun this gate whenever one of them changes. A commit that changes a quoted
 sentence, such as a scope note, updates or dates the matching entry of carrier-inventory.md in the same commit. Each
-quotation is listed with the pages that carry it, and is checked on each."""
+quotation is listed with the pages that carry it, and is checked on each. A decision record keeps its words when a
+sentence it quotes is corrected later, and that quotation is checked against its source at the last commit that
+carried it."""
 import hashlib, html, os, re, subprocess, sys, unicodedata, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -40,6 +42,16 @@ def at_head(rel):
         r = subprocess.run(["git", "show", f"HEAD:{rel}"], cwd=REPO, capture_output=True)
         _HEAD[rel] = r.stdout.decode("utf-8") if r.returncode == 0 else None
     return _HEAD[rel]
+
+
+_REV = {}
+
+
+def at_rev(rel, rev):
+    """rel as it read at the commit rev; a missing commit or path stops the run."""
+    if (rel, rev) not in _REV:
+        _REV[(rel, rev)] = subprocess.run(["git", "show", f"{rev}:{rel}"], cwd=REPO, capture_output=True, check=True).stdout.decode("utf-8")
+    return _REV[(rel, rev)]
 
 
 def live_ids(rel):
@@ -81,7 +93,10 @@ def sections(md):
     return spans
 
 
-QUOTES = [  # (exact bytes, the corpus page that must contain them at HEAD, the pages of FAMILY that carry them)
+# 1e's record quotes the scaling law's extension sentence as it read until its correction of 2026-12-07; the record keeps
+# its words, so that quotation's source is the page at the last commit that carried it
+RECORD_1E = (f"{WF}/scaling-law-uniqueness.md", "d90848cd28a964c28a39d2edfe753a50210adfa7")
+QUOTES = [  # (exact bytes, the corpus page that must contain them at HEAD or a (page, commit) pair for a record's words, the pages of FAMILY that carry them)
     ("are antipodal maps on different spheres serving different purposes, and they must not be merged.", f"{WF}/sampler-first-test.md", ('page',)),
     ("the band's $`\\mathbb{Z}_2`$ cannot be a $`2I`$-equivariant datum", f"{WF}/postulate-bridge.md", ('page', 'inventory')),
     ("cannot be identified with any $`2I`$-datum", f"{WF}/postulate-bridge.md", ('inventory',)),
@@ -135,7 +150,7 @@ QUOTES = [  # (exact bytes, the corpus page that must contain them at HEAD, the 
     ("of which the Möbius carrier is the edge-identified quotient", "files/cosmos/files/cosmological-constant.md", ('decisions',)),
     ("an exact same-mode identity", f"{WF}/scaling-law-uniqueness.md", ('page',)),
     ("Excited modes ($`m > 0`$) on the Möbius surface bend the embedding", "files/spectrum/files/the-waltz.md", ('page', 'decisions')),
-    ("the extension question governs only the ground state, which the factorization never samples", f"{WF}/scaling-law-uniqueness.md", ('decisions',)),
+    ("the extension question governs only the ground state, which the factorization never samples", RECORD_1E, ('decisions',)),
     ("even had $`S = \\{\\pm 1\\}`$ been achievable", f"{WF}/sampler-first-test.md", ('inventory',)),
     ("nothing would have been resolved at sixty either", f"{WF}/sampler-first-test.md", ('inventory',)),
     ("belong to a named operator on the embedded band's induced metric rather than being imported from the intrinsic conic pillar", f"{WF}/postulate-bridge.md", ('inventory',)),
@@ -288,7 +303,7 @@ def checks(fam, ctx):
     t = fam["page"]
     outs, files, manifest = ctx["outs"], ctx["files"], ctx["manifest"]
     own = {rel: key for key, rel in FAMILY.items()}
-    read = lambda rel: fam[own[rel]] if rel in own else (ctx["sources"][rel] if rel in ctx["sources"] else src(rel))
+    read = lambda rel: fam[own[rel]] if rel in own else (ctx["sources"][rel] if rel in ctx["sources"] else (at_rev(*rel) if isinstance(rel, tuple) else src(rel)))
     bad = []
     for key, x in fam.items():
         bare = re.sub(r"```math\n.*?```", "", re.sub(r"\$`.*?`\$", "", x, flags=re.S), flags=re.S)
@@ -655,13 +670,14 @@ def main():
         ("P4", "the decisions", on("decisions", "$`A_{ij} = 0`$. It is the only cell", "$`A_{ij} = 0$. It is the only cell"), ctx),
         ("P5", "the decisions", more("decisions", big), ctx),
         ("P6", "the decisions", on("decisions", "spectrally an orientable object", "spectrally an oriented object"), ctx),
+        ("P6", "the source as 1e's record quotes it", fam, with_("P6", source=(RECORD_1E, at_rev(*RECORD_1E).replace("governs only the ground state", "governs only the bound state", 1)))),
         ("P9", "the decisions", more("decisions", '\nA page that says "this is not on the verified list" fails.\n'), ctx),
         ("P10", "the proofs", more("proofs", '\n[Route 1](postulate-bridge.md#route-1) "The dance runs on two distinct seams"\n'), ctx),
         ("P10", "the decisions", more("decisions", '\n[Route 1](postulate-bridge.md#route-1) "The dance runs on two distinct seams"\n'), ctx),
         ("P15", "section XI's link", on("page", "are on [The Projective Carrier: Decision Records](carrier-decisions.md), moved there", "are on The Projective Carrier: Decision Records, moved there"), ctx),
         ("P19", "the decisions page's Parent", on("decisions", "**Parent:** `projective-carrier.md`", "**Parent:** `postulate-bridge.md`"), ctx),
         ("P20", "the decisions page's header", on("decisions", "**Type:** Result\n**State:** Open", "**State:** Open\n**Type:** Result"), ctx),
-        ("P21", "a lead-in reworded in its row", on("page", "| Decided 2026-09-29: Friedrichs in both sectors |", "| Decided 2026-09-29: Friedrichs in the twisted sector |"), ctx),
+        ("P21", "a lead-in reworded in its row", on("page", "| Decided 2026-09-29: Friedrichs in both sectors. Note", "| Decided 2026-09-29: Friedrichs in the twisted sector. Note"), ctx),
         ("P21", "a label without its reading tags", on("page", "| 1d. The sampler (A, A\u2032) |", "| 1d. The sampler |"), ctx),
         ("P21", "a dated note dropped from its row", on("page", ". Note (2026-10-05), on Proposition 8 |", " |"), ctx),
         ("P21", "the open sub-decision shown as decided", on("page", "| Open. Ruled 2026-09-30", "| Ruled 2026-09-30"), ctx),
