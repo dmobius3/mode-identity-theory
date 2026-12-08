@@ -7,12 +7,18 @@
 
 **Section:** Particle: Electron
 **Regime:** static
-**Simplest test:** in OpenWave's [table](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion)
-**MIT's status:** in [The Criteria](/files/tools/files/openwave/README.md#the-criteria), row 2
 
-## Status
+## Summary
 
-*Placeholder.* MIT's status for this row is carried in [The Criteria](/files/tools/files/openwave/README.md#the-criteria) until the row is worked; it moves here then, and the table keeps its icon and one line.
+🚧 m_e is the mass-sector calibration anchor (benchmark input, not a prediction): entering the calibration loop from measured Λ reproduces m_e to ~2%. The corrected 24-entry analytic spectrum is now reproduced in-platform (M8.3 ✅, 23/23 gates, mutation-tested); 5 of 8 remaining charged fermions compatible within ×3
+
+From MIT's row 2 in [The Criteria](/files/tools/files/openwave/#the-criteria).
+
+## Simplest Test
+
+a localized state the dynamics selects, set to 511 keV by one anchor; validated when a second quantity fixed by that anchor agrees with measurement
+
+From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

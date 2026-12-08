@@ -7,12 +7,18 @@
 
 **Section:** Particle: Full Spectrum
 **Regime:** static
-**Simplest test:** in OpenWave's [table](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion)
-**MIT's status:** in [The Criteria](/files/tools/files/openwave/README.md#the-criteria), row 19
 
-## Status
+## Summary
 
-*Placeholder.* MIT's status for this row is carried in [The Criteria](/files/tools/files/openwave/README.md#the-criteria) until the row is worked; it moves here then, and the table keeps its icon and one line.
+🚧 MIT reads dark matter as gravitational geometry of S³, with its assignment open; the present construction has no particle dark-matter sector. Rank 16 (~418 MeV) defaults to a structural residual; the 6 dead-zone states (eV-keV) carry an "unassigned" escape hatch
+
+From MIT's row 19 in [The Criteria](/files/tools/files/openwave/#the-criteria).
+
+## Simplest Test
+
+a stable neutral massive state
+
+From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

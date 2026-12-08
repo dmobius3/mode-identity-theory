@@ -7,12 +7,18 @@
 
 **Section:** Particle: Electron
 **Regime:** static
-**Simplest test:** in OpenWave's [table](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion)
-**MIT's status:** in [The Criteria](/files/tools/files/openwave/README.md#the-criteria), row 7
 
-## Status
+## Summary
 
-*Placeholder.* MIT's status for this row is carried in [The Criteria](/files/tools/files/openwave/README.md#the-criteria) until the row is worked; it moves here then, and the table keeps its icon and one line.
+🚧 2I ⊂ SU(2) carries the ordinary spinor sign: its central −I acts as −1 on half-integer-spin representations, distinct from the Möbius orientation sign. On MIT's projective carrier one loop carries both, making the spin sign geometric; this derives neither spin-statistics nor anticommutation. No field realization yet
+
+From MIT's row 7 in [The Criteria](/files/tools/files/openwave/#the-criteria).
+
+## Simplest Test
+
+a measured sign of −1 under a 2π rotation or under the exchange of two cores; a half turn that the dynamics selects against a polar control earns partial
+
+From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

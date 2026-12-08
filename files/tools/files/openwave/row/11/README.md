@@ -7,12 +7,18 @@
 
 **Section:** Particle: Full Spectrum
 **Regime:** static
-**Simplest test:** in OpenWave's [table](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion)
-**MIT's status:** in [The Criteria](/files/tools/files/openwave/README.md#the-criteria), row 11
 
-## Status
+## Summary
 
-*Placeholder.* MIT's status for this row is carried in [The Criteria](/files/tools/files/openwave/README.md#the-criteria) until the row is worked; it moves here then, and the table keeps its icon and one line.
+🚧 The McKay-distance ladder is a candidate mechanism for the hierarchy origin M5 leaves open, but the M8.6 cross-check closed on the M5 side (2026-08-07). Both leptons are adjudicated hits in-platform (M8.3: μ 1.03×, τ 2.74×, within ×3), but the pre-registered null gives p_A = 0.690, capping the ×3 count as uninformative
+
+From MIT's row 11 in [The Criteria](/files/tools/files/openwave/#the-criteria).
+
+## Simplest Test
+
+exactly 3 charged-lepton minima; ratios 1 : 207 : 3477
+
+From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

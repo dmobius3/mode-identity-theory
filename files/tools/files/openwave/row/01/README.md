@@ -7,12 +7,18 @@
 
 **Section:** Particle: Electron
 **Regime:** static
-**Simplest test:** in OpenWave's [table](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion)
-**MIT's status:** in [The Criteria](/files/tools/files/openwave/README.md#the-criteria), row 1
 
-## Status
+## Summary
 
-*Placeholder.* MIT's status for this row is carried in [The Criteria](/files/tools/files/openwave/README.md#the-criteria) until the row is worked; it moves here then, and the table keeps its icon and one line.
+🚧 Group-theoretic assignment from the 2I stabilizer structure (Z₃ face stabilizers: color triplet vs singlet), not an integrated winding; the in-platform comparison with a winding-type charge rode the M8.4 lineage, which closed unresolved 2026-08-26 with no target configuration executed
+
+From MIT's row 1 in [The Criteria](/files/tools/files/openwave/#the-criteria).
+
+## Simplest Test
+
+integer topological charge; a split e → e/2 + e/2 impossible
+
+From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

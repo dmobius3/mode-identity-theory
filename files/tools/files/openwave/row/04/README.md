@@ -7,12 +7,18 @@
 
 **Section:** Particle: Electron
 **Regime:** dynamic
-**Simplest test:** in OpenWave's [table](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion)
-**MIT's status:** in [The Criteria](/files/tools/files/openwave/README.md#the-criteria), row 4
 
-## Status
+## Summary
 
-*Placeholder.* MIT's status for this row is carried in [The Criteria](/files/tools/files/openwave/README.md#the-criteria) until the row is worked; it moves here then, and the table keeps its icon and one line.
+🚧 Under the frozen slot action, localized standing waves vanish in flat space (Pohozaev). At the curvature scale the platform holds the branches' small-amplitude spectra, reproduced blind (M8.1.3), their linear type where decided, and nine persistence tests over registered times, all Persist (M8.15 to M8.19); MIT's paper puts none forward as a particle state. No route is authorized: the row moves with a state MIT's text puts forward as its particle state, persisting in free evolution under the frozen slot action, on a route ruled on [#512](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-19798236)
+
+From MIT's row 4 in [The Criteria](/files/tools/files/openwave/#the-criteria).
+
+## Simplest Test
+
+the particle state persists in free evolution
+
+From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 
