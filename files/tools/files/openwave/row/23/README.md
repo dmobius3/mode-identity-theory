@@ -16,6 +16,14 @@
 
 coupling varies with scale (onset at the core radius)
 
+## Game Plan
+
+**Gap:** *to be written*
+**Depends on:** *to be written*
+**Route:** *to be written*
+**Next step:** *to be written*
+**Fails if:** *to be written*
+
 ## Tasks
 
 *None yet.* The M8 tasks that bear on this row, linked to their folders under [`files/`](/files/tools/files/openwave/files/), never copied.

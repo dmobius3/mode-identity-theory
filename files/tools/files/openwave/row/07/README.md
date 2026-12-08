@@ -16,6 +16,14 @@
 
 a measured sign of −1 under a 2π rotation or under the exchange of two cores; a half turn that the dynamics selects against a polar control earns partial
 
+## Game Plan
+
+**Gap:** *to be written*
+**Depends on:** *to be written*
+**Route:** *to be written*
+**Next step:** *to be written*
+**Fails if:** *to be written*
+
 ## Tasks
 
 *None yet.* The M8 tasks that bear on this row, linked to their folders under [`files/`](/files/tools/files/openwave/files/), never copied.
