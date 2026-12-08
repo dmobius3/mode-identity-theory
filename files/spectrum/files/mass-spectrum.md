@@ -332,7 +332,7 @@ T_3 = -\tfrac{1}{2} \iff j_\text{first} \in \mathbb{Z},\ \text{or}\ (13,17)\ \te
 
 Every featured address evaluates consistently with the fermion it carries or the structural role it plays. Five addresses carry the assigned charged fermions (10 the electron; 13 the down; 15 the muon/strange; 17 the tau with the bottom's compatible colored channel; 22 the top), two carry the neutrino-scale proxy rows (2 and 3, not assignments), and four are structural checks: rank 14 is an unassigned up-type address; rank 20 is an unassigned address; rank 23 is the gate's refusal case, at 197 GeV numerically near the top yet held as down-type ($`T_3 = -1/2`$), so the gate declines the tempting reassignment; that shows the rule is not merely permissive, and no more, since the rule is bespoke; rank 24 is up-type by structural inertia ($`R_2 \otimes R_1 = R_5`$, Galois-fixed, nothing for the involution to act on) and brackets the top from above. Eleven featured addresses in all.
 
-**Hypercharge and electric charge follow from $`Z_3`$.** Once $`T_3`$ is fixed, the $`Z_3`$ face decomposition (§IV.1) determines color, and the Gell-Mann-Nishijima formula $`Q = T_3 + Y/2`$, with the hypercharges of the left-handed doublets, closes the circuit:
+**Hypercharge and electric charge, with $`Y`$ adopted.** Once $`T_3`$ is fixed, the $`Z_3`$ face decomposition (§IV.1) gives the color channels, and the Gell-Mann-Nishijima formula $`Q = T_3 + Y/2`$, with the adopted hypercharges of the left-handed doublets, closes the circuit:
 
 | $`Z_3`$ sector | $`T_3`$ | $`Q`$ | $`Y`$ |
 |---|---|---|---|
@@ -341,7 +341,7 @@ Every featured address evaluates consistently with the fermion it carries or the
 | Triplet (quark) | +1/2 | +2/3 (up-type) | +1/3 |
 | Triplet (quark) | -1/2 | -1/3 (down-type) | +1/3 |
 
-All ingredients are representation-theoretic, once the vacuum's adjoint is adopted as the coefficient system of $`j_\text{first}`$ (§II.4): $`j_\text{first}`$ from SU(2) $`\to`$ 2I branching rules, Kostant exponents from the McKay correspondence, tensor product decompositions from the character table, and Galois-fixed/nonfixed status from Gal($`\mathbb{Q}(\sqrt{5})/\mathbb{Q}`$). The quantum numbers $`(T_3, Y, Q)`$ are determined before mass. Particle identity is not: fermions in one family share every quantum number the gates can see (the three charged leptons are all $`Q = -1`$, $`T_3 = -1/2`$, color singlet), so which entry is the electron, muon, or tau is settled by the measured mass, not by the gates. The gates fix the kind; the mass fixes the generation.
+Apart from the adopted $`Y`$, all ingredients are representation-theoretic, once the vacuum's adjoint is adopted as the coefficient system of $`j_\text{first}`$ (§II.4): $`j_\text{first}`$ from SU(2) $`\to`$ 2I branching rules, Kostant exponents from the McKay correspondence, tensor product decompositions from the character table, and Galois-fixed/nonfixed status from Gal($`\mathbb{Q}(\sqrt{5})/\mathbb{Q}`$). With $`Y`$ adopted, the quantum numbers $`(T_3, Y, Q)`$ are fixed before mass. Particle identity is not: fermions in one family share every quantum number the gates can see (the three charged leptons are all $`Q = -1`$, $`T_3 = -1/2`$, color singlet), so which entry is the electron, muon, or tau is settled by the measured mass, not by the gates. The gates fix the kind; the mass fixes the generation.
 
 ### 5. The Vertex and the Twist
 
