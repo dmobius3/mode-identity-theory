@@ -55,7 +55,7 @@ MIT's column from the [coverage matrix](https://github.com/openwave-labs/openwav
 
 ✅ validated in-platform (0/31) · ⚠️ partial / with caveats (1/31) · ❌ honest negative (0/31) · 🚧 planned / not tested (30/31)
 
-| # | Criteria | Summary |
+| Row | Criteria | Summary |
 |---|---|---|
 | | **PARTICLE - ELECTRON** | |
 | [1](/files/tools/files/openwave/row/01/) | Charge quantization | 🚧 Group-theoretic assignment from the 2I stabilizer structure (Z₃ face stabilizers: color triplet vs singlet), not an integrated winding; the in-platform comparison with a winding-type charge rode the M8.4 lineage, which closed unresolved 2026-08-26 with no target configuration executed |
