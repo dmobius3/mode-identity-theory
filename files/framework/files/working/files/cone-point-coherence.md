@@ -227,11 +227,11 @@ The Dirichlet integral distinguishes the branches:
 - Regular: $`(u_1')^2 |\delta_g| \sim \delta_g^2 \cdot |\delta_g| = O(|\delta_g|^3)`$. Integrable.
 - Logarithmic: $`(u_2')^2 |\delta_g| \sim \delta_g^{-2} \cdot |\delta_g| = O(|\delta_g|^{-1})`$. Divergent.
 
-In the constant sector ($`n = 0`$) the Friedrichs extension takes the regular branch outright, while the bridging matching (regularized-value continuity plus Kirchhoff flux) forces the regular branch in the symmetric subsector, where the coherence mode lives, and deforms the antisymmetric branch onto the logarithmic solution (the defect bound state). Either way the symmetric zonal mode is regular at the apex. For $`n \geq 1`$ the endpoint is limit-point and self-adjointness is unique, with one caveat from the first-eigenvalue paper (Lemma 3.3 there): past the critical width ($`W > \pi R_{\text{eff}}/2`$, indicial exponent below 1) the first odd sector turns limit-circle too, and taking its regular branch is the sector-regularity assumption rather than forced. In the narrow band the statement holds for any simple zero of $`f`$, regardless of the curvature profile.
+In the constant sector ($`n = 0`$) the Friedrichs extension takes the regular branch outright, while the bridging matching (regularized-value continuity plus Kirchhoff flux) forces the regular branch in the symmetric subsector, where the coherence mode lives, and deforms the antisymmetric branch onto the logarithmic solution (the defect bound state and the deformed levels above it). Either way the symmetric zonal mode is regular at the apex. For $`n \geq 1`$ the endpoint is limit-point and self-adjointness is unique, with one caveat from the first-eigenvalue paper (Lemma 3.3 there): past the critical width ($`W > \pi R_{\text{eff}}/2`$, indicial exponent below 1) the first odd sector turns limit-circle too, and taking its regular branch is the sector-regularity assumption rather than forced. In the narrow band the statement holds for any simple zero of $`f`$, regardless of the curvature profile.
 
 ### Step 5: Excision estimates
 
-For the regular-branch eigenfunctions (the symmetric zonal tower and every nonconstant sector, which is where the coherence mode lives; the logarithmic defect state is excluded and does not satisfy these estimates):
+For the regular-branch eigenfunctions (the symmetric zonal tower and every nonconstant sector, which is where the coherence mode lives; the logarithmic modes are excluded and do not satisfy these estimates):
 - $`u = O(1)`$, $`u' = O(\delta_g)`$, $`u'' = O(1)`$
 - $`\partial_\nu|\nabla u|^2 = 2u'u'' = O(\epsilon)`$
 - Arc-length of excision curve: $`|f_g| \cdot 2W_g \sim (\epsilon/R_{\text{eff}}) \cdot 2W_g = O(\epsilon)`$
