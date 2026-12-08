@@ -12,13 +12,9 @@
 
 🚧 Not addressed
 
-From MIT's row 24 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 μ relaxes to e + neutral ejecta
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

@@ -12,13 +12,9 @@
 
 🚧 No MIT-specific calculation of light bending, gravitational time dilation or Shapiro delay. MIT imports Einstein's equations unchanged, but importing field equations is not importing a solution: sources, boundary conditions and the local metric are still required
 
-From MIT's row 27 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 light bending, gravitational time dilation / Shapiro delay
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

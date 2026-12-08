@@ -12,13 +12,9 @@
 
 🚧 Not addressed (no native dynamics to annihilate with)
 
-From MIT's row 8 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 pair annihilation to radiation; follow-on: positronium 2γ/3γ
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

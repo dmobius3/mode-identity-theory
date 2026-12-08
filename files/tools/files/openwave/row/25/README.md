@@ -12,13 +12,9 @@
 
 🚧 Not addressed
 
-From MIT's row 25 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 n → p + e + ν̄, parity-violating (needs a neutron)
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

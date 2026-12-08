@@ -12,13 +12,9 @@
 
 🚧 No native field dynamics to be covariant; supplying a field equation on S³/2I was the M8.4 program, closed unresolved 2026-08-26. Successor chassis M8.5-C2-FAILED 2026-08-31. No authorized route currently exists
 
-From MIT's row 21 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 Lorentz-invariant action, no preferred frame; boosted states contract, c-limited
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

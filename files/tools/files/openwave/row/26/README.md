@@ -12,13 +12,9 @@
 
 🚧 Einstein's equations are imported unchanged, so the Newton limit is inherited rather than earned in-platform
 
-From MIT's row 26 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 attractive 1/r² between masses, via the GEM route; the strength (G) credited only when it follows from the model's own mechanism, never fitted
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

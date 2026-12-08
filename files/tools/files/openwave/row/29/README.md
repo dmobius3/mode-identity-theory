@@ -12,13 +12,9 @@
 
 🚧 No field model of radiation (photon massless at the edge-only layer level, a structural label)
 
-From MIT's row 29 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 Maxwell recovered; transverse waves at c
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

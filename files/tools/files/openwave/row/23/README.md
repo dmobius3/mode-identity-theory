@@ -12,13 +12,9 @@
 
 🚧 Not addressed; α itself is read from the first Fibonacci well (input-and-output)
 
-From MIT's row 23 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 coupling varies with scale (onset at the core radius)
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

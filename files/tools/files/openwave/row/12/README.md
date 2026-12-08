@@ -12,13 +12,9 @@
 
 🚧 Color from the Z₃ face stabilizers (structural). The down quark's 3.22× residual is unchanged and remains the standing miss; top quark now a 0.93× hit at its corrected address; up quark's former ~6% hit was a torsion-computation artifact and is now unassigned; charm remains unplaced
 
-From MIT's row 12 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 fractional charge as partial winding on a quark string
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

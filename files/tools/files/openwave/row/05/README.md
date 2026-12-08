@@ -12,13 +12,9 @@
 
 🚧 Not addressed
 
-From MIT's row 5 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 intrinsic magnetostatics: a stationary state sources a static dipole B from internal circulation, g ≈ 2; dipole Larmor response
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

@@ -12,13 +12,9 @@
 
 🚧 Not addressed
 
-From MIT's row 16 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 m_d < m_p + m_n; the electric quadrupole moment
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

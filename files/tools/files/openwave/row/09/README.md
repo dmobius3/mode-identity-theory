@@ -12,13 +12,9 @@
 
 🚧 The R1 sector is an ordered ladder (0.87/7.3/66.7 meV) in qualitative resemblance to the lightest/solar/atmospheric scales, not a hard per-generation assignment; as absolute masses the NuFIT 6.0 splittings exclude it. Falsified if a global fit favors inverted ordering at χ²_NO − χ²_IO ≥ 9. Analytic only
 
-From MIT's row 9 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 light charge-0 states released in decays
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

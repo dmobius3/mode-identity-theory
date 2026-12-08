@@ -12,13 +12,9 @@
 
 🚧 α read from the first Fibonacci well is input-and-output (the author's Cycle 2: a consistency check, not a prediction); no force-level computation
 
-From MIT's row 20 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 far-field 1/r potential at charge e; the strength (α) credited only when it follows from the model's own mechanism, never fitted
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

@@ -12,13 +12,9 @@
 
 🚧 The Waltz clock dt/dτ_H = S^(−1/2) is not derived from the postulate: its exponent enters through the GR correspondence and is empirically unique in its family (Δχ² > 60); deriving a clock from dynamics on the arena is part of the M8 program
 
-From MIT's row 3 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 self-starting frequency-rigid internal oscillation at ω = mc²/ℏ
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

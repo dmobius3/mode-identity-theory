@@ -12,13 +12,9 @@
 
 🚧 Not addressed in-platform; the analytic ladder carries the mass side only
 
-From MIT's row 10 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 3 flavors + oscillation; the PMNS angles
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 

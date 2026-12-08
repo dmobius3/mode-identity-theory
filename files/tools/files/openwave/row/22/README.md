@@ -12,13 +12,9 @@
 
 🚧 The analytic 4/R² adjoint gap on S³/2I is verified in-platform (M8.1.1: blind, adversarially audited, with the single 36/R² exception across the whole ADE family). Icon stays 🚧 deliberately: that is a spectral gap at a flat connection, not the linear inter-charge potential this row tests
 
-From MIT's row 22 in [The Criteria](/files/tools/files/openwave/#the-criteria).
-
 ## Simplest Test
 
 linear inter-charge potential, ~1 GeV/fm (Cornell)
-
-From OpenWave's [simplest test per criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion).
 
 ## Tasks
 
