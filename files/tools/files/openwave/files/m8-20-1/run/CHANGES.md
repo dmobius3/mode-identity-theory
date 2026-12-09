@@ -2,7 +2,7 @@
 
 This folder is M8.20.1's run code: M8.20's, as its manifest pin `e110ac2c…` covers it at MIT `5f7f45d7`, with the changes M8.20.1's terms make and no other (§ THE INSTRUMENT AND THE ARM: WHAT CHANGES). Each change below names the section of M8.20.1's terms it carries out. Where the terms leave a choice to the code, it is listed under [Choices the terms leave to the code](#choices-the-terms-leave-to-the-code).
 
-**The governing texts.** M8.20.1's terms, as merged on OpenWave at `dd9ee037`, and M8.20's, as merged at `53c3a48a`, which they inherit wherever they do not change them, are beside the driver, `m8_20_1_task_details.md` and `m8_20_task_details.md`, and in `terms/`, byte for byte (its [README](terms/README.md)). The manifest holds all four.
+**The governing texts.** M8.20.1's terms, as sent to OpenWave with the request for the go, SHA-256 `f590716603c4ba6ff80aaf2b02220f6a7b00f85fd40caf7109300e1307338fa1`, their update of the text merged at `dd9ee037`, and M8.20's, as merged at `53c3a48a`, which they inherit wherever they do not change them, are beside the driver, `m8_20_1_task_details.md` and `m8_20_task_details.md`, and in `terms/`, byte for byte (its [README](terms/README.md)). The manifest holds all four.
 
 **Unchanged.** `dry.py`, `dev/dev_dry.py`, `test_loader.py` and `test_verdicts.py` are M8.20's, byte for byte. The arm, `timearm.py` and `fftcubic.py` at MIT `d14d06be` byte for byte, in M8.20's `prototype/` as at `5f7f45d7`, is not copied: the run imports it in place from M8.20's folder, `../../m8-20/prototype/`, which is left unchanged.
 
