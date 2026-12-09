@@ -26,7 +26,7 @@ The threads row 11's [recon of 2026-12-09](recon_2026-12-09.md) left open, each 
 
 ## Outside this row
 
-- **For row 12.** The μ/s shared address ("two fermions are credited to one $`(\rho,\sigma)`$ address"), the down quark at 3.2×, charm unplaced, and the right-handed partners (thread 4).
+- **For row 12.** The μ/s shared address ("two fermions are credited to one $`(\rho,\sigma)`$ address"), the down quark at 3.2×, charm unplaced, and the right-handed partners (thread 4). Row 12 read it on 2026-12-09, in Finding 3 of its [recon](/files/tools/files/openwave/row/12/files/recon_2026-12-09.md); the right-handed partners stay in thread 4 here.
 - **For row 28.** The electron–muon pair and the mass route's miss in Λ (thread 3).
 
 ---
