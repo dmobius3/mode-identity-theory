@@ -17,7 +17,7 @@ The threads row 2's [recon of 2026-12-08](recon_2026-12-08.md) left open, each w
 
 ## Outside this row
 
-- **Row 11.** The lepton cell's "μ 1.03" is the symmetrized ratio: `m8_3_mass_reproducer.py` says "the page reports the SYMMETRIZED max(pred/obs, obs/pred) for every entry except the top quark", so 1.03 is 1/0.97. The cell doesn't say so. The same script declares 1.02 for the muon and compares with a 1% tolerance, so its computed 1.026 passes; the τ has the same rounding, 2.74 in M8.3 against the page's 2.75. For row 11's recon.
+- **Row 11.** The lepton cell's "μ 1.03" is the symmetrized ratio: `m8_3_mass_reproducer.py` says "the page reports the SYMMETRIZED max(pred/obs, obs/pred) for every entry except the top quark", so 1.03 is 1/0.97. The cell doesn't say so. The same script declares 1.02 for the muon and compares with a 1% tolerance, so its computed 1.026 passes; the τ has the same rounding, 2.74 in M8.3 against the page's 2.75. For row 11's recon. Row 11 read it on 2026-12-09, with threads 4 and 5 here, in its [recon](/files/tools/files/openwave/row/11/files/recon_2026-12-09.md). Finding 1 takes the electron's entry as the nearest of $`R_7`$'s three and gives the muon's raw ratio, 0.974, and the proposed cell gives μ/e in place of the 1.03. Finding 2 has $`m_e m_\tau/m_\mu^2`$, which is the same whichever end anchors.
 
 ---
 
