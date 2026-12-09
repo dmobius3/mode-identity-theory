@@ -1,0 +1,58 @@
+floors.json 8fdc8d24a1f0fdc270e191964a26cb725ae9660b8d9af339e47096bf5b9691f0: 10 multi-level, 24 rigid, 52 free modes, 9 members' slots, 15 cubic; whole, read back, by check_floors and check_ceilings
+ceilings.json 4b70f84f1fa7e9d3aca11854feb585f43fb78176c372b752f1bc406b236a9545
+the merged floors.json: byte for byte the reference's
+the multi-level floors: largest 1.64e-14
+the rigid floors, by cutoff, slot and step: the matched wave, the continuum-started wave's energy F, its drift D0, and D0/F
+  N=16 R1/strang/0: 3.10e-13, F 2.41e-14, D0 2.06e-14, D0/F 0.85; h 0.06646, 30096 steps
+  N=16 R1/strang/1: 3.19e-13, F 1.48e-14, D0 1.04e-14, D0/F 0.70; h 0.03323, 60192 steps
+  N=16 R1/strang/2: 3.75e-13, F 2.09e-14, D0 6.66e-15, D0/F 0.32; h 0.01661, 120384 steps
+  N=16 R1/strang/3: 2.79e-13, F 7.28e-14, D0 5.35e-14, D0/F 0.73; h 0.008307, 240768 steps
+  N=16 R1/strang/4: 3.88e-13, F 9.00e-14, D0 7.05e-14, D0/F 0.78; h 0.004153, 481536 steps
+  N=16 R1/strang/5: 3.51e-13, F 1.14e-13, D0 8.90e-14, D0/F 0.78; h 0.002077, 963072 steps
+  N=16 R3/strang/0: 8.34e-13, F 1.89e-14, D0 9.47e-15, D0/F 0.50; h 0.06865, 29136 steps
+  N=16 R3/strang/1: 9.10e-13, F 4.27e-14, D0 5.51e-15, D0/F 0.13; h 0.03432, 58272 steps
+  N=16 R3/strang/2: 8.91e-13, F 6.39e-14, D0 6.07e-14, D0/F 0.95; h 0.01716, 116544 steps
+  N=16 R3/strang/3: 6.63e-13, F 1.16e-13, D0 5.30e-14, D0/F 0.46; h 0.008581, 233088 steps
+  N=16 R3/strang/4: 1.03e-12, F 7.13e-14, D0 5.08e-14, D0/F 0.71; h 0.004291, 466176 steps
+  N=16 R3/strang/5: 9.94e-13, F 1.39e-13, D0 7.44e-14, D0/F 0.53; h 0.002145, 932352 steps
+  N=24 R1/strang/0: 4.88e-13, F 2.61e-14, D0 2.53e-14, D0/F 0.97; h 0.03996, 50050 steps
+  N=24 R1/strang/1: 3.56e-13, F 2.13e-14, D0 2.77e-16, D0/F 0.01; h 0.01998, 100100 steps
+  N=24 R1/strang/2: 4.00e-13, F 4.80e-14, D0 9.23e-15, D0/F 0.19; h 0.00999, 200200 steps
+  N=24 R1/strang/3: 4.25e-13, F 8.10e-14, D0 5.99e-14, D0/F 0.74; h 0.004995, 400400 steps
+  N=24 R1/strang/4: 4.40e-13, F 8.73e-14, D0 9.52e-14, D0/F 1.09; h 0.002498, 800800 steps
+  N=24 R1/strang/5: 5.74e-13, F 1.60e-13, D0 7.82e-14, D0/F 0.49; h 0.001249, 1601600 steps
+  N=24 R3/strang/0: 4.79e-13, F 2.53e-14, D0 1.62e-15, D0/F 0.06; h 0.04059, 49275 steps
+  N=24 R3/strang/1: 5.67e-13, F 5.28e-14, D0 5.02e-14, D0/F 0.95; h 0.0203, 98550 steps
+  N=24 R3/strang/2: 7.48e-13, F 3.80e-14, D0 4.01e-15, D0/F 0.11; h 0.01015, 197100 steps
+  N=24 R3/strang/3: 4.98e-13, F 5.80e-14, D0 2.71e-14, D0/F 0.47; h 0.005074, 394200 steps
+  N=24 R3/strang/4: 5.43e-13, F 5.13e-14, D0 3.80e-14, D0/F 0.74; h 0.002537, 788400 steps
+  N=24 R3/strang/5: 5.37e-13, F 4.62e-14, D0 1.70e-14, D0/F 0.37; h 0.001268, 1576800 steps
+the free modes: largest 4.37e-16
+  charges R2/16: 5.13e-14, 34165 observations over 1093282 steps of 0.001884
+  charges R2/24: 4.62e-14, 60605 observations over 1939370 steps of 0.001063
+  charges R2/32: 1.13e-15, 11604 observations over 11604 steps of 0.02292
+  charges R4/16: 7.13e-14, 127407 observations over 4077055 steps of 0.001644
+  charges R4/24: 1.92e-14, 211603 observations over 6559702 steps of 0.001025
+  charges R4/32: 5.14e-15, 152289 observations over 152289 steps of 0.02238
+  charges R5/16: 2.08e-14, 89907 observations over 2877051 steps of 0.001695
+  charges R5/24: 4.02e-15, 151451 observations over 151451 steps of 0.03221
+  charges R5/32: 5.39e-15, 113236 observations over 113236 steps of 0.02214
+the cubic's floors: largest 4.53e-15
+the ceilings: 95, from 1.0e-10 to 1.0e-10
+the wall time, by job, against its INFERRED core-hours:
+  job 1: 4.9 min over 15 parts, against 2.74 h
+  job 2: 2.9 min over 14 parts, against 2.74 h
+  job 3: 2.5 min over 8 parts, against 2.74 h
+  job 4: 73.8 s over 2 parts, against 2.97 h
+  charges/R4/24: 49.3 s against 2.16 h INFERRED
+  charges/R5/32: 2.0 min against 2.15 h INFERRED
+  charges/R4/32: 70.7 s against 1.95 h INFERRED
+  charges/R5/24: 15.0 s against 1.94 h INFERRED
+  B/R3/24: 58.8 s against 1.03 h INFERRED
+  B/R1/24: 54.9 s against 0.73 h INFERRED
+  charges/R2/24: 15.7 s against 0.46 h INFERRED
+  charges/R5/16: 18.6 s against 0.14 h INFERRED
+  charges/R4/16: 25.0 s against 0.12 h INFERRED
+  B/R3/16: 25.7 s against 0.10 h INFERRED
+  charges/R2/32: 7.1 s against 0.10 h INFERRED
+  B/R1/16: 27.2 s against 0.07 h INFERRED

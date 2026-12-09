@@ -1,0 +1,20 @@
+2026-12-09T15:43:54Z job 3: attempt 1: 8 parts at the registered point, seed 7300808, 2.74 core-hours INFERRED
+2026-12-09T15:43:54Z job 3: A/R4/24: start
+2026-12-09T15:44:00Z job 3: A/R4/24: done in 5.3 s: rev 6.3e-15, charge 2.4e-16, equiv 4.4e-15, energy 6.6e-16, energy ladder to 3.8e-15
+2026-12-09T15:44:00Z job 3: cubic/R1/24: start
+2026-12-09T15:44:01Z job 3: cubic/R1/24: done in 1.4 s: phase 1.1e-15, right SU(2) 3.0e-15
+2026-12-09T15:44:01Z job 3: cubic/R2/24: start
+2026-12-09T15:44:02Z job 3: cubic/R2/24: done in 1.1 s: phase 1.0e-15, right SU(2) 2.9e-15
+2026-12-09T15:44:02Z job 3: cubic/R3/24: start
+2026-12-09T15:44:06Z job 3: cubic/R3/24: done in 3.8 s: phase 1.6e-15, right SU(2) 2.8e-15
+2026-12-09T15:44:06Z job 3: cubic/R4/24: start
+2026-12-09T15:44:08Z job 3: cubic/R4/24: done in 2.4 s: phase 1.4e-15, right SU(2) 3.1e-15
+2026-12-09T15:44:08Z job 3: cubic/R5/24: start
+2026-12-09T15:44:16Z job 3: cubic/R5/24: done in 8.0 s: phase 9.2e-16, right SU(2) 3.0e-15
+2026-12-09T15:44:16Z job 3: B/R1/24: start
+2026-12-09T15:45:11Z job 3: B/R1/24: done in 54.9 s: 6 steps: the matched wave to 5.7e-13, the continuum-started wave's energy to 1.6e-13, its drift to 9.5e-14
+2026-12-09T15:45:11Z job 3: charges/R4/32: start
+2026-12-09T15:46:22Z job 3: charges/R4/32: done in 70.7 s: 152289 observations over 152289 steps of 0.02238: 5.1e-15
+2026-12-09T15:46:22Z job 3: every part written
+-12-09T15:46:22Z job 3: charges/R4/32: done in 70.7 s: 152289 observations over 152289 steps of 0.02238: 5.1e-15
+2026-12-09T15:46:22Z job 3: every part written
