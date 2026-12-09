@@ -14,7 +14,7 @@
 
 ## Simplest Test
 
-a stable neutral massive state
+a stable neutral massive state; or the excess gravity of galaxies from the model's own source, amount and profile never fitted.
 
 ## Game Plan
 
