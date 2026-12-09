@@ -20,11 +20,11 @@ integer topological charge; a split e → e/2 + e/2 impossible
 
 **Gap:** Q is declared: T₃ from the isospin gate, the color channels from Z₃, Y adopted. The frozen slot action's own charge is a different quantity: it takes every real value, with stable ground states at half of any proposed unit. The electron's normalized complex slot field has no nontrivial degree sectors.
 
-**Depends on:** a note classifying the degree sectors of the slot fields; a native charge observable and a field process on the arena (row 30) for anything in-platform.
+**Depends on:** a native charge observable and a field process on the arena (row 30) for anything in-platform.
 
-**Route:** none in MIT's present content. The note closes the degree mechanism on the charged leptons' slots. Restricted order parameters are a separate question; the one named, a structured vacuum on R7, needs a new action and would return a declared integer.
+**Route:** none in MIT's present content. [The Slot Degree Sectors](/files/framework/files/working/files/slot-degree-sectors.md) closes the degree mechanism on the charged leptons' slots: each has one sector, and in R1 and R2, where degree sectors exist, the frozen dynamics changes the degree at arbitrarily small energy. Restricted order parameters are a separate question; the one named, a structured vacuum on R7, needs a new action and would return a declared integer ([threads](files/threads.md)).
 
-**Next step:** the note, in `working/`; then new text for this row's OpenWave cell, with the same correction to MIT's Criteria line and this page's Summary.
+**Next step:** new text for this row's OpenWave cell, which names color where the row asks for charge. It is queued in M8 housekeeping as a proposal for the maintainer, with the briefing's two lines that carry the same wording. MIT's Criteria line and this page's Summary follow the cell when it changes.
 
 **Fails if:** a proposed process lets a unit split into half units on the electron's slot, or selects no discrete conserved charge. An integer that holds only because its target space was declared to carry it leaves the row at ⚠️ at best, as M5's does. Closing one mechanism closes that mechanism, not the row.
 
@@ -37,7 +37,7 @@ integer topological charge; a split e → e/2 + e/2 impossible
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`threads.md`](files/threads.md) lists what the row's recon of 2026-12-08 left open. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 

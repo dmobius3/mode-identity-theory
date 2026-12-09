@@ -114,7 +114,7 @@ From the next M8 task on, each task's files live here, under `files/`, in a fold
 | `tools/` | the scripts that build and check the record |
 | `SHA256SUMS` | hashes of the task files, excluding this manifest |
 
-Each criterion of MIT's column also has a folder under `row/`, numbered as in [The Criteria](#the-criteria): `row/01/` to `row/31/`. A row's `README.md` is its page, which gathers the tasks that bear on it, and its `files/` holds work on the row that is not a filed task, such as scoping, prototypes and notes ahead of a proposal. A task's own files stay in its folder under `files/`; a row's page links to them and never copies them.
+Each criterion of MIT's column also has a folder under `row/`, numbered as in [The Criteria](#the-criteria): `row/01/` to `row/31/`. A row's `README.md` is its page, which gathers the tasks that bear on it, and its `files/` holds work on the row that is not a filed task, such as scoping, prototypes and notes ahead of a proposal. Where a row has been reconned, `files/threads.md` lists what its recon left open, each thread with where it starts, to be taken up later and read against the other rows'. A task's own files stay in its folder under `files/`; a row's page links to them and never copies them.
 
 ---
 
