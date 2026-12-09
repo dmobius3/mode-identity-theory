@@ -1,0 +1,332 @@
+{
+ "control": 9,
+ "context": "gates_rigid_16",
+ "result": {
+  "rows": [
+   {
+    "part": "energy drift",
+    "slot": "R1",
+    "kind": "strang",
+    "energy": [
+     2.0834111364504472e-07,
+     1.2964750129429844e-08,
+     8.094260734920949e-10,
+     5.057511611152288e-11,
+     3.1650731418469344e-12,
+     2.0987327102543696e-13
+    ],
+    "floors": [
+     7.549516567451063e-15,
+     8.437694987151188e-15,
+     8.289665250534501e-15,
+     8.733754460384564e-15,
+     1.791159813061919e-14,
+     5.373479439185757e-14
+    ],
+    "drift": [
+     {
+      "h": 0.07814180648088069,
+      "largest": 2.0834111364504472e-07,
+      "drift": 1.2303467028253923e-09,
+      "floor": 7.549516567451063e-15,
+      "read": true,
+      "line": 2.0834111364504473e-09,
+      "allowance": 1.5099033134902126e-14,
+      "within_line": true,
+      "within_allowance": false,
+      "ok": true,
+      "on_allowance": false,
+      "invalid": false
+     },
+     {
+      "h": 0.039070903240440345,
+      "largest": 1.2964750129429844e-08,
+      "drift": 7.807330482680333e-11,
+      "floor": 8.437694987151188e-15,
+      "read": true,
+      "line": 1.2964750129429844e-10,
+      "allowance": 1.6875389974302376e-14,
+      "within_line": true,
+      "within_allowance": false,
+      "ok": true,
+      "on_allowance": false,
+      "invalid": false
+     },
+     {
+      "h": 0.019535451620220173,
+      "largest": 8.094260734920949e-10,
+      "drift": 4.89394768096869e-12,
+      "floor": 8.289665250534501e-15,
+      "read": true,
+      "line": 8.094260734920948e-12,
+      "allowance": 1.6579330501069002e-14,
+      "within_line": true,
+      "within_allowance": false,
+      "ok": true,
+      "on_allowance": false,
+      "invalid": false
+     },
+     {
+      "h": 0.009767725810110086,
+      "largest": 5.057511611152288e-11,
+      "drift": 2.967424464097324e-13,
+      "floor": 8.733754460384564e-15,
+      "read": true,
+      "line": 5.057511611152288e-13,
+      "allowance": 1.7467508920769127e-14,
+      "within_line": true,
+      "within_allowance": false,
+      "ok": true,
+      "on_allowance": false,
+      "invalid": false
+     },
+     {
+      "h": 0.004883862905055043,
+      "largest": 3.1650731418469344e-12,
+      "drift": 9.561624468870419e-15,
+      "floor": 1.791159813061919e-14,
+      "read": true,
+      "line": 3.1650731418469345e-14,
+      "allowance": 3.582319626123838e-14,
+      "within_line": true,
+      "within_allowance": true,
+      "ok": true,
+      "on_allowance": false,
+      "invalid": false
+     },
+     {
+      "h": 0.0024419314525275216,
+      "largest": 2.0987327102543696e-13,
+      "drift": 6.547770360399819e-16,
+      "floor": 5.373479439185757e-14,
+      "read": false,
+      "line": 2.0987327102543698e-15,
+      "allowance": 1.0746958878371514e-13,
+      "within_line": true,
+      "within_allowance": true,
+      "ok": true,
+      "on_allowance": false,
+      "invalid": false
+     }
+    ],
+    "ok": true,
+    "on_allowance": []
+   },
+   {
+    "part": "energy drift",
+    "slot": "R3",
+    "kind": "strang",
+    "energy": [
+     1.6881454806520896e-07,
+     1.0447147385989474e-08,
+     6.513320430265103e-10,
+     4.068207131036722e-11,
+     2.5473487332772536e-12,
+     1.5483468570294713e-13
+    ],
+    "floors": [
+     1.7763568394002505e-15,
+     2.4424906541753444e-15,
+     2.7755575615628914e-15,
+     8.659739592076221e-15,
+     1.021405182655144e-14,
+     1.532107773982716e-14
+    ],
+    "drift": [
+     {
+      "h": 0.07900532169043126,
+      "largest": 1.6881454806520896e-07,
+      "drift": 2.981463882538508e-10,
+      "floor": 1.7763568394002505e-15,
+      "read": true,
+      "line": 1.6881454806520896e-09,
+      "allowance": 3.552713678800501e-15,
+      "within_line": true,
+      "within_allowance": false,
+      "ok": true,
+      "on_allowance": false,
+      "invalid": false
+     },
+     {
+      "h": 0.03950266084521563,
+      "largest": 1.0447147385989474e-08,
+      "drift": 1.64980751164326e-11,
+      "floor": 2.4424906541753444e-15,
+      "read": true,
+      "line": 1.0447147385989475e-10,
+      "allowance": 4.884981308350689e-15,
+      "within_line": true,
+      "within_allowance": false,
+      "ok": true,
+      "on_allowance": false,
+      "invalid": false
+     },
+     {
+      "h": 0.019751330422607814,
+      "largest": 6.513320430265103e-10,
+      "drift": 9.997896848247395e-13,
+      "floor": 2.7755575615628914e-15,
+      "read": true,
+      "line": 6.513320430265103e-12,
+      "allowance": 5.551115123125783e-15,
+      "within_line": true,
+      "within_allowance": false,
+      "ok": true,
+      "on_allowance": false,
+      "invalid": false
+     },
+     {
+      "h": 0.009875665211303907,
+      "largest": 4.068207131036722e-11,
+      "drift": 5.2454921082731375e-14,
+      "floor": 8.659739592076221e-15,
+      "read": true,
+      "line": 4.0682071310367225e-13,
+      "allowance": 1.7319479184152442e-14,
+      "within_line": true,
+      "within_allowance": false,
+      "ok": true,
+      "on_allowance": false,
+      "invalid": false
+     },
+     {
+      "h": 0.004937832605651954,
+      "largest": 2.5473487332772536e-12,
+      "drift": 2.070522542018381e-16,
+      "floor": 1.021405182655144e-14,
+      "read": true,
+      "line": 2.5473487332772536e-14,
+      "allowance": 2.042810365310288e-14,
+      "within_line": true,
+      "within_allowance": true,
+      "ok": true,
+      "on_allowance": false,
+      "invalid": false
+     },
+     {
+      "h": 0.002468916302825977,
+      "largest": 1.5483468570294713e-13,
+      "drift": 2.785610327258502e-14,
+      "floor": 1.532107773982716e-14,
+      "read": true,
+      "line": 1.5483468570294713e-15,
+      "allowance": 3.064215547965432e-14,
+      "within_line": false,
+      "within_allowance": true,
+      "ok": true,
+      "on_allowance": true,
+      "invalid": false
+     }
+    ],
+    "ok": true,
+    "on_allowance": [
+     5
+    ]
+   }
+  ],
+  "passed": true,
+  "by_kind": {
+   "strang": true
+  }
+ },
+ "params": {
+  "seed": 7301818,
+  "slots": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "rigid": [
+   "R1",
+   "R3"
+  ],
+  "kinds": [
+   "strang"
+  ],
+  "cubic_tol": 1e-11,
+  "ceiling": 1e-10,
+  "charge_tol": 1e-10,
+  "ratio": [
+   3.5,
+   4.5
+  ],
+  "hw_read": 0.25,
+  "drift": 0.01,
+  "quarter": 0.25,
+  "margin": 0.8,
+  "floor": 10.0,
+  "N1": [
+   8,
+   12
+  ],
+  "NA": [
+   12
+  ],
+  "NB": 16,
+  "N10": [
+   16,
+   24,
+   32
+  ],
+  "cost_slot": "R4",
+  "states1": 2,
+  "dirs2": 2,
+  "TA": 5.0,
+  "nobsA": 200,
+  "kappa": 0.5,
+  "ladder": 6,
+  "T9": 100.0,
+  "dtobs9": 0.2,
+  "t5": 50.0,
+  "T6": 30.0,
+  "eps6": 1e-05,
+  "rank6": 1e-08,
+  "time6": 300,
+  "cost_steps": {
+   "fft": 20,
+   "dense": 3
+  },
+  "fe": {
+   "N": 12,
+   "level": 2,
+   "nq": 3,
+   "amp2": 1e-06,
+   "T": 20.0,
+   "every": 100
+  },
+  "rigid_N": [
+   16
+  ],
+  "drift_allowance": 2.0
+ },
+ "env": {
+  "python": "3.13.13",
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "platform": "macOS-15.8.2-arm64-arm-64bit-Mach-O",
+  "blas_threads": 1,
+  "git_head": "c4abc72f404daf08e6ad255c703316730e7cadbc",
+  "uncommitted": "",
+  "new_code": {
+   "controls.py": "86e167e4a9a33db6eea834a3eee071f613d2a28109250d77557269f9fb54805c",
+   "fecheck.py": "824ed3919394211f5d438d9a017bc2e41c4c151cd5101c5be901c90e10609b6a",
+   "fftcubic.py": "cf31a82c65d8d2730d125d74aa2b3397e36b829ed6ae1553c1266278e3e25b93",
+   "timearm.py": "975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015"
+  },
+  "pins": {
+   "pin.py": "cebb5b688e15285ca868ce2c2a08184c35a812c6a871fc70ccce11ebb1a1164d",
+   "INSTRUMENT.sha256": "765dc9c1045f7da71b4c6986b9717c5245942d32fb164908510dbcc607f32ada",
+   "FE.sha256": "3f5f91471577ab46f5e7f798368bdf02a3d1d1614d6b05a9ce5c3e5b339ea78f"
+  },
+  "qualification": {
+   "qcontrols.py": "9356285d4645fd5a369db0934d726b8ddeba32a17478dca5aa34ff01ff5c6d56",
+   "dry.py": "5ec051e77761a66c6427a78eb32f26dc00cb6eafd357559c1c9dec1bf242aa05",
+   "score.py": "0ff9b07e21f7a4f1a5c597c5772562b4a03997ad89177966bf377d1ecfe473c2",
+   "readcore.py": "e8f566ae3daa76787465e3ff0cac4af43e496e26f8d6c0f76af86ba9c2b0171a",
+   "loader.py": "20b8f565f7220797453656ef452fb2f2477e3af41769311954c131443e003b46",
+   "member.py": "85d7d3250dfcf1658c0b94f5f938bea95f30a290003cbc5ec30d6097e685dbfc"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "point": "C2a_R5 eps=2 N=24",
+ "fits": [
+  {
+   "read": "ladder",
+   "f": 1,
+   "fit": "full",
+   "fitted": false,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  },
+  {
+   "read": "ladder",
+   "f": 1,
+   "fit": "floor",
+   "fitted": false,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  }
+ ]
+}

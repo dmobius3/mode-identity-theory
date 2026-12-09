@@ -1,0 +1,154 @@
+{
+ "slots": {
+  "R1": {
+   "verdict": "QUALIFIED"
+  },
+  "R3": {
+   "verdict": "QUALIFIED"
+  },
+  "R2": {
+   "verdict": "QUALIFIED"
+  },
+  "R4": {
+   "verdict": "QUALIFIED"
+  },
+  "R5": {
+   "verdict": "QUALIFIED"
+  }
+ },
+ "stopped": null,
+ "text": "QUALIFIED in R1, R2, R3, R4, R5.",
+ "registered": false,
+ "stopped_by": null,
+ "slots_stopped": [],
+ "on_allowance": [
+  {
+   "slot": "R3",
+   "N": 16,
+   "step": 5,
+   "h": 0.002468916302825977
+  }
+ ],
+ "unscored": [],
+ "reports": [
+  {
+   "check": "Verlet's cross-check",
+   "where": "C2b eps=2 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C2b eps=1 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C2b eps=0.25 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C3 eps=2 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "T3_R4 eps=1 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "T3_R4 eps=2 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C3 eps=1 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C3 eps=0.5 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C2a eps=2 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C2a eps=1 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C3 eps=0.25 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C3R_R4 eps=2 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "P5 eps=2 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C3R_R4 eps=1 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "P5 eps=1 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C2a_R5 eps=2 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  },
+  {
+   "check": "Verlet's cross-check",
+   "where": "C2a_R5 eps=1 N=16",
+   "passed": true,
+   "scored": false,
+   "why": "reported, unscored"
+  }
+ ]
+}

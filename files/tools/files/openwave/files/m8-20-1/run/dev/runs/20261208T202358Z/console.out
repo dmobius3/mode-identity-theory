@@ -1,0 +1,16 @@
+R3_rigid eps=0.5 N=16: read in 95 s
+R1_rigid eps=2 N=24: read in 17 s
+the N = 24 point has no N = 16 dependency in the smoke, so its score fails its admission for want of one
+R3_rigid eps=0.5 N=16: h0 0.07901, m 42, n 2, residual 1.8e-17, record on E0 True, held to C1 True
+  h0/1: errors 2.41e-05, 4.04e-05
+  h0/8: errors 3.75e-07, 6.28e-07
+  h0/16: errors 9.38e-08, 1.57e-07
+  h0/32: errors 2.34e-08, 3.91e-08
+  floor/b at most 1.2e-02; Krein [(1, True)]; control 1 4.0e-15; control 7 7.0e-15; energy at most 1.5e-07; excitation 0.998, 0.999
+  Verlet at h0: errors 2.39e-03, 2.72e-03
+  score: fails; group 0: error 1.37e-07 against 5.83e-03, ratio 4.0003; group 1: error 2.31e-07 against 5.92e-03, ratio 3.9985; no eligible ratio: group 0: a difference within ten floors of its finer read
+  arm broken: red, its admission fails: match: 0.0532335+0j lies outside half the gap of its nearest group
+R1_rigid eps=2 N=24: h0 0.02934, m 94, n 1, residual 7.1e-16, record on E0 True
+  h0/1: errors 7.31e-05, 1.16e-04
+  floor/b at most 1.0e-02; Krein [(1, True)]; control 1 1.6e-15; control 7 2.0e-15; energy at most 9.8e-09; excitation 0.993
+  score: fails; failed admission: the record: the N = 16 dependency is missing or did not pass

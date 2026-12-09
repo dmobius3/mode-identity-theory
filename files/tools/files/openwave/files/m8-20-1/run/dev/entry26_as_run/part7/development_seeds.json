@@ -1,0 +1,52 @@
+{
+ "about": [
+  "The development seeds: every seed that M8.20's folder, its prototype's among them, and M8.20.1's document as a",
+  "development seed, by folder. The freeze refuses a drawn registered seed that is one of them (write_guard.write);",
+  "the tests give the freeze their own, from among them, and draw none. M8.20's registered seed, which the freeze",
+  "refuses by value, and the prototype's registered seed are not development seeds and are not listed."
+ ],
+ "seeds": {
+  "M8.20": [
+   7300101,
+   7300202,
+   7300303,
+   7300404,
+   7300505,
+   7300606,
+   7300707,
+   7300808,
+   7301010,
+   7301212,
+   7301313,
+   7301414,
+   7301515,
+   7301616,
+   7301717,
+   7301818,
+   7301919,
+   123456789
+  ],
+  "M8.20's prototype": [
+   900001,
+   900002,
+   900003,
+   900004,
+   900005,
+   900006,
+   900007,
+   900008,
+   900101,
+   900102,
+   900104,
+   900201,
+   900301
+  ],
+  "M8.20.1": [
+   7302020,
+   7302222,
+   7305121,
+   7306061,
+   7306071
+  ]
+ }
+}

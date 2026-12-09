@@ -1,0 +1,139 @@
+development run started: 6 contexts, 41 reads, 4 jobs
+continuum/16/R1/5: started
+continuum/16/R3/5: started
+continuum/16/R1/4: started
+continuum/16/R3/4: started
+continuum/16/R1/4: done
+continuum/16/R1/3: started
+continuum/16/R1/3: done
+continuum/16/R3/3: started
+continuum/16/R3/4: done
+continuum/16/R1/2: started
+continuum/16/R1/2: done
+continuum/16/R3/2: started
+continuum/16/R1/5: done
+continuum/16/R1/1: started
+continuum/16/R1/1: done
+continuum/16/R3/1: started
+continuum/16/R3/2: done
+continuum/16/R1/0: started
+continuum/16/R3/3: done
+continuum/16/R3/0: started
+continuum/16/R3/1: done
+context/gates_R1_R3: started
+continuum/16/R1/0: done
+context/gates_c1_c2: started
+context/gates_c1_c2: done
+read/C3 eps=2 N=16: started
+read/C3 eps=2 N=16: done
+read/T3_R4 eps=1 N=16: started
+read/T3_R4 eps=1 N=16: done
+rigid/R1_rigid eps=0.5 N=24: started
+continuum/16/R3/0: done
+rigid/R1_rigid eps=2 N=24: started
+context/gates_R1_R3: done
+rigid/R3_rigid eps=0.5 N=24: started
+rigid/R1_rigid eps=0.5 N=24: done
+rigid/R3_rigid eps=2 N=24: started
+continuum/16/R3/5: done
+context/gates_rigid_16: started
+rigid/R1_rigid eps=2 N=24: done
+rigid/R1_rigid eps=0.5 N=16: started
+rigid/R3_rigid eps=0.5 N=24: done
+rigid/R1_rigid eps=2 N=16: started
+rigid/R1_rigid eps=0.5 N=16: done
+rigid/R3_rigid eps=0.5 N=16: started
+rigid/R3_rigid eps=2 N=24: done
+rigid/R3_rigid eps=2 N=16: started
+context/gates_rigid_16: done
+arm/kick: started
+arm/kick: done
+gate record written: the common gates passed
+context/R2: started
+context/R2: done
+context/R4: started
+context/R4: done
+context/R5: started
+context/R5: done
+read/C2b eps=2 N=32: started
+read/C2b eps=2 N=32: done
+read/C2b eps=1 N=24: started
+read/C2b eps=1 N=24: done
+read/T3_R4 eps=2 N=24: started
+read/T3_R4 eps=2 N=24: done
+read/C3 eps=2 N=32: started
+read/C3 eps=2 N=32: done
+read/T3_R4 eps=2 N=32: started
+read/T3_R4 eps=2 N=32: done
+read/C3 eps=1 N=24: started
+read/C3 eps=1 N=24: done
+read/T3_R4 eps=1 N=24: started
+read/T3_R4 eps=1 N=24: done
+read/C2b eps=0.25 N=24: started
+read/C2b eps=0.25 N=24: done
+read/C3 eps=0.5 N=24: started
+read/C3 eps=0.5 N=24: done
+read/C2a eps=2 N=24: started
+read/C2a eps=2 N=24: done
+read/C2a eps=2 N=32: started
+read/C2a eps=2 N=32: done
+read/C3 eps=0.25 N=24: started
+read/C3 eps=0.25 N=24: done
+read/C2a eps=1 N=24: started
+read/C2a eps=1 N=24: done
+read/C2a_R5 eps=2 N=24: started
+read/C2a_R5 eps=2 N=24: done
+read/C3R_R4 eps=2 N=24: started
+read/C3R_R4 eps=2 N=24: done
+read/P5 eps=2 N=24: started
+read/P5 eps=2 N=24: done
+read/C2a_R5 eps=1 N=24: started
+read/C2a_R5 eps=1 N=24: done
+read/C3R_R4 eps=2 N=32: started
+read/C3R_R4 eps=2 N=32: done
+read/C3R_R4 eps=1 N=24: started
+read/C3R_R4 eps=1 N=24: done
+read/P5 eps=1 N=24: started
+read/P5 eps=1 N=24: done
+read/C2b eps=2 N=16: started
+read/C2b eps=2 N=16: done
+read/C2b eps=1 N=16: started
+read/C2b eps=1 N=16: done
+read/C2b eps=2 N=24: started
+read/C2b eps=2 N=24: done
+read/T3_R4 eps=2 N=16: started
+read/T3_R4 eps=2 N=16: done
+read/C3 eps=1 N=16: started
+read/C3 eps=1 N=16: done
+read/C3 eps=2 N=24: started
+read/C3 eps=2 N=24: done
+read/C2b eps=0.25 N=16: started
+read/C2b eps=0.25 N=16: done
+read/C3 eps=0.5 N=16: started
+read/C3 eps=0.5 N=16: done
+read/C2a eps=2 N=16: started
+read/C2a eps=2 N=16: done
+read/C2a eps=1 N=16: started
+read/C2a eps=1 N=16: done
+read/C3 eps=0.25 N=16: started
+read/C3 eps=0.25 N=16: done
+read/C2a_R5 eps=2 N=16: started
+read/C2a_R5 eps=2 N=16: done
+read/C3R_R4 eps=2 N=16: started
+read/C3R_R4 eps=2 N=16: done
+read/P5 eps=2 N=16: started
+read/P5 eps=2 N=16: done
+read/C2a_R5 eps=1 N=16: started
+read/C2a_R5 eps=1 N=16: done
+read/C3R_R4 eps=1 N=16: started
+read/C3R_R4 eps=1 N=16: done
+read/P5 eps=1 N=16: started
+read/P5 eps=1 N=16: done
+rigid/R1_rigid eps=2 N=16: done
+read/C2a_R5 eps=2 N=32: started
+read/C2a_R5 eps=2 N=32: done
+read/P5 eps=2 N=32: started
+read/P5 eps=2 N=32: done
+rigid/R3_rigid eps=0.5 N=16: done
+rigid/R3_rigid eps=2 N=16: done
+verdict of a development run, on development inputs: QUALIFIED in R1, R2, R3, R4, R5.

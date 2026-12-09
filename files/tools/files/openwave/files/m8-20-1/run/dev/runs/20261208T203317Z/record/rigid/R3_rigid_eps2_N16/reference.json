@@ -1,0 +1,43 @@
+{
+ "member": "R3_rigid",
+ "slot": "R3",
+ "N": 16,
+ "eps": 2.0,
+ "eps_reached": 2.0,
+ "groups": [
+  {
+   "index": 0,
+   "cls": "imag",
+   "size": 2,
+   "sign": 1,
+   "stored": [
+    0.0,
+    6.324555320336759
+   ],
+   "lead": [
+    0.0,
+    6.324555320336759
+   ],
+   "stored_dev": 0.0,
+   "next_order": null,
+   "kappa_s": null
+  },
+  {
+   "index": 1,
+   "cls": "imag",
+   "size": 1,
+   "sign": 1,
+   "stored": [
+    0.0,
+    6.6332495807108005
+   ],
+   "lead": [
+    0.0,
+    6.6332495807108005
+   ],
+   "stored_dev": 0.0,
+   "next_order": null,
+   "kappa_s": null
+  }
+ ]
+}

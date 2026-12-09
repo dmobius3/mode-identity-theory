@@ -1,0 +1,17 @@
+{
+ "point": "C2a_R5 eps=2 N=24",
+ "standin": true,
+ "step1": {
+  "ok": true,
+  "field": null,
+  "why": "a stand-in: no member is continued or evolved before the freeze",
+  "seed": null,
+  "solved": []
+ },
+ "control1": {
+  "worst": 1e-14
+ },
+ "control7": {
+  "worst": 1e-12
+ }
+}

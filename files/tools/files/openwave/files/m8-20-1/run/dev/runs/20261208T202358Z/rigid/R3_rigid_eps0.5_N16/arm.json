@@ -1,0 +1,116 @@
+{
+ "arm": "broken",
+ "red": true,
+ "why": "its admission fails: match: 0.0532335+0j lies outside half the gap of its nearest group",
+ "fits": [
+  {
+   "read": "arm",
+   "f": 1,
+   "fit": "full",
+   "fitted": true,
+   "admission": {
+    "ok": false,
+    "why": "match: 0.0532335+0j lies outside half the gap of its nearest group"
+   },
+   "rank": 6,
+   "eigenvalues": [
+    [
+     -0.053233522783993084,
+     0.0
+    ],
+    [
+     -1.9863231296053465,
+     0.0
+    ],
+    [
+     -4.624220006391979e-07,
+     5.8310890011296435
+    ],
+    [
+     -4.624220006391979e-07,
+     -5.8310890011296435
+    ],
+    [
+     -5.653703890740464e-06,
+     5.831082378081408
+    ],
+    [
+     -5.653703890740464e-06,
+     -5.831082378081408
+    ]
+   ],
+   "fractions": [
+    4.939004374920895,
+    10.117696177561982,
+    19.882821742806204,
+    19.882821742806215,
+    10.628784663111636,
+    10.62878466311165
+   ],
+   "admitted": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "groups": [
+    {
+     "nearest": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "count": 6,
+     "identified": false,
+     "split": {
+      "value": null,
+      "in_b_g": null,
+      "why": "not identified: 6 admitted eigenvalues lie nearest it, against 4"
+     },
+     "spread": {
+      "value": null,
+      "in_b_g": null,
+      "why": "not identified: 6 admitted eigenvalues lie nearest it, against 4"
+     },
+     "mirror": {
+      "value": null,
+      "in_b_g": null,
+      "why": "not identified: 6 admitted eigenvalues lie nearest it, against 4"
+     }
+    },
+    {
+     "nearest": [],
+     "count": 0,
+     "identified": false,
+     "split": {
+      "value": null,
+      "in_b_g": null,
+      "why": "not identified: 0 admitted eigenvalues lie nearest it, against 2"
+     },
+     "spread": {
+      "value": null,
+      "in_b_g": null,
+      "why": "not identified: 0 admitted eigenvalues lie nearest it, against 2"
+     },
+     "mirror": {
+      "value": null,
+      "in_b_g": null,
+      "why": "not identified: 0 admitted eigenvalues lie nearest it, against 2"
+     }
+    }
+   ]
+  },
+  {
+   "read": "arm",
+   "f": 1,
+   "fit": "floor",
+   "fitted": false,
+   "why": "the full fit failed its admission, so the floor was not refitted"
+  }
+ ]
+}

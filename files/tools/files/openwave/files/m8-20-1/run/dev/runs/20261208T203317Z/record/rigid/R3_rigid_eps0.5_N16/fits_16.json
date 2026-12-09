@@ -1,0 +1,208 @@
+{
+ "point": "R3_rigid eps=0.5 N=16",
+ "f": 16,
+ "fits": [
+  {
+   "fit": "full",
+   "fitted": true,
+   "admission": {
+    "ok": true,
+    "why": null
+   },
+   "rank": 6,
+   "eigenvalues": [
+    [
+     -4.826472766029626e-09,
+     5.916080781258623
+    ],
+    [
+     -4.826472766029626e-09,
+     -5.916080781258623
+    ],
+    [
+     -2.671030721649361e-10,
+     5.83095240378566
+    ],
+    [
+     -2.671030721649361e-10,
+     -5.83095240378566
+    ],
+    [
+     -8.985777705728413e-09,
+     5.830952415898441
+    ],
+    [
+     -8.985777705728413e-09,
+     -5.830952415898441
+    ]
+   ],
+   "fractions": [
+    0.18935084464319865,
+    0.18935084464319857,
+    0.8351775820461611,
+    0.8351775820461602,
+    0.47321195602905664,
+    0.4732119560290568
+   ],
+   "admitted": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "groups": [
+    {
+     "nearest": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "count": 4,
+     "identified": true,
+     "split": {
+      "value": 8.985777705728413e-09,
+      "in_b_g": 1.5410481629375218e-06,
+      "why": null
+     },
+     "spread": {
+      "value": 1.2112781000439554e-08,
+      "in_b_g": 2.077324803716446e-06,
+      "why": null
+     },
+     "mirror": {
+      "value": null,
+      "in_b_g": null,
+      "why": "the mode admission's mirror is at a real group or a quartet, not an imaginary one"
+     }
+    },
+    {
+     "nearest": [
+      0,
+      1
+     ],
+     "count": 2,
+     "identified": true,
+     "split": {
+      "value": 4.826472766029626e-09,
+      "in_b_g": 8.158227987082501e-07,
+      "why": null
+     },
+     "spread": {
+      "value": 0.0,
+      "in_b_g": 0.0,
+      "why": null
+     },
+     "mirror": {
+      "value": null,
+      "in_b_g": null,
+      "why": "the mode admission's mirror is at a real group or a quartet, not an imaginary one"
+     }
+    }
+   ]
+  },
+  {
+   "fit": "floor",
+   "fitted": true,
+   "admission": {
+    "ok": true,
+    "why": null
+   },
+   "rank": 6,
+   "eigenvalues": [
+    [
+     -9.494167809407879e-09,
+     5.916080782458104
+    ],
+    [
+     -9.494167809407879e-09,
+     -5.916080782458104
+    ],
+    [
+     -3.485336752763059e-10,
+     5.830952403750299
+    ],
+    [
+     -3.485336752763059e-10,
+     -5.830952403750299
+    ],
+    [
+     -1.7466541950126583e-09,
+     5.830952419755058
+    ],
+    [
+     -1.7466541950126583e-09,
+     -5.830952419755058
+    ]
+   ],
+   "fractions": [
+    0.18935084801979596,
+    0.18935084801979596,
+    0.78967806059961,
+    0.7896780605996095,
+    0.5188746807049561,
+    0.5188746807049561
+   ],
+   "admitted": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "groups": [
+    {
+     "nearest": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "count": 4,
+     "identified": true,
+     "split": {
+      "value": 1.7466541950126583e-09,
+      "in_b_g": 2.9954872317789855e-07,
+      "why": null
+     },
+     "spread": {
+      "value": 1.600475929564027e-08,
+      "in_b_g": 2.7447935747487222e-06,
+      "why": null
+     },
+     "mirror": {
+      "value": null,
+      "in_b_g": null,
+      "why": "the mode admission's mirror is at a real group or a quartet, not an imaginary one"
+     }
+    },
+    {
+     "nearest": [
+      0,
+      1
+     ],
+     "count": 2,
+     "identified": true,
+     "split": {
+      "value": 9.494167809407879e-09,
+      "in_b_g": 1.6048072638455177e-06,
+      "why": null
+     },
+     "spread": {
+      "value": 0.0,
+      "in_b_g": 0.0,
+      "why": null
+     },
+     "mirror": {
+      "value": null,
+      "in_b_g": null,
+      "why": "the mode admission's mirror is at a real group or a quartet, not an imaginary one"
+     }
+    }
+   ]
+  }
+ ]
+}

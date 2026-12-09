@@ -1,0 +1,480 @@
+{
+ "control": 1,
+ "context": "gates_c1_c2",
+ "result": {
+  "passed": true,
+  "worst": 8.90492216256665e-16,
+  "phased_basis_worst": 8.223495941121844e-16,
+  "rows": [
+   {
+    "slot": "R1",
+    "N": 8,
+    "state": 0,
+    "levels": 1,
+    "m": 2,
+    "normalized": 2.618455766672136e-16,
+    "absolute": 2.618455766672135e-16,
+    "max_abs": 2.482534153247273e-16
+   },
+   {
+    "slot": "R1",
+    "N": 8,
+    "state": 1,
+    "levels": 1,
+    "m": 2,
+    "normalized": 4.728641100182568e-16,
+    "absolute": 4.728641100182568e-16,
+    "max_abs": 4.652682298944613e-16
+   },
+   {
+    "slot": "R1",
+    "N": 8,
+    "state": "lowest",
+    "levels": 1,
+    "m": 2,
+    "normalized": 1.594436429147037e-16,
+    "absolute": 1.594436429147036e-16,
+    "max_abs": 1.2412670766236366e-16
+   },
+   {
+    "slot": "R1",
+    "N": 12,
+    "state": 0,
+    "levels": 2,
+    "m": 14,
+    "normalized": 5.724328773940745e-16,
+    "absolute": 7.085886555989758e-16,
+    "max_abs": 3.376611507232129e-16
+   },
+   {
+    "slot": "R1",
+    "N": 12,
+    "state": 1,
+    "levels": 2,
+    "m": 14,
+    "normalized": 6.1701129317646115e-16,
+    "absolute": 8.795548409970558e-16,
+    "max_abs": 4.471281307293777e-16
+   },
+   {
+    "slot": "R1",
+    "N": 12,
+    "state": "lowest",
+    "levels": 2,
+    "m": 14,
+    "normalized": 2.0448339417615593e-16,
+    "absolute": 2.0448339417615588e-16,
+    "max_abs": 1.1107649934270853e-16
+   },
+   {
+    "slot": "R2",
+    "N": 8,
+    "state": 0,
+    "levels": 1,
+    "m": 8,
+    "normalized": 2.898651731357424e-16,
+    "absolute": 4.3199839306544087e-16,
+    "max_abs": 2.220446049250313e-16
+   },
+   {
+    "slot": "R2",
+    "N": 8,
+    "state": 1,
+    "levels": 1,
+    "m": 8,
+    "normalized": 4.745776434606989e-16,
+    "absolute": 6.526136291502368e-16,
+    "max_abs": 4.0029660424867215e-16
+   },
+   {
+    "slot": "R2",
+    "N": 8,
+    "state": "lowest",
+    "levels": 1,
+    "m": 8,
+    "normalized": 3.433425211254698e-16,
+    "absolute": 4.499191863182219e-16,
+    "max_abs": 3.4249258484722717e-16
+   },
+   {
+    "slot": "R2",
+    "N": 12,
+    "state": 0,
+    "levels": 1,
+    "m": 8,
+    "normalized": 5.199428368998225e-16,
+    "absolute": 5.880277607310928e-16,
+    "max_abs": 3.4021815010030383e-16
+   },
+   {
+    "slot": "R2",
+    "N": 12,
+    "state": 1,
+    "levels": 1,
+    "m": 8,
+    "normalized": 4.448003814967703e-16,
+    "absolute": 5.622063223103339e-16,
+    "max_abs": 4.47545209131181e-16
+   },
+   {
+    "slot": "R2",
+    "N": 12,
+    "state": "lowest",
+    "levels": 1,
+    "m": 8,
+    "normalized": 3.83419249325113e-16,
+    "absolute": 4.752034251191184e-16,
+    "max_abs": 3.376611507232129e-16
+   },
+   {
+    "slot": "R3",
+    "N": 8,
+    "state": 0,
+    "levels": 1,
+    "m": 3,
+    "normalized": 4.514015818715856e-16,
+    "absolute": 4.514015818715853e-16,
+    "max_abs": 3.376611507232129e-16
+   },
+   {
+    "slot": "R3",
+    "N": 8,
+    "state": 1,
+    "levels": 1,
+    "m": 3,
+    "normalized": 3.973993651728114e-16,
+    "absolute": 3.973993651728112e-16,
+    "max_abs": 3.342213888644167e-16
+   },
+   {
+    "slot": "R3",
+    "N": 8,
+    "state": "lowest",
+    "levels": 1,
+    "m": 3,
+    "normalized": 7.213196320206216e-17,
+    "absolute": 7.21319632020621e-17,
+    "max_abs": 5.575456304969596e-17
+   },
+   {
+    "slot": "R3",
+    "N": 12,
+    "state": 0,
+    "levels": 3,
+    "m": 27,
+    "normalized": 6.153825582462961e-16,
+    "absolute": 7.519681116494439e-16,
+    "max_abs": 2.9893669801409083e-16
+   },
+   {
+    "slot": "R3",
+    "N": 12,
+    "state": 1,
+    "levels": 3,
+    "m": 27,
+    "normalized": 5.125244565887896e-16,
+    "absolute": 6.832856450685684e-16,
+    "max_abs": 3.510833468576701e-16
+   },
+   {
+    "slot": "R3",
+    "N": 12,
+    "state": "lowest",
+    "levels": 3,
+    "m": 27,
+    "normalized": 8.90492216256665e-16,
+    "absolute": 8.90492216256665e-16,
+    "max_abs": 6.753223014464258e-16
+   },
+   {
+    "slot": "R4",
+    "N": 8,
+    "state": 0,
+    "levels": 1,
+    "m": 7,
+    "normalized": 3.4094939588739743e-16,
+    "absolute": 4.1919294208477367e-16,
+    "max_abs": 2.2887833992611187e-16
+   },
+   {
+    "slot": "R4",
+    "N": 8,
+    "state": 1,
+    "levels": 1,
+    "m": 7,
+    "normalized": 4.1013997099200817e-16,
+    "absolute": 4.827396019292964e-16,
+    "max_abs": 3.376611507232129e-16
+   },
+   {
+    "slot": "R4",
+    "N": 8,
+    "state": "lowest",
+    "levels": 1,
+    "m": 7,
+    "normalized": 2.1150218487489809e-16,
+    "absolute": 2.482534153247273e-16,
+    "max_abs": 1.2738115944464653e-16
+   },
+   {
+    "slot": "R4",
+    "N": 12,
+    "state": 0,
+    "levels": 2,
+    "m": 18,
+    "normalized": 3.2502581426245266e-16,
+    "absolute": 4.129844342141484e-16,
+    "max_abs": 1.7085044840333032e-16
+   },
+   {
+    "slot": "R4",
+    "N": 12,
+    "state": 1,
+    "levels": 2,
+    "m": 18,
+    "normalized": 3.638670487616446e-16,
+    "absolute": 4.815068674310929e-16,
+    "max_abs": 2.355138688025663e-16
+   },
+   {
+    "slot": "R4",
+    "N": 12,
+    "state": "lowest",
+    "levels": 2,
+    "m": 18,
+    "normalized": 7.116567134434095e-16,
+    "absolute": 8.629843933506872e-16,
+    "max_abs": 5.978733960281817e-16
+   },
+   {
+    "slot": "R5",
+    "N": 8,
+    "state": 0,
+    "levels": 2,
+    "m": 16,
+    "normalized": 3.545687294072468e-16,
+    "absolute": 4.342356256891675e-16,
+    "max_abs": 1.7388818282700985e-16
+   },
+   {
+    "slot": "R5",
+    "N": 8,
+    "state": 1,
+    "levels": 2,
+    "m": 16,
+    "normalized": 3.123296153217825e-16,
+    "absolute": 3.6870934345285316e-16,
+    "max_abs": 1.7554167342883506e-16
+   },
+   {
+    "slot": "R5",
+    "N": 8,
+    "state": "lowest",
+    "levels": 2,
+    "m": 16,
+    "normalized": 4.752611797801419e-16,
+    "absolute": 5.336368638912144e-16,
+    "max_abs": 4.449557262054371e-16
+   },
+   {
+    "slot": "R5",
+    "N": 12,
+    "state": 0,
+    "levels": 3,
+    "m": 29,
+    "normalized": 5.611258718309937e-16,
+    "absolute": 6.891572459966032e-16,
+    "max_abs": 3.554447978966673e-16
+   },
+   {
+    "slot": "R5",
+    "N": 12,
+    "state": 1,
+    "levels": 3,
+    "m": 29,
+    "normalized": 4.826754285974349e-16,
+    "absolute": 5.249337444466128e-16,
+    "max_abs": 2.1569247835542194e-16
+   },
+   {
+    "slot": "R5",
+    "N": 12,
+    "state": "lowest",
+    "levels": 3,
+    "m": 29,
+    "normalized": 5.946949759458103e-16,
+    "absolute": 6.709215798605133e-16,
+    "max_abs": 4.441434166503682e-16
+   }
+  ],
+  "arms": {
+   "transform_sign": {
+    "worst": 1.2524301701807639,
+    "red": true
+   },
+   "negative_frequency": {
+    "worst": 0.8245210669393112,
+    "red": true
+   },
+   "overwritten_bin": {
+    "worst": 1.0,
+    "red": true
+   },
+   "unconjugated_A": {
+    "worst": 1.9703335103267647,
+    "red": true
+   },
+   "doubled_normalization": {
+    "worst": 0.9995835068721367,
+    "red": true
+   },
+   "aliased_grid": {
+    "worst": 0.006742693018551033,
+    "red": true
+   }
+  },
+  "unconjugated_A_in_the_real_basis": 8.899648261001524e-16,
+  "floors": {
+   "R1/8": {
+    "phase": 1.9428902930940252e-16,
+    "right_su2": 9.992007221626415e-16
+   },
+   "R1/12": {
+    "phase": 5.264132075606496e-16,
+    "right_su2": 1.2122301820253277e-15
+   },
+   "R2/8": {
+    "phase": 3.686585172210906e-16,
+    "right_su2": 9.60575060623277e-16
+   },
+   "R2/12": {
+    "phase": 3.6538182384396674e-16,
+    "right_su2": 1.569318357796148e-15
+   },
+   "R3/8": {
+    "phase": 7.303801627009075e-16,
+    "right_su2": 8.658614496343653e-16
+   },
+   "R3/12": {
+    "phase": 4.339289021685363e-16,
+    "right_su2": 1.2417802513507505e-15
+   },
+   "R4/8": {
+    "phase": 4.1449074413070326e-16,
+    "right_su2": 2.7666741861568985e-15
+   },
+   "R4/12": {
+    "phase": 4.835252541220027e-16,
+    "right_su2": 2.0657682694985278e-15
+   },
+   "R5/8": {
+    "phase": 4.860274313575259e-16,
+    "right_su2": 1.6761898574380945e-15
+   },
+   "R5/12": {
+    "phase": 5.813362147120128e-16,
+    "right_su2": 2.301584937168733e-15
+   }
+  }
+ },
+ "params": {
+  "seed": 7301818,
+  "slots": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "rigid": [
+   "R1",
+   "R3"
+  ],
+  "kinds": [
+   "strang"
+  ],
+  "cubic_tol": 1e-11,
+  "ceiling": 1e-10,
+  "charge_tol": 1e-10,
+  "ratio": [
+   3.5,
+   4.5
+  ],
+  "hw_read": 0.25,
+  "drift": 0.01,
+  "quarter": 0.25,
+  "margin": 0.8,
+  "floor": 10.0,
+  "N1": [
+   8,
+   12
+  ],
+  "NA": [
+   12
+  ],
+  "NB": null,
+  "N10": [
+   16,
+   24,
+   32
+  ],
+  "cost_slot": "R4",
+  "states1": 2,
+  "dirs2": 2,
+  "TA": 5.0,
+  "nobsA": 200,
+  "kappa": 0.5,
+  "ladder": 6,
+  "T9": 100.0,
+  "dtobs9": 0.2,
+  "t5": 50.0,
+  "T6": 30.0,
+  "eps6": 1e-05,
+  "rank6": 1e-08,
+  "time6": 300,
+  "cost_steps": {
+   "fft": 20,
+   "dense": 3
+  },
+  "fe": {
+   "N": 12,
+   "level": 2,
+   "nq": 3,
+   "amp2": 1e-06,
+   "T": 20.0,
+   "every": 100
+  },
+  "rigid_N": [
+   16
+  ],
+  "drift_allowance": 2.0
+ },
+ "env": {
+  "python": "3.13.13",
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "platform": "macOS-15.8.2-arm64-arm-64bit-Mach-O",
+  "blas_threads": 1,
+  "git_head": "c4abc72f404daf08e6ad255c703316730e7cadbc",
+  "uncommitted": "",
+  "new_code": {
+   "controls.py": "86e167e4a9a33db6eea834a3eee071f613d2a28109250d77557269f9fb54805c",
+   "fecheck.py": "824ed3919394211f5d438d9a017bc2e41c4c151cd5101c5be901c90e10609b6a",
+   "fftcubic.py": "cf31a82c65d8d2730d125d74aa2b3397e36b829ed6ae1553c1266278e3e25b93",
+   "timearm.py": "975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015"
+  },
+  "pins": {
+   "pin.py": "cebb5b688e15285ca868ce2c2a08184c35a812c6a871fc70ccce11ebb1a1164d",
+   "INSTRUMENT.sha256": "765dc9c1045f7da71b4c6986b9717c5245942d32fb164908510dbcc607f32ada",
+   "FE.sha256": "3f5f91471577ab46f5e7f798368bdf02a3d1d1614d6b05a9ce5c3e5b339ea78f"
+  },
+  "qualification": {
+   "qcontrols.py": "9356285d4645fd5a369db0934d726b8ddeba32a17478dca5aa34ff01ff5c6d56",
+   "dry.py": "5ec051e77761a66c6427a78eb32f26dc00cb6eafd357559c1c9dec1bf242aa05",
+   "score.py": "0ff9b07e21f7a4f1a5c597c5772562b4a03997ad89177966bf377d1ecfe473c2",
+   "readcore.py": "e8f566ae3daa76787465e3ff0cac4af43e496e26f8d6c0f76af86ba9c2b0171a",
+   "loader.py": "20b8f565f7220797453656ef452fb2f2477e3af41769311954c131443e003b46",
+   "member.py": "85d7d3250dfcf1658c0b94f5f938bea95f30a290003cbc5ec30d6097e685dbfc"
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "point": "P5 eps=2 N=16",
+ "fits": [
+  {
+   "read": "ladder",
+   "f": 1,
+   "fit": "full",
+   "fitted": false,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  },
+  {
+   "read": "ladder",
+   "f": 1,
+   "fit": "floor",
+   "fitted": false,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  },
+  {
+   "read": "ladder",
+   "f": 8,
+   "fit": "full",
+   "fitted": false,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  },
+  {
+   "read": "ladder",
+   "f": 8,
+   "fit": "floor",
+   "fitted": false,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  },
+  {
+   "read": "ladder",
+   "f": 16,
+   "fit": "full",
+   "fitted": false,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  },
+  {
+   "read": "ladder",
+   "f": 16,
+   "fit": "floor",
+   "fitted": false,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  },
+  {
+   "read": "ladder",
+   "f": 32,
+   "fit": "full",
+   "fitted": false,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  },
+  {
+   "read": "ladder",
+   "f": 32,
+   "fit": "floor",
+   "fitted": false,
+   "why": "a stand-in: no member is continued or evolved before the freeze"
+  }
+ ]
+}

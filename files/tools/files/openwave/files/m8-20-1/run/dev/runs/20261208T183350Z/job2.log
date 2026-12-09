@@ -1,0 +1,32 @@
+2026-12-08T18:33:53Z job 2: attempt 1: 14 parts at the registered point, seed 7300808, 2.74 core-hours INFERRED
+2026-12-08T18:33:53Z job 2: A/R1/16: start
+2026-12-08T18:33:53Z job 2: A/R1/16: done in 0.6 s: rev 5.6e-15, charge 1.0e-15, equiv 5.6e-15, energy 9.4e-16, energy ladder to 6.0e-15
+2026-12-08T18:33:53Z job 2: A/R2/16: start
+2026-12-08T18:33:54Z job 2: A/R2/16: done in 0.3 s: rev 3.0e-15, charge 1.1e-15, equiv 2.7e-15, energy 1.6e-15, energy ladder to 3.5e-15
+2026-12-08T18:33:54Z job 2: A/R3/16: start
+2026-12-08T18:33:54Z job 2: A/R3/16: done in 0.8 s: rev 7.4e-15, charge 5.2e-16, equiv 3.8e-15, energy 1.1e-15, energy ladder to 6.2e-15
+2026-12-08T18:33:54Z job 2: A/R4/16: start
+2026-12-08T18:33:55Z job 2: A/R4/16: done in 0.8 s: rev 2.6e-15, charge 6.7e-16, equiv 3.1e-15, energy 6.2e-16, energy ladder to 2.8e-15
+2026-12-08T18:33:55Z job 2: A/R5/16: start
+2026-12-08T18:33:56Z job 2: A/R5/16: done in 0.9 s: rev 3.5e-15, charge 1.8e-16, equiv 3.5e-15, energy 6.4e-16, energy ladder to 1.9e-15
+2026-12-08T18:33:56Z job 2: A/R3/24: start
+2026-12-08T18:34:02Z job 2: A/R3/24: done in 6.1 s: rev 1.0e-14, charge 7.8e-16, equiv 5.9e-15, energy 1.1e-15, energy ladder to 3.1e-15
+2026-12-08T18:34:02Z job 2: cubic/R1/16: start
+2026-12-08T18:34:02Z job 2: cubic/R1/16: done in 0.1 s: phase 5.0e-16, right SU(2) 2.4e-15
+2026-12-08T18:34:02Z job 2: cubic/R2/16: start
+2026-12-08T18:34:02Z job 2: cubic/R2/16: done in 0.1 s: phase 3.4e-16, right SU(2) 1.9e-15
+2026-12-08T18:34:02Z job 2: cubic/R3/16: start
+2026-12-08T18:34:03Z job 2: cubic/R3/16: done in 0.3 s: phase 1.1e-15, right SU(2) 2.2e-15
+2026-12-08T18:34:03Z job 2: cubic/R4/16: start
+2026-12-08T18:34:03Z job 2: cubic/R4/16: done in 0.3 s: phase 1.2e-15, right SU(2) 1.8e-15
+2026-12-08T18:34:03Z job 2: cubic/R5/16: start
+2026-12-08T18:34:03Z job 2: cubic/R5/16: done in 0.4 s: phase 1.0e-15, right SU(2) 2.2e-15
+2026-12-08T18:34:03Z job 2: B/R1/16: start
+2026-12-08T18:34:31Z job 2: B/R1/16: done in 27.8 s: 6 steps: the matched wave to 3.9e-13, the continuum-started wave's energy to 1.1e-13, its drift to 8.9e-14
+2026-12-08T18:34:31Z job 2: charges/R2/24: start
+2026-12-08T18:34:47Z job 2: charges/R2/24: done in 16.1 s: 60605 observations over 1939370 steps of 0.001063: 4.6e-14
+2026-12-08T18:34:47Z job 2: charges/R5/32: start
+2026-12-08T18:36:57Z job 2: charges/R5/32: done in 2.2 min: 113236 observations over 113236 steps of 0.02214: 5.4e-15
+2026-12-08T18:36:57Z job 2: every part written
+12-08T18:36:57Z job 2: charges/R5/32: done in 2.2 min: 113236 observations over 113236 steps of 0.02214: 5.4e-15
+2026-12-08T18:36:57Z job 2: every part written

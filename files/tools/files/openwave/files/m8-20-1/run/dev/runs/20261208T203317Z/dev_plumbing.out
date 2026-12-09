@@ -1,0 +1,124 @@
+the plumbing pass: 4 jobs, 22.9 minutes of wall time
+the claims: no stop recorded; 414 outputs logged, 0 differing from their SHA-256; the gate record written, passed True; the verdict marked a development run's: True; 27 module files held in this process
+the verdict: QUALIFIED in R1, R2, R3, R4, R5.
+control 9's steps on the allowance alone: [{'slot': 'R3', 'N': 16, 'step': 5, 'h': 0.002468916302825977}]
+each task, started and done (UTC):
+  continuum/16/R1/5: 2026-12-08T20:33:25Z to 2026-12-08T20:36:32Z
+  continuum/16/R3/5: 2026-12-08T20:33:25Z to 2026-12-08T20:38:28Z
+  continuum/16/R1/4: 2026-12-08T20:33:25Z to 2026-12-08T20:35:00Z
+  continuum/16/R3/4: 2026-12-08T20:33:25Z to 2026-12-08T20:35:55Z
+  continuum/16/R1/3: 2026-12-08T20:35:00Z to 2026-12-08T20:35:49Z
+  continuum/16/R3/3: 2026-12-08T20:35:49Z to 2026-12-08T20:37:08Z
+  continuum/16/R1/2: 2026-12-08T20:35:55Z to 2026-12-08T20:36:22Z
+  continuum/16/R3/2: 2026-12-08T20:36:22Z to 2026-12-08T20:37:05Z
+  continuum/16/R1/1: 2026-12-08T20:36:32Z to 2026-12-08T20:36:47Z
+  continuum/16/R3/1: 2026-12-08T20:36:47Z to 2026-12-08T20:37:11Z
+  continuum/16/R1/0: 2026-12-08T20:37:05Z to 2026-12-08T20:37:14Z
+  continuum/16/R3/0: 2026-12-08T20:37:08Z to 2026-12-08T20:37:20Z
+  context/gates_R1_R3: 2026-12-08T20:37:11Z to 2026-12-08T20:37:43Z
+  context/gates_c1_c2: 2026-12-08T20:37:14Z to 2026-12-08T20:37:16Z
+  read/C3 eps=2 N=16: 2026-12-08T20:37:16Z to 2026-12-08T20:37:17Z
+  read/T3_R4 eps=1 N=16: 2026-12-08T20:37:17Z to 2026-12-08T20:37:18Z
+  rigid/R1_rigid eps=0.5 N=24: 2026-12-08T20:37:18Z to 2026-12-08T20:38:27Z
+  rigid/R1_rigid eps=2 N=24: 2026-12-08T20:37:20Z to 2026-12-08T20:39:11Z
+  rigid/R3_rigid eps=0.5 N=24: 2026-12-08T20:37:43Z to 2026-12-08T20:41:02Z
+  rigid/R3_rigid eps=2 N=24: 2026-12-08T20:38:27Z to 2026-12-08T20:43:27Z
+  context/gates_rigid_16: 2026-12-08T20:38:28Z to 2026-12-08T20:43:41Z
+  rigid/R1_rigid eps=0.5 N=16: 2026-12-08T20:39:11Z to 2026-12-08T20:42:59Z
+  rigid/R1_rigid eps=2 N=16: 2026-12-08T20:41:02Z to 2026-12-08T20:46:50Z
+  rigid/R3_rigid eps=0.5 N=16: 2026-12-08T20:42:59Z to 2026-12-08T20:52:19Z
+  rigid/R3_rigid eps=2 N=16: 2026-12-08T20:43:27Z to 2026-12-08T20:56:14Z
+  arm/kick: 2026-12-08T20:43:41Z to 2026-12-08T20:43:44Z
+  context/R2: 2026-12-08T20:43:44Z to 2026-12-08T20:43:52Z
+  context/R4: 2026-12-08T20:43:52Z to 2026-12-08T20:44:04Z
+  context/R5: 2026-12-08T20:44:04Z to 2026-12-08T20:44:21Z
+  read/C2b eps=2 N=32: 2026-12-08T20:44:21Z to 2026-12-08T20:44:22Z
+  read/C2b eps=1 N=24: 2026-12-08T20:44:22Z to 2026-12-08T20:44:23Z
+  read/T3_R4 eps=2 N=24: 2026-12-08T20:44:23Z to 2026-12-08T20:44:24Z
+  read/C3 eps=2 N=32: 2026-12-08T20:44:24Z to 2026-12-08T20:44:25Z
+  read/T3_R4 eps=2 N=32: 2026-12-08T20:44:25Z to 2026-12-08T20:44:26Z
+  read/C3 eps=1 N=24: 2026-12-08T20:44:26Z to 2026-12-08T20:44:27Z
+  read/T3_R4 eps=1 N=24: 2026-12-08T20:44:27Z to 2026-12-08T20:44:28Z
+  read/C2b eps=0.25 N=24: 2026-12-08T20:44:28Z to 2026-12-08T20:44:29Z
+  read/C3 eps=0.5 N=24: 2026-12-08T20:44:29Z to 2026-12-08T20:44:30Z
+  read/C2a eps=2 N=24: 2026-12-08T20:44:30Z to 2026-12-08T20:44:31Z
+  read/C2a eps=2 N=32: 2026-12-08T20:44:31Z to 2026-12-08T20:44:32Z
+  read/C3 eps=0.25 N=24: 2026-12-08T20:44:32Z to 2026-12-08T20:44:33Z
+  read/C2a eps=1 N=24: 2026-12-08T20:44:33Z to 2026-12-08T20:44:34Z
+  read/C2a_R5 eps=2 N=24: 2026-12-08T20:44:34Z to 2026-12-08T20:44:35Z
+  read/C3R_R4 eps=2 N=24: 2026-12-08T20:44:35Z to 2026-12-08T20:44:36Z
+  read/P5 eps=2 N=24: 2026-12-08T20:44:36Z to 2026-12-08T20:44:37Z
+  read/C2a_R5 eps=1 N=24: 2026-12-08T20:44:37Z to 2026-12-08T20:44:38Z
+  read/C3R_R4 eps=2 N=32: 2026-12-08T20:44:38Z to 2026-12-08T20:44:39Z
+  read/C3R_R4 eps=1 N=24: 2026-12-08T20:44:39Z to 2026-12-08T20:44:40Z
+  read/P5 eps=1 N=24: 2026-12-08T20:44:40Z to 2026-12-08T20:44:41Z
+  read/C2b eps=2 N=16: 2026-12-08T20:44:41Z to 2026-12-08T20:44:43Z
+  read/C2b eps=1 N=16: 2026-12-08T20:44:43Z to 2026-12-08T20:44:44Z
+  read/C2b eps=2 N=24: 2026-12-08T20:44:44Z to 2026-12-08T20:44:45Z
+  read/T3_R4 eps=2 N=16: 2026-12-08T20:44:45Z to 2026-12-08T20:44:46Z
+  read/C3 eps=1 N=16: 2026-12-08T20:44:46Z to 2026-12-08T20:44:47Z
+  read/C3 eps=2 N=24: 2026-12-08T20:44:47Z to 2026-12-08T20:44:48Z
+  read/C2b eps=0.25 N=16: 2026-12-08T20:44:48Z to 2026-12-08T20:44:49Z
+  read/C3 eps=0.5 N=16: 2026-12-08T20:44:49Z to 2026-12-08T20:44:50Z
+  read/C2a eps=2 N=16: 2026-12-08T20:44:50Z to 2026-12-08T20:44:51Z
+  read/C2a eps=1 N=16: 2026-12-08T20:44:51Z to 2026-12-08T20:44:52Z
+  read/C3 eps=0.25 N=16: 2026-12-08T20:44:52Z to 2026-12-08T20:44:53Z
+  read/C2a_R5 eps=2 N=16: 2026-12-08T20:44:53Z to 2026-12-08T20:44:54Z
+  read/C3R_R4 eps=2 N=16: 2026-12-08T20:44:54Z to 2026-12-08T20:44:55Z
+  read/P5 eps=2 N=16: 2026-12-08T20:44:55Z to 2026-12-08T20:44:56Z
+  read/C2a_R5 eps=1 N=16: 2026-12-08T20:44:56Z to 2026-12-08T20:44:57Z
+  read/C3R_R4 eps=1 N=16: 2026-12-08T20:44:57Z to 2026-12-08T20:44:58Z
+  read/P5 eps=1 N=16: 2026-12-08T20:44:58Z to 2026-12-08T20:44:59Z
+  read/C2a_R5 eps=2 N=32: 2026-12-08T20:46:50Z to 2026-12-08T20:46:51Z
+  read/P5 eps=2 N=32: 2026-12-08T20:46:51Z to 2026-12-08T20:46:52Z
+R1_rigid eps=0.5 N=16: h0 0.07814, m 28, n 1, residual 4.5e-17, record on E0 True
+  h0/1: errors 5.10e-05, 9.84e-05
+  h0/8: errors 7.95e-07, 1.53e-06
+  h0/16: errors 1.99e-07, 3.83e-07
+  h0/32: errors 4.97e-08, 9.58e-08
+  floor/b at most 5.6e-04; Krein [(1, True)]; control 1 6.7e-16; control 7 2.6e-14; energy at most 2.2e-07; excitation 0.995
+  Verlet at h0: errors 1.07e-03, 1.20e-03
+  score: passes; group 0: error 1.86e-07 against 3.74e-03, ratio 4.0002; group 1: error 3.71e-07 against 3.87e-03, ratio 4.0002
+  arm krein: red, (R3) refuses the flipped form at groups [0, 1]
+R1_rigid eps=2 N=16: h0 0.0509, m 28, n 1, residual 1.4e-16, record on E0 True
+  h0/1: errors 2.17e-04, 3.77e-04
+  h0/8: errors 3.38e-06, 5.87e-06
+  h0/16: errors 8.44e-07, 1.47e-06
+  h0/32: errors 2.11e-07, 3.67e-07
+  floor/b at most 2.5e-03; Krein [(1, True)]; control 1 7.4e-16; control 7 2.5e-14; energy at most 1.1e-06; excitation 0.981
+  Verlet at h0: errors 8.12e-04, 1.05e-03
+  score: passes; group 0: error 9.44e-07 against 4.47e-03, ratio 4.0001; group 1: error 1.80e-06 against 4.90e-03, ratio 4.0002
+R3_rigid eps=0.5 N=16: h0 0.07901, m 42, n 2, residual 1.8e-17, record on E0 True, held to C1 True
+  h0/1: errors 2.27e-05, 4.35e-05
+  h0/8: errors 3.53e-07, 6.75e-07
+  h0/16: errors 8.83e-08, 1.69e-07
+  h0/32: errors 2.21e-08, 4.22e-08
+  floor/b at most 2.1e-04; Krein [(1, True)]; control 1 4.7e-15; control 7 1.5e-14; energy at most 9.6e-08; excitation 0.998, 0.999
+  Verlet at h0: errors 2.41e-03, 2.59e-03
+  score: passes; group 0: error 1.29e-07 against 5.83e-03, ratio 4.0004; group 1: error 2.50e-07 against 5.92e-03, ratio 4.0006
+R3_rigid eps=2 N=16: h0 0.05513, m 42, n 2, residual 6.1e-17, record on E0 True, held to C1 True
+  h0/1: errors 1.36e-04, 2.59e-04
+  h0/8: errors 2.12e-06, 4.02e-06
+  h0/16: errors 5.30e-07, 1.00e-06
+  h0/32: errors 1.32e-07, 2.51e-07
+  floor/b at most 1.6e-03; Krein [(1, True)]; control 1 2.9e-15; control 7 1.2e-14; energy at most 5.5e-07; excitation 0.914, 0.834
+  Verlet at h0: errors 1.60e-03, 1.91e-03
+  score: passes; group 0: error 8.38e-07 against 6.32e-03, ratio 4.0001; group 1: error 1.67e-06 against 6.63e-03, ratio 4.0004
+  arm broken: red, its admission fails: match: 0.38995+3.80938j lies outside half the gap of its nearest group
+R1_rigid eps=0.5 N=24: h0 0.04904, m 94, n 1, residual 2.6e-16, record on E0 True
+  h0/1: errors 2.01e-05, 4.13e-05
+  floor/b at most 1.6e-03; Krein [(1, True)]; control 1 1.5e-15; control 7 3.9e-15; energy at most 3.3e-08; excitation 0.914
+  score: passes; group 0: error 7.50e-05 against 3.89e-03; group 1: error 1.60e-04 against 4.17e-03
+R1_rigid eps=2 N=24: h0 0.02934, m 94, n 1, residual 7.1e-16, record on E0 True
+  h0/1: errors 7.19e-05, 1.25e-04
+  floor/b at most 1.0e-03; Krein [(1, True)]; control 1 1.4e-15; control 7 4.0e-15; energy at most 1.1e-07; excitation 0.993
+  score: passes; group 0: error 3.21e-04 against 5.12e-03; group 1: error 6.12e-04 against 6.13e-03
+R3_rigid eps=0.5 N=24: h0 0.04894, m 153, n 2, residual 1.0e-16, record on E0 True, held to C1 True
+  h0/1: errors 9.61e-06, 1.72e-05
+  floor/b at most 1.1e-03; Krein [(1, True)]; control 1 3.3e-15; control 7 4.0e-15; energy at most 1.7e-08; excitation 0.878, 0.986
+  score: passes; group 0: error 5.61e-05 against 5.93e-03; group 1: error 1.02e-04 against 6.11e-03
+R3_rigid eps=2 N=24: h0 0.03112, m 153, n 2, residual 3.4e-16, record on E0 True, held to C1 True
+  h0/1: errors 4.40e-05, 8.16e-05
+  floor/b at most 2.3e-04; Krein [(1, True)]; control 1 4.9e-15; control 7 5.2e-15; energy at most 7.1e-08; excitation 0.999, 0.980
+  score: passes; group 0: error 2.78e-04 against 6.87e-03; group 1: error 5.41e-04 against 7.73e-03
+the rigid points: 8 of 8 scores pass

@@ -1,0 +1,33 @@
+{
+ "point": "P5 eps=2 N=16",
+ "standin": true,
+ "step1": {
+  "ok": true,
+  "field": null,
+  "why": "a stand-in: no member is continued or evolved before the freeze",
+  "seed": null,
+  "solved": []
+ },
+ "control1": {
+  "worst": 1e-14
+ },
+ "control7": {
+  "worst": 1e-12
+ },
+ "verlet": {
+  "centres": [
+   [
+    0.00333602811448302,
+    0.033032430517597036
+   ],
+   [
+    0.0001895727027365932,
+    0.0018531746486987034
+   ],
+   [
+    0.0017731561110795183,
+    0.0009602657615875203
+   ]
+  ]
+ }
+}

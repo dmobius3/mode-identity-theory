@@ -1,0 +1,8 @@
+[
+ {
+  "check": "read",
+  "where": "C2b eps=2 N=32",
+  "passed": true,
+  "why": "every group passes"
+ }
+]

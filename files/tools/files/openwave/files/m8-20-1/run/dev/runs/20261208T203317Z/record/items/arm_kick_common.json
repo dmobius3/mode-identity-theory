@@ -1,0 +1,8 @@
+[
+ {
+  "check": "arm: the kick at half its factor",
+  "where": "R1 N=16",
+  "passed": true,
+  "why": "frequencies [0, 1] lie outside b + 2|e(h0)|"
+ }
+]

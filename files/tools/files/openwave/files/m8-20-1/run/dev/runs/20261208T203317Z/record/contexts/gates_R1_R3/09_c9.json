@@ -1,0 +1,231 @@
+{
+ "control": 9,
+ "context": "gates_R1_R3",
+ "result": {
+  "rows": [
+   {
+    "part": "energy order",
+    "key": "R1/12/strang",
+    "kind": "strang",
+    "errors": [
+     0.0005930640321566565,
+     0.00014023405520204014,
+     3.4591427718290515e-05,
+     8.619162587541078e-06,
+     2.1530048781260945e-06,
+     5.381397266829798e-07
+    ],
+    "floors": [
+     1.2103851261296822e-15,
+     6.051925630648411e-16,
+     2.118173970726944e-15,
+     1.5129814076621028e-15,
+     3.328559096856626e-15,
+     4.085049800687677e-15
+    ],
+    "rows": [
+     {
+      "h": 0.061283219038677623,
+      "hw": 1.6,
+      "ratio": 4.22910134989827,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.030641609519338812,
+      "hw": 0.8,
+      "ratio": 4.054011772630309,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.015320804759669406,
+      "hw": 0.4,
+      "ratio": 4.013316533591339,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.007660402379834703,
+      "hw": 0.2,
+      "ratio": 4.003317723572887,
+      "read": true,
+      "in_window": true
+     },
+     {
+      "h": 0.0038302011899173515,
+      "hw": 0.1,
+      "ratio": 4.000828727878769,
+      "read": true,
+      "in_window": true
+     }
+    ],
+    "status": "ok",
+    "passed": true,
+    "ok": true
+   },
+   {
+    "part": "energy order",
+    "key": "R3/12/strang",
+    "kind": "strang",
+    "errors": [
+     0.0005378927653414035,
+     0.00012703987786583698,
+     3.132799760881719e-05,
+     7.805467956697586e-06,
+     1.9497159191858606e-06,
+     4.873259007145295e-07
+    ],
+    "floors": [
+     3.8693339519154897e-16,
+     5.804000927873235e-16,
+     3.8693339519154897e-16,
+     7.7386679038309795e-16,
+     1.160800185574647e-15,
+     2.5150670687450684e-15
+    ],
+    "rows": [
+     {
+      "h": 0.058314335455365615,
+      "hw": 1.6,
+      "ratio": 4.234046618884946,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.029157167727682808,
+      "hw": 0.8,
+      "ratio": 4.055154735778003,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.014578583863841404,
+      "hw": 0.4,
+      "ratio": 4.013596338184411,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.007289291931920702,
+      "hw": 0.2,
+      "ratio": 4.0033873037036605,
+      "read": true,
+      "in_window": true
+     },
+     {
+      "h": 0.003644645965960351,
+      "hw": 0.1,
+      "ratio": 4.00084607924007,
+      "read": true,
+      "in_window": true
+     }
+    ],
+    "status": "ok",
+    "passed": true,
+    "ok": true
+   }
+  ],
+  "passed": true,
+  "by_kind": {
+   "strang": true
+  }
+ },
+ "params": {
+  "seed": 7301818,
+  "slots": [
+   "R1",
+   "R3"
+  ],
+  "rigid": [
+   "R1",
+   "R3"
+  ],
+  "kinds": [
+   "strang"
+  ],
+  "cubic_tol": 1e-11,
+  "ceiling": 1e-10,
+  "charge_tol": 1e-10,
+  "ratio": [
+   3.5,
+   4.5
+  ],
+  "hw_read": 0.25,
+  "drift": 0.01,
+  "quarter": 0.25,
+  "margin": 0.8,
+  "floor": 10.0,
+  "N1": [
+   8,
+   12
+  ],
+  "NA": [
+   12
+  ],
+  "NB": null,
+  "N10": [
+   16,
+   24,
+   32
+  ],
+  "cost_slot": "R4",
+  "states1": 2,
+  "dirs2": 2,
+  "TA": 5.0,
+  "nobsA": 200,
+  "kappa": 0.5,
+  "ladder": 6,
+  "T9": 100.0,
+  "dtobs9": 0.2,
+  "t5": 50.0,
+  "T6": 30.0,
+  "eps6": 1e-05,
+  "rank6": 1e-08,
+  "time6": 300,
+  "cost_steps": {
+   "fft": 20,
+   "dense": 3
+  },
+  "fe": {
+   "N": 12,
+   "level": 2,
+   "nq": 3,
+   "amp2": 1e-06,
+   "T": 20.0,
+   "every": 100
+  },
+  "rigid_N": [
+   16
+  ],
+  "drift_allowance": 2.0
+ },
+ "env": {
+  "python": "3.13.13",
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "platform": "macOS-15.8.2-arm64-arm-64bit-Mach-O",
+  "blas_threads": 1,
+  "git_head": "c4abc72f404daf08e6ad255c703316730e7cadbc",
+  "uncommitted": "",
+  "new_code": {
+   "controls.py": "86e167e4a9a33db6eea834a3eee071f613d2a28109250d77557269f9fb54805c",
+   "fecheck.py": "824ed3919394211f5d438d9a017bc2e41c4c151cd5101c5be901c90e10609b6a",
+   "fftcubic.py": "cf31a82c65d8d2730d125d74aa2b3397e36b829ed6ae1553c1266278e3e25b93",
+   "timearm.py": "975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015"
+  },
+  "pins": {
+   "pin.py": "cebb5b688e15285ca868ce2c2a08184c35a812c6a871fc70ccce11ebb1a1164d",
+   "INSTRUMENT.sha256": "765dc9c1045f7da71b4c6986b9717c5245942d32fb164908510dbcc607f32ada",
+   "FE.sha256": "3f5f91471577ab46f5e7f798368bdf02a3d1d1614d6b05a9ce5c3e5b339ea78f"
+  },
+  "qualification": {
+   "qcontrols.py": "9356285d4645fd5a369db0934d726b8ddeba32a17478dca5aa34ff01ff5c6d56",
+   "dry.py": "5ec051e77761a66c6427a78eb32f26dc00cb6eafd357559c1c9dec1bf242aa05",
+   "score.py": "0ff9b07e21f7a4f1a5c597c5772562b4a03997ad89177966bf377d1ecfe473c2",
+   "readcore.py": "e8f566ae3daa76787465e3ff0cac4af43e496e26f8d6c0f76af86ba9c2b0171a",
+   "loader.py": "20b8f565f7220797453656ef452fb2f2477e3af41769311954c131443e003b46",
+   "member.py": "85d7d3250dfcf1658c0b94f5f938bea95f30a290003cbc5ec30d6097e685dbfc"
+  }
+ }
+}

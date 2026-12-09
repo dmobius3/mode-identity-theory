@@ -1,0 +1,75 @@
+seed 7301313; floors dev/runs/20261208T183350Z/floors.json
+PASS  frozen: the green parent: a valid freeze on a temporary tree: 41 reads, 7 records, the seed it was given
+PASS  frozen refuses: no FROZEN.json: no freeze: FROZEN.json or its pin is absent
+PASS  frozen refuses: FROZEN.json edited, its pin not: FROZEN.json differs from its pin, FROZEN_PIN
+PASS  frozen refuses: a file of the manifest changed: the running tree differs from the frozen manifest
+PASS  frozen refuses: the governing text beside the driver, m8_20_1_task_details.md, changed, which the manifest holds: the running tree differs from the frozen manifest
+PASS  frozen refuses: the governing text beside the driver, m8_20_task_details.md, changed, which the manifest holds: the running tree differs from the frozen manifest
+PASS  frozen refuses: FROZEN.json's SHA-256 of the second governing text wrong, re-pinned: the governing text beside the driver, m8_20_task_details.md, differs from the frozen one
+PASS  frozen refuses: FROZEN.json's terms SHA-256 one string, as M8.20's held it, re-pinned: FROZEN.json does not hold the governing texts' SHA-256, each by its name
+PASS  frozen refuses: FROZEN.json's manifest SHA-256 wrong, re-pinned: the running tree differs from the frozen manifest
+PASS  frozen refuses: a stored record changed: the stored record run/out/C3.json differs from FROZEN.json's
+PASS  frozen refuses: M8.16.1's run/seeds.py changed: the running tree differs from the frozen manifest
+PASS  frozen refuses: M8.16.1's run/FROZEN.json changed, M8.20's pins untouched: M8.16.1's run/FROZEN.json differs from FROZEN.json's
+PASS  frozen refuses: M8.16.1's run/seeds.py changed, the manifest and FROZEN.json re-pinned: M8.16.1's run/seeds.py differs from FROZEN.json's
+PASS  frozen refuses: a folder linked into the tree after the freeze, M8.16.1's run/: a symbolic link in the manifest's folders: alias
+PASS  frozen refuses: M8.16.1's run/seeds.py absent: M8.16.1's run/seeds.py cannot be read for the manifest: No such file or directory
+PASS  frozen refuses: a file of the arm changed, M8.20's prototype/controls.py: the running tree differs from the frozen manifest
+PASS  frozen refuses: a file added to the arm's folder: the running tree differs from the frozen manifest
+PASS  frozen refuses: the arm's folder absent: the arm's folder, m8-20/prototype, is absent or a symbolic link
+PASS  frozen refuses: the arm's folder a symbolic link to the arm itself: the arm's folder, m8-20/prototype, is absent or a symbolic link
+PASS  frozen refuses: a symbolic link among the arm's files: a symbolic link in the arm's files: m8-20/prototype/link.py
+PASS  frozen refuses: a folder linked into the arm's folder: a symbolic link in the arm's folders: m8-20/prototype/alias
+PASS  require_seeds_file refuses: M8.16.1's run/seeds.py changed: the running tree differs from MANIFEST_PIN
+PASS  require_seeds_file: the re-pinned seeds pass it, so frozen's own check is what refuses them: the manifest re-pinned over the changed file
+PASS  require_seeds_file: the green parent: the seeds file holds to its manifest line, under the pinned manifest
+PASS  the first refusal: a member, amplitude or cutoff not in § THE MEMBERS: P5 at eps = 0.5 and C2a at N = 20 refused; P5 at N = 16, eps = 1 proceeds
+PASS  the second refusal: a stored record whose SHA-256 differs from the freeze's: the stored record run/out/P5.json differs from the freeze's SHA-256; the pinned record proceeds
+PASS  the third refusal: a read in a slot before the common gates have passed: three reads refused before the gates, C3 at N = 24 among them; the two bootstrap reads proceed; after the gates both proceed; a gate record read as anything but True refuses
+PASS  the fourth refusal: a resume past a recorded stop: a resume past a recorded stop: common gates: control 1 failed; a resume with no stop proceeds
+PASS  the seeds: the registered seed outside the registered run, and a development seed inside it: the registered seed is refused outside the registered run; the registered run takes the registered seed alone; with no freeze, no registered run; each green parent proceeds; a negative, a fraction, a boolean and a string refused
+PASS  require_debug: the green parent: proceeds with asserts on
+PASS  under python -O: every refusal holds, and every green parent proceeds: require_debug refuses; frozen's 20 refusals and its green parent; the four refusals, the seeds' two, each with its green parent: 35 of 35
+PASS  the seeds: the same identifiers, the same draws in a separate process: [-2.3385397644428005, 1.4972639306889366] in both
+PASS  the seeds: changing any one identifier changes the draws: each of seed, purpose, slot, N, member, e, draw
+PASS  the seeds' identifiers: the members by their rows of § THE MEMBERS, e = round(4 eps): rows {'C2a': 1, 'C2a_R5': 2, 'C2b': 3, 'C3': 4, 'P5': 5, 'C3R_R4': 6, 'T3_R4': 7}; e {'0.25': 1, '0.5': 2, '1.0': 4, '2.0': 8}
+PASS  the seeds: an amplitude not in the terms, or a negative seed, refused: eps = 0.3 is no amplitude of the terms
+PASS  the seeds: a fractional draw, a float cutoff or a bool draw refused, never truncated; numpy integers drawn as integers: a draw's draw must be a nonnegative integer, not 1.5; a draw's N must be a nonnegative integer, not 16.0
+PASS  pin_manifest refuses a file git does not track: the manifest is not the one HEAD's committed files give: ['stray.py']
+PASS  pin_manifest refuses a changed file of the manifest: the manifest is not the one HEAD's committed files give: ['score.py']
+PASS  pin_manifest refuses M8.16.1's run/seeds.py changed: the manifest is not the one HEAD's committed files give: ['m8-16-1/run/seeds.py']
+PASS  pin_manifest refuses an ignored file the manifest takes: the manifest is not the one HEAD's committed files give: ['ignored.py']
+PASS  pin_manifest refuses a tracked file deleted: the manifest is not the one HEAD's committed files give: ['score.py']
+PASS  pin_manifest refuses M8.16.1's run/seeds.py untracked at HEAD: the manifest is not the one HEAD's committed files give: ['m8-16-1/run/seeds.py']
+PASS  pin_manifest refuses a committed symbolic link: a symbolic link in the manifest's files: link.py
+PASS  pin_manifest refuses an untracked folder linked into the tree, before descending into it: a symbolic link in the manifest's folders: alias
+PASS  pin_manifest refuses M8.16.1's run/seeds.py absent, by PermissionError: M8.16.1's run/seeds.py cannot be read for the manifest: No such file or directory
+PASS  pin_manifest refuses a changed file of the arm, M8.20's prototype/: the manifest is not the one HEAD's committed files give: ['m8-20/prototype/controls.py']
+PASS  pin_manifest refuses a file in the arm's folder git does not track: the manifest is not the one HEAD's committed files give: ['m8-20/prototype/stray.py']
+PASS  pin_manifest: the green parent, a clean checkout: pinned, the pin its manifest's SHA-256
+PASS  pin_manifest refuses a second pin: MANIFEST_PIN exists: the pin is written once
+PASS  write_guard: the green parent, then a second freeze refused: FROZEN.json exists: the freeze is written once
+PASS  write_guard refuses: no go: no go
+PASS  write_guard refuses: the manifest differs from MANIFEST_PIN: the manifest differs from MANIFEST_PIN
+PASS  write_guard refuses: the governing texts not beside the driver: the governing text m8_20_1_task_details.md is not beside the driver
+PASS  write_guard refuses: a stored record not its pin: the stored record run/out/C3.json differs from its pin
+PASS  write_guard refuses: a floors file not the reviewed one, before its contents are read: the floors file is not the reviewed dry run's: its SHA-256 is b2c6520d1e5ea9e670ea5dd29b25d0a7fca5934bba66edae214a57853dcf2fd9
+PASS  write_guard refuses: a ceiling table missing a cutoff (the terms' test 1 arm), given its own expected SHA-256: the dry run's floors or ceilings: the floors are not whole: A: missing ['R4/24/strang'], unexpected []
+PASS  write_guard refuses: a valid floors file with one value changed, R1/16/strang rev at 1.0: whole by test 1's checks, refused by its SHA-256: the floors file is not the reviewed dry run's: its SHA-256 is 9923bb71840f7ecea1561d3783cd70d5cddb5aa7393c786a411e50b1d38246e5
+PASS  the reviewed floors: guard.REVIEWED_FLOORS hashes to the SHA-256 M8.20's DEVLOG.md entry 32 logged: dev/runs/20261208T183350Z/floors.json
+PASS  write_guard refuses: another m8_20_1_task_details.md beside the driver, the manifest pinned over it: the governing text beside the driver, m8_20_1_task_details.md, is not its filed copy in terms/
+PASS  write_guard refuses: another m8_20_task_details.md beside the driver, the manifest pinned over it: the governing text beside the driver, m8_20_task_details.md, is not its filed copy in terms/
+PASS  write_guard refuses: M8.20.1's terms and their filed copy changed alike, SHA256SUMS not: the governing text beside the driver, m8_20_1_task_details.md, is not its filed copy in terms/
+PASS  write_guard refuses: M8.16.1's run/FROZEN.json not the loader's pin: M8.16.1's run/FROZEN.json is not the loader's pin
+PASS  write_guard refuses: a duration not its rule's value: C2a at N = 16, eps = 1: the duration 2737.895281539549 is not its rule's value
+PASS  write_guard refuses: a seed that is not a nonnegative integer: a seed must be a nonnegative integer, not -3
+PASS  write_guard refuses: M8.20's registered seed, given only to be refused (M8.20.1's terms, FROZEN VALUES: WHAT IS NEW): the seed is M8.20's registered seed: M8.20.1's registered seed is its own
+PASS  write_guard refuses: M8.20's FROZEN.json not at its pin, so its seed cannot be held apart: M8.20's FROZEN.json differs from its pin, so its seed cannot be held apart
+PASS  freeze_block: the green parent: 2120 lines: the 64 files of the manifest, the arm's 36 among them, the seed, each governing text's SHA-256, FROZEN.json in full
+PASS  freeze_block refuses a second block: written once, by exclusive create
+PASS  freeze_block refuses an invalid freeze: FROZEN.json differs from its pin, FROZEN_PIN
+PASS  freeze_block names the instrument's twelve, each with its pin: 12 rows, through m8-20/prototype/INSTRUMENT.sha256
+PASS  freeze_block refuses an instrument file that differs from its pin: the instrument's files differ from their pins: ['linear.py']
+PASS  freeze_block refuses a thirteenth file in the instrument's folder: the pinned files are not exactly the 12 files of M8.16.1's instrument folder
+PASS  require_debug refuses under python -O: PermissionError: refused under python -O, which removes asserts
+73 of 73 checks pass

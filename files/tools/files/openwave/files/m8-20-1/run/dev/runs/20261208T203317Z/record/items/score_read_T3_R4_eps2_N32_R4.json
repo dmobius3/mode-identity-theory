@@ -1,0 +1,8 @@
+[
+ {
+  "check": "read",
+  "where": "T3_R4 eps=2 N=32",
+  "passed": true,
+  "why": "every group passes"
+ }
+]

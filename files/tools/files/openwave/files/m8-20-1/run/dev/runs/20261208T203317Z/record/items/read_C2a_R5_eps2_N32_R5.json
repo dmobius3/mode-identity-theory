@@ -1,0 +1,20 @@
+[
+ {
+  "check": "step 1",
+  "where": "C2a_R5 eps=2 N=32",
+  "passed": true,
+  "why": "a stand-in: no member is continued or evolved before the freeze"
+ },
+ {
+  "check": "control 1 at the member",
+  "where": "C2a_R5 eps=2 N=32",
+  "passed": true,
+  "why": "worst normalized discrepancy 1e-14 against 1e-11"
+ },
+ {
+  "check": "control 7 at the member",
+  "where": "C2a_R5 eps=2 N=32",
+  "passed": true,
+  "why": "worst drift 1e-12 against 1e-10"
+ }
+]
