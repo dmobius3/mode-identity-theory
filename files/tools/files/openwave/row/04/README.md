@@ -18,11 +18,15 @@ the particle state persists in free evolution
 
 ## Game Plan
 
-**Gap:** *to be written*
-**Depends on:** *to be written*
-**Route:** *to be written*
-**Next step:** *to be written*
-**Fails if:** *to be written*
+**Gap:** MIT puts forward no particle state. Under the frozen slot action its orbitally stable fixed-charge ground-state sets ([Slot Ground States](/files/framework/files/working/files/slot-ground-states.md)) are uniform or nearly uniform over S³/2I: global standing waves, not particles. Localized standing waves vanish in flat space.
+
+**Depends on:** a state MIT's text puts forward as its particle, with a reason; the test asks for persistence, not compactness (M5's ✅ has a core that follows the box), but a strongly localized candidate would not be a ground state at its charge ([row 2](/files/tools/files/openwave/row/02/)'s open localized state on the electron's slot); a route ruled on #512; the arena (row 30) for anything in-platform.
+
+**Route:** none in MIT's present content.
+
+**Next step:** new text for this row's OpenWave cell and an optional clause for the M8 briefing's Derrick row, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-08.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+
+**Fails if:** the state MIT puts forward fails its registered persistence criterion under free evolution. MIT also counts it as failing if it is named the particle only after a run has found it, a stricter discipline than the maintainer's (M10 holds ⚠️ with the caveat "The record pattern was chosen knowing this row's criterion").
 
 ## Tasks
 
@@ -33,7 +37,7 @@ the particle state persists in free evolution
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-08.md`](files/recon_2026-12-08.md) is the row's recon, and [`threads.md`](files/threads.md) lists what it left open. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 
