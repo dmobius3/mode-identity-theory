@@ -5,13 +5,17 @@
 
 # Row 4: Threads
 
-The threads row 4's [recon of 2026-12-08](recon_2026-12-08.md) left open, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads.
+The threads row 4's [recon of 2026-12-08](recon_2026-12-08.md) left open, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-09](/files/tools/files/openwave/row/particle-electron.md) does for rows 1 to 7.
 
 ## Open
 
 1. **A localized state that isn't a ground state.** Does the frozen action have stationary states on S³/2I that are localized at the curvature scale? Any strongly localized one is above the ground state at its charge, and by the frequency bound needs a frequency of at least $`c\sqrt{g\,m_L/v}`$ ([recon](recon_2026-12-08.md), Finding 3). The first place to look for a stable one: a minimization at fixed N and fixed right-SU(2) charges, by Theorem A's compactness argument, unchecked. Start: [Slot Action](/files/framework/files/working/files/slot-action.md) §VII, Particle stability; [Slot Ground States](/files/framework/files/working/files/slot-ground-states.md), Theorem A and Proposition C4.
 2. **From flat space to S³/2I.** §VI item 7's "no localized lump is expected" at scales much smaller than R is INFERRED from the flat-space identities. A bound on S³/2I, with the curvature corrections, would turn it into a statement. The concentration bounds of Finding 3 hold for minimizers (the share) and for every stationary state (the frequency), but neither excludes a lump.
 3. **What MIT would call the particle.** MIT's matter is spectral: a slot, an irrep in a flat connection, not a soliton ("no soliton, so the collapse question does not arise", the briefing). Is the row's "particle state" even the right object for MIT, or does its particle live at the level of the slot? OpenWave's own marks (M5, M7, M4, M10) show the row recognizes persistence evidence before a full physical electron exists, so MIT's immediate obstacle is naming and justifying a candidate, not necessarily building a soliton. M4's ⚠️ is the nearest to MIT's case: "Standing-wave lock-in holds at perfect placement, fragile under perturbation". Shared with row 2's localized state and row 3's missing particle.
+
+## From Other Rows
+
+- **The fixed-J minimization.** The [section read](/files/tools/files/openwave/row/particle-electron.md) of 2026-12-09 finds that in the rigid slots of dist $`n \ge 2`$ thread 1's minimization, at a nonzero charge, returns the uniform ground states wherever $`\lvert J\rvert \le (n/2)\lvert N\rvert`$. Beyond that ball Theorem A's compactness argument does not carry over as it stands, since J, unlike N, pairs the momentum with a derivative of the field, and in the free theory (g = 0) the energy infimum is approached by moving charge to ever higher harmonics, not attained (UA, UB). The lowest level carries such charges in rigidly turning profiles, uniform in density. Whether the nonlinear problem has a minimizer there is open.
 
 ## Outside this row
 

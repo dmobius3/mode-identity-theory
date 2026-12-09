@@ -5,7 +5,7 @@
 
 # Row 6: Threads
 
-The threads row 6's [recon of 2026-12-09](recon_2026-12-09.md) left open, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads.
+The threads row 6's [recon of 2026-12-09](recon_2026-12-09.md) left open, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-09](/files/tools/files/openwave/row/particle-electron.md) does for rows 1 to 7.
 
 ## Open
 

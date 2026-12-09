@@ -18,7 +18,7 @@ a measured sign of −1 under a 2π rotation or under the exchange of two cores;
 
 ## Game Plan
 
-**Gap:** MIT's spin sign is the central −I of 2I, a representation label, made geometric on the projective carrier but not derived as statistics. The frozen slot action carries it on its spinorial fields by construction. The electron's seat $`R_7`$ is on the integer side, and MIT has no particle state to rotate or exchange.
+**Gap:** MIT's spin sign is the central −I of 2I, a representation label, made geometric on the projective carrier but not derived as statistics. In the frozen slot action, scalar fields in the spinorial slots carry it by construction. The electron's seat $`R_7`$ is on the integer side, and MIT has no particle state to rotate or exchange.
 
 **Depends on:** a particle state ([row 4](/files/tools/files/openwave/row/04/)); a reading of the electron's sign, given that its seat is integer-spin (row 5's Dirac reading and the carrier's derivative sampler supply signs on different objects); a way to measure the sign: on the spinorial slots it is the phase symmetry at π, so measuring it needs a relative-phase reference or another sign-sensitive observable, and the frozen action turns nothing about a center ([row 6](/files/tools/files/openwave/row/06/)); for exchange, two such states and a statistics MIT's dynamics returns rather than declares.
 

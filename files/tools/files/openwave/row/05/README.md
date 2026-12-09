@@ -20,7 +20,7 @@ intrinsic magnetostatics: a stationary state sources a static dipole B from inte
 
 **Gap:** MIT derives no magnetic moment. It leaves the Standard Model's particle content unchanged, so the electron's spin and g are imported; its frozen slot action has no electromagnetic field and no particle state, and its slot fields carry no spinor index.
 
-**Depends on:** a particle state ([row 4](/files/tools/files/openwave/row/04/)); a physical angular-momentum observable and a moment mechanism derived from MIT's structure: the slot fields carry no spin, and the Dirac operator twisted by each address ([Mass Spectrum](/files/spectrum/files/mass-spectrum.md) §IV.3), whose modes are spinors, is used so far only for its eta invariant; a coupling to an electromagnetic field, with the charge unit fixed (α is a calibration input).
+**Depends on:** a particle state ([row 4](/files/tools/files/openwave/row/04/)); a physical angular-momentum observable and a moment mechanism derived from MIT's structure: the slot fields carry no spinor index (their right-SU(2) charges are [row 6](/files/tools/files/openwave/row/06/)'s), and the Dirac operator twisted by each address ([Mass Spectrum](/files/spectrum/files/mass-spectrum.md) §IV.3), whose modes are spinors, is used so far only for its eta invariant; a coupling to an electromagnetic field, with the charge unit fixed (α is a calibration input).
 
 **Route:** none in MIT's present content.
 

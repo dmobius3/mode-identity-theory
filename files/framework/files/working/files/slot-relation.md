@@ -140,6 +140,8 @@ If routes yield different candidates for $`F`$, the report gives each with its g
 
 **Recorded for a separate registration, outside this report.** A dynamics with one doublet field whose eight slot fields arise as its lowest covariants, its one common amplitude selected by an independent action, would supply R2's homothety dynamically, where (a)'s inclusion supplies it only geometrically. Under the stopping rule it does not enter here.
 
+**Note (2026-12-09), on R3's guard.** Sections I to VII stand as frozen, and the report above as dated. §V's guard gives the two irreducible flat connections' Chern-Simons invariants, $`-49/120`$ and $`-1/120`$ mod 1, and says a source assigning them to the holonomies $`Q`$ and $`Q'`$ "was not located". [The η-gatekeeper](eta-gatekeeper.md) cites one: in its §6 and Appendix A, Helle's Example B.15 gives $`cs(Q) = -1/120`$, and Helle's Proposition B.16, with the affine $`E_8`$ solve, gives $`cs(Q) - cs(Q') \equiv 2/5`$, so $`cs(Q') = -49/120`$. [The Slot Degree Sectors](slot-degree-sectors.md), Proposition 9, derives the same assignment from the degree, in the Galois Pair's orientation. R3's outcome is unchanged: it was DROPPED at admission, for want of an energy dictionary, not for the assignment, and no Chern-Simons table of the eight slots is evaluated here.
+
 ---
 
 ## References

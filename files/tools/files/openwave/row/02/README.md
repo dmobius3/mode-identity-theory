@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 m_e is the mass-sector calibration anchor (benchmark input, not a prediction): entering the calibration loop from measured Λ reproduces m_e to ~2%. The corrected 24-entry analytic spectrum is now reproduced in-platform (M8.3 ✅, 23/23 gates, mutation-tested); 5 of 8 remaining charged fermions compatible within ×3
+🚧 m_e is the mass-sector calibration anchor (benchmark input, not a prediction): entering the calibration loop from measured Λ reproduces m_e to ~2%. The corrected 24-entry analytic spectrum is now reproduced in-platform (M8.3 ✅, 23/23 gates, mutation-tested), graded at MIT's own ledger weight: 5 of 8 remaining charged fermions compatible within ×3, 4 adjudicated
 
 ## Simplest Test
 

@@ -5,7 +5,7 @@
 
 # Row 1: Threads
 
-The threads row 1's recon of 2026-12-08 and [The Slot Degree Sectors](/files/framework/files/working/files/slot-degree-sectors.md) left open, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads.
+The threads row 1's recon of 2026-12-08 and [The Slot Degree Sectors](/files/framework/files/working/files/slot-degree-sectors.md) left open, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-09](/files/tools/files/openwave/row/particle-electron.md) does for rows 1 to 7.
 
 ## Open
 
@@ -24,9 +24,10 @@ The threads row 1's recon of 2026-12-08 and [The Slot Degree Sectors](/files/fra
 
 ## Outside this row
 
-- **The Slot Relation's guard.** [The Slot Relation](/files/framework/files/working/files/slot-relation.md), § V, says no source was located that assigns the Chern–Simons values to $`Q`$ and $`Q'`$. [The η gatekeeper](/files/framework/files/working/files/eta-gatekeeper.md), Appendix A, cites one (Helle, Ex. B.15), and the note's Proposition 9 derives the assignment. The guard sits in frozen text, so it takes a dated note.
-- **Row 12**, fractional charge as partial winding on a quark string: the complex slot fields of dimension $`d \ge 2`$ have no string defects, since $`\pi_1(S^{2d-1}) = 0`$ (the note's § V).
-- **Rows 7 and 8** can reuse the note's odd-degree result (Proposition 4) and charge conjugation's keeping the degree (Proposition 5).
+- **The Slot Relation's guard.** [The Slot Relation](/files/framework/files/working/files/slot-relation.md), § V, says no source was located that assigns the Chern–Simons values to $`Q`$ and $`Q'`$. [The η gatekeeper](/files/framework/files/working/files/eta-gatekeeper.md), Appendix A, cites one (Helle, Ex. B.15), and the note's Proposition 9 derives the assignment. The guard sits in frozen text, so it takes a dated note; the note was added on 2026-12-09.
+- **Prior art for Proposition 9.** Helle's Lemma B.14 (arXiv:2203.09471, p. 90) gives $`\mathrm{cs}(\alpha) = \deg(g)/\lvert\Gamma\rvert \bmod \mathbb{Z}`$ for a Γ-equivariant map $`g`$, with Γ acting on $`S^3`$ on the right; Proposition 9 states it as $`cs \equiv -\deg u/120`$ in MIT's convention. MIT's proof stands as an independent derivation; Helle is cited at the note's next edit (UA, 2026-12-09).
+- **Row 12**, fractional charge as partial winding on a quark string: in the complex slot fields of dimension $`d \ge 2`$ a line of zeros carries no protected winding of the full normalized field, since $`\pi_1(S^{2d-1}) = 0`$ (the note's § V; wording corrected by UA on 2026-12-09).
+- **Rows 7 and 8** can reuse the note's odd-degree result (Proposition 4) and charge conjugation's keeping the degree (Proposition 5). Row 7 read Proposition 4 on 2026-12-09, and it doesn't move that row ([row 7's threads](/files/tools/files/openwave/row/07/files/threads.md)).
 
 ## Closed here
 
