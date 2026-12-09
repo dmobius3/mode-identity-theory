@@ -18,11 +18,15 @@ intrinsic magnetostatics: a stationary state sources a static dipole B from inte
 
 ## Game Plan
 
-**Gap:** *to be written*
-**Depends on:** *to be written*
-**Route:** *to be written*
-**Next step:** *to be written*
-**Fails if:** *to be written*
+**Gap:** MIT derives no magnetic moment. It leaves the Standard Model's particle content unchanged, so the electron's spin and g are imported; its frozen slot action has no electromagnetic field and no particle state, and its slot fields carry no spinor index.
+
+**Depends on:** a particle state ([row 4](/files/tools/files/openwave/row/04/)); a physical angular-momentum observable and a moment mechanism derived from MIT's structure: the slot fields carry no spin, and the Dirac operator twisted by each address ([Mass Spectrum](/files/spectrum/files/mass-spectrum.md) §IV.3), whose modes are spinors, is used so far only for its eta invariant; a coupling to an electromagnetic field, with the charge unit fixed (α is a calibration input).
+
+**Route:** none in MIT's present content.
+
+**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-09.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+
+**Fails if:** the candidate sources no static dipole field, its g or Larmor response misses the registered criterion, or the moment comes out only through a Dirac field and minimal coupling put in by hand (the Standard Model's g = 2 restated) or a fitted charge unit.
 
 ## Tasks
 
@@ -33,7 +37,7 @@ intrinsic magnetostatics: a stationary state sources a static dipole B from inte
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-09.md`](files/recon_2026-12-09.md) is the row's recon, and [`threads.md`](files/threads.md) lists what it left open. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 
