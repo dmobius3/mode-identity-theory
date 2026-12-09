@@ -47,6 +47,10 @@ Dynamics is one problem with two halves: how the wave content moves, and how tha
 
 **The Evolution:** How the branches move in time under the frozen slot action. The first step is an instrument built to keep the continuous symmetry: M8.16.1's Galerkin discretization with a time arm that keeps the phase, right-SU(2) and, in the quaternionic slots, Sp(1) charges exactly in exact arithmetic, and the instrument's cubic computed by FFT once it agrees with the instrument's own. The question it serves is whether the small-amplitude spectral types predict the response to perturbation.
 
+### [Slot Degree Sectors](../working/files/slot-degree-sectors.md)
+
+**The Sectors:** Which topological classes the slot fields have on S³/2I. The charged leptons' full complex slot fields have one class each; R₁ has one for each degree in 1 + 120ℤ, and R₂ one for each in 49 + 120ℤ. The frozen dynamics can change the R₁ and R₂ degrees at arbitrarily small energy, so the degree is no conserved charge; and at fixed nonzero charge every degree sector comes arbitrarily close to the same least energy.
+
 ### [Slot Relation](../working/files/slot-relation.md)
 
 **The Energies:** What MIT says the energies of stable states across the eight slots obey, the relation the last row of OpenWave's M8 success ladder asks for. It was registered before any derivation, with three declared routes; none yields a relation, so none is filed, and a dynamics can still aim at the ladder's other rows without it.

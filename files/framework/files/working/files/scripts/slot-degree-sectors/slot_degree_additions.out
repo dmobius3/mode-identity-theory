@@ -1,0 +1,24 @@
+1  the characters
+ok   Q in Sym^11 Q: identity 24, central element 24, the four five-fold classes 72, the rest 0: [24.0, 24.0, 31.416407865, 4.583592135, 4.583592135, 31.416407865, 0.0, 0.0, 0.0]
+ok   Q' in Sym^k Q: 0 at k = 1, once at k = 7 and at k = 13: [-0.0, 1.0, 1.0]
+2  the level-11 field
+ok   |G|^2 = 7/25 over every vertex (the 12 five-fold directions), with ||G||^2 = V: 0.280000000000
+ok   no sampled point lies below the vertex value (200000 points); that the vertices are the minimum is numerical: sampled least 0.529167, sqrt7/5 = 0.529150
+3  the winding of the frame
+ok   W = deg: 1, 121, 49 and -71, each within 0.5 (a quadrature); the right-translation frame has orientation sign OR: [1.0, 120.9998, 49.0, -71.0545], OR = -1
+4  R2, from degree 49 to degree 169
+ok   the holomorphic level-13 field has degree 169 = 13^2 = 49 + 120: 169, from 169 preimages
+ok   its sampled least norm is positive (relative to its root-mean-square): 0.796088
+ok   at T = pi/(2 w7) the level-7 part is gone and sin(w13 T) is not 0: sin(w13 T) = 0.3691
+5  the hexagon
+ok   of the hexagon's two D3 subgroups about its axis, one fixes the profile and the other's half-turns reverse it: {'a': ['-', '-', '-'], 'b': ['+', '+', '+']}
+ok   two points of S^3/2I for each D3: the profile vanishes at the fixing one's and not at the other's: norms [0.0, 0.0] and [0.5443, 0.5443]
+ok   R4's projector in spin 3 at a zero, scaled to rank 3: diagonal 4/9, 1/3, 2/3, 1/9 at weights +-3, +-2, +-1, 0: [0.44444444 0.33333333 0.66666667 0.11111111 0.66666667 0.33333333
+ 0.44444444]
+ok   the derivatives across and along the axis are nonzero, and the Jacobians at the two zeros are opposite and nonzero: squared sizes [ 0.666667  0.666667 10.666667], Jacobians [ 2.1773 -2.1773]
+arms
+arm  the trivial character in place of Q's: no multiplicity one at level 11: caught, as it must be
+arm  |G|^2 = 1/4 in place of 7/25 over a vertex: caught, as it must be
+arm  the factor 3 of the antisymmetrised trace dropped: the inclusion's winding is not an integer: caught, as it must be
+arm  the other D3's points in place of the fixing one's: the profile does not vanish: caught, as it must be
+all checks hold; all four arms caught

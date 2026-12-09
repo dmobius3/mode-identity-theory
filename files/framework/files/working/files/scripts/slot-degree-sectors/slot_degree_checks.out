@@ -1,0 +1,32 @@
+1  the group
+ok   120 elements; sqrt5 -> -sqrt5 is a homomorphism (20 x 120 products)
+ok   levels 1, 3, ..., 13: Q occurs at 1, 11, 13 and Q' at 7, 13; Sym^2 Q' occurs once at level 6
+2  R1
+ok   R1 lowest level, four random members: degree 1: [1, 1, 1, 1]
+ok   R1 level 11, holomorphic member: degree 121 = 11^2: 121, from 121 preimages
+3  R2
+ok   R2 lowest level, holomorphic member F: degree 49 = 7^2: 49, from 49 preimages
+ok   R2 weight states 5 and 1 vanish on a five-fold axis, weight 3 on a three-fold axis
+ok   R2 lowest level, a member of degree 49: the zero count, run twice, and the volume integral agree: 49 from 0 orbit(s); integral 49.00
+ok   R2 lowest level, a member of degree -71: the zero count, run twice, and the volume integral agree: -71 from 1 orbit(s); integral -71.05
+ok   R2 lowest level, four random members: the count repeats: [49, -71, 49, -71]
+4  R4, the zonal branch
+ok   f(R3(g)n) = R4(g)f(n) for all 120 elements: 8.9e-15
+ok   f has no zero: the system in (x^2, y^2, z^2) is nonsingular, and the cases with a zero coordinate fail by sign: determinant 338.885
+ok   the direction (0, 0, 1) has seven preimages, all of sign +1: degree 7, Hopf invariant 7^2 = 49: [1, 1, 1, 1, 1, 1, 1]
+ok   the zonal section v0 of R4 is f(x z x^-1) up to a constant (norms, 4000 points): 2.4e-16
+5  the real structure
+ok   Theta commutes with right SU(2), Theta^2 = 1, and fixes v0 and v3 + v-3 up to sign
+ok   both sections are real up to one global phase (4000 points)
+6  R4, the hexagon branch
+ok   240 zeros on S^3, two on S^3/2I, all simple, 120 of each sign: 240 zeros, |det| from 2.1773 to 2.1773
+ok   the turn by pi/3 carries zeros to zeros of the opposite sign
+ok   every zero sits where a D3 of the hexagon meets a D3 of A5 (order 6)
+7  R1, from degree 1 to degree 121
+ok   at T = pi/(2 w1) the level-1 part is gone and the level-11 part remains: sin(w11 T) = -0.9887, with w1 = sqrt(3) c/R and w11 = sqrt(143) c/R
+arms
+arm  the degree-7 map typed with Q in place of Q': caught, as it must be
+arm  f with 3 phi^2 replaced by 3 phi: caught, as it must be
+arm  a generic complex state in place of the hexagon is not real: caught, as it must be
+arm  the R2 map in place of the R1 map at level 7 against degree 1 mod 120: caught, as it must be
+all checks hold; all four arms caught

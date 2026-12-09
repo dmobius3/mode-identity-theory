@@ -1,0 +1,24 @@
+1  Proposition 9's sign
+  ok    (n, (i,0), (0,1), (0,i)) is positive in C^2, so (i,0), (0,1), (0,i) is positive on the boundary sphere
+  ok    the frame derivatives are i sigma3, -i sigma2, i sigma1
+  ok    tr(A^3) on that basis is 12, so the integral over SU(2) is 12 * 2 pi^2 = 24 pi^2 and cs = -deg/120   [tr(A^3) = 12, cs of degree 1 = -1/120]
+2  Lemma 7, |G|^2 over a vertex
+  ok    (d2 P12, -d1 P12) at the vertex (1, 0), relative to its mean over S^3, is 7/25   [mean 25/7, at the vertex 1]
+3  the zonal cubic
+  ok    f = c sum_i (v_i.n)^3 v_i', v_i the six vertex axes and v_i' their conjugates   [c = 1]
+  ok    each component is harmonic
+  ok    f(R3(g) n) = R4(g) f(n) identically, for g = S and g = T
+  ok    the system in (x^2, y^2, z^2) is nonsingular   [determinant 160 + 80*sqrt(5)]
+  ok    the seven points map to the positive third axis, each with positive Jacobian determinant, so deg f = 7   [determinants [432 + 216*sqrt(5), 27648 + 13824*sqrt(5), 47520*sqrt(5) + 108000]]
+4  the hexagon
+  ok    the word TSSTTSSTT is the half-turn about b, and S turns by 2 pi/3 about a
+  ok    at the frame (b, c, a) the hexagon profile Re f(b + ic) vanishes   [f(b + ic) = 8*I*(sqrt(15) + 5*sqrt(3))/9 (1, 1, 1)]
+  ok    at the frame turned by pi/6 about a, where the other D3 lines up, the profile does not vanish
+  ok    the derivatives along a, b and c are nonzero, |D_a|^2 / |D_b|^2 = 16, and the derivative is invertible   [squared sizes [640*sqrt(5) + 1920, (2*sqrt(5) + 10)**2, (2*sqrt(5) + 10)**2], determinant 2560*sqrt(5) + 6400]
+  ok    UB's entries as a cross-check: |f|^2 on a three-fold axis 16 phi^2/9, mean 48 phi^2/7, weight-0 entry 1/9   [8*sqrt(5)/9 + 8/3, 24*sqrt(5)/7 + 72/7, 1/9]
+arms
+  arm caught  two basis vectors of the boundary sphere exchanged: tr(A^3) is -12
+  arm caught  Klein's form with 11 replaced by 10: the vertex ratio is not 7/25
+  arm caught  f with 3 phi^2 replaced by 3 phi: not equivariant
+  arm caught  the frame turned by pi/2, (c, -b, a): Re f does not vanish there
+all checks hold; all four arms caught

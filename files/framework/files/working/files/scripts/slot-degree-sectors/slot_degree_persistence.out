@@ -1,0 +1,20 @@
+ok   the class sizes sum to 120
+ok   R1 occurs at levels 1, 11 and 13 first, once each, and never at an even level: {1: 1, 11: 1, 13: 1, 19: 1, 21: 1, 23: 1, 25: 1, 29: 1}
+ok   the multiplicities are nonnegative integers and at most (k+1)/2
+ok   K^2: the numerical sum to level 200000, and the tail bound: sum 1.362487, tail at most 1.5e-05, K = 1.167263
+ok   the lowest level alone gives 2/(9V) of it: 1.350949
+ok   2I: 120 unit quaternions
+ok   one intertwiner Sym^1 -> Q and one Sym^11 -> Q
+ok   F1 has constant norm (rigid slot); scaled to |F1| = 1, so ||F1||^2 = V
+ok   F1 and G are orthogonal in L^2 (different levels)
+ok   G: estimated least norm on S^3 (sampled, then refined): mu = 0.529150, max 1.175886
+ok   ||phi||_inf <= K ||L phi|| on five random sections of levels 1, 11 and 13 and one of level 1 (sampled sup): largest ratio 0.7041
+ok   at T* = pi/(2 w1): cos(w1 T*) = 0 and |sin(w11 T*)| close to 1: s = -0.988677
+ok   beta = 0: a positive a_*: B = 58.0104, margin 0.523158, a_* = 3.662e-04
+ok   beta = half of |s| mu w1: a positive a_*, and the charge a^2 beta V is nonzero: beta = 0.453069, a_* = 2.589e-04, charge at a = a_*/2: 1.249e-09
+ok   the free solution at T*: least norm at least the margin, on the quadrature points
+arm  a level-1 frequency w1 = 3 in place of sqrt 3: the level-1 part survives at T*: caught, as it must be
+arm  beta past |s| mu w1: no margin, no a_*: caught, as it must be
+arm  R1's level 9 in place of 11: no intertwiner: caught, as it must be
+arm  K/2 in place of K: F1 alone breaks the bound: caught, as it must be
+all checks hold; all four arms caught
