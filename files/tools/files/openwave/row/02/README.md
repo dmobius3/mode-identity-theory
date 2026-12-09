@@ -18,11 +18,15 @@ a localized state the dynamics selects, set to 511 keV by one anchor; validated 
 
 ## Game Plan
 
-**Gap:** *to be written*
-**Depends on:** *to be written*
-**Route:** *to be written*
-**Next step:** *to be written*
-**Fails if:** *to be written*
+**Gap:** m_e is an input. The mass formula assigns the electron's entry, and no MIT dynamics selects a state at that energy. The frozen slot action is classical, establishes no localized particle state and fixes no absolute energy.
+
+**Depends on:** a physical normalization of the slot energy, which [the Slot Action](/files/framework/files/working/files/slot-action.md) leaves to "a separately motivated value" (§IV item 8); a field process that selects a localized state on the electron's slot; the arena and a native observable (row 30) for anything in-platform; a derivation of the McKay elevator ([Mass Spectrum](/files/spectrum/files/mass-spectrum.md) §II.3), "a structural rule the geometry carries, not yet derived".
+
+**Route:** none in MIT's present content. Analytically, the muon is a second quantity the anchor fixes. With m_e as the anchor it comes out about 4% low, and the formula carries no error budget to score that against. Cycle 7's mass route to R is the same miss, amplified.
+
+**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-08.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+
+**Fails if:** the proposed state is put in by hand rather than selected by the dynamics, needs a second measured scale besides the one anchor and the constants ħ, c and G, or its second quantity misses measurement by more than an error budget stated beforehand.
 
 ## Tasks
 
@@ -33,7 +37,7 @@ a localized state the dynamics selects, set to 511 keV by one anchor; validated 
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-08.md`](files/recon_2026-12-08.md) is the row's recon, and [`threads.md`](files/threads.md) lists what it left open. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 
