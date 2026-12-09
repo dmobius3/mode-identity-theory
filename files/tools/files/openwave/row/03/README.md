@@ -18,7 +18,7 @@ self-starting frequency-rigid internal oscillation at ω = mc²/ℏ
 
 ## Game Plan
 
-**Gap:** MIT establishes no localized particle state, so it has no internal clock. The Waltz clock is cosmological. The slot fields' standing waves rotate in phase from the curvature scale up, with a conserved charge the data set and a frequency that rises with amplitude.
+**Gap:** MIT puts forward no state as the electron, so it has no particle clock. The Waltz clock is cosmological. The slot fields' standing waves rotate in phase from the curvature scale up, with a conserved charge the data set and a frequency that rises with amplitude.
 
 **Depends on:** row 2's open pieces, a physical normalization of the slot energy and a localized state on the electron's slot ([row 2](/files/tools/files/openwave/row/02/)); a physical relation between the conserved charge, the frequency and a particle's rest energy, for which quantization is one route; the arena (row 30) for anything in-platform.
 

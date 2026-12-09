@@ -23,7 +23,7 @@ All seven rows are 🚧 and stay there. MIT's physical theory "leaves Einstein's
 
 ## What Every Row Waits On
 
-- **A particle state.** Rows 5, 6 and 7 name row 4's, a state MIT puts forward with a reason; rows 2 and 3 ask for a localized state on the electron's slot. Row 4's thread 3 asks whether MIT's particle is a state at all, or a slot.
+- **A particle state.** Rows 5, 6 and 7 name row 4's, a state MIT puts forward with a reason; row 2's test asks for a localized state on the electron's slot, and row 3 takes it from row 2. Row 4's thread 3 asks whether MIT's particle is a state at all, or a slot. [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/dd340b3358c1dfdb8e70fbc619e6b11c27617421/MODELS.md#simplest-test-per-criterion) now reads that where a test names a mechanism or a route, "neither is required" (from [#783](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690)), so whether "localized" is route or reading is settled at review.
 - **A scale.** The frozen action is classical, with no ħ: "Quantization is a separate choice" ([Slot Action](/files/framework/files/working/files/slot-action.md) §IV item 10). Row 2 needs a scale to reach 511 keV, where one quantum of $`R_7`$'s lowest level would carry about $`6 \times 10^{-33}`$ eV at $`R_\Lambda`$; row 3 to turn a frequency into a rest energy; row 6 to normalize J.
 - **The arena** (row 30), for anything in-platform.
 
@@ -53,10 +53,11 @@ The lowest level carries charges outside the ball too (UA, UB). In every rigid s
 - Row 1 pointed rows 7 and 8 to the Slot Degree Sectors' Proposition 4. Row 7's threads read it now: it doesn't move row 7.
 - The Slot Relation's guard on R3 said no source assigning the Chern-Simons values was located. A dated note in its §VIII points to the η-gatekeeper's citation and the Slot Degree Sectors' Proposition 9 (row 1's outside item).
 - Row 4's thread 1 named "Theorem A's compactness argument, unchecked". Its threads now carry thread 4's finding above, that the argument doesn't carry over beyond the ball as it stands.
+- After [#783](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690), with row 8: row 3's Gap says MIT "puts forward no state as the electron", and What Every Row Waits On and Left As They Are give row 3's localized state as taken from row 2, with route or reading settled at review.
 
 ## Left As They Are
 
-- Rows 2 and 3 ask for a localized state, rows 4 to 7 for a state MIT puts forward. Row 2's test says "localized", and row 3 follows M5's ⚠️, which rests on a localized state; row 4 found that its own test asks for persistence, not compactness.
+- Rows 2 and 3 ask for a localized state, rows 4 to 7 for a state MIT puts forward. Row 2's test says "localized"; row 3 takes it from row 2, and M5's ⚠️ on row 3 rests on a localized state; row 4 found that its own test asks for persistence, not compactness.
 - The outside items: row 2's for row 11, row 3's on the test's frequency, row 4's on M8.2's rung, and row 1's for row 12 and its Proposition 5 for row 8.
 - Prior art for the Slot Degree Sectors' Proposition 9 (UA): Helle's Lemma B.14 (arXiv:2203.09471, p. 90) gives $`\mathrm{cs}(\alpha) = \deg(g)/\lvert\Gamma\rvert \bmod \mathbb{Z}`$ for a Γ-equivariant map $`g`$, with Γ acting on $`S^3`$ on the right; Proposition 9 states it as $`cs \equiv -\deg u/120`$ in MIT's convention. MIT's proof stands as an independent derivation; the citation waits for the note's next edit, and [row 1's threads](/files/tools/files/openwave/row/01/files/threads.md) keep it.
 

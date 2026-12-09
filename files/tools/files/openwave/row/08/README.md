@@ -18,11 +18,15 @@ pair annihilation to radiation; follow-on: positronium 2γ/3γ
 
 ## Game Plan
 
-**Gap:** *to be written*
-**Depends on:** *to be written*
-**Route:** *to be written*
-**Next step:** *to be written*
-**Fails if:** *to be written*
+**Gap:** MIT carries antiparticles over from the Standard Model. The frozen slot action has an exact charge conjugation in every slot, a symmetry of the declared field, so each slot carries both signs of its charge, $`R_7`$ included. But it has no particle state to pair, no electromagnetic field and no coupling between slots. On a real slot's lowest level, $`R_7`$'s included, pair-like data built from a ground state and its conjugate stay among the real fields at charge zero and keep their energy there; on the rigid quaternionic slots the same data are one ground-state solution turned by the [Slot Action](/files/framework/files/working/files/slot-action.md)'s §IX Sp(1), not two particle states.
+
+**Depends on:** a particle state ([row 4](/files/tools/files/openwave/row/04/)) and its conjugate, put forward as electron and positron. Something to annihilate into: an electromagnetic field, which the frozen action lacks ([row 5](/files/tools/files/openwave/row/05/)), or a reason the slot's own higher levels count as radiation on a closed space. The arena (row 30) for anything in-platform.
+
+**Route:** none in MIT's present content.
+
+**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-09.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+
+**Fails if:** the annihilation or its products are imposed rather than returned by the dynamics (a radiation field or a coupling added only so the pair can annihilate); or charge and energy aren't accounted for. A seeded pair is allowed: M5's ✅ has "charges exactly ±1 at seed" (UA). So is radiation left unidentified, as a caveat: M5's ✅ carries "the outgoing radiation is not identified". An annihilation that needs assists the dynamics doesn't supply holds the row at ⚠️ at best, as M4's cell does (UB).
 
 ## Tasks
 
@@ -33,7 +37,7 @@ pair annihilation to radiation; follow-on: positronium 2γ/3γ
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-09.md`](files/recon_2026-12-09.md) is the row's recon, and [`threads.md`](files/threads.md) lists what it left open. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 

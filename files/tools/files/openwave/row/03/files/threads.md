@@ -15,6 +15,10 @@ The threads row 3's [recon of 2026-12-08](recon_2026-12-08.md) left open, each w
 4. **What measures the phase?** A single rotation is invisible: on a standing wave "the energy density and the whole stress tensor are time-independent, which a real oscillating field's are not" (Slot Action §V). At small amplitude a field mixing both senses, $`\psi = (a\,e^{i\omega T} + b\,e^{-i\omega T})\varphi`$, has charge $`(\omega/c^2)(\lvert a\rvert^2 - \lvert b\rvert^2)\lVert\varphi\rVert^2`$ and a density $`\lvert\psi\rvert^2`$ that beats at $`2\omega`$, with amplitude $`2\lvert ab\rvert\lvert\varphi\rvert^2`$. The observable oscillation is that beat, at twice the rotation frequency: the structure of Dirac's Zitterbewegung at $`2mc^2/\hbar`$, the beat between positive- and negative-frequency parts. Whether a nonlinear solution keeps the beat is open.
 5. **The exponent.** `gate:clock-exponent-derivation`, open; the Tick Lemma's conditional route. Tracked by MIT already; listed so the row's threads point to it.
 
+## From Other Rows
+
+- **The beat on the lowest level (row 8).** Thread 4 left open whether a nonlinear solution keeps the beat. [Row 8's recon](/files/tools/files/openwave/row/08/files/recon_2026-12-09.md) (Finding 3) answers it on the lowest level of a rigid slot, $`R_7`$ included. There the field equation closes exactly, and the density $`q = \lvert w\rvert^2`$ obeys $`q'' = 4c^2 e - 4c^2\lambda_0\,q - 3c^2 g_4\,q^2`$, closed in q with a convex potential, so every nonconstant density is periodic (UA, in row 8's review). Both senses on one profile keep the density uniform in space and beat at a frequency that tends to $`2\sqrt{\lambda_0}\,c`$ as the amplitude falls. Off the lowest level, and what would measure the beat, thread 4 stands as filed.
+
 ## Outside this row
 
 - **The test's frequency.** Zitterbewegung of a free Dirac particle, in its rest frame, runs at $`2mc^2/\hbar`$; OpenWave's registered criterion asks for the de Broglie frequency $`mc^2/\hbar`$. This recon follows the registered criterion without identifying the two; thread 4 shows where the factor of 2 would come from.
