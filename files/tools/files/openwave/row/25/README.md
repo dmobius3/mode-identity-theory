@@ -18,11 +18,29 @@ n → p + e + ν̄, parity-violating (needs a neutron)
 
 ## Game Plan
 
-**Gap:** *to be written*
-**Depends on:** *to be written*
-**Route:** *to be written*
-**Next step:** *to be written*
-**Fails if:** *to be written*
+**Gap:** MIT retains the neutron from the Standard Model, derives no beta decay, and puts forward no nucleon state, so there's no neutron to decay. Its weak content is a coupling value, its left-handedness a reading of the gate's T₃, and its arena's chirality a theorem it leaves untied to the weak force (UB). The frozen slot action couples no two slots, and its fields are spacetime scalars.
+
+**Depends on:** these pieces.
+
+- A neutron and a proton the process returns ([row 13](/files/tools/files/openwave/row/13/)); at quark level d → u, with the up quark unplaced ([row 12](/files/tools/files/openwave/row/12/)).
+- An electron ([row 2](/files/tools/files/openwave/row/02/), [row 4](/files/tools/files/openwave/row/04/)) and an antineutrino ([row 9](/files/tools/files/openwave/row/09/)).
+- A native transition between them, as for row 24 ([row 9's thread 2](/files/tools/files/openwave/row/09/files/threads.md)).
+- Structure beyond the momenta that tells left from right, such as a spin ([row 6](/files/tools/files/openwave/row/06/), [row 7](/files/tools/files/openwave/row/07/)) or the arena's handedness ([thread 1](files/threads.md)), and a measured asymmetry in it (UA).
+- Time evolution that qualifies in-platform, and the arena ([row 30](/files/tools/files/openwave/row/30/)).
+
+**Route:** none in MIT's present content.
+
+**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](/files/tools/files/openwave/row/24/files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+
+**Fails if:** any of these.
+
+- The neutron is assigned rather than returned.
+- Parity violation is written into the law, as a left-handed coupling put in by hand.
+- The arena's chirality is read as the decay's parity violation, with no asymmetry measured on the decays.
+- A parity-odd observable is built and read as violation, with no asymmetry measured in it (UA).
+- The axial ratio or the lifetime is taken from its measured value, as M10's 1.2753 "became an input".
+
+A conversion the process returns, with a measured parity asymmetry and a piece such as the axial ratio still supplied beside it, could earn ⚠️ by the ruling's reading 3.
 
 ## Tasks
 
@@ -33,7 +51,7 @@ n → p + e + ν̄, parity-violating (needs a neutron)
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. This row's recon is the one rows 24 and 25 share, [`recon_2026-12-11.md`](/files/tools/files/openwave/row/24/files/recon_2026-12-11.md) in row 24's files, and [`threads.md`](files/threads.md) lists what it left open for this row. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 

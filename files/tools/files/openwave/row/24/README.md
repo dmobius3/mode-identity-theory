@@ -18,11 +18,28 @@
 
 ## Game Plan
 
-**Gap:** *to be written*
-**Depends on:** *to be written*
-**Route:** *to be written*
-**Next step:** *to be written*
-**Fails if:** *to be written*
+**Gap:** MIT retains the muon from the Standard Model and derives no decay of it. Its own weak content is a coupling value with no weak scale, its muon is a mass entry, and the frozen slot action has no term coupling two slots, so nothing on the muon's slot can pass to the electron's.
+
+**Depends on:** these pieces.
+
+- A muon-like and an electron-like state the process returns ([row 2](/files/tools/files/openwave/row/02/), [row 4](/files/tools/files/openwave/row/04/), [row 11](/files/tools/files/openwave/row/11/)).
+- A neutral state for the ejecta ([row 9](/files/tools/files/openwave/row/09/)).
+- A native transition between them, possibly through a term coupling two slots, with vacuum dependence where needed, both of which the slot action's §VIII names ([row 9's thread 2](/files/tools/files/openwave/row/09/files/threads.md); UA, UB).
+- Time evolution that qualifies in-platform, which M8's time arm didn't (M8.20), and the arena ([row 30](/files/tools/files/openwave/row/30/)).
+- For the rate, a weak scale ([thread 1](files/threads.md)).
+
+**Route:** none in MIT's present content.
+
+**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+
+**Fails if:** any of these.
+
+- The decay or its products are written into the law: "a declared source all the same".
+- The end states are read as the electron and neutrinos because MIT seats them there, not because the process returns them.
+- The Standard Model's charged current is applied from outside and read as returned.
+- The rate comes from a G_F set by the muon's lifetime, as M10's was: "G_F is supplied with muon-lifetime ancestry".
+
+A relaxation the process returns, with the energy accounted for and the rate open, could earn ⚠️, with M5's ⚠️ as the precedent.
 
 ## Tasks
 
@@ -33,7 +50,7 @@
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-11.md`](files/recon_2026-12-11.md) is the recon rows 24 and 25 share, and [`threads.md`](files/threads.md) lists what it left open for this row and what both rows take from other rows. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 

@@ -21,7 +21,7 @@ The threads row 10's [recon of 2026-12-09](recon_2026-12-09.md) left open, each 
 
 - **For row 9.** Thread 1's vacuum pattern bears on row 9's thread 1, the third neutrino's mass address.
 - **For row 11.** The charged leptons sit one per vacuum in mass order (e triv, μ std, τ gal), the quarks don't (d gal, t triv), and the framework says which vacuum carries which generation is open (UB). Row 11 read it on 2026-12-09, in Finding 1 of its [recon](/files/tools/files/openwave/row/11/files/recon_2026-12-09.md): the pattern comes from sector-first and nearest-compatible assignments, not a generation-selection rule.
-- **For rows 24 and 25.** A flavour basis needs the weak current (thread 3).
+- **For rows 24 and 25.** A flavour basis needs the weak current (thread 3). Rows 24 and 25 read it on 2026-12-11, in Finding 6 of their [recon](/files/tools/files/openwave/row/24/files/recon_2026-12-11.md).
 
 ---
 
