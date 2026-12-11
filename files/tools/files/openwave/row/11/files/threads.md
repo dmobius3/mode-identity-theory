@@ -5,7 +5,7 @@
 
 # Row 11: Threads
 
-The threads row 11's [recon of 2026-12-09](recon_2026-12-09.md) left open, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads.
+The threads row 11's [recon of 2026-12-09](recon_2026-12-09.md) left open, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-11](/files/tools/files/openwave/row/particle-full-spectrum.md) does for rows 8 to 19.
 
 ## Open
 
@@ -14,7 +14,7 @@ The threads row 11's [recon of 2026-12-09](recon_2026-12-09.md) left open, each 
    - Stage 1 gives $`T_3 = -1/2`$ "exactly at the integer-spin seats".
    - Stage 2 does so at a half-integer seat carrying the (13, 17) pair ($`R_2, R_6, R_8`$) in a nontrivial vacuum, when $`\rho \otimes \sigma`$ has Galois-nonfixed content.
 
-   Applied at all 24 addresses, it reproduces the eleven featured values. It gives $`T_3 = -1/2`$ with a colour-singlet channel at 17: every entry of $`R_3, R_4, R_5`$ and $`R_7`$, $`R_6`$ and $`R_8`$ in the nontrivial vacua, and $`(R_2, \text{gal})`$ (UB). So nothing in the formula's quantum numbers returns *exactly 3*. What would cut 17 to three: masses, sectors, or a rule MIT hasn't stated? Counting compatible addresses isn't selecting states, and a count above three doesn't rule out a further native selection (UA). Start: §IV.4, with $`j_\text{first}`$ from §II.4.
+   Applied at all 24 addresses, it reproduces the eleven featured values. It gives $`T_3 = -1/2`$ with a colour-singlet channel at 17: every entry of $`R_3, R_4, R_5`$ and $`R_7`$, $`R_6`$ and $`R_8`$ in the nontrivial vacua, and $`(R_2, \text{gal})`$ (UB). So nothing in the formula's quantum numbers returns *exactly 3*. What would cut 17 to three: masses, sectors, or a rule MIT hasn't stated? Counting compatible addresses isn't selecting states, and a count above three doesn't rule out a further native selection (UA). MIT's [null test](/files/framework/files/working/files/mass-null-test.md) notes that its colour test adds nothing on the fermions it scores, and its frozen map, [`mass-null-slotmap.csv`](/files/framework/files/working/files/scripts/mass-null-slotmap.csv), holds all 24 and agrees with this count. The [section read](/files/tools/files/openwave/row/particle-full-spectrum.md#common-threads) counts all four kinds from it: each of the 17 also admits a down quark, and the 7 addresses at $`T_3 = +1/2`$ each admit an up quark, five of them a neutrino too (its thread 2). Start: §IV.4, with $`j_\text{first}`$ from §II.4.
 3. **The electron–muon pair and R.** μ/e's 4% shortfall and the mass route's 13× miss in Λ are one number (Finding 2 of the [recon](recon_2026-12-09.md)). Shared with [row 28](/files/tools/files/openwave/row/28/) (Λ), where R's two routes disagree.
 4. **Right-handed partners.** The Mass Spectrum leaves them open: "each charged-fermion mass placed at an address presumes a right-handed partner the addresses do not supply". Not a requirement of row 11's reading, so not in Depends on (UA). Shared with [row 12](/files/tools/files/openwave/row/12/) (quarks).
 

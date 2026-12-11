@@ -5,7 +5,7 @@
 
 # Row 15: Threads
 
-The thread that the [recon of 2026-12-11](/files/tools/files/openwave/row/13/files/recon_2026-12-11.md), shared by rows 13 to 15 and kept in row 13's files, left open for this row, with where it starts. It isn't worked here. It is kept to be taken up later and read against the other rows' threads.
+The thread that the [recon of 2026-12-11](/files/tools/files/openwave/row/13/files/recon_2026-12-11.md), shared by rows 13 to 15 and kept in row 13's files, left open for this row, with where it starts. It isn't worked here. It is kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-11](/files/tools/files/openwave/row/particle-full-spectrum.md) does for rows 8 to 19.
 
 ## Open
 

@@ -24,6 +24,7 @@ binding curve, levels, halo-nuclei lifetimes
 
 - Row 13's states, and something in MIT's process binding them, as for row 16. The deuteron is a benchmark, not a prerequisite (UA).
 - For the lifetimes, time evolution and weak decays in both directions that its process returns: β⁻ as in [row 25](/files/tools/files/openwave/row/25/), which is n → p, and β⁺ as well. ¹¹Li decays β⁻; ⁸B and ¹⁷Ne decay β⁺ (UA, UB).
+- A physical energy normalization, as for [row 16](/files/tools/files/openwave/row/16/): the slot action sets g₄ = 1, and the binding curve and levels need absolute energies (UB).
 - The arena ([row 30](/files/tools/files/openwave/row/30/)), for anything in-platform.
 
 **Route:** none in MIT's present content.
@@ -46,7 +47,7 @@ The row is `both`, so a static result on the binding curve and levels can earn i
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. This row's recon is the one rows 16 and 17 share, [`recon_2026-12-11.md`](/files/tools/files/openwave/row/16/files/recon_2026-12-11.md) in row 16's files. It left no thread for this row. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. This row's recon is the one rows 16 and 17 share, [`recon_2026-12-11.md`](/files/tools/files/openwave/row/16/files/recon_2026-12-11.md) in row 16's files. It left no thread for this row. The section's rows are read together in [Particle: Full Spectrum](/files/tools/files/openwave/row/particle-full-spectrum.md). A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 

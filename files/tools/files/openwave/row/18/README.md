@@ -34,7 +34,7 @@
 
 **Fails if:** any of these.
 
-- The pion- or kaon-assigned state is an address assignment or a calibration, not a state the process selects: M8.3's entries are single modes whose identity is a declared input, and M10's kaon is a calibration input. M8.3's entries near the pion and kaon are recorded in the recon so they aren't taken for content.
+- The pion- or kaon-assigned state is an address assignment or a calibration, not a state the process selects: M8.3's entries are single modes, and naming one the pion or the kaon, unless the process selects a state there, would be a declared input; M10's kaon is a calibration input. M8.3's entries near the pion and kaon are recorded in the recon so they aren't taken for content.
 - The returned masses or quantum numbers miss the measured ones beyond tolerances registered before the run.
 - The Λ⁰-assigned state doesn't lie above p + π⁻, or the process returns no nonzero amplitude for the decay (UA), as in M10's "no decay amplitude is computed".
 
@@ -49,7 +49,7 @@ A value supplied beside a state the process does return is `MODELS.md`'s ⚠️ 
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-11.md`](files/recon_2026-12-11.md) is this row's recon. It left no thread for this row. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-11.md`](files/recon_2026-12-11.md) is this row's recon. It left no thread for this row. The section's rows are read together in [Particle: Full Spectrum](/files/tools/files/openwave/row/particle-full-spectrum.md). A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 

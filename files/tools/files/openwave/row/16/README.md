@@ -49,7 +49,7 @@ A value supplied beside a state the process does return is `MODELS.md`'s ⚠️ 
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-11.md`](files/recon_2026-12-11.md) is the recon of rows 16 and 17. It left no thread for either row. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-11.md`](files/recon_2026-12-11.md) is the recon of rows 16 and 17. It left no thread for either row. The section's rows are read together in [Particle: Full Spectrum](/files/tools/files/openwave/row/particle-full-spectrum.md). A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 

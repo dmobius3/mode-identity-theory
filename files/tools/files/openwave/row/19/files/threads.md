@@ -5,7 +5,7 @@
 
 # Row 19: Threads
 
-The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads.
+The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-11](/files/tools/files/openwave/row/particle-full-spectrum.md) does for rows 8 to 19.
 
 ## Open
 
@@ -19,7 +19,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
    The coherence-scale mechanism was one attempt, and it lost its test. Between halos, MIT reads the kSZ data to "favor a source bound to the halos over a deep-MOND response extended between them".
 
    Start: the [stress-tensor bridge](/files/framework/files/working/files/stress-tensor-bridge.md)'s seventh consumer; [The Waltz](/files/spectrum/files/the-waltz.md#iv-dark-matter-and-dark-energy-as-geometry) §IV and its Bullet Cluster paragraph; [Early Galaxies](/files/cosmos/files/early-galaxies.md) §II and §III; the [SPARC page](/files/framework/files/working/files/sparc-phase-field.md)'s notes of 2026-09-25, 2026-10-03 and 2026-10-26; and the [claim ledger](/files/framework/files/working/files/claim-ledger.md)'s open selection rule for the wells. (One thread after the review: UB.)
-2. **The dead-zone entries as states.** Six ladder entries run from 0.53 eV to 2.8 keV. MIT: "If physical, they are candidates for sterile neutrino or warm dark matter searches in the eV-keV window." As addresses, their physical realization is open (UA). MIT states what a physical one would need: "Physical states at these masses require extremely suppressed non-gravitational couplings." (UB) A state the process selects at one of them, massive, neutral and stable, would be the first clause's, though MIT's own reading of dark matter needs no particle. Start: the [Mass Spectrum](/files/spectrum/files/mass-spectrum.md) §V, and [row 4](/files/tools/files/openwave/row/04/)'s stability.
+2. **The dead-zone entries as states.** Six ladder entries run from 0.53 eV to 2.8 keV. MIT: "If physical, they are candidates for sterile neutrino or warm dark matter searches in the eV-keV window." As addresses, their physical realization is open (UA). MIT states what a physical one would need: "Physical states at these masses require extremely suppressed non-gravitational couplings." (UB) A state the process selects at one of them, massive, neutral and stable, would be the first clause's, though MIT's own reading of dark matter needs no particle. Read by MIT's own gate, five of the six are $`T_3 = -1/2`$ entries, charged with $`Y`$ adopted, and rank 8 ($`R_6`$, triv) is the one that could be neutral. The gate assigns no weak singlet, which a sterile neutrino is (the [section read](/files/tools/files/openwave/row/particle-full-spectrum.md#common-threads), thread 2). Start: the [Mass Spectrum](/files/spectrum/files/mass-spectrum.md) §V, and [row 4](/files/tools/files/openwave/row/04/)'s stability.
 
 ## From Other Rows
 

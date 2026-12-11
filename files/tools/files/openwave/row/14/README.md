@@ -46,7 +46,7 @@ Which density the test means is for the maintainer before this row is registered
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. This row's recon is the one rows 13 to 15 share, [`recon_2026-12-11.md`](/files/tools/files/openwave/row/13/files/recon_2026-12-11.md) in row 13's files. It left no thread for this row. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. This row's recon is the one rows 13 to 15 share, [`recon_2026-12-11.md`](/files/tools/files/openwave/row/13/files/recon_2026-12-11.md) in row 13's files. It left no thread for this row. The section's rows are read together in [Particle: Full Spectrum](/files/tools/files/openwave/row/particle-full-spectrum.md). A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 
