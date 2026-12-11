@@ -28,7 +28,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
 
 ## Outside this row
 
-- **For [row 23](/files/tools/files/openwave/row/23/):** α_s is placed at $`M_Z`$, and its running is open on the [Fine Structure](/files/spectrum/files/fine-structure.md#v-the-gauge-ladder) page. The Cornell potential's Coulomb term carries α_s at a scale. Deriving the running wouldn't alone fix its absolute scale, which still needs a boundary condition or an independent normalization (UA).
+- **For [row 23](/files/tools/files/openwave/row/23/):** α_s is placed at $`M_Z`$, and its running is open on the [Fine Structure](/files/spectrum/files/fine-structure.md#v-the-gauge-ladder) page. The Cornell potential's Coulomb term carries α_s at a scale. Deriving the running wouldn't alone fix its absolute scale, which still needs a boundary condition or an independent normalization (UA). Row 23 read it on 2026-12-11, in Finding 1 and thread 1 of its [recon](/files/tools/files/openwave/row/23/files/recon_2026-12-11.md).
 - **For rows [13](/files/tools/files/openwave/row/13/) and [16](/files/tools/files/openwave/row/16/) to [18](/files/tools/files/openwave/row/18/):** a confining interaction could contribute to their construction, though confinement doesn't by itself give nuclear binding (UA). There is none, so their Depends on stays as it is.
 
 ---

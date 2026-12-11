@@ -18,11 +18,29 @@ coupling varies with scale (onset at the core radius)
 
 ## Game Plan
 
-**Gap:** *to be written*
-**Depends on:** *to be written*
-**Route:** *to be written*
-**Next step:** *to be written*
-**Fails if:** *to be written*
+**Gap:** MIT's couplings are formula values at fixed scales, and MIT calls its α formula no theory of running. Conventional running stays an external prescription, and deriving a scale-dependent hierarchy is open; a common one couldn't give α and α_s opposite running ([thread 1](files/threads.md)). The frozen slot action is classical, with its one coupling scaled out, no field between charges, and no established particle state with a core.
+
+**Depends on:** these pieces.
+
+- An interaction the process returns: a field a charge sources ([row 20](/files/tools/files/openwave/row/20/)), or one between colour charges ([row 22](/files/tools/files/openwave/row/22/)).
+- A scale to vary it over: a selected state with structure, such as a particle with a core ([row 4](/files/tools/files/openwave/row/04/)), or a probe energy.
+- A dictionary from what varies to a physical coupling, which is M5's open piece.
+- Quantization, if the variation is to be the loop running the Standard Model has, since the slot action's scope is classical. Quantized, the slot action's own g₄ would run (thread 3; UB).
+- The arena ([row 30](/files/tools/files/openwave/row/30/)), for anything in-platform.
+
+**Route:** None in MIT's present content. MIT names the step, "deriving a scale-dependent effective hierarchy from MIT", and leaves it open ([thread 1](files/threads.md)).
+
+**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+
+**Fails if:** any of these.
+
+- The variation is written into the law, as M4's onset factor is: "a declared source all the same".
+- Conventional running is applied from outside and read as returned.
+- The formula's dependence on $`\Omega_\Lambda`$, or its Planck-floor limit, is read as running.
+- Each coupling's reading scale is chosen to land its datum and then read as a result.
+- A coefficient is chosen because it shows the variation, as M10's was "selected as the first of five tested values that shows the onset" (UB).
+
+A classical form factor the process returns around a selected state, with the dictionary to a coupling open, could earn ⚠️, with M5's ⚠️ as the precedent (UA).
 
 ## Tasks
 
@@ -33,7 +51,7 @@ coupling varies with scale (onset at the core radius)
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-11.md`](files/recon_2026-12-11.md) is this row's recon, and [`threads.md`](files/threads.md) lists what it left open for this row. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 

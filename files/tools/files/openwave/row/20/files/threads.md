@@ -28,7 +28,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
 
 - **For [row 21](/files/tools/files/openwave/row/21/):** "+ Coulomb = EM" builds on this row. A field that the charge sources would need its own dynamics to be covariant, and that's row 21's. Row 21 read it on 2026-12-11, in its [recon](/files/tools/files/openwave/row/21/files/recon_2026-12-11.md): with no such field in MIT, that half of its name has nothing to make covariant, and it is recorded, not read as a clause.
 - **For rows 21 and [24](/files/tools/files/openwave/row/24/) to [25](/files/tools/files/openwave/row/25/):** the centralizer note in thread 1. At MIT's two nontrivial vacua no U(1) inside SU(2) commutes with the holonomy (UA).
-- **For [row 23](/files/tools/files/openwave/row/23/):** "The α row is a $`q^2 = 0`$ statement". Running is open on the Fine Structure page (§VI), and it is row 23's.
+- **For [row 23](/files/tools/files/openwave/row/23/):** "The α row is a $`q^2 = 0`$ statement". Running is open on the Fine Structure page (§VI), and it is row 23's. Row 23 read it on 2026-12-11, in Findings 1 and 4 of its [recon](/files/tools/files/openwave/row/23/files/recon_2026-12-11.md).
 - **For [row 28](/files/tools/files/openwave/row/28/):** the α route's non-circular content is the conditional Λ_ref about 23% below Λ_obs. That is row 28's, through the R problem.
 - **For [row 29](/files/tools/files/openwave/row/29/):** the photon, which MIT names as a carrier. The [Yang-Mills](/files/spectrum/files/yang-mills.md) page's linearized equation, $`\partial_t^2 a + \Delta_{\mathrm{Hodge}} a = 0`$ on coexact modes, is the nearest MIT content for transverse waves, though it isn't identified with electromagnetism (UB).
 

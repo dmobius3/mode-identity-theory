@@ -1,0 +1,38 @@
+<a id="top"></a>
+| **[`<back`](/files/tools/files/openwave/row/23/)** | **[`main`](https://github.com/dmobius3/mode-identity-theory/tree/main/)** | **[`framework`](/files/framework/)** | **[`bedrock`](/files/framework/files/bedrock/)** | **[`dynamics`](/files/framework/files/dynamics/)** | **[`working`](/files/framework/files/working/)** | **[`cosmos`](/files/cosmos/)** | **[`spectrum`](/files/spectrum/)** | **[`tools`](/files/tools/)** | **[🌊](/files/tools/files/openwave/)** |
+
+---
+
+# Row 23: Threads
+
+The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads, as a section read will do for rows 20 to 28 when the Forces section is done.
+
+## Open
+
+1. **A scale-dependent hierarchy.** MIT's own open step: "deriving a scale-dependent effective hierarchy from MIT". Its couplings sit at one grid step of $`\Omega_\Lambda`$, and the Planck-floor limit sends them to order unity. Open questions:
+   - What would make the hierarchy a coupling sees depend on the scale it is probed at, rather than on the arena's boundary? The page itself rules out "that $`\Omega_\Lambda`$ varies locally with scattering energy".
+   - A common hierarchy can't give opposite running (derived here, UA). With the wells, grids and exponents fixed, α = AΩ^(−1/60), α_s = BΩ^(−1/120) and α_W = DΩ^(−1/120). Put any common scale-dependent function in place of Ω, and α/α_s² = A/B² and α_s/α_W = B/D stay fixed, so d ln α/d ln μ = 2 d ln α_s/d ln μ. α and α_s would then run the same way, but measured α rises toward $`M_Z`$ while α_s falls, over the range where both are measured. So a scale-dependent hierarchy would need sector-dependent corrections or more structure. The same identity fixes α_s/α_W, so the two couplings MIT reads at $`M_Z`$ would fall at one logarithmic rate. With the Standard Model's one-loop coefficients, −19/6 for SU(2) and −7 for SU(3), d ln α_i/d ln μ = b_i α_i/2π gives −0.0170 for α_W and −0.131 for α_s at the page's observed values, nearly eight times apart (UB). What would the corrections be, without reopening the base-value ladder?
+   - [Row 22](/files/tools/files/openwave/row/22/)'s thread 2 asks where a hadronic scale would come from, and running by dimensional transmutation is one answer there. Deriving the running wouldn't alone fix its absolute scale, which still needs a boundary condition or an independent normalization (row 22, UA).
+
+   Start: the [Fine Structure](/files/spectrum/files/fine-structure.md#planck-floor-limit-and-scale-matching) page §VI, its Planck-floor limit and scale matching; the framework's [gauge ladder](/files/framework/#the-gauge-ladder) and its reference-scale paragraph; the [recon](recon_2026-12-11.md)'s Findings 1 to 3; [row 22's thread 2](/files/tools/files/openwave/row/22/files/threads.md).
+2. **One evaluation scale.** The three couplings are read at different scales, and the working index says "the framework must commit to one evaluation scale or derive running from MIT structure". The choice weighs on the cosmology: read at $`M_Z`$, α moves the α route's Λ by a factor of about 61. Open questions: which scale MIT's formula values belong at, chosen on grounds other than the comparison; how the ratio α_s/α_W, read at $`M_Z`$, sits with α read at q² = 0; and which renormalization scheme the values belong to, since the page notes that "substituting the on-shell mixing angle shifts the target by ≈3.5%" (UA). The ratio's reading scale matters at the percent level too: the page calls α_s/α_W "pure geometry", but at one loop it falls about 11% per e-fold of μ at $`M_Z`$, so the page's 1.8% between 3.426 and the observed 3.490 is the measured ratio's change between $`M_Z`$ and about 1.18 $`M_Z`$ (UB). Start: the [Fine Structure](/files/spectrum/files/fine-structure.md#the-scorecard) page §V's scorecard and §VI; [The R Problem](/files/framework/files/working/files/r-problem.md); the [working index](/files/framework/files/working/)'s Scale Consistency item; the [recon](recon_2026-12-11.md)'s Finding 4.
+3. **The slot action's own coupling, quantized.** The action is classical by adopted scope, with g₄ scaled to 1. Quantization "would make g₄ physical again", and in four dimensions a quartic coupling is dimensionless with a positive one-loop β-function under conventional perturbative quantization, so it would grow with the scale it is probed at, at least at weak coupling: the one-loop result says nothing about strong coupling (UB, UA). Open questions:
+   - Would that running, returned by a quantized process, meet *coupling varies with scale*, though it is a self-coupling of the slot field and not a force's coupling? And would quantization, "a separate choice", count as a piece supplied beside it?
+   - On S³/2I, how do R, the twisted sectors and ξ enter, given that the page already notes "renormalizability requires such a term"?
+   - The common coefficient wouldn't survive it (a conditional consequence, UA). The action takes "One complex field ψ_ρ for each ρ" and one quartic coefficient common to all slots. A slot of complex dimension d has 2d real components, and under conventional quantization the density quartic's one-loop β-function goes as (2d + 8)λ²/48π² in the normalization V = λ(φ²)²/4!. The slots' dimensions run from 1 to 6, so the factor runs from 10 on $`R_0`$ to 20 on $`R_8`$. Equal quartic couplings at one scale would generally stop being equal at another. That follows from quantizing, not from the frozen classical action. Would MIT need a reason the slots keep one coefficient?
+
+   Start: the [Slot Action](/files/framework/files/working/files/slot-action.md) §IV items 1, 4 and 6 to 10; the [Slot Relation](/files/framework/files/working/files/slot-relation.md#ii-the-slots)'s table of slots (§II); the [recon](recon_2026-12-11.md)'s Finding 5.
+
+## From Other Rows
+
+- **Row 20: α at q² = 0.** Its [item for row 23](/files/tools/files/openwave/row/20/files/threads.md): "The α row is a $`q^2 = 0`$ statement". Running is open on the Fine Structure page (§VI). Read in Findings 1 and 4 of the [recon](recon_2026-12-11.md). A pointer to this recon was added there on 2026-12-11.
+- **Row 22: α_s at $`M_Z`$.** Its [item for row 23](/files/tools/files/openwave/row/22/files/threads.md): α_s is placed at $`M_Z`$, with its running open, and the Cornell potential's Coulomb term carries α_s at a scale. Its thread 2 asks for a scale by dimensional transmutation. Read in Finding 1 and thread 1. A pointer was added there on 2026-12-11.
+- **Rows [4](/files/tools/files/openwave/row/04/) and [21](/files/tools/files/openwave/row/21/): a core.** No localized particle state, so no core radius for the named mechanism. Read in Finding 5.
+
+## Outside this row
+
+- **For [row 26](/files/tools/files/openwave/row/26/):** MIT's [spectrum index](/files/spectrum/): "Newton's constant stays measured". Row 26's test credits G's strength only from the model's own mechanism; a G that varies with scale would be this row's question for gravity, a further step beyond deriving its strength (UA).
+
+---
+
+| **[`<back`](/files/tools/files/openwave/row/23/)** | **[`↑top`](#top)** | **[`main`](https://github.com/dmobius3/mode-identity-theory/tree/main/)** | **[`framework`](/files/framework/)** | **[`bedrock`](/files/framework/files/bedrock/)** | **[`dynamics`](/files/framework/files/dynamics/)** | **[`working`](/files/framework/files/working/)** | **[`cosmos`](/files/cosmos/)** | **[`spectrum`](/files/spectrum/)** | **[`tools`](/files/tools/)** | **[🌊](/files/tools/files/openwave/)** |
