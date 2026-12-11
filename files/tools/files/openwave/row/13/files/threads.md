@@ -19,7 +19,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md), shared by rows 
 ## Outside this row
 
 - **For row 22.** Thread 1, and MIT's Gauge Gap and $`\alpha_s`$ (Finding 1): confinement-side content that acts on no quark state.
-- **For rows 16 to 18** (Deuteron, Nuclear structure, Mesons). UB's scan supports grouping them. No MIT page outside the OpenWave tree has a nuclear, deuteron or meson word, beyond The Waltz's passing "atomic nucleus", where a hydrogen atom is an observer. The nearest content for mesons would be $`\alpha_s`$ and the gauge gap, which are row 22's (UB).
+- **For rows 16 to 18** (Deuteron, Nuclear structure, Mesons). UB's scan supports grouping them. No MIT page outside the OpenWave tree has a nuclear, deuteron or meson word, beyond The Waltz's passing "atomic nucleus", where a hydrogen atom is an observer. The nearest content for mesons would be $`\alpha_s`$ and the gauge gap, which are row 22's (UB). Rows 16 and 17 read it on 2026-12-11, in Finding 1 of their shared [recon](/files/tools/files/openwave/row/16/files/recon_2026-12-11.md). Row 18 goes on its own, since mesons are a different topic.
 
 ---
 
