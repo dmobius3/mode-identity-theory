@@ -28,7 +28,7 @@ The threads row 9's [recon of 2026-12-09](recon_2026-12-09.md) left open, each w
 ## Outside this row
 
 - **For row 10.** The ladder "carries the mass side only", as M8's row 10 cell says. Three flavours need three states, and the $`R_1`$ sector has two entries with a singlet channel (thread 1). The ladder's splitting ratio is anchor-free and 2.51 times the measured one, so no recalibration rescues it; a third mass from another sector fits both splittings only with the $`R_1`$ shell rescaled (thread 1; UA). Row 10 read it on 2026-12-09, in Findings 1 and 3 of its recon, and it doesn't move that row. Row 10's thread 1, on which vacuum is whose generation, bears on thread 1 here ([row 10's threads](/files/tools/files/openwave/row/10/files/threads.md)).
-- **For row 19.** The dead zone. The [Mass Spectrum](/files/spectrum/files/mass-spectrum.md): "If physical, they are candidates for sterile neutrino or warm dark matter searches in the eV-keV window." Row 19's recon reads it.
+- **For row 19.** The dead zone. The [Mass Spectrum](/files/spectrum/files/mass-spectrum.md): "If physical, they are candidates for sterile neutrino or warm dark matter searches in the eV-keV window." Row 19's recon reads it. Row 19 read it on 2026-12-11, in Finding 3 of its [recon](/files/tools/files/openwave/row/19/files/recon_2026-12-11.md), and keeps it as [thread 2](/files/tools/files/openwave/row/19/files/threads.md).
 - **For rows 24 and 25.** The weak decays. The frozen action couples no two slots, so it has no decay between slots (thread 2).
 
 ---
