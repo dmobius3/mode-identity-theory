@@ -20,7 +20,7 @@ The threads row 12's [recon of 2026-12-09](recon_2026-12-09.md) left open, each 
 
 ## Outside this row
 
-- **For rows 13 to 15.** MIT has no established quark constituents or alternative native baryon construction (UA). Those rows' readings are to be read first.
+- **For rows 13 to 15.** MIT has no established quark constituents or alternative native baryon construction (UA). Those rows' readings are to be read first. Rows 13 to 15 read it on 2026-12-11, in Findings 2 and 3 of their shared [recon](/files/tools/files/openwave/row/13/files/recon_2026-12-11.md).
 - **For row 22.** Colour as SU(3) (thread 3).
 
 ---

@@ -18,11 +18,25 @@ a stable three-quark composite
 
 ## Game Plan
 
-**Gap:** *to be written*
-**Depends on:** *to be written*
-**Route:** *to be written*
-**Next step:** *to be written*
-**Fails if:** *to be written*
+**Gap:** MIT carries the proton and neutron over from the Standard Model, whose particle content it leaves unchanged ([framework](/files/framework/)), and no MIT page treats a composite. It puts forward no quark state ([row 12](/files/tools/files/openwave/row/12/)). The frozen [slot action](/files/framework/files/working/files/slot-action.md) has one field per slot and no term coupling two, so its energy is a sum over slots: a state across the quarks' slots has no energy of binding. It has orbitally stable single-slot ground-state sets, and products of them are stable too, but nothing binds across slots and none is put forward as a particle. MIT's [gauge gap](/files/framework/#the-gauge-gap) acts on no quark state.
+
+**Depends on:** these pieces.
+
+- States MIT puts forward as quarks ([row 12](/files/tools/files/openwave/row/12/)).
+- Something in MIT's process acting between them, which the frozen slot action lacks ([thread 1](files/threads.md); [row 22](/files/tools/files/openwave/row/22/), confinement).
+- A composite it selects that holds together, as M4's and M5's ⚠️ read *stable*.
+- The arena (row 30), for anything in-platform.
+
+**Route:** none in MIT's present content.
+
+**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+
+**Fails if:** any of these.
+
+- The composite or its binding is declared: the Standard Model's nucleons carried over, or a coupling fitted to impose the desired binding (UA). An independently motivated interaction is legitimate (UA). MIT's own bar for actions is the warning here: "a functional can always be built backward to make any chosen configuration its critical point".
+- The selected state is only a product of independent fields: stable, but with no energy below the sum of its parts', the test M10's cell applies in "bind below their fragment thresholds" (UA, UB).
+
+A composite that comes apart under perturbation of its constituents holds the row at ⚠️ at best, as M4's cell does (UB). A value supplied beside a state the process does return is `MODELS.md`'s ⚠️ case: "a value the model is calibrated to earns nothing by itself; a state the process returns once that value is set can".
 
 ## Tasks
 
@@ -33,7 +47,7 @@ a stable three-quark composite
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-11.md`](files/recon_2026-12-11.md) is the recon of rows 13 to 15, and [`threads.md`](files/threads.md) lists what it left open for this row. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 
