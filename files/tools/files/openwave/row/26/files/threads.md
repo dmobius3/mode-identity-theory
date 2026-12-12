@@ -35,7 +35,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md), shared by rows 
 
 ## Outside these rows
 
-- **For row 28:** the closure for G and MIT's Λ share one identification, the vacuum reference 3/R² read as the measured Λ, "the same identification the Interface holds open". Row 28 reads it.
+- **For row 28:** the closure for G and MIT's Λ share one identification, the vacuum reference 3/R² read as the measured Λ, "the same identification the Interface holds open". Row 28 reads it. Row 28 read it on 2026-12-11, in Finding 3 of its [recon](/files/tools/files/openwave/row/28/files/recon_2026-12-11.md).
 - **For the Forces section read:** the stress tensor MIT's mode content would source is what rows 19, 26 and 27 wait on, and M8's briefing calls MIT's missing field theory its central gap. Row 28's coefficient waits on it too: Λ's physical identification is "gated on an undetermined stress tensor".
 
 ---
