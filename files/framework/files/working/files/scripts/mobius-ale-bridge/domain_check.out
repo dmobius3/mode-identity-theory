@@ -1,0 +1,13 @@
+2I built: 120 elements, closed; nine irreducible characters, orthonormal; real parts and characters in Q(sqrt5)
+C1 PASS central sign -1 exactly on ['2', '2*', "4'", '6']; +1 on the rest (Lemma 1's sector table; 2* = 2', 3* = 3')
+C2 PASS the partners agree at every element outside orders 5 and 10 and differ at each of the 48 golden elements, for (2, 2*) and for (3, 3*)
+C3 PASS 76 subgroups (59 containing -1, lifted from A5, and 17 of odd order); at each, 2 = 2* and 3 = 3* on it exactly when it has no element of order 5 or 10, exactly when 5 does not divide its order. By order (count, golden-free): 1: 1 free, 2: 1 free, 3: 10 free, 4: 15 free, 5: 6, 6: 10 free, 8: 5 free, 10: 6, 12: 10 free, 20: 6, 24: 5 free, 120: 1
+C4 PASS the maximal golden-free subgroups: the 5 binary tetrahedral (order 24) and the 10 binary dihedral of order 12; every other golden-free subgroup lies in one of them
+C5 PASS induced to 2I from the center: sign sector = 2x2 + 4x4' + 6x6 + 2x2*; periodic sector = 1x1 + 3x3 + 5x5 + 4x4 + 3x3* (dimension 60 each); partners with equal multiplicity
+C6 PASS McKay arms from the trivalent node 6: length 4 5-4'-3-2 (tip 2); length 2 4-2* (tip 2*); length 1 3* (tip 3*)
+C7 PASS first occurrence in Sym^n: 1 at 0, 2 at 1, 3 at 2, 4' at 3, 5 at 4, 6 at 5, 4 at 6, 3* at 6, 2* at 7
+C8 PASS at the extremal pose the first self-meeting width is 0.326179 = theta/2, reached by the adjacent three-fold and five-fold pair and by eight more axes, orders [2, 2, 3, 3, 3, 5, 5, 5, 5, 5]: the ten Theorem 3 finds in exact arithmetic, here in floating point. At a five-fold entry the meeting points differ by an element of angle pi/5, order 10
+C9 PASS orders 4, 4, 6; the pairs generate golden-free subgroups of orders 12, 24 and 12; all three generate 2I
+C10 PASS at the extremal pose the generators (angle pi/m) of the 10 axes at the first self-meeting width generate 2I; the adjacent three-fold and five-fold pair alone does too
+mutation arms: M1, M2 and M3 each fire
+ALL PASS
