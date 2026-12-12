@@ -18,11 +18,28 @@ emergent ω² = k² + m² for matter waves
 
 ## Game Plan
 
-**Gap:** *to be written*
-**Depends on:** *to be written*
-**Route:** *to be written*
-**Next step:** *to be written*
-**Fails if:** *to be written*
+**Gap:** MIT has no field equation for its physical matter, derived or declared: it keeps Einstein's equations, and its matter is the Standard Model's, inherited (UA). The slot action is a massless cubic Klein-Gordon equation on S³/2I, MOTIVATED, not derived, and not MIT's physical matter action. Its free levels are the declared operator's ladder, with no mass, and a common mass at the curvature scale is a shift of ξ. The runs under it read standing waves, not matter waves (Findings 1 to 4 of the [recon](files/recon_2026-12-11.md)).
+
+**Depends on:** these pieces.
+
+- MIT's own dynamics for its physical matter, not an effective model for a run. It needn't be derived, as M5's action isn't, but the relation and its mass must come out about a state the process selects (UA, UB).
+- A mass the process returns, told apart from the curvature coupling ([thread 1](files/threads.md)).
+- For the matter waves of MIT's matter, its slots' masses at a field's levels, a physical scale and an energy-frequency correspondence (UA), with a quantization as one route ([thread 2](files/threads.md); [the Forces read](/files/tools/files/openwave/row/forces.md#common-threads), thread 7).
+- Time evolution that qualifies in-platform, which M8's time arm didn't ([M8.20](/files/tools/files/openwave/files/m8-20/)).
+
+**Route:** None in MIT's present content.
+
+**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+
+**Fails if:** any of these.
+
+- The slot action's free ladder is read as an emergent dispersion: "It earns nothing" (Finding 3 of the [recon](files/recon_2026-12-11.md)).
+- A mass adopted, or set by the curvature coupling, is read as returned (Finding 3 of the [recon](files/recon_2026-12-11.md)).
+- ξ is chosen to make the dispersion massless, which would be choosing by target ([row 21's thread 1](/files/tools/files/openwave/row/21/files/threads.md)).
+- A standing wave's persistence or frequency is read as a matter wave (Finding 4 of the [recon](files/recon_2026-12-11.md)).
+- The Standard Model's matter waves, inherited, are read as MIT's (Finding 1 of the [recon](files/recon_2026-12-11.md)).
+
+A dispersion read in a time evolution about a state MIT's process selects, under MIT's own dynamics for its matter, with the mass from that state and something still supplied, such as a time part or a normalization, could earn ⚠️, as M5's does.
 
 ## Tasks
 
@@ -33,7 +50,7 @@ emergent ω² = k² + m² for matter waves
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-11.md`](files/recon_2026-12-11.md) is this row's recon, and [`threads.md`](files/threads.md) lists what it left open and what the row takes from other rows. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 

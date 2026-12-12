@@ -36,7 +36,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
 ## Outside this row
 
 - **OPH's Maxwell evolution, outside MIT's own content:** the [S³/2I and the OPH Carrier](/files/framework/files/working/files/s3-2i-oph-dictionary.md) page meets one Maxwell evolution, OPH's "declared discrete Maxwell evolution", reading its stability window from OPH's face operator. It's M10's stencil, which M10's cell keeps at 🚧 (UB).
-- **For [row 30](/files/tools/files/openwave/row/30/):** a free Maxwell field's levels sit on the lattice ω = mc/R, which the slot action gives the scalar only at ξ = 1/6, while it takes ξ = 0.
+- **For [row 30](/files/tools/files/openwave/row/30/):** a free Maxwell field's levels sit on the lattice ω = mc/R, which the slot action gives the scalar only at ξ = 1/6, while it takes ξ = 0. Row 30 read it on 2026-12-11, in Finding 3 of its [recon](/files/tools/files/openwave/row/30/files/recon_2026-12-11.md): at ξ = 0 the scalar's shifted spectral relation has intercept −1/R², and with −Δ's eigenvalue as the wavenumber squared it's massless.
 
 ---
 
