@@ -139,7 +139,7 @@ The rows leave other routes open: row 23's Game Plan lets a classical form facto
 - **The outside items waiting on later rows:**
   - row 29: the photon, and the Yang-Mills page's transverse modes, for rows 20 and 21. The [coexact-gap](/files/framework/files/bedrock/files/coexact-gap.md) paper's gap for a trivial twist, read as a free Maxwell field's transverse modes, may sit closer to the photon than the Yang-Mills adjoint: a reading not yet checked against MIT's text, for row 29's recon (UB). Read that way, it would be a finite-volume gap, a lowest transverse frequency of 2c/R from the untwisted gap 4/R², and not a photon rest mass (UA);
   - row 30: the arena, for every row.
-- **Row 28's Depends on, on branch (b).** It says "the effective source and Λ's identification would be established there instead". The bridge's diagnostic belongs beside that clause the next time the row is touched (UB).
+- **Row 28's Depends on, on branch (b).** It says "the effective source and Λ's identification would be established there instead". The bridge's diagnostic belongs beside that clause the next time the row is touched (UB). It went in on 2026-12-12.
 - **The maintainer's questions in the queue:**
   - imported field equations under reading 3, for rows 19, 26 and 27, and row 28's tail (item 33; UB);
   - the compact arena's rest frame (item 35);

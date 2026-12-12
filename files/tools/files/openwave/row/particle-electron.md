@@ -59,7 +59,7 @@ The lowest level carries charges outside the ball too (UA, UB). In every rigid s
 
 - Rows 2 and 3 ask for a localized state, rows 4 to 7 for a state MIT puts forward. Row 2's test says "localized"; row 3 takes it from row 2, and M5's ⚠️ on row 3 rests on a localized state; row 4 found that its own test asks for persistence, not compactness.
 - The outside items: row 2's for row 11, row 3's on the test's frequency, row 4's on M8.2's rung, and row 1's for row 12 and its Proposition 5 for row 8.
-- Prior art for the Slot Degree Sectors' Proposition 9 (UA): Helle's Lemma B.14 (arXiv:2203.09471, p. 90) gives $`\mathrm{cs}(\alpha) = \deg(g)/\lvert\Gamma\rvert \bmod \mathbb{Z}`$ for a Γ-equivariant map $`g`$, with Γ acting on $`S^3`$ on the right; Proposition 9 states it as $`cs \equiv -\deg u/120`$ in MIT's convention. MIT's proof stands as an independent derivation; the citation waits for the note's next edit, and [row 1's threads](/files/tools/files/openwave/row/01/files/threads.md) keep it.
+- Prior art for the Slot Degree Sectors' Proposition 9 (UA): Helle's Lemma B.14 (arXiv:2203.09471, p. 90) gives $`\mathrm{cs}(\alpha) = \deg(g)/\lvert\Gamma\rvert \bmod \mathbb{Z}`$ for a Γ-equivariant map $`g`$, with Γ acting on $`S^3`$ on the right; Proposition 9 states it as $`cs \equiv -\deg u/120`$ in MIT's convention. MIT's proof stands as an independent derivation; the citation went in on 2026-12-12, and [row 1's threads](/files/tools/files/openwave/row/01/files/threads.md) keep it.
 
 ---
 

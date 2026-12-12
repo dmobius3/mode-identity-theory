@@ -143,7 +143,7 @@ Row 12's thread 1 is row 1's thread 6, "Deriving $`Y`$ from $`2I`$". It is the e
   - rows 24 and 25: the weak current (thread 4);
   - rows 26 and 27: row 19's reading 3 question;
   - row 28: row 11's thread 3, on Λ, and row 19's note on dark energy.
-- **MIT's own housekeeping:** row 19's item on the SPARC page's MOND paragraph, beside the claim ledger's reading of a₀, is open at `3bdba2fb` (UB).
+- **MIT's own housekeeping:** row 19's item on the SPARC page's MOND paragraph, beside the claim ledger's reading of a₀, was open at `3bdba2fb` (UB); a dated note of 2026-12-12 closed it.
 - **The maintainer's questions in the queue:**
   - row 14's charge-density convention (item 28);
   - row 18's static reading of the decay (item 32);

@@ -65,7 +65,7 @@ Row 31's thread 1 asks whether a gauged slot field's static potential would go a
 Few harmonics survive on the quotient. For untwisted scalar harmonics they are k = 0, 12, 20, 24, 30, 32, … (rows 29 and 31, from the Molien series), and twisted slots have their own admission rules (UA). That's why row 31's match with Fock's counts on the cover doesn't carry over to the arena. Threads: row 29's 3, row 30's 1.
 
 **4. Levels, not masses** (rows 29, 30, 31). On a closed arena the lowest level is a finite-volume floor, and each row reads it that way:
-- **Row 29:** 2c/R "is a finite-volume level, not a rest mass". A mass term would add a constant to ω², and the massless equation has none. The Yang-Mills page reads its own gap as "physical mode masses", and the claim ledger as "a spectral necessity of the linearized equation on this compact space" (row 29's thread 2).
+- **Row 29:** 2c/R "is a finite-volume level, not a rest mass". A mass term would add a constant to ω², and the massless equation has none. The Yang-Mills page read its own gap as "physical mode masses" until 2026-12-12, and the claim ledger reads it as "a spectral necessity of the linearized equation on this compact space" (row 29's thread 2).
 - **Row 30:** the m² read off the ladder depends on which label is called the wavenumber, a difference of 1/R², and "On this arena a common $`m^2 \propto R^{-2}`$ is the same as a shift of ξ." So a common mass at the curvature scale can't be told from the curvature coupling (row 30's thread 1).
 - **Row 31:** the spectrum stays discrete at every energy, so hydrogen's −1/n² series, with its threshold, is read locally, for orbits with n²a_B well below the injectivity radius πR/10.
 
@@ -101,7 +101,7 @@ Row 29's recon doesn't cite Step Two or this sentence of CMB Anomalies, and it s
 - **The condensed Summary.** Row 30's Summary carries a shortened copy of its live cell, as The Criteria's compact table does. Rows 29 and 31 copy theirs whole. Each follows its queued cell when it lands.
 - **The row checkers.** Each was rerun with its pins moved to `41b7974a` and `97a9d53d`. Rows 29 and 30's pass. Row 31's fails one check, by design: its search found "Rydberg" in no MIT page before row 31's own push, which put the word in its row page and recon. Outside the OpenWave rows it's still in none.
 - **R in rows 29 and 31.** Row 31's injectivity range is the P1 bridge's, from MIT's two routes, and its scale bullet uses R_Λ (thread 4). Its reading holds at either, so the recon stands as filed.
-- **Row 29's thread 2.** It asks a wording question of the Yang-Mills page, "physical mode masses", an MIT page outside the row pass, left for whoever next touches it.
+- **Row 29's thread 2.** Its wording question of the Yang-Mills page, "physical mode masses", was settled on 2026-12-12, after this read: the page now gives the lowest linearized mode frequencies.
 - **The items the earlier reads left for rows 29 and 30.** Both were read in those rows: row 29's From Other Rows takes the Forces read's photon and coexact-gap items, and row 30's takes the arena, which all three earlier reads list.
 - **The maintainer's question in the queue:** row 31's route reading, *from standing waves* as the named route and the levels as the reading, for the maintainer to settle at review (item 46). Either reading keeps 🚧.
 
