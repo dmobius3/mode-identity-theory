@@ -43,7 +43,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
 
 ## Outside this row
 
-- **For [row 31](/files/tools/files/openwave/row/31/):** an atom's levels would need a matter wave bound by a force. MIT has neither: no field equation of its own for matter (here), and nothing acting between charges ([the Forces read](/files/tools/files/openwave/row/forces.md#common-threads), thread 3).
+- **For [row 31](/files/tools/files/openwave/row/31/):** an atom's levels would need a matter wave bound by a force. MIT has neither: no field equation of its own for matter (here), and nothing acting between charges ([the Forces read](/files/tools/files/openwave/row/forces.md#common-threads), thread 3). Row 31 read it on 2026-12-11, in Finding 1 of its [recon](/files/tools/files/openwave/row/31/files/recon_2026-12-11.md): MIT has no established atomic bound system, and its atoms are the Standard Model's.
 
 ---
 
