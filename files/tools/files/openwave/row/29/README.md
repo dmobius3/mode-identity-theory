@@ -18,11 +18,27 @@ Maxwell recovered; transverse waves at c
 
 ## Game Plan
 
-**Gap:** *to be written*
-**Depends on:** *to be written*
-**Route:** *to be written*
-**Next step:** *to be written*
-**Fails if:** *to be written*
+**Gap:** MIT has no field model of radiation. It keeps the photon as Standard Model content and reads its masslessness as edge-only propagation, a structural label with no wave mechanics behind it. Its process has no U(1) field: the slot fields' charge is a global phase. The Yang-Mills page's linearized SU(2) is three free Maxwell copies at the trivial vacuum, but it's declared, and MIT reads its three vacua as generations, not as light. M8.1.1 verified the untwisted coexact gap on S³/2I, 4/R², the bottom of what a supplied Maxwell field's transverse modes would show there (Findings 4 to 6 of the [recon](files/recon_2026-12-11.md)).
+
+**Depends on:** these pieces.
+
+- A native electromagnetic field the process returns, or an equivalent electromagnetic description (UA), with its dynamics not written into the law. The slot fields' phase gauged is one candidate ([row 20's thread 1](/files/tools/files/openwave/row/20/files/threads.md)).
+- If its kinetic term is to be induced by charged slots, a quantization ([the Forces read](/files/tools/files/openwave/row/forces.md#common-threads), thread 7).
+- A native field dynamics on the arena, which [row 30](/files/tools/files/openwave/row/30/)'s cell calls the M8 program's central goal.
+
+**Route:** None in MIT's present content.
+
+**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+
+**Fails if:** any of these.
+
+- Maxwell's equations are written into the law, as a declared four-potential or stencil (M6's and M10's cells).
+- The transverse spectrum of a supplied operator is read as Maxwell recovered (Finding 4 of the [recon](files/recon_2026-12-11.md)).
+- The wave speed is read off the declared metric as a result ([row 21](/files/tools/files/openwave/row/21/files/recon_2026-12-11.md)'s Finding 4).
+- The Yang-Mills SU(2) is relabelled as light with no mechanism leaving a U(1) unbroken.
+- The 2c/R floor is read as a photon mass (Finding 5 of the [recon](files/recon_2026-12-11.md)).
+
+A field the process returns, with Maxwell's equations coming out of it and something still supplied, such as a normalization or a quantization, could earn ⚠️.
 
 ## Tasks
 
@@ -33,7 +49,7 @@ Maxwell recovered; transverse waves at c
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-11.md`](files/recon_2026-12-11.md) is this row's recon, and [`threads.md`](files/threads.md) lists what it left open and what the row takes from other rows. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 
