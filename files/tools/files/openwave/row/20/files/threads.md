@@ -5,7 +5,7 @@
 
 # Row 20: Threads
 
-The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads, as a section read will do for rows 20 to 28 when the Forces section is done.
+The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-11](/files/tools/files/openwave/row/forces.md) does for rows 20 to 28.
 
 ## Open
 

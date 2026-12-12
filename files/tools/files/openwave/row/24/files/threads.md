@@ -5,7 +5,7 @@
 
 # Row 24: Threads
 
-The thread that the [recon of 2026-12-11](recon_2026-12-11.md), shared by rows 24 and 25, left open for this row, with where it starts. It isn't worked here. It is kept to be taken up later and read against the other rows' threads, as a section read will do for rows 20 to 28 when the Forces section is done. Row 25's thread is in [its `threads.md`](/files/tools/files/openwave/row/25/files/threads.md), and what both rows take from other rows is below.
+The thread that the [recon of 2026-12-11](recon_2026-12-11.md), shared by rows 24 and 25, left open for this row, with where it starts. It isn't worked here. It is kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-11](/files/tools/files/openwave/row/forces.md) does for rows 20 to 28. Row 25's thread is in [its `threads.md`](/files/tools/files/openwave/row/25/files/threads.md), and what both rows take from other rows is below.
 
 ## Open
 
@@ -26,7 +26,7 @@ The thread that the [recon of 2026-12-11](recon_2026-12-11.md), shared by rows 2
 
 ## Outside these rows
 
-- **For the Forces section read:** a native process acting between slots, possibly a term coupling two of them, with vacuum dependence where needed, is now asked by rows 8, 9, 13, 24 and 25 (row 9's thread 2, row 13's thread 1; UA).
+- **For the Forces section read:** a native process acting between slots, possibly a term coupling two of them, with vacuum dependence where needed, is now asked by rows 8, 9, 13, 24 and 25 (row 9's thread 2, row 13's thread 1; UA). Read in the [section read](/files/tools/files/openwave/row/forces.md#common-threads), thread 3.
 
 ---
 

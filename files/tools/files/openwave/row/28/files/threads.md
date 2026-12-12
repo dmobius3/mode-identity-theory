@@ -5,13 +5,15 @@
 
 # Row 28: Threads
 
-The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, with where they start. They aren't worked here. They are kept to be taken up later and read against the other rows' threads, as a section read will do for rows 20 to 28 now that the Forces section is done. What the row takes from other rows is below.
+The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, with where they start. They aren't worked here. They are kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-11](/files/tools/files/openwave/row/forces.md) does for rows 20 to 28. What the row takes from other rows is below.
 
 ## Open
 
 1. **An R with its own error budget.** The coefficient test waits on it. Open questions:
    - The α route's R carries the formula's 0.44% residual through a sixty-fold lever, and the energy scale at which α is read moves Λ_ref from 23% below Λ_obs to about 47 times above it. What would fix that scale, and the well, grid and exponent the ledger carries as chosen, on grounds apart from the comparison?
    - The mass routes disagree with it by 1.7 to 3.2 in R. Is that the inversion's conditioning, or a real disagreement?
+
+   [Row 23's thread 2](/files/tools/files/openwave/row/23/files/threads.md) asks for one evaluation scale for MIT's couplings, and [row 26's thread 1](/files/tools/files/openwave/row/26/files/threads.md) asks the same R for G's closure (the [section read](/files/tools/files/openwave/row/forces.md#common-threads), threads 2 and 5).
 
    Start: [The R Problem](/files/framework/files/working/files/r-problem.md)'s coefficient test; [R from the mass spectrum](/files/framework/files/working/files/r-from-mass-spectrum.md); the [claim ledger](/files/framework/files/working/files/claim-ledger.md)'s Cycles 2 and 7; the [recon](recon_2026-12-11.md)'s Finding 3; [row 11's thread 3](/files/tools/files/openwave/row/11/files/threads.md); [row 20's](/files/tools/files/openwave/row/20/files/threads.md) note.
 2. **What the seed adds to the coefficient.** The level equals the band's curvature on the narrow band, and the coefficient follows from the curvature. Open questions:
@@ -36,7 +38,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
 
 ## Outside this row
 
-- **For the Forces section read:** the stress tensor from MIT's mode content is what rows 19, 26, 27 and 28 wait on. Here it would select the coefficient.
+- **For the Forces section read:** the stress tensor from MIT's mode content is what rows 19, 26, 27 and 28 wait on. Here it would select the coefficient. Read in the [section read](/files/tools/files/openwave/row/forces.md#common-threads), thread 4.
 
 ---
 

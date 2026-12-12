@@ -5,7 +5,7 @@
 
 # Row 22: Threads
 
-The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads, as a section read will do for rows 20 to 28 when the Forces section is done.
+The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, each with where it starts. None is worked here. They are kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-11](/files/tools/files/openwave/row/forces.md) does for rows 20 to 28.
 
 ## Open
 
@@ -15,7 +15,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
 
    Start: the [Yang-Mills](/files/spectrum/files/yang-mills.md) page §I and §IV; the [Mass Spectrum](/files/spectrum/files/mass-spectrum.md#1-color-from-faces)'s colour section; the framework's [Gauge Gap](/files/framework/#the-gauge-gap); the [recon](recon_2026-12-11.md)'s Findings 1, 2 and 4; [row 12's thread 3](/files/tools/files/openwave/row/12/files/threads.md); [row 13's thread 1](/files/tools/files/openwave/row/13/files/threads.md).
 2. **A confinement scale.** MIT names $`\Lambda_\text{QCD}`$ an open problem. The gap sits at 2ħc/R, about 2 × 10⁻³³ eV, some 41 orders below $`\sqrt\sigma`$ (the [recon](recon_2026-12-11.md)'s Finding 1). MIT's mass ladder reaches the hadronic range through its declared hierarchy exponent (UB, UA). Open questions:
-   - Where would a hadronic scale come from in MIT's scaling law, which places observables between the Planck scale and R through a declared exponent? And how would a tension's exponent be selected without being chosen to land 1 GeV/fm?
+   - Where would a hadronic scale come from in MIT's scaling law, which places observables between the Planck scale and R through a declared exponent? And how would a tension's exponent be selected without being chosen to land 1 GeV/fm? [Row 24's thread 1](/files/tools/files/openwave/row/24/files/threads.md) asks the same of a weak scale (the [section read](/files/tools/files/openwave/row/forces.md#common-threads), thread 5).
    - In a quantized Yang-Mills theory the scale comes with the coupling's running instead, by dimensional transmutation (UA): Creutz's study supports confinement and asymptotic freedom together. MIT places α_s at $`M_Z`$ with its running open, which is [row 23](/files/tools/files/openwave/row/23/)'s (UB). Would a running α_s in MIT carry a scale of its own?
 
    Start: the framework's [Gauge Gap](/files/framework/#the-gauge-gap) and its program list; the [Fine Structure](/files/spectrum/files/fine-structure.md#v-the-gauge-ladder) page §V; the [calibration structure](/files/framework/files/working/files/calibration-structure.md) page; the [recon](recon_2026-12-11.md)'s Finding 1 and its Depends on.

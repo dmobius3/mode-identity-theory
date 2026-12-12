@@ -5,7 +5,7 @@
 
 # Row 27: Threads
 
-The thread that the [recon of 2026-12-11](/files/tools/files/openwave/row/26/files/recon_2026-12-11.md), shared by rows 26 and 27 and kept in row 26's files, left open for this row, with where it starts. It isn't worked here. It is kept to be taken up later and read against the other rows' threads, as a section read will do for rows 20 to 28 when the Forces section is done. What both rows take from other rows is in [row 26's `threads.md`](/files/tools/files/openwave/row/26/files/threads.md).
+The thread that the [recon of 2026-12-11](/files/tools/files/openwave/row/26/files/recon_2026-12-11.md), shared by rows 26 and 27 and kept in row 26's files, left open for this row, with where it starts. It isn't worked here. It is kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-11](/files/tools/files/openwave/row/forces.md) does for rows 20 to 28. What both rows take from other rows is in [row 26's `threads.md`](/files/tools/files/openwave/row/26/files/threads.md).
 
 ## Open
 

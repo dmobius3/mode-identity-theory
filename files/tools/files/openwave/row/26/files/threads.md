@@ -5,12 +5,12 @@
 
 # Row 26: Threads
 
-The threads that the [recon of 2026-12-11](recon_2026-12-11.md), shared by rows 26 and 27, left open for this row, with where they start. They aren't worked here. They are kept to be taken up later and read against the other rows' threads, as a section read will do for rows 20 to 28 when the Forces section is done. Row 27's thread is in [its `threads.md`](/files/tools/files/openwave/row/27/files/threads.md), and what both rows take from other rows is below.
+The threads that the [recon of 2026-12-11](recon_2026-12-11.md), shared by rows 26 and 27, left open for this row, with where they start. They aren't worked here. They are kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-11](/files/tools/files/openwave/row/forces.md) does for rows 20 to 28. Row 27's thread is in [its `threads.md`](/files/tools/files/openwave/row/27/files/threads.md), and what both rows take from other rows is below.
 
 ## Open
 
 1. **G from MIT's own mechanism.** MIT keeps G measured, and its closure reads G back from one measured mass, with R calibrated on the measured Λ. Open questions:
-   - What would make the closure a forward reading? It needs an R that doesn't come from the measured Λ, the R-problem's open route, and a mass entry that isn't the calibration's benchmark. The muon's leg is already forward in mass, at 0.925 of the measured G, while its R is still the calibrated one.
+   - What would make the closure a forward reading? It needs an R that doesn't come from the measured Λ, the R-problem's open route, and a mass entry that isn't the calibration's benchmark. The muon's leg is already forward in mass, at 0.925 of the measured G, while its R is still the calibrated one. [Row 28's thread 1](/files/tools/files/openwave/row/28/files/threads.md) asks the same R for Λ's coefficient test (the [section read](/files/tools/files/openwave/row/forces.md#common-threads), thread 5).
    - The electron and muon bracket G, about 6% over and 7.5% under, and the Waltz reads their 1% mean as cancellation, not a determination. Independent entries with an independently established R would test whether the agreement survives removal of the calibration loop; a third mass alone couldn't tell (UA).
    - Row 23's question: "a G that varies with scale would be this row's question for gravity, a further step beyond deriving its strength (UA)".
 
@@ -35,8 +35,8 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md), shared by rows 
 
 ## Outside these rows
 
-- **For row 28:** the closure for G and MIT's Λ share one identification, the vacuum reference 3/R² read as the measured Λ, "the same identification the Interface holds open". Row 28 reads it. Row 28 read it on 2026-12-11, in Finding 3 of its [recon](/files/tools/files/openwave/row/28/files/recon_2026-12-11.md).
-- **For the Forces section read:** the stress tensor MIT's mode content would source is what rows 19, 26 and 27 wait on, and M8's briefing calls MIT's missing field theory its central gap. Row 28's coefficient waits on it too: Λ's physical identification is "gated on an undetermined stress tensor".
+- **For row 28:** the closure for G and MIT's Λ share one identification, the vacuum reference 3/R² read as the measured Λ, "the same identification the Interface holds open". Row 28 read it on 2026-12-11, in Finding 3 of its [recon](/files/tools/files/openwave/row/28/files/recon_2026-12-11.md).
+- **For the Forces section read:** the stress tensor MIT's mode content would source is what rows 19, 26 and 27 wait on, and M8's briefing calls MIT's missing field theory its central gap. Row 28's coefficient waits on it too: Λ's physical identification is "gated on an undetermined stress tensor". Read in the [section read](/files/tools/files/openwave/row/forces.md#common-threads), thread 4.
 
 ---
 
