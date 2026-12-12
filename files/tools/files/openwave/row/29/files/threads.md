@@ -5,7 +5,7 @@
 
 # Row 29: Threads
 
-The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, with where they start. They aren't worked here. They are kept to be taken up later and read against the other rows' threads, as a section read will do for rows 29 to 31 once section 4, Waves + Quantum Emergence, is done. What the row takes from other rows is below.
+The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, with where they start. They aren't worked here. They are kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-11](/files/tools/files/openwave/row/waves-quantum-emergence.md) does for rows 29 to 31. What the row takes from other rows is below.
 
 ## Open
 
@@ -13,17 +13,23 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
    - Would an induced term be Maxwell's at long wavelength, with its normalization set by the slots' charges?
    - Would the edge-only reading come out of it, or stay a separate label?
 
+   [Row 31's thread 1](/files/tools/files/openwave/row/31/files/threads.md) asks what such a field would bind: whether its static potential would go as 1/r and hold another slot's wave (the [section read](/files/tools/files/openwave/row/waves-quantum-emergence.md#common-threads), thread 2).
+
    Start: [row 20's thread 1](/files/tools/files/openwave/row/20/files/threads.md), the [Slot Degree Sectors](/files/framework/files/working/files/slot-degree-sectors.md) page on the common U(1), and the [recon](recon_2026-12-11.md)'s Findings 2 and 3.
 
 2. **The gauge gap: a mass or a level?** The Yang-Mills page reads its gap as "physical mode masses", and the claim ledger as "a spectral necessity of the linearized equation on this compact space". The page uses the compact-space sense of mass: its zero modes are what it rules out as "no moduli, no massless modes" (UB). At every flat connection the twisted levels are round-sphere levels, the gap being "the first level of the round sphere's coexact spectrum at which a constituent of $`\tau`$ appears". So all three vacua sit on ω = mc/R with nothing added to ω², and the Galois vacuum's 6/R is its first level present (UB). UA proposes a wording for the page's sentence "so the physical mode masses are $`\sqrt{\lambda} = 2/R`$ and $`6/R`$: the 9× in eigenvalue is 3× in mass": "so the lowest linearized mode frequencies are 2/R and 6/R in units with c = 1: the ninefold eigenvalue enhancement is a threefold frequency enhancement". Open questions:
    - Should the page take that wording, or the ledger's qualifier? It's an MIT page outside this row's pass, so it's left here for whoever next touches the page.
    - Is there a reading on which a level the twist removes counts as a mass?
 
+   [Row 30's thread 1](/files/tools/files/openwave/row/30/files/threads.md) asks the scalar's side: whether a mass about a standing-wave branch can be told apart from ξ on the arena (the [section read](/files/tools/files/openwave/row/waves-quantum-emergence.md#common-threads), thread 4).
+
    Start: the [Yang-Mills](/files/spectrum/files/yang-mills.md#gap-values) page, the [claim ledger](/files/framework/files/working/files/claim-ledger.md), and the [recon](recon_2026-12-11.md)'s Finding 5.
 
 3. **The handedness-asymmetric spectrum.** On S³/2I the admitted transverse levels below m = 32 each carry one handedness (Finding 6 of the [recon](recon_2026-12-11.md); UA). Open questions:
    - Is it worth stating beside MIT's [chirality theorem](/files/cosmos/files/cmb-anomalies.md#iii-chirality-theorem), as a conditional property of any free Maxwell field supplied on the quotient? UA recommends it, citing Bär, with the contrapositive of his Theorem 3.3 as an independent spectral proof of the quotient's chirality.
    - [Row 25's thread 1](/files/tools/files/openwave/row/25/files/threads.md) asks whether the arena's global chirality could give a local parity effect. The split holds below m = 32, at curvature-scale periods from about 55 Gyr for the lowest mode down to about 3.7 Gyr (UB, UA), and a global spectral asymmetry doesn't by itself give a local parity-violating interaction (UA). Does any observable reach it?
+
+   MIT's operative cosmology is flat, and its Step Two rejects light crossing S³/2I itself, so an observable on the sky would need a source-to-sky map capable of carrying that handedness information, which MIT does not derive (the [section read](/files/tools/files/openwave/row/waves-quantum-emergence.md#common-threads), thread 6).
 
    Start: the [recon](recon_2026-12-11.md)'s Finding 6; Bär's [paper](https://arxiv.org/abs/1702.02044), Theorems 3.3 and 5.5; the [chirality theorem](/files/cosmos/files/cmb-anomalies.md#iii-chirality-theorem).
 

@@ -5,7 +5,7 @@
 
 # Row 31: Threads
 
-The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, with where they start. They aren't worked here. They are kept to be taken up later and read against the other rows' threads, as a section read will do for rows 29 to 31 now that section 4, Waves + Quantum Emergence, is done. What the row takes from other rows is below.
+The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for this row, with where they start. They aren't worked here. They are kept to be taken up later and read against the other rows' threads, as the [section read of 2026-12-11](/files/tools/files/openwave/row/waves-quantum-emergence.md) does for rows 29 to 31. What the row takes from other rows is below.
 
 ## Open
 
@@ -19,6 +19,8 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
 
    On the closed arena the spectrum stays discrete at every energy, so the test is local, n²a_B well below πR/10, not a global series with a threshold (UA; Finding 3 of the [recon](recon_2026-12-11.md)).
 
+   [Row 29's thread 1](/files/tools/files/openwave/row/29/files/threads.md) asks what would give such a field its dynamics without writing them in (the [section read](/files/tools/files/openwave/row/waves-quantum-emergence.md#common-threads), thread 2).
+
    Start: [row 20's thread 1](/files/tools/files/openwave/row/20/files/threads.md); [the Forces read](/files/tools/files/openwave/row/forces.md#common-threads), threads 3 and 6; [row 30's thread 1](/files/tools/files/openwave/row/30/files/threads.md).
 
 2. **The atomic scale.** Hydrogen's levels sit at α²m_ec²/2, and the arena's at ħc/R, some 34 orders of magnitude lower (Finding 3 of the [recon](recon_2026-12-11.md)). MIT holds the electron's mass as an anchor and α as a check (Finding 4 of the [recon](recon_2026-12-11.md)), and it predicts no ħ (the [Forces read](/files/tools/files/openwave/row/forces.md#common-threads)'s thread 5).
@@ -28,6 +30,8 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
    MIT's pages name a few lengths between the Planck floor and R. The [framework](/files/framework/)'s observer scale is "the geometric mean of the Planck length and the curvature radius", about 50 μm, with the neutrino floor's 88 μm beside it. MIT counts an atom as an observer, but a_B sits about six orders of magnitude below that scale (the review's script). The framework leaves the observers' seat open: "Why observers should sit at the center rather than anywhere else is an open question" (UB). The [First Eigenvalue](/files/framework/files/bedrock/files/first-eigenvalue.md) paper adds one independently adjustable short-distance scale, its defect length (UA): "The renormalization length $`\delta_0`$ is the one quantity in the model that the intrinsic geometry leaves free: it is short-distance defect data, not geometry." The framework drops it, since bridging "would bring in a defect length the geometry leaves free, an external scale of the kind the framework's input-minimization drops" (UA).
 
    Open question: what in MIT would set an atom's size apart from the arena's, the Bohr radius against R?
+
+   [Row 30's thread 2](/files/tools/files/openwave/row/30/files/threads.md) asks what would make a slot's formula mass the m of a wave, with the same scale bridge and ħ (the [section read](/files/tools/files/openwave/row/waves-quantum-emergence.md#common-threads), thread 5).
 
    Start: [the Forces read](/files/tools/files/openwave/row/forces.md#common-threads), thread 5; [row 2](/files/tools/files/openwave/row/02/) and [row 20](/files/tools/files/openwave/row/20/)'s Summaries; [row 30's thread 2](/files/tools/files/openwave/row/30/files/threads.md); the [framework](/files/framework/)'s observer scale; the [First Eigenvalue](/files/framework/files/bedrock/files/first-eigenvalue.md) paper's defect length.
 
@@ -39,7 +43,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
 
 ## Outside this row
 
-- **For the section 4 read** (rows 29 to 31), once it's written: each row meets MIT's inherited content (the photon, the matter waves, the atoms) and the arena's declared spectra (Maxwell's transverse levels, the slot ladder, the standing-wave levels here). None has a field or a force of MIT's own to read in-platform. UA's distinction for that read: the arena supplying a discrete spectrum, which MIT has in several ways, against its dynamics selecting a bound system with a discrete spectrum of its own, which remains the research target.
+- **For the [section 4 read](/files/tools/files/openwave/row/waves-quantum-emergence.md)** (rows 29 to 31): each row meets MIT's inherited content (the photon, the matter waves, the atoms) and the arena's declared spectra (Maxwell's transverse levels, the slot ladder, the standing-wave levels here). None has a field or a force of MIT's own to read in-platform. UA's distinction for that read: the arena supplying a discrete spectrum, which MIT has in several ways, against its dynamics selecting a bound system with a discrete spectrum of its own, which remains the research target. Read in the [section read](/files/tools/files/openwave/row/waves-quantum-emergence.md#common-threads), threads 1 to 3.
 
 ---
 
