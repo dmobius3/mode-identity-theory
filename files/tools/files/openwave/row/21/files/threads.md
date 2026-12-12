@@ -24,7 +24,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
 
 ## Outside this row
 
-- **For rows [26](/files/tools/files/openwave/row/26/) and [27](/files/tools/files/openwave/row/27/):** MIT keeps Einstein's equations unchanged, so the covariance of its gravity is GR's.
+- **For rows [26](/files/tools/files/openwave/row/26/) and [27](/files/tools/files/openwave/row/27/):** MIT keeps Einstein's equations unchanged, so the covariance of its gravity is GR's. Rows 26 and 27 read it on 2026-12-11, in Finding 1 of their [recon](/files/tools/files/openwave/row/26/files/recon_2026-12-11.md).
 - **For [row 29](/files/tools/files/openwave/row/29/):** the [Yang-Mills](/files/spectrum/files/yang-mills.md) page's transverse modes live on the same static arena, in "temporal gauge ($`A_0 = 0`$) with the Coulomb condition", a gauge fixed in the arena's frame. Finding 4's distinction between the front's speed, the formal group velocity, and the speeds of an amplitude's peak and an energy's peak carries over to waves there (UA).
 
 ---

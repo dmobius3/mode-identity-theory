@@ -18,11 +18,27 @@ light bending, gravitational time dilation / Shapiro delay
 
 ## Game Plan
 
-**Gap:** *to be written*
-**Depends on:** *to be written*
-**Route:** *to be written*
-**Next step:** *to be written*
-**Fails if:** *to be written*
+**Gap:** MIT computes none of the three. Its local metric is general relativity's, by import, and it has no source to put in it (row 26). Its black-hole page reads its sampling amplitude on general relativity's redshift factor, which it takes as given.
+
+**Depends on:** these pieces.
+
+- Row 26's source, and a metric solved around it in-platform ([row 26](/files/tools/files/openwave/row/26/)).
+- Light propagation and clock response on the physical metric, each with its coupling to the metric shown. Retaining the Standard Model's particle content doesn't by itself establish either ([row 20](/files/tools/files/openwave/row/20/), [row 21](/files/tools/files/openwave/row/21/); UA).
+- The imported equations' standing, as for row 26 ([thread 1](files/threads.md)).
+- The arena ([row 30](/files/tools/files/openwave/row/30/)).
+
+**Route:** none in MIT's present content.
+
+**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](/files/tools/files/openwave/row/26/files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+
+**Fails if:** any of these.
+
+- General relativity's values are quoted as MIT's.
+- The black-hole page's mapping, a reading on the GR redshift factor, is read as time dilation MIT returns.
+- The amplitude r_s = 2GM/c² is supplied and read as returned (M4's cell keeps the two apart).
+- The returned values miss the measured ones beyond tolerances registered before the run.
+
+The row is `both`, so bending and time dilation on a static metric could earn their part without time evolution. A metric the process sources, with G still supplied, could earn ⚠️ by the ruling's reading 3, as M4's does with its amplitude supplied.
 
 ## Tasks
 
@@ -33,7 +49,7 @@ light bending, gravitational time dilation / Shapiro delay
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. This row's recon is the one rows 26 and 27 share, [`recon_2026-12-11.md`](/files/tools/files/openwave/row/26/files/recon_2026-12-11.md) in row 26's files, and [`threads.md`](files/threads.md) lists what it left open for this row. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 

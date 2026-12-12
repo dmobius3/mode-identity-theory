@@ -31,7 +31,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
 
 ## Outside this row
 
-- **For [row 26](/files/tools/files/openwave/row/26/):** MIT's [spectrum index](/files/spectrum/): "Newton's constant stays measured". Row 26's test credits G's strength only from the model's own mechanism; a G that varies with scale would be this row's question for gravity, a further step beyond deriving its strength (UA).
+- **For [row 26](/files/tools/files/openwave/row/26/):** MIT's [spectrum index](/files/spectrum/): "Newton's constant stays measured". Row 26's test credits G's strength only from the model's own mechanism; a G that varies with scale would be this row's question for gravity, a further step beyond deriving its strength (UA). Row 26 read it on 2026-12-11, in Finding 2 of its [recon](/files/tools/files/openwave/row/26/files/recon_2026-12-11.md) and its [thread 1](/files/tools/files/openwave/row/26/files/threads.md).
 
 ---
 
