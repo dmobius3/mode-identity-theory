@@ -37,7 +37,7 @@ integer topological charge; a split e → e/2 + e/2 impossible
 
 ## Files
 
-[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`threads.md`](files/threads.md) lists what the row's recon of 2026-12-08 left open. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
+[`files/`](files/) holds work on this row that is not a filed task: scoping, prototypes, and notes ahead of a proposal. [`recon_2026-12-08.md`](files/recon_2026-12-08.md) is the row's recon, and [`threads.md`](files/threads.md) lists what it left open. A task's own files live in its folder under [`files/`](/files/tools/files/openwave/files/).
 
 ---
 
