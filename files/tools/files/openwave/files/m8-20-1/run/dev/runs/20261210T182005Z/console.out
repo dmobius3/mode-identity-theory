@@ -1,0 +1,260 @@
+registered run started: 7 contexts, 41 reads, 4 jobs
+continuum/16/R1/5: started
+continuum/16/R3/5: started
+continuum/24/R1/5: started
+continuum/24/R3/5: started
+continuum/16/R1/5: done
+continuum/16/R1/4: started
+continuum/16/R1/4: done
+continuum/16/R3/4: started
+continuum/16/R3/5: done
+continuum/24/R1/4: started
+continuum/16/R3/4: done
+continuum/24/R3/4: started
+continuum/24/R1/4: done
+continuum/16/R1/3: started
+continuum/16/R1/3: done
+continuum/16/R3/3: started
+continuum/16/R3/3: done
+continuum/24/R1/3: started
+continuum/24/R3/4: done
+continuum/24/R3/3: started
+continuum/24/R1/3: done
+continuum/16/R1/2: started
+continuum/16/R1/2: done
+continuum/16/R3/2: started
+continuum/16/R3/2: done
+continuum/24/R1/2: started
+continuum/24/R1/5: done
+continuum/24/R3/2: started
+continuum/24/R1/2: done
+continuum/16/R1/1: started
+continuum/16/R1/1: done
+continuum/16/R3/1: started
+continuum/16/R3/1: done
+continuum/24/R1/1: started
+continuum/24/R1/1: done
+continuum/24/R3/1: started
+continuum/24/R3/2: done
+continuum/16/R1/0: started
+continuum/16/R1/0: done
+continuum/16/R3/0: started
+continuum/16/R3/0: done
+continuum/24/R1/0: started
+continuum/24/R3/1: done
+continuum/24/R3/0: started
+continuum/24/R3/3: done
+context/gates_R1_R3: started
+[      0.0 s] gates_R1_R3: control 3
+[      0.0 s]   R1 N=16: worst 1.70e-16
+[      0.1 s]   R1 N=24: worst 1.74e-16
+[      0.2 s]   R3 N=16: worst 1.57e-16
+[      0.3 s]   R3 N=24: worst 1.65e-16
+[      0.3 s] gates_R1_R3: control 3 pass
+[      0.3 s] gates_R1_R3: control 4
+[     49.1 s]   R1/16/strang: reversibility 4.87e-15 (floor 5.6e-15)
+continuum/24/R1/0: done
+context/gates_c1_c2: started
+[      0.0 s] gates_c1_c2: control 1
+[      0.9 s]   R1 N=16: worst 5.12e-16
+[      7.2 s]   R1 N=24: worst 1.29e-15
+[     65.8 s]   R1 N=32: worst 1.13e-15
+[     66.4 s]   R2 N=16: worst 3.81e-16
+[     74.2 s]   R2 N=24: worst 1.02e-15
+[    135.2 s]   R2 N=32: worst 9.51e-16
+[    136.7 s]   R3 N=16: worst 2.14e-15
+[    152.4 s]   R3 N=24: worst 3.10e-15
+[    305.8 s]   R3 N=32: worst 1.40e-15
+[    307.4 s]   R4 N=16: worst 9.96e-16
+[    319.3 s]   R4 N=24: worst 1.19e-15
+[    457.1 s]   R4 N=32: worst 9.93e-16
+[    459.2 s]   R5 N=16: worst 1.04e-15
+[    503.9 s]   R5 N=24: worst 1.08e-15
+[    749.6 s]   R5 N=32: worst 8.89e-16
+[    749.7 s] gates_c1_c2: control 1 pass
+[    749.7 s] gates_c1_c2: control 2
+[    750.8 s]   R1 N=16: energy 8.73e-15, gradient 2.36e-16
+[    755.7 s]   R1 N=24: energy 2.84e-14, gradient 3.12e-16
+[    780.0 s]   R1 N=32: energy 6.58e-14, gradient 3.21e-16
+[    780.4 s]   R2 N=16: energy 1.69e-14, gradient 1.89e-16
+[    784.7 s]   R2 N=24: energy 3.40e-14, gradient 1.09e-16
+[    807.3 s]   R2 N=32: energy 7.14e-14, gradient 2.67e-16
+[    808.2 s]   R3 N=16: energy 1.76e-14, gradient 9.89e-17
+[    815.0 s]   R3 N=24: energy 2.31e-14, gradient 4.16e-16
+[   1128.0 s]   R1/24/strang: reversibility 1.36e-14 (floor 1.6e-14)
+[    873.6 s]   R3 N=32: energy 3.79e-14, gradient 4.20e-16
+[    874.7 s]   R4 N=16: energy 1.64e-14, gradient 1.23e-16
+[    882.3 s]   R4 N=24: energy 2.41e-14, gradient 3.14e-16
+[   1182.1 s]   R3/16/strang: reversibility 5.96e-15 (floor 7.4e-15)
+[    941.0 s]   R4 N=32: energy 8.05e-14, gradient 2.38e-16
+[    944.3 s]   R5 N=16: energy 1.46e-14, gradient 1.64e-16
+[    979.4 s]   R5 N=24: energy 4.16e-14, gradient 2.88e-16
+[   1078.4 s]   R5 N=32: energy 4.15e-14, gradient 1.26e-16
+[   1078.4 s] gates_c1_c2: control 2 pass
+context/gates_c1_c2: done
+context/gates_rigid_16: started
+[      0.0 s] gates_rigid_16: control 5
+[    344.2 s]   R1 strang: matched 5.38e-12; continuum at t5 [1.21e-02, 3.03e-03, 7.56e-04, 1.89e-04, 4.73e-05, 1.18e-05] (ok)
+[    932.5 s]   R3 strang: matched 1.30e-12; continuum at t5 [9.47e-03, 2.36e-03, 5.89e-04, 1.47e-04, 3.68e-05, 9.21e-06] (ok)
+[    932.5 s] gates_rigid_16: control 5 pass
+[    932.5 s] gates_rigid_16: control 6
+[   2486.5 s]   R3/24/strang: reversibility 1.32e-14 (floor 1.0e-14)
+[   2486.7 s] gates_R1_R3: control 4 pass
+[   2486.7 s] gates_R1_R3: control 7
+[   2486.7 s] gates_R1_R3: control 7 pass
+[   2486.7 s] gates_R1_R3: control 8
+[   2486.7 s] gates_R1_R3: control 8 pass
+[   2486.7 s] gates_R1_R3: control 9
+[   2856.0 s]   R1/16/strang: energy [2.68e-04, 6.53e-05, 1.62e-05, 4.04e-06, 1.01e-06, 2.53e-07] (ok)
+[   1938.6 s]   R1 N=16: control 6 pass
+continuum/24/R3/0: done
+read/C3 eps=2 N=16: started
+[   3484.4 s]   R3 N=16: control 6 pass
+[   3484.4 s] gates_rigid_16: control 6 pass
+[   3484.4 s] gates_rigid_16: control 9
+[   3484.4 s]   R1 strang: drift [7.86e-05, 1.92e-04, 1.54e-04, 1.75e-04, 3.98e-03, 7.92e-02] of the largest oscillation; in floors [1.89e+03, 4.69e+02, 1.67e+01, 3.40e-01, 3.90e-01, 4.28e-01]
+[   3484.4 s]   R3 strang: drift [1.02e-03, 9.62e-04, 8.56e-04, 1.20e-03, 1.02e-02, 8.53e-03] of the largest oscillation; in floors [2.46e+04, 6.34e+02, 2.35e+01, 1.13e+00, 9.90e-01, 3.26e-02]; on the allowance alone at steps [4]
+[   3484.4 s] gates_rigid_16: control 9 pass
+context/gates_rigid_16: done
+arm/kick: started
+[     15.9 s]   R1 N=16: control 6 unjudged
+arm/kick: done
+read/T3_R4 eps=1 N=16: started
+[   9235.9 s]   R1/24/strang: energy [3.57e-05, 8.85e-06, 2.21e-06, 5.52e-07, 1.38e-07, 3.45e-08] (ok)
+[   9805.1 s]   R3/16/strang: energy [2.98e-04, 7.15e-05, 1.77e-05, 4.42e-06, 1.10e-06, 2.76e-07] (ok)
+read/C3 eps=2 N=16: done
+[  23057.1 s]   R3/24/strang: energy [3.75e-05, 9.25e-06, 2.31e-06, 5.76e-07, 1.44e-07, 3.60e-08] (ok)
+[  23057.3 s] gates_R1_R3: control 9 pass
+context/gates_R1_R3: done
+read/T3_R4 eps=1 N=16: done
+continuum/24/R3/5: done
+context/gates_rigid_24: started
+[      0.0 s] gates_rigid_24: control 5
+[   1897.7 s]   R1 strang: matched 7.30e-12; continuum at t5 [4.37e-03, 1.09e-03, 2.73e-04, 6.82e-05, 1.71e-05, 4.26e-06] (ok)
+[   4685.5 s]   R3 strang: matched 1.65e-12; continuum at t5 [3.25e-03, 8.10e-04, 2.03e-04, 5.06e-05, 1.27e-05, 3.16e-06] (ok)
+[   4685.5 s] gates_rigid_24: control 5 pass
+[   4685.5 s] gates_rigid_24: control 6
+[  10211.4 s]   R1 N=24: control 6 pass
+[  18313.8 s]   R3 N=24: control 6 pass
+[  18313.9 s] gates_rigid_24: control 6 pass
+[  18313.9 s] gates_rigid_24: control 9
+[  18313.9 s]   R1 strang: drift [3.70e-04, 3.79e-04, 1.82e-04, 3.55e-03, 9.81e-03, 2.14e-01] of the largest oscillation; in floors [1.07e+03, 8.39e+01, 1.12e+00, 8.12e-01, 1.37e-01, 2.20e-01]
+[  18313.9 s]   R3 strang: drift [7.39e-04, 6.53e-04, 5.34e-04, 5.19e-03, 2.68e-02, 6.20e-01] of the largest oscillation; in floors [1.61e+03, 4.25e+01, 3.01e+00, 1.21e+00, 4.67e-01, 2.52e+00]; on the allowance alone at steps [4]
+[  18313.9 s] gates_rigid_24: control 9 pass
+context/gates_rigid_24: done
+gate record written: the common gates passed
+context/R2: started
+context/R4: started
+context/R5: started
+[      0.0 s] R5: control 3
+[      0.0 s] R4: control 3
+[      0.0 s] R2: control 3
+[      0.0 s]   R2 N=16: worst 0.00e+00
+[      0.0 s]   R4 N=16: worst 1.57e-16
+[      0.0 s]   R5 N=16: worst 1.57e-16
+[      0.0 s]   R2 N=24: worst 1.74e-16
+[      0.1 s] R2: control 3 pass
+[      0.1 s] R2: control 4
+[      0.1 s]   R4 N=24: worst 2.04e-16
+[      0.1 s] R4: control 3 pass
+[      0.1 s] R4: control 4
+[      0.1 s]   R5 N=24: worst 2.04e-16
+[      0.1 s] R5: control 3 pass
+[      0.1 s] R5: control 4
+[      8.9 s]   R2/16/strang: reversibility 2.26e-15 (floor 3.0e-15)
+[     18.3 s]   R4/16/strang: reversibility 3.26e-15 (floor 2.6e-15)
+[     21.9 s]   R5/16/strang: reversibility 3.16e-15 (floor 3.5e-15)
+[    189.2 s]   R2/24/strang: reversibility 4.39e-15 (floor 4.8e-15)
+[    189.2 s] R2: control 4 pass
+[    189.2 s] R2: control 7
+[    189.2 s] R2: control 7 pass
+[    189.2 s] R2: control 8
+[    189.2 s] R2: control 8 pass
+[    189.2 s] R2: control 9
+[    268.7 s]   R2/16/strang: energy [3.51e-04, 7.83e-05, 1.91e-05, 4.75e-06, 1.19e-06, 2.96e-07] (ok)
+[    286.2 s]   R4/24/strang: reversibility 5.60e-15 (floor 6.3e-15)
+[    286.2 s] R4: control 4 pass
+[    286.2 s] R4: control 7
+[    286.2 s] R4: control 7 pass
+[    286.2 s] R4: control 8
+[    286.2 s] R4: control 8 pass
+[    286.2 s] R4: control 9
+[    472.7 s]   R4/16/strang: energy [3.37e-04, 7.35e-05, 1.78e-05, 4.43e-06, 1.11e-06, 2.76e-07] (ok)
+[    514.2 s]   R5/24/strang: reversibility 5.19e-15 (floor 5.9e-15)
+[    514.2 s] R5: control 4 pass
+[    514.2 s] R5: control 7
+[    514.2 s] R5: control 7 pass
+[    514.2 s] R5: control 8
+[    514.2 s] R5: control 8 pass
+[    514.2 s] R5: control 9
+[    728.0 s]   R5/16/strang: energy [2.76e-04, 6.22e-05, 1.52e-05, 3.79e-06, 9.47e-07, 2.37e-07] (ok)
+[   1980.7 s]   R2/24/strang: energy [1.46e-04, 3.41e-05, 8.42e-06, 2.10e-06, 5.24e-07, 1.31e-07] (ok)
+[   1980.7 s] R2: control 9 pass
+context/R2: done
+read/C2b eps=2 N=32: started
+read/C2b eps=1 N=24: started
+read/C2b eps=1 N=24: done
+read/C2b eps=0.25 N=24: started
+[   3496.7 s]   R4/24/strang: energy [1.06e-04, 2.50e-05, 6.17e-06, 1.54e-06, 3.84e-07, 9.59e-08] (ok)
+[   3496.8 s] R4: control 9 pass
+context/R4: done
+read/T3_R4 eps=2 N=24: started
+read/C2b eps=2 N=32: done
+read/C3 eps=2 N=32: started
+[   5275.0 s]   R5/24/strang: energy [9.27e-05, 2.19e-05, 5.39e-06, 1.34e-06, 3.35e-07, 8.38e-08] (ok)
+[   5275.1 s] R5: control 9 pass
+context/R5: done
+read/T3_R4 eps=2 N=32: started
+read/T3_R4 eps=2 N=24: done
+read/C3 eps=1 N=24: started
+read/C2b eps=0.25 N=24: done
+read/T3_R4 eps=1 N=24: started
+read/C3 eps=2 N=32: done
+R4 stopped: read at C3 eps=2 N=32; its reads not yet started do not run
+read/C2a eps=1 N=16: not run, its slot stopped
+read/C2a eps=1 N=24: not run, its slot stopped
+read/C2a eps=2 N=16: not run, its slot stopped
+read/C2a eps=2 N=24: not run, its slot stopped
+read/C2a eps=2 N=32: not run, its slot stopped
+read/C3 eps=0.25 N=16: not run, its slot stopped
+read/C3 eps=0.25 N=24: not run, its slot stopped
+read/C3 eps=0.5 N=16: not run, its slot stopped
+read/C3 eps=0.5 N=24: not run, its slot stopped
+read/C3 eps=1 N=16: not run, its slot stopped
+read/C3 eps=2 N=24: not run, its slot stopped
+read/C3R_R4 eps=1 N=16: not run, its slot stopped
+read/C3R_R4 eps=1 N=24: not run, its slot stopped
+read/C3R_R4 eps=2 N=16: not run, its slot stopped
+read/C3R_R4 eps=2 N=24: not run, its slot stopped
+read/C3R_R4 eps=2 N=32: not run, its slot stopped
+read/P5 eps=1 N=16: not run, its slot stopped
+read/P5 eps=1 N=24: not run, its slot stopped
+read/P5 eps=2 N=16: not run, its slot stopped
+read/P5 eps=2 N=24: not run, its slot stopped
+read/P5 eps=2 N=32: not run, its slot stopped
+read/T3_R4 eps=2 N=16: not run, its slot stopped
+read/C2a_R5 eps=2 N=24: started
+read/C3 eps=1 N=24: done
+read/C2a_R5 eps=1 N=24: started
+read/T3_R4 eps=1 N=24: done
+read/C2b eps=2 N=16: started
+read/T3_R4 eps=2 N=32: done
+read/C2b eps=1 N=16: started
+read/C2b eps=2 N=16: done
+read/C2b eps=2 N=24: started
+read/C2b eps=1 N=16: done
+read/C2b eps=0.25 N=16: started
+read/C2a_R5 eps=2 N=24: done
+read/C2a_R5 eps=2 N=16: started
+read/C2b eps=0.25 N=16: done
+read/C2a_R5 eps=1 N=16: started
+read/C2a_R5 eps=1 N=24: done
+read/C2b eps=2 N=24: done
+read/C2a_R5 eps=2 N=16: done
+read/C2a_R5 eps=2 N=32: started
+read/C2a_R5 eps=2 N=32: done
+read/C2a_R5 eps=1 N=16: done
+verdict: QUALIFIED in R1, R2, R3, R5. NOT QUALIFIED in R4 (read, C3 eps=2 N=32).
+QUALIFIED in R1, R2, R3, R5. NOT QUALIFIED in R4 (read, C3 eps=2 N=32).
+
+[exited with code 0]

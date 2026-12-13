@@ -1,0 +1,430 @@
+{
+ "control": 2,
+ "context": "gates_c1_c2",
+ "result": {
+  "passed": true,
+  "worst_energy": 8.048008509401935e-14,
+  "worst_gradient": 4.1980308118638776e-16,
+  "rows": [
+   {
+    "slot": "R1",
+    "N": 16,
+    "state": 0,
+    "energy": 2.1384923916389218e-15,
+    "gradient": 2.3572626154746004e-16
+   },
+   {
+    "slot": "R1",
+    "N": 16,
+    "state": 1,
+    "energy": 8.725465579948536e-15,
+    "gradient": 1.044221371864766e-16
+   },
+   {
+    "slot": "R1",
+    "N": 16,
+    "state": "lowest",
+    "energy": 2.220446049250313e-16,
+    "gradient": 1.2490009027033014e-16
+   },
+   {
+    "slot": "R1",
+    "N": 24,
+    "state": 0,
+    "energy": 2.8395511419427424e-14,
+    "gradient": 1.044364656246801e-16
+   },
+   {
+    "slot": "R1",
+    "N": 24,
+    "state": 1,
+    "energy": 1.7212119082775412e-14,
+    "gradient": 1.3108429915551618e-16
+   },
+   {
+    "slot": "R1",
+    "N": 24,
+    "state": "lowest",
+    "energy": 4.440892098500626e-16,
+    "gradient": 3.1225022567582542e-16
+   },
+   {
+    "slot": "R1",
+    "N": 32,
+    "state": 0,
+    "energy": 6.582898210052069e-14,
+    "gradient": 1.6420651710124592e-16
+   },
+   {
+    "slot": "R1",
+    "N": 32,
+    "state": 1,
+    "energy": 6.447117796514809e-14,
+    "gradient": 3.2087836626183173e-16
+   },
+   {
+    "slot": "R1",
+    "N": 32,
+    "state": "lowest",
+    "energy": 1.1102230246251565e-16,
+    "gradient": 1.5265566588595905e-16
+   },
+   {
+    "slot": "R2",
+    "N": 16,
+    "state": 0,
+    "energy": 1.690327032116509e-14,
+    "gradient": 1.779391409184566e-16
+   },
+   {
+    "slot": "R2",
+    "N": 16,
+    "state": 1,
+    "energy": 1.5751352208631602e-15,
+    "gradient": 1.828113825036422e-16
+   },
+   {
+    "slot": "R2",
+    "N": 16,
+    "state": "lowest",
+    "energy": 3.2550297275468382e-15,
+    "gradient": 1.8891622451664393e-16
+   },
+   {
+    "slot": "R2",
+    "N": 24,
+    "state": 0,
+    "energy": 3.397293373293129e-14,
+    "gradient": 1.0869157413101433e-16
+   },
+   {
+    "slot": "R2",
+    "N": 24,
+    "state": 1,
+    "energy": 1.992731268410349e-15,
+    "gradient": 9.229359713607704e-18
+   },
+   {
+    "slot": "R2",
+    "N": 24,
+    "state": "lowest",
+    "energy": 1.905407435420568e-15,
+    "gradient": 7.218100026546649e-17
+   },
+   {
+    "slot": "R2",
+    "N": 32,
+    "state": 0,
+    "energy": 5.3677841644950647e-14,
+    "gradient": 2.6671183693385826e-16
+   },
+   {
+    "slot": "R2",
+    "N": 32,
+    "state": 1,
+    "energy": 7.144551346483001e-14,
+    "gradient": 2.3028214473306295e-16
+   },
+   {
+    "slot": "R2",
+    "N": 32,
+    "state": "lowest",
+    "energy": 7.49282610201817e-16,
+    "gradient": 2.0854775741173715e-16
+   },
+   {
+    "slot": "R3",
+    "N": 16,
+    "state": 0,
+    "energy": 1.481324261576713e-14,
+    "gradient": 8.196304406811109e-17
+   },
+   {
+    "slot": "R3",
+    "N": 16,
+    "state": 1,
+    "energy": 1.7628539246220267e-14,
+    "gradient": 9.894633372149741e-17
+   },
+   {
+    "slot": "R3",
+    "N": 16,
+    "state": "lowest",
+    "energy": 8.881784197001252e-16,
+    "gradient": 8.153200337090992e-17
+   },
+   {
+    "slot": "R3",
+    "N": 24,
+    "state": 0,
+    "energy": 2.314375972102252e-14,
+    "gradient": 1.198886853406941e-16
+   },
+   {
+    "slot": "R3",
+    "N": 24,
+    "state": 1,
+    "energy": 1.4533621218936695e-14,
+    "gradient": 1.0161416069587631e-16
+   },
+   {
+    "slot": "R3",
+    "N": 24,
+    "state": "lowest",
+    "energy": 4.440892098500626e-16,
+    "gradient": 4.163336342344338e-16
+   },
+   {
+    "slot": "R3",
+    "N": 32,
+    "state": 0,
+    "energy": 3.7855829345909066e-14,
+    "gradient": 8.058841007648155e-17
+   },
+   {
+    "slot": "R3",
+    "N": 32,
+    "state": 1,
+    "energy": 1.5648215549125844e-14,
+    "gradient": 6.199689995207385e-17
+   },
+   {
+    "slot": "R3",
+    "N": 32,
+    "state": "lowest",
+    "energy": 1.2212453270876722e-15,
+    "gradient": 4.1980308118638776e-16
+   },
+   {
+    "slot": "R4",
+    "N": 16,
+    "state": 0,
+    "energy": 1.6363553652100094e-14,
+    "gradient": 4.2753862550877226e-17
+   },
+   {
+    "slot": "R4",
+    "N": 16,
+    "state": 1,
+    "energy": 1.0529976321413872e-14,
+    "gradient": 1.2268846680981784e-16
+   },
+   {
+    "slot": "R4",
+    "N": 16,
+    "state": "lowest",
+    "energy": 1.122974632843309e-15,
+    "gradient": 1.0214066589587353e-16
+   },
+   {
+    "slot": "R4",
+    "N": 24,
+    "state": 0,
+    "energy": 1.4306377468717462e-14,
+    "gradient": 3.1366500063786227e-16
+   },
+   {
+    "slot": "R4",
+    "N": 24,
+    "state": 1,
+    "energy": 2.410750072471995e-14,
+    "gradient": 1.5887199438084725e-16
+   },
+   {
+    "slot": "R4",
+    "N": 24,
+    "state": "lowest",
+    "energy": 2.190788977305826e-15,
+    "gradient": 9.570358465075564e-17
+   },
+   {
+    "slot": "R4",
+    "N": 32,
+    "state": 0,
+    "energy": 6.842570413204482e-14,
+    "gradient": 1.7944776028428136e-16
+   },
+   {
+    "slot": "R4",
+    "N": 32,
+    "state": 1,
+    "energy": 8.048008509401935e-14,
+    "gradient": 2.120537112510018e-16
+   },
+   {
+    "slot": "R4",
+    "N": 32,
+    "state": "lowest",
+    "energy": 2.2912731493013786e-15,
+    "gradient": 2.377367586351761e-16
+   },
+   {
+    "slot": "R5",
+    "N": 16,
+    "state": 0,
+    "energy": 1.455151627083729e-14,
+    "gradient": 1.1452225689145482e-16
+   },
+   {
+    "slot": "R5",
+    "N": 16,
+    "state": 1,
+    "energy": 1.7072864577355464e-15,
+    "gradient": 1.6356176606230454e-16
+   },
+   {
+    "slot": "R5",
+    "N": 16,
+    "state": "lowest",
+    "energy": 5.313038829650891e-15,
+    "gradient": 1.0009972336974639e-16
+   },
+   {
+    "slot": "R5",
+    "N": 24,
+    "state": 0,
+    "energy": 1.255889280157098e-14,
+    "gradient": 1.3746627476424746e-16
+   },
+   {
+    "slot": "R5",
+    "N": 24,
+    "state": 1,
+    "energy": 4.1614146044283045e-14,
+    "gradient": 1.9329821592599403e-16
+   },
+   {
+    "slot": "R5",
+    "N": 24,
+    "state": "lowest",
+    "energy": 2.261961213081436e-15,
+    "gradient": 2.8757016747844346e-16
+   },
+   {
+    "slot": "R5",
+    "N": 32,
+    "state": 0,
+    "energy": 1.0561273091837087e-14,
+    "gradient": 1.0675876805818498e-16
+   },
+   {
+    "slot": "R5",
+    "N": 32,
+    "state": 1,
+    "energy": 4.145790070941494e-14,
+    "gradient": 1.2632095767867852e-16
+   },
+   {
+    "slot": "R5",
+    "N": 32,
+    "state": "lowest",
+    "energy": 2.0350993450353118e-15,
+    "gradient": 9.258096094265185e-17
+   }
+  ],
+  "stencil": "five-point, exact for the quartic polynomial V(c + s d), s = 0.5"
+ },
+ "params": {
+  "seed": 1328199600574039085,
+  "slots": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "rigid": [
+   "R1",
+   "R3"
+  ],
+  "kinds": [
+   "strang"
+  ],
+  "cubic_tol": 1e-11,
+  "ceiling": 1e-10,
+  "charge_tol": 1e-10,
+  "ratio": [
+   3.5,
+   4.5
+  ],
+  "hw_read": 0.25,
+  "drift": 0.01,
+  "quarter": 0.25,
+  "margin": 0.8,
+  "floor": 10.0,
+  "N1": [
+   16,
+   24,
+   32
+  ],
+  "NA": [
+   16,
+   24
+  ],
+  "NB": null,
+  "N10": [
+   16,
+   24,
+   32
+  ],
+  "cost_slot": "R4",
+  "states1": 2,
+  "dirs2": 2,
+  "TA": 20.0,
+  "nobsA": 200,
+  "kappa": 1.0,
+  "ladder": 6,
+  "T9": 2000.0,
+  "dtobs9": 0.2,
+  "t5": 50.0,
+  "T6": 100.0,
+  "eps6": 1e-05,
+  "rank6": 1e-08,
+  "time6": 2000,
+  "cost_steps": {
+   "fft": 20,
+   "dense": 3
+  },
+  "fe": {
+   "N": 12,
+   "level": 2,
+   "nq": 3,
+   "amp2": 1e-06,
+   "T": 20.0,
+   "every": 100
+  },
+  "rigid_N": [
+   16,
+   24
+  ],
+  "drift_allowance": 2.0
+ },
+ "env": {
+  "python": "3.13.13",
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "platform": "macOS-15.8.2-arm64-arm-64bit-Mach-O",
+  "blas_threads": 1,
+  "git_head": "dfca3565c95c87e36cb808eb42f92ac32dff4c49",
+  "uncommitted": "",
+  "new_code": {
+   "controls.py": "86e167e4a9a33db6eea834a3eee071f613d2a28109250d77557269f9fb54805c",
+   "fecheck.py": "824ed3919394211f5d438d9a017bc2e41c4c151cd5101c5be901c90e10609b6a",
+   "fftcubic.py": "cf31a82c65d8d2730d125d74aa2b3397e36b829ed6ae1553c1266278e3e25b93",
+   "timearm.py": "975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015"
+  },
+  "pins": {
+   "pin.py": "cebb5b688e15285ca868ce2c2a08184c35a812c6a871fc70ccce11ebb1a1164d",
+   "INSTRUMENT.sha256": "765dc9c1045f7da71b4c6986b9717c5245942d32fb164908510dbcc607f32ada",
+   "FE.sha256": "3f5f91471577ab46f5e7f798368bdf02a3d1d1614d6b05a9ce5c3e5b339ea78f"
+  },
+  "qualification": {
+   "qcontrols.py": "620288ac500dcecb6866887699468c52f62aad55739bf3a03a4ff1805e1fecad",
+   "dry.py": "5ec051e77761a66c6427a78eb32f26dc00cb6eafd357559c1c9dec1bf242aa05",
+   "score.py": "0ff9b07e21f7a4f1a5c597c5772562b4a03997ad89177966bf377d1ecfe473c2",
+   "readcore.py": "e8f566ae3daa76787465e3ff0cac4af43e496e26f8d6c0f76af86ba9c2b0171a",
+   "loader.py": "20b8f565f7220797453656ef452fb2f2477e3af41769311954c131443e003b46",
+   "member.py": "85d7d3250dfcf1658c0b94f5f938bea95f30a290003cbc5ec30d6097e685dbfc"
+  }
+ }
+}

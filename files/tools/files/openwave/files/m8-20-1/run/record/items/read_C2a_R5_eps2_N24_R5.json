@@ -1,0 +1,20 @@
+[
+ {
+  "check": "step 1",
+  "where": "C2a_R5 eps=2 N=24",
+  "passed": true,
+  "why": "held to the stored record"
+ },
+ {
+  "check": "control 1 at the member",
+  "where": "C2a_R5 eps=2 N=24",
+  "passed": true,
+  "why": "worst normalized discrepancy 1.03e-15 against 1e-11"
+ },
+ {
+  "check": "control 7 at the member",
+  "where": "C2a_R5 eps=2 N=24",
+  "passed": true,
+  "why": "worst drift 4.62e-14 against 1e-10"
+ }
+]

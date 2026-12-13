@@ -1,0 +1,233 @@
+{
+ "control": 9,
+ "context": "R5",
+ "result": {
+  "rows": [
+   {
+    "part": "energy order",
+    "key": "R5/16/strang",
+    "kind": "strang",
+    "errors": [
+     0.0002761828702244691,
+     6.22087301868762e-05,
+     1.5237313344201341e-05,
+     3.7906915090969683e-06,
+     9.465180608720733e-07,
+     2.3655749066839716e-07
+    ],
+    "floors": [
+     6.351159340673824e-16,
+     3.175579670336912e-16,
+     6.351159340673824e-16,
+     1.2702318681347648e-15,
+     1.5877898351684559e-15,
+     1.905347802202147e-15
+    ],
+    "rows": [
+     {
+      "h": 0.05725686549795965,
+      "hw": 1.6,
+      "ratio": 4.4396159412804375,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.028628432748979825,
+      "hw": 0.8,
+      "ratio": 4.0826574069601405,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.014314216374489912,
+      "hw": 0.4,
+      "ratio": 4.019665886193738,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.007157108187244956,
+      "hw": 0.2,
+      "ratio": 4.004880272019764,
+      "read": true,
+      "in_window": true
+     },
+     {
+      "h": 0.003578554093622478,
+      "hw": 0.1,
+      "ratio": 4.001217878147382,
+      "read": true,
+      "in_window": true
+     }
+    ],
+    "status": "ok",
+    "passed": true,
+    "ok": true
+   },
+   {
+    "part": "energy order",
+    "key": "R5/24/strang",
+    "kind": "strang",
+    "errors": [
+     9.273051386731471e-05,
+     2.185401914589768e-05,
+     5.388068772815583e-06,
+     1.3424074458175736e-06,
+     3.353153467341675e-07,
+     8.381095414015282e-08
+    ],
+    "floors": [
+     7.573448536370224e-16,
+     3.786724268185112e-16,
+     7.573448536370224e-16,
+     9.46681067046278e-16,
+     3.408051841366601e-15,
+     2.461370774320323e-15
+    ],
+    "rows": [
+     {
+      "h": 0.027458810529810362,
+      "hw": 1.6,
+      "ratio": 4.243178943344231,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.013729405264905181,
+      "hw": 0.8,
+      "ratio": 4.056002264885285,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.006864702632452591,
+      "hw": 0.4,
+      "ratio": 4.013735762270045,
+      "read": false,
+      "in_window": true
+     },
+     {
+      "h": 0.0034323513162262953,
+      "hw": 0.2,
+      "ratio": 4.003417853945743,
+      "read": true,
+      "in_window": true
+     },
+     {
+      "h": 0.0017161756581131477,
+      "hw": 0.1,
+      "ratio": 4.00085347045968,
+      "read": true,
+      "in_window": true
+     }
+    ],
+    "status": "ok",
+    "passed": true,
+    "ok": true
+   }
+  ],
+  "passed": true,
+  "by_kind": {
+   "strang": true
+  }
+ },
+ "params": {
+  "seed": 1328199600574039085,
+  "slots": [
+   "R5"
+  ],
+  "rigid": [
+   "R1",
+   "R3"
+  ],
+  "kinds": [
+   "strang"
+  ],
+  "cubic_tol": 1e-11,
+  "ceiling": 1e-10,
+  "charge_tol": 1e-10,
+  "ratio": [
+   3.5,
+   4.5
+  ],
+  "hw_read": 0.25,
+  "drift": 0.01,
+  "quarter": 0.25,
+  "margin": 0.8,
+  "floor": 10.0,
+  "N1": [
+   16,
+   24,
+   32
+  ],
+  "NA": [
+   16,
+   24
+  ],
+  "NB": null,
+  "N10": [
+   16,
+   24,
+   32
+  ],
+  "cost_slot": "R4",
+  "states1": 2,
+  "dirs2": 2,
+  "TA": 20.0,
+  "nobsA": 200,
+  "kappa": 1.0,
+  "ladder": 6,
+  "T9": 2000.0,
+  "dtobs9": 0.2,
+  "t5": 50.0,
+  "T6": 100.0,
+  "eps6": 1e-05,
+  "rank6": 1e-08,
+  "time6": 2000,
+  "cost_steps": {
+   "fft": 20,
+   "dense": 3
+  },
+  "fe": {
+   "N": 12,
+   "level": 2,
+   "nq": 3,
+   "amp2": 1e-06,
+   "T": 20.0,
+   "every": 100
+  },
+  "rigid_N": [
+   16,
+   24
+  ],
+  "drift_allowance": 2.0
+ },
+ "env": {
+  "python": "3.13.13",
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "platform": "macOS-15.8.2-arm64-arm-64bit-Mach-O",
+  "blas_threads": 1,
+  "git_head": "dfca3565c95c87e36cb808eb42f92ac32dff4c49",
+  "uncommitted": "",
+  "new_code": {
+   "controls.py": "86e167e4a9a33db6eea834a3eee071f613d2a28109250d77557269f9fb54805c",
+   "fecheck.py": "824ed3919394211f5d438d9a017bc2e41c4c151cd5101c5be901c90e10609b6a",
+   "fftcubic.py": "cf31a82c65d8d2730d125d74aa2b3397e36b829ed6ae1553c1266278e3e25b93",
+   "timearm.py": "975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015"
+  },
+  "pins": {
+   "pin.py": "cebb5b688e15285ca868ce2c2a08184c35a812c6a871fc70ccce11ebb1a1164d",
+   "INSTRUMENT.sha256": "765dc9c1045f7da71b4c6986b9717c5245942d32fb164908510dbcc607f32ada",
+   "FE.sha256": "3f5f91471577ab46f5e7f798368bdf02a3d1d1614d6b05a9ce5c3e5b339ea78f"
+  },
+  "qualification": {
+   "qcontrols.py": "620288ac500dcecb6866887699468c52f62aad55739bf3a03a4ff1805e1fecad",
+   "dry.py": "5ec051e77761a66c6427a78eb32f26dc00cb6eafd357559c1c9dec1bf242aa05",
+   "score.py": "0ff9b07e21f7a4f1a5c597c5772562b4a03997ad89177966bf377d1ecfe473c2",
+   "readcore.py": "e8f566ae3daa76787465e3ff0cac4af43e496e26f8d6c0f76af86ba9c2b0171a",
+   "loader.py": "20b8f565f7220797453656ef452fb2f2477e3af41769311954c131443e003b46",
+   "member.py": "85d7d3250dfcf1658c0b94f5f938bea95f30a290003cbc5ec30d6097e685dbfc"
+  }
+ }
+}

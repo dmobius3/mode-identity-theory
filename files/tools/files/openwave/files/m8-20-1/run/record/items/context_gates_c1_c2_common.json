@@ -1,0 +1,14 @@
+[
+ {
+  "check": "control 1",
+  "where": "gates_c1_c2",
+  "passed": true,
+  "why": "passed"
+ },
+ {
+  "check": "control 2",
+  "where": "gates_c1_c2",
+  "passed": true,
+  "why": "passed"
+ }
+]

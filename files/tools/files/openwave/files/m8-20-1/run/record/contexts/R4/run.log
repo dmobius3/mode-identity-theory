@@ -1,0 +1,16 @@
+[      0.0 s] R4: control 3
+[      0.0 s]   R4 N=16: worst 1.57e-16
+[      0.1 s]   R4 N=24: worst 2.04e-16
+[      0.1 s] R4: control 3 pass
+[      0.1 s] R4: control 4
+[     18.3 s]   R4/16/strang: reversibility 3.26e-15 (floor 2.6e-15)
+[    286.2 s]   R4/24/strang: reversibility 5.60e-15 (floor 6.3e-15)
+[    286.2 s] R4: control 4 pass
+[    286.2 s] R4: control 7
+[    286.2 s] R4: control 7 pass
+[    286.2 s] R4: control 8
+[    286.2 s] R4: control 8 pass
+[    286.2 s] R4: control 9
+[    472.7 s]   R4/16/strang: energy [3.37e-04, 7.35e-05, 1.78e-05, 4.43e-06, 1.11e-06, 2.76e-07] (ok)
+[   3496.7 s]   R4/24/strang: energy [1.06e-04, 2.50e-05, 6.17e-06, 1.54e-06, 3.84e-07, 9.59e-08] (ok)
+[   3496.8 s] R4: control 9 pass

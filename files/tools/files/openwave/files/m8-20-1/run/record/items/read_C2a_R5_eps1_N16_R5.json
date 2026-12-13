@@ -1,0 +1,27 @@
+[
+ {
+  "check": "step 1",
+  "where": "C2a_R5 eps=1 N=16",
+  "passed": true,
+  "why": "held to the stored record"
+ },
+ {
+  "check": "control 1 at the member",
+  "where": "C2a_R5 eps=1 N=16",
+  "passed": true,
+  "why": "worst normalized discrepancy 2.16e-15 against 1e-11"
+ },
+ {
+  "check": "control 7 at the member",
+  "where": "C2a_R5 eps=1 N=16",
+  "passed": true,
+  "why": "worst drift 3.39e-13 against 1e-10"
+ },
+ {
+  "check": "Verlet's cross-check",
+  "where": "C2a_R5 eps=1 N=16",
+  "passed": true,
+  "scored": false,
+  "why": "reported, unscored"
+ }
+]

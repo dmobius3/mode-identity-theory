@@ -1,0 +1,27 @@
+[
+ {
+  "check": "step 1",
+  "where": "C2b eps=0.25 N=16",
+  "passed": true,
+  "why": "held to the stored record"
+ },
+ {
+  "check": "control 1 at the member",
+  "where": "C2b eps=0.25 N=16",
+  "passed": true,
+  "why": "worst normalized discrepancy 5.29e-16 against 1e-11"
+ },
+ {
+  "check": "control 7 at the member",
+  "where": "C2b eps=0.25 N=16",
+  "passed": true,
+  "why": "worst drift 9.09e-14 against 1e-10"
+ },
+ {
+  "check": "Verlet's cross-check",
+  "where": "C2b eps=0.25 N=16",
+  "passed": true,
+  "scored": false,
+  "why": "reported, unscored"
+ }
+]

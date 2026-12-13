@@ -1,0 +1,8 @@
+[
+ {
+  "check": "arm: the Krein form flipped",
+  "where": "T3_R4 eps=1 N=16",
+  "passed": true,
+  "why": "(R3) refuses the flipped form at groups [0, 1]"
+ }
+]

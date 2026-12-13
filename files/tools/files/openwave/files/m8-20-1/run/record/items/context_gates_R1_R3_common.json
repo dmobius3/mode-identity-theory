@@ -1,0 +1,33 @@
+[
+ {
+  "check": "control 3",
+  "where": "gates_R1_R3",
+  "passed": true,
+  "why": "passed"
+ },
+ {
+  "check": "control 4",
+  "where": "gates_R1_R3",
+  "passed": true,
+  "why": "passed"
+ },
+ {
+  "check": "control 7",
+  "where": "gates_R1_R3",
+  "passed": true,
+  "why": "passed"
+ },
+ {
+  "check": "control 8",
+  "where": "gates_R1_R3",
+  "passed": true,
+  "why": "passed"
+ },
+ {
+  "check": "control 9",
+  "where": "gates_R1_R3",
+  "passed": true,
+  "why": "passed",
+  "on_allowance": []
+ }
+]

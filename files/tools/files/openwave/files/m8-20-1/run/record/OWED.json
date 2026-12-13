@@ -1,0 +1,790 @@
+{
+ "common": [
+  [
+   "control 1",
+   "gates_c1_c2"
+  ],
+  [
+   "control 2",
+   "gates_c1_c2"
+  ],
+  [
+   "control 3",
+   "gates_R1_R3"
+  ],
+  [
+   "control 4",
+   "gates_R1_R3"
+  ],
+  [
+   "control 7",
+   "gates_R1_R3"
+  ],
+  [
+   "control 8",
+   "gates_R1_R3"
+  ],
+  [
+   "control 9",
+   "gates_R1_R3"
+  ],
+  [
+   "control 5",
+   "gates_rigid_16"
+  ],
+  [
+   "control 6",
+   "gates_rigid_16"
+  ],
+  [
+   "control 9",
+   "gates_rigid_16"
+  ],
+  [
+   "control 5",
+   "gates_rigid_24"
+  ],
+  [
+   "control 6",
+   "gates_rigid_24"
+  ],
+  [
+   "control 9",
+   "gates_rigid_24"
+  ],
+  [
+   "arm: the kick at half its factor",
+   "R1 N=16"
+  ],
+  [
+   "arm: the broken pair",
+   "C3 eps=2 N=16"
+  ],
+  [
+   "arm: the Krein form flipped",
+   "T3_R4 eps=1 N=16"
+  ]
+ ],
+ "R2": [
+  [
+   "control 3",
+   "R2"
+  ],
+  [
+   "control 4",
+   "R2"
+  ],
+  [
+   "control 7",
+   "R2"
+  ],
+  [
+   "control 8",
+   "R2"
+  ],
+  [
+   "control 9",
+   "R2"
+  ],
+  [
+   "step 1",
+   "C2b eps=0.25 N=16"
+  ],
+  [
+   "read",
+   "C2b eps=0.25 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C2b eps=0.25 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C2b eps=0.25 N=16"
+  ],
+  [
+   "step 1",
+   "C2b eps=0.25 N=24"
+  ],
+  [
+   "read",
+   "C2b eps=0.25 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C2b eps=0.25 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C2b eps=0.25 N=24"
+  ],
+  [
+   "step 1",
+   "C2b eps=1 N=16"
+  ],
+  [
+   "read",
+   "C2b eps=1 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C2b eps=1 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C2b eps=1 N=16"
+  ],
+  [
+   "step 1",
+   "C2b eps=1 N=24"
+  ],
+  [
+   "read",
+   "C2b eps=1 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C2b eps=1 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C2b eps=1 N=24"
+  ],
+  [
+   "step 1",
+   "C2b eps=2 N=16"
+  ],
+  [
+   "read",
+   "C2b eps=2 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C2b eps=2 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C2b eps=2 N=16"
+  ],
+  [
+   "step 1",
+   "C2b eps=2 N=24"
+  ],
+  [
+   "read",
+   "C2b eps=2 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C2b eps=2 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C2b eps=2 N=24"
+  ],
+  [
+   "step 1",
+   "C2b eps=2 N=32"
+  ],
+  [
+   "read",
+   "C2b eps=2 N=32"
+  ],
+  [
+   "control 1 at the member",
+   "C2b eps=2 N=32"
+  ],
+  [
+   "control 7 at the member",
+   "C2b eps=2 N=32"
+  ]
+ ],
+ "R4": [
+  [
+   "control 3",
+   "R4"
+  ],
+  [
+   "control 4",
+   "R4"
+  ],
+  [
+   "control 7",
+   "R4"
+  ],
+  [
+   "control 8",
+   "R4"
+  ],
+  [
+   "control 9",
+   "R4"
+  ],
+  [
+   "step 1",
+   "C2a eps=1 N=16"
+  ],
+  [
+   "read",
+   "C2a eps=1 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C2a eps=1 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C2a eps=1 N=16"
+  ],
+  [
+   "step 1",
+   "C2a eps=1 N=24"
+  ],
+  [
+   "read",
+   "C2a eps=1 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C2a eps=1 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C2a eps=1 N=24"
+  ],
+  [
+   "step 1",
+   "C2a eps=2 N=16"
+  ],
+  [
+   "read",
+   "C2a eps=2 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C2a eps=2 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C2a eps=2 N=16"
+  ],
+  [
+   "step 1",
+   "C2a eps=2 N=24"
+  ],
+  [
+   "read",
+   "C2a eps=2 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C2a eps=2 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C2a eps=2 N=24"
+  ],
+  [
+   "step 1",
+   "C2a eps=2 N=32"
+  ],
+  [
+   "read",
+   "C2a eps=2 N=32"
+  ],
+  [
+   "control 1 at the member",
+   "C2a eps=2 N=32"
+  ],
+  [
+   "control 7 at the member",
+   "C2a eps=2 N=32"
+  ],
+  [
+   "step 1",
+   "C3 eps=0.25 N=16"
+  ],
+  [
+   "read",
+   "C3 eps=0.25 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C3 eps=0.25 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C3 eps=0.25 N=16"
+  ],
+  [
+   "step 1",
+   "C3 eps=0.25 N=24"
+  ],
+  [
+   "read",
+   "C3 eps=0.25 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C3 eps=0.25 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C3 eps=0.25 N=24"
+  ],
+  [
+   "step 1",
+   "C3 eps=0.5 N=16"
+  ],
+  [
+   "read",
+   "C3 eps=0.5 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C3 eps=0.5 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C3 eps=0.5 N=16"
+  ],
+  [
+   "step 1",
+   "C3 eps=0.5 N=24"
+  ],
+  [
+   "read",
+   "C3 eps=0.5 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C3 eps=0.5 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C3 eps=0.5 N=24"
+  ],
+  [
+   "step 1",
+   "C3 eps=1 N=16"
+  ],
+  [
+   "read",
+   "C3 eps=1 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C3 eps=1 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C3 eps=1 N=16"
+  ],
+  [
+   "step 1",
+   "C3 eps=1 N=24"
+  ],
+  [
+   "read",
+   "C3 eps=1 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C3 eps=1 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C3 eps=1 N=24"
+  ],
+  [
+   "step 1",
+   "C3 eps=2 N=16"
+  ],
+  [
+   "read",
+   "C3 eps=2 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C3 eps=2 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C3 eps=2 N=16"
+  ],
+  [
+   "step 1",
+   "C3 eps=2 N=24"
+  ],
+  [
+   "read",
+   "C3 eps=2 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C3 eps=2 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C3 eps=2 N=24"
+  ],
+  [
+   "step 1",
+   "C3 eps=2 N=32"
+  ],
+  [
+   "read",
+   "C3 eps=2 N=32"
+  ],
+  [
+   "control 1 at the member",
+   "C3 eps=2 N=32"
+  ],
+  [
+   "control 7 at the member",
+   "C3 eps=2 N=32"
+  ],
+  [
+   "step 1",
+   "P5 eps=1 N=16"
+  ],
+  [
+   "read",
+   "P5 eps=1 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "P5 eps=1 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "P5 eps=1 N=16"
+  ],
+  [
+   "step 1",
+   "P5 eps=1 N=24"
+  ],
+  [
+   "read",
+   "P5 eps=1 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "P5 eps=1 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "P5 eps=1 N=24"
+  ],
+  [
+   "step 1",
+   "P5 eps=2 N=16"
+  ],
+  [
+   "read",
+   "P5 eps=2 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "P5 eps=2 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "P5 eps=2 N=16"
+  ],
+  [
+   "step 1",
+   "P5 eps=2 N=24"
+  ],
+  [
+   "read",
+   "P5 eps=2 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "P5 eps=2 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "P5 eps=2 N=24"
+  ],
+  [
+   "step 1",
+   "P5 eps=2 N=32"
+  ],
+  [
+   "read",
+   "P5 eps=2 N=32"
+  ],
+  [
+   "control 1 at the member",
+   "P5 eps=2 N=32"
+  ],
+  [
+   "control 7 at the member",
+   "P5 eps=2 N=32"
+  ],
+  [
+   "step 1",
+   "C3R_R4 eps=1 N=16"
+  ],
+  [
+   "read",
+   "C3R_R4 eps=1 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C3R_R4 eps=1 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C3R_R4 eps=1 N=16"
+  ],
+  [
+   "step 1",
+   "C3R_R4 eps=1 N=24"
+  ],
+  [
+   "read",
+   "C3R_R4 eps=1 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C3R_R4 eps=1 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C3R_R4 eps=1 N=24"
+  ],
+  [
+   "step 1",
+   "C3R_R4 eps=2 N=16"
+  ],
+  [
+   "read",
+   "C3R_R4 eps=2 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C3R_R4 eps=2 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C3R_R4 eps=2 N=16"
+  ],
+  [
+   "step 1",
+   "C3R_R4 eps=2 N=24"
+  ],
+  [
+   "read",
+   "C3R_R4 eps=2 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C3R_R4 eps=2 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C3R_R4 eps=2 N=24"
+  ],
+  [
+   "step 1",
+   "C3R_R4 eps=2 N=32"
+  ],
+  [
+   "read",
+   "C3R_R4 eps=2 N=32"
+  ],
+  [
+   "control 1 at the member",
+   "C3R_R4 eps=2 N=32"
+  ],
+  [
+   "control 7 at the member",
+   "C3R_R4 eps=2 N=32"
+  ],
+  [
+   "step 1",
+   "T3_R4 eps=1 N=16"
+  ],
+  [
+   "read",
+   "T3_R4 eps=1 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "T3_R4 eps=1 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "T3_R4 eps=1 N=16"
+  ],
+  [
+   "step 1",
+   "T3_R4 eps=1 N=24"
+  ],
+  [
+   "read",
+   "T3_R4 eps=1 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "T3_R4 eps=1 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "T3_R4 eps=1 N=24"
+  ],
+  [
+   "step 1",
+   "T3_R4 eps=2 N=16"
+  ],
+  [
+   "read",
+   "T3_R4 eps=2 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "T3_R4 eps=2 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "T3_R4 eps=2 N=16"
+  ],
+  [
+   "step 1",
+   "T3_R4 eps=2 N=24"
+  ],
+  [
+   "read",
+   "T3_R4 eps=2 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "T3_R4 eps=2 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "T3_R4 eps=2 N=24"
+  ],
+  [
+   "step 1",
+   "T3_R4 eps=2 N=32"
+  ],
+  [
+   "read",
+   "T3_R4 eps=2 N=32"
+  ],
+  [
+   "control 1 at the member",
+   "T3_R4 eps=2 N=32"
+  ],
+  [
+   "control 7 at the member",
+   "T3_R4 eps=2 N=32"
+  ]
+ ],
+ "R5": [
+  [
+   "control 3",
+   "R5"
+  ],
+  [
+   "control 4",
+   "R5"
+  ],
+  [
+   "control 7",
+   "R5"
+  ],
+  [
+   "control 8",
+   "R5"
+  ],
+  [
+   "control 9",
+   "R5"
+  ],
+  [
+   "step 1",
+   "C2a_R5 eps=1 N=16"
+  ],
+  [
+   "read",
+   "C2a_R5 eps=1 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C2a_R5 eps=1 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C2a_R5 eps=1 N=16"
+  ],
+  [
+   "step 1",
+   "C2a_R5 eps=1 N=24"
+  ],
+  [
+   "read",
+   "C2a_R5 eps=1 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C2a_R5 eps=1 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C2a_R5 eps=1 N=24"
+  ],
+  [
+   "step 1",
+   "C2a_R5 eps=2 N=16"
+  ],
+  [
+   "read",
+   "C2a_R5 eps=2 N=16"
+  ],
+  [
+   "control 1 at the member",
+   "C2a_R5 eps=2 N=16"
+  ],
+  [
+   "control 7 at the member",
+   "C2a_R5 eps=2 N=16"
+  ],
+  [
+   "step 1",
+   "C2a_R5 eps=2 N=24"
+  ],
+  [
+   "read",
+   "C2a_R5 eps=2 N=24"
+  ],
+  [
+   "control 1 at the member",
+   "C2a_R5 eps=2 N=24"
+  ],
+  [
+   "control 7 at the member",
+   "C2a_R5 eps=2 N=24"
+  ],
+  [
+   "step 1",
+   "C2a_R5 eps=2 N=32"
+  ],
+  [
+   "read",
+   "C2a_R5 eps=2 N=32"
+  ],
+  [
+   "control 1 at the member",
+   "C2a_R5 eps=2 N=32"
+  ],
+  [
+   "control 7 at the member",
+   "C2a_R5 eps=2 N=32"
+  ]
+ ]
+}

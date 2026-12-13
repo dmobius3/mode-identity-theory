@@ -1,0 +1,128 @@
+registered run started: 7 contexts, 41 reads, 4 jobs
+continuum/16/R1/5: started
+continuum/16/R3/5: started
+continuum/24/R1/5: started
+continuum/24/R3/5: started
+continuum/16/R1/5: done
+continuum/16/R1/4: started
+continuum/16/R1/4: done
+continuum/16/R3/4: started
+continuum/16/R3/5: done
+continuum/24/R1/4: started
+continuum/16/R3/4: done
+continuum/24/R3/4: started
+continuum/24/R1/4: done
+continuum/16/R1/3: started
+continuum/16/R1/3: done
+continuum/16/R3/3: started
+continuum/16/R3/3: done
+continuum/24/R1/3: started
+continuum/24/R3/4: done
+continuum/24/R3/3: started
+continuum/24/R1/3: done
+continuum/16/R1/2: started
+continuum/16/R1/2: done
+continuum/16/R3/2: started
+continuum/16/R3/2: done
+continuum/24/R1/2: started
+continuum/24/R1/5: done
+continuum/24/R3/2: started
+continuum/24/R1/2: done
+continuum/16/R1/1: started
+continuum/16/R1/1: done
+continuum/16/R3/1: started
+continuum/16/R3/1: done
+continuum/24/R1/1: started
+continuum/24/R1/1: done
+continuum/24/R3/1: started
+continuum/24/R3/2: done
+continuum/16/R1/0: started
+continuum/16/R1/0: done
+continuum/16/R3/0: started
+continuum/16/R3/0: done
+continuum/24/R1/0: started
+continuum/24/R3/1: done
+continuum/24/R3/0: started
+continuum/24/R3/3: done
+context/gates_R1_R3: started
+continuum/24/R1/0: done
+context/gates_c1_c2: started
+context/gates_c1_c2: done
+context/gates_rigid_16: started
+continuum/24/R3/0: done
+read/C3 eps=2 N=16: started
+context/gates_rigid_16: done
+arm/kick: started
+arm/kick: done
+read/T3_R4 eps=1 N=16: started
+read/C3 eps=2 N=16: done
+context/gates_R1_R3: done
+read/T3_R4 eps=1 N=16: done
+continuum/24/R3/5: done
+context/gates_rigid_24: started
+context/gates_rigid_24: done
+gate record written: the common gates passed
+context/R2: started
+context/R4: started
+context/R5: started
+context/R2: done
+read/C2b eps=2 N=32: started
+read/C2b eps=1 N=24: started
+read/C2b eps=1 N=24: done
+read/C2b eps=0.25 N=24: started
+context/R4: done
+read/T3_R4 eps=2 N=24: started
+read/C2b eps=2 N=32: done
+read/C3 eps=2 N=32: started
+context/R5: done
+read/T3_R4 eps=2 N=32: started
+read/T3_R4 eps=2 N=24: done
+read/C3 eps=1 N=24: started
+read/C2b eps=0.25 N=24: done
+read/T3_R4 eps=1 N=24: started
+read/C3 eps=2 N=32: done
+R4 stopped: read at C3 eps=2 N=32; its reads not yet started do not run
+read/C2a eps=1 N=16: not run, its slot stopped
+read/C2a eps=1 N=24: not run, its slot stopped
+read/C2a eps=2 N=16: not run, its slot stopped
+read/C2a eps=2 N=24: not run, its slot stopped
+read/C2a eps=2 N=32: not run, its slot stopped
+read/C3 eps=0.25 N=16: not run, its slot stopped
+read/C3 eps=0.25 N=24: not run, its slot stopped
+read/C3 eps=0.5 N=16: not run, its slot stopped
+read/C3 eps=0.5 N=24: not run, its slot stopped
+read/C3 eps=1 N=16: not run, its slot stopped
+read/C3 eps=2 N=24: not run, its slot stopped
+read/C3R_R4 eps=1 N=16: not run, its slot stopped
+read/C3R_R4 eps=1 N=24: not run, its slot stopped
+read/C3R_R4 eps=2 N=16: not run, its slot stopped
+read/C3R_R4 eps=2 N=24: not run, its slot stopped
+read/C3R_R4 eps=2 N=32: not run, its slot stopped
+read/P5 eps=1 N=16: not run, its slot stopped
+read/P5 eps=1 N=24: not run, its slot stopped
+read/P5 eps=2 N=16: not run, its slot stopped
+read/P5 eps=2 N=24: not run, its slot stopped
+read/P5 eps=2 N=32: not run, its slot stopped
+read/T3_R4 eps=2 N=16: not run, its slot stopped
+read/C2a_R5 eps=2 N=24: started
+read/C3 eps=1 N=24: done
+read/C2a_R5 eps=1 N=24: started
+read/T3_R4 eps=1 N=24: done
+read/C2b eps=2 N=16: started
+read/T3_R4 eps=2 N=32: done
+read/C2b eps=1 N=16: started
+read/C2b eps=2 N=16: done
+read/C2b eps=2 N=24: started
+read/C2b eps=1 N=16: done
+read/C2b eps=0.25 N=16: started
+read/C2a_R5 eps=2 N=24: done
+read/C2a_R5 eps=2 N=16: started
+read/C2b eps=0.25 N=16: done
+read/C2a_R5 eps=1 N=16: started
+read/C2a_R5 eps=1 N=24: done
+read/C2b eps=2 N=24: done
+read/C2a_R5 eps=2 N=16: done
+read/C2a_R5 eps=2 N=32: started
+read/C2a_R5 eps=2 N=32: done
+read/C2a_R5 eps=1 N=16: done
+verdict: QUALIFIED in R1, R2, R3, R5. NOT QUALIFIED in R4 (read, C3 eps=2 N=32).

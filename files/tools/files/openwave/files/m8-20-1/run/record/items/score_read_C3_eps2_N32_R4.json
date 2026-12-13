@@ -1,0 +1,8 @@
+[
+ {
+  "check": "read",
+  "where": "C3 eps=2 N=32",
+  "passed": false,
+  "why": "failed admission: the read at h0/1: match: stored group 0, real of size 3: its eigenvalues right of the imaginary axis not mirrored on the left within b_g, 2.77e-05 off"
+ }
+]

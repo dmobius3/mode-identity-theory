@@ -1,0 +1,22 @@
+[      0.0 s] gates_R1_R3: control 3
+[      0.0 s]   R1 N=16: worst 1.70e-16
+[      0.1 s]   R1 N=24: worst 1.74e-16
+[      0.2 s]   R3 N=16: worst 1.57e-16
+[      0.3 s]   R3 N=24: worst 1.65e-16
+[      0.3 s] gates_R1_R3: control 3 pass
+[      0.3 s] gates_R1_R3: control 4
+[     49.1 s]   R1/16/strang: reversibility 4.87e-15 (floor 5.6e-15)
+[   1128.0 s]   R1/24/strang: reversibility 1.36e-14 (floor 1.6e-14)
+[   1182.1 s]   R3/16/strang: reversibility 5.96e-15 (floor 7.4e-15)
+[   2486.5 s]   R3/24/strang: reversibility 1.32e-14 (floor 1.0e-14)
+[   2486.7 s] gates_R1_R3: control 4 pass
+[   2486.7 s] gates_R1_R3: control 7
+[   2486.7 s] gates_R1_R3: control 7 pass
+[   2486.7 s] gates_R1_R3: control 8
+[   2486.7 s] gates_R1_R3: control 8 pass
+[   2486.7 s] gates_R1_R3: control 9
+[   2856.0 s]   R1/16/strang: energy [2.68e-04, 6.53e-05, 1.62e-05, 4.04e-06, 1.01e-06, 2.53e-07] (ok)
+[   9235.9 s]   R1/24/strang: energy [3.57e-05, 8.85e-06, 2.21e-06, 5.52e-07, 1.38e-07, 3.45e-08] (ok)
+[   9805.1 s]   R3/16/strang: energy [2.98e-04, 7.15e-05, 1.77e-05, 4.42e-06, 1.10e-06, 2.76e-07] (ok)
+[  23057.1 s]   R3/24/strang: energy [3.75e-05, 9.25e-06, 2.31e-06, 5.76e-07, 1.44e-07, 3.60e-08] (ok)
+[  23057.3 s] gates_R1_R3: control 9 pass

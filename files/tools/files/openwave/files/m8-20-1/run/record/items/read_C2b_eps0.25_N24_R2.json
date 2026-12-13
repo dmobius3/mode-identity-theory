@@ -1,0 +1,20 @@
+[
+ {
+  "check": "step 1",
+  "where": "C2b eps=0.25 N=24",
+  "passed": true,
+  "why": "held to the stored record"
+ },
+ {
+  "check": "control 1 at the member",
+  "where": "C2b eps=0.25 N=24",
+  "passed": true,
+  "why": "worst normalized discrepancy 1.22e-15 against 1e-11"
+ },
+ {
+  "check": "control 7 at the member",
+  "where": "C2b eps=0.25 N=24",
+  "passed": true,
+  "why": "worst drift 1.74e-14 against 1e-10"
+ }
+]

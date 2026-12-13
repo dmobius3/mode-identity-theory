@@ -1,0 +1,8 @@
+[
+ {
+  "check": "arm: the broken pair",
+  "where": "C3 eps=2 N=16",
+  "passed": true,
+  "why": "its admission fails: rank: 8 admitted slow eigenvalues against 6 for the stored groups"
+ }
+]
