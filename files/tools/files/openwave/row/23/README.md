@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed; α itself is read from the first Fibonacci well (input-and-output)
+🚧 Not addressed: the couplings are formula values at fixed scales, α at q² = 0 (see Electric force), α_s and α_W at M_Z. The α formula is "a base-value comparison, not a theory of energy-dependent running"; conventional running stays an external prescription, and deriving one is open. The slot action is classical, with no field between charges and no particle core
 
 ## Simplest Test
 
@@ -30,7 +30,7 @@ coupling varies with scale (onset at the core radius)
 
 **Route:** None in MIT's present content. MIT names the step, "deriving a scale-dependent effective hierarchy from MIT", and leaves it open ([thread 1](files/threads.md)).
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 

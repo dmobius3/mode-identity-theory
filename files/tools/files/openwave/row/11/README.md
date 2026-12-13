@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 The McKay-distance ladder is a candidate mechanism for the hierarchy origin M5 leaves open, but the M8.6 cross-check closed on the M5 side (2026-08-07). Both leptons are adjudicated hits in-platform (M8.3: μ 1.03×, τ 2.74×, within ×3), but the pre-registered null gives p_A = 0.690, capping the ×3 count as uninformative
+🚧 Analytic, in-platform (M8.3): with the electron the calibration benchmark, the formula's assigned entries give 1 : 198 : 9372 against 1 : 207 : 3477, μ/e 4% low and τ/e 2.7× high, ratios no recalibration of Λ reconciles (Koide Q = 0.765). The ×3 window, uninformative by the pre-registered null (p_A = 0.690), cannot see this. The three are assigned by sector and nearest entry, not selected
 
 ## Simplest Test
 
@@ -29,7 +29,7 @@ exactly 3 charged-lepton minima; ratios 1 : 207 : 3477
 
 **Route:** none in MIT's present content. The McKay elevator, "a structural rule the geometry carries, not yet derived", gives about 108 per step of distance; the measured steps are 207 and 16.8.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-09.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 

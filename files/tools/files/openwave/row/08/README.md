@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed (no native dynamics to annihilate with)
+🚧 Not addressed: antiparticles are carried over from the Standard Model, with no particle state to pair. The slot action has exact charge conjugation in every slot, reversing its Noether charge, so each slot carries both signs, the electron's R₇ included: a symmetry of the declared field. It has no electromagnetic field to annihilate into and no coupling between slots
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ pair annihilation to radiation; follow-on: positronium 2γ/3γ
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-09.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** the annihilation or its products are imposed rather than returned by the dynamics (a radiation field or a coupling added only so the pair can annihilate); or charge and energy aren't accounted for. A seeded pair is allowed: M5's ✅ has "charges exactly ±1 at seed" (UA). So is radiation left unidentified, as a caveat: M5's ✅ carries "the outgoing radiation is not identified". An annihilation that needs assists the dynamics doesn't supply holds the row at ⚠️ at best, as M4's cell does (UB).
 

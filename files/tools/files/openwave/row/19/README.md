@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 MIT reads dark matter as gravitational geometry of S³, with its assignment open; the present construction has no particle dark-matter sector. Rank 16 (~418 MeV) defaults to a structural residual; the 6 dead-zone states (eV-keV) carry an "unassigned" escape hatch
+🚧 Dark matter is gravitational geometry of S³, its assignment open; there is no particle dark-matter sector, the rank-16 and dead-zone entries being uncomputed single modes. The ratio a₀/(cH₀) = 0.184 is retrodicted from assigned seats, with a₀ and H₀ measured; galaxies' response to a₀ awaits derivation, so the excess gravity's amount and profile stay open. The coherence-scale mechanism failed a SPARC test
 
 ## Simplest Test
 
@@ -29,7 +29,7 @@ a stable neutral massive state; or the excess gravity of galaxies from the model
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)), with the reading 3 question on imported field equations beside it. MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row. [The review](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736)'s answer 5, on the reading 3 question, gives #783's rule: "No mark is given ahead of an artifact"; a result with a source of the model's own and the field equations still imported would be read then, against the #723 reply.
 
 **Fails if:** any of these.
 

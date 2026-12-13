@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 No native field dynamics to be covariant; supplying a field equation on S³/2I was the M8.4 program, closed unresolved 2026-08-26. Successor chassis M8.5-C2-FAILED 2026-08-31. No authorized route currently exists
+🚧 The slot action, the effective model M8 runs use, is written covariantly on a static S³/2I: a declared symmetry. The compact arena keeps a global rest frame, and no localized particle state is established to boost. Einstein's equations and the Standard Model's particle content are kept unchanged; no run is filed on this row
 
 ## Simplest Test
 
@@ -18,7 +18,7 @@ Lorentz-invariant action, no preferred frame; boosted states contract, c-limited
 
 ## Game Plan
 
-**Gap:** MIT's physical theory has no dynamics of its own: it keeps Einstein's equations and the Standard Model unchanged, so its covariance is inherited, and its Lorentz recovery from sampling is motivated, not derived. The author's frozen slot action, an effective model for an M8 run, is covariant by construction, a declared symmetry, on a static compact arena that keeps a global rest frame. It establishes no localized particle state to boost, and no run is filed.
+**Gap:** MIT's physical theory has no dynamics of its own: it keeps Einstein's equations and the Standard Model's particle content unchanged, so its covariance is inherited, and its Lorentz recovery from sampling is motivated, not derived. The frozen slot action, the effective model M8's runs use, is covariant by construction, a declared symmetry, on a static compact arena that keeps a global rest frame. It establishes no localized particle state to boost, and no run is filed on this row.
 
 **Depends on:** these pieces.
 
@@ -29,7 +29,7 @@ Lorentz-invariant action, no preferred frame; boosted states contract, c-limited
 
 **Route:** The frozen [slot action](/files/framework/files/working/files/slot-action.md), in a run filed on [#512](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-18415036)'s terms, if a localized state is found; its §VII allows "a local boost test". MIT's physics has none.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer with the question on a compact arena's rest frame ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 
@@ -38,7 +38,7 @@ Lorentz-invariant action, no preferred frame; boosted states contract, c-limited
 - A front outruns c beyond a tolerance registered before the run. Packet speeds on the closed arena carry the excess of the [recon](files/recon_2026-12-11.md)'s Finding 4, so the registered quantity is the front, or a specified packet observable with its expected propagation registered beforehand (UA).
 - Local measurements reveal a preferred background frame at scales well below R.
 
-What a covariant state returned on the declared arena would earn, with local covariance shown and the arena's rest frame recorded, is a question for the maintainer. The slot action's author reads the global frame as a ceiling, "cannot receive an unqualified PASS"; a declared global rest frame need not invalidate local covariance shown independently (UA).
+What a covariant state returned on the declared arena would earn, with local covariance shown and the arena's rest frame recorded: for M8's cell the maintainer reads the local test as fair, and the tail stands as proposed; which words of a test are route and which are reading "is settled at review, row by row", as #783 has it ([#792](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736), answer 6). The slot action's author reads the global frame as a ceiling, "cannot receive an unqualified PASS"; a declared global rest frame need not invalidate local covariance shown independently (UA).
 
 ## Tasks
 

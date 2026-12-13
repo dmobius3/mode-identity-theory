@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Under the frozen slot action, localized standing waves vanish in flat space (Pohozaev). At the curvature scale the platform holds the branches' small-amplitude spectra, reproduced blind (M8.1.3), their linear type where decided, and nine persistence tests over registered times, all Persist (M8.15 to M8.19); MIT's paper puts none forward as a particle state. No route is authorized: the row moves with a state MIT's text puts forward as its particle state, persisting in free evolution under the frozen slot action, on a route ruled on [#512](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-19798236)
+🚧 In the slot action, localized standing waves vanish in flat space (Pohozaev), and nonzero-charge ground-state sets on S³/2I are orbitally stable, nearly uniform in density. The platform holds small-amplitude branch spectra, reproduced blind (M8.1.3), linear type where decided, and nine persistence tests over registered times, all Persist (M8.15, M8.19). None is a particle state. No route is authorized
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ the particle state persists in free evolution
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell and an optional clause for the M8 briefing's Derrick row, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-08.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** the state MIT puts forward fails its registered persistence criterion under free evolution. MIT also counts it as failing if it is named the particle only after a run has found it, a stricter discipline than the maintainer's (M10 holds ⚠️ with the caveat "The record pattern was chosen knowing this row's criterion").
 

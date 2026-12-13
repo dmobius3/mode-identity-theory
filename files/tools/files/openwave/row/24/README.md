@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed
+🚧 Not addressed: the muon is retained from the Standard Model's particle content; no decay of it is derived. The weak content is a coupling value, α_W at M_Z, whose grid assignment is a motivated selection rule, with no weak scale or rate. The muon is a mass entry (see Lepton mass spectrum), and the slot action couples no two slots
 
 ## Simplest Test
 
@@ -30,7 +30,7 @@
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 

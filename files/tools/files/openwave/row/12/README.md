@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Color from the Z₃ face stabilizers (structural). The down quark's 3.22× residual is unchanged and remains the standing miss; top quark now a 0.93× hit at its corrected address; up quark's former ~6% hit was a torsion-computation artifact and is now unassigned; charm remains unplaced
+🚧 Charge is assigned: Q = T₃ + Y/2 with the Standard Model's Y gives −1/3 and +2/3 on colour channels from the Z₃ face stabilizers, which don't select the fractional charge. No quark state. In-platform (M8.3): down 3.22× (the standing miss), top 0.93×, up and charm unplaced; the ×3 hit count is uninformative by the pre-registered null (p_A = 0.690)
 
 ## Simplest Test
 
@@ -29,7 +29,7 @@ fractional charge as partial winding on a quark string
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-09.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 

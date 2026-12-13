@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 m_e is the mass-sector calibration anchor (benchmark input, not a prediction): entering the calibration loop from measured Λ reproduces m_e to ~2%. The corrected 24-entry analytic spectrum is now reproduced in-platform (M8.3 ✅, 23/23 gates, mutation-tested), graded at MIT's own ledger weight: 5 of 8 remaining charged fermions compatible within ×3, 4 adjudicated
+🚧 m_e is the mass-sector calibration anchor, not a prediction: entering from measured Λ reproduces it to ~2%. The mass formula assigns the value; no dynamics selects a state there, and the slot action has no localized particle state and no absolute energy. With m_e the one anchor, the muon comes out ~4% low (analytic; 3% in M8.3's Λ-anchored table)
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ a localized state the dynamics selects, set to 511 keV by one anchor; validated 
 
 **Route:** none in MIT's present content. Analytically, the muon is a second quantity the anchor fixes. With m_e as the anchor it comes out about 4% low, and the formula carries no error budget to score that against. Cycle 7's mass route to R is the same miss, amplified.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-08.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** the proposed state is put in by hand rather than selected by the dynamics, needs a second measured scale besides the one anchor and the constants ħ, c and G, or its second quantity misses measurement by more than an error budget stated beforehand.
 

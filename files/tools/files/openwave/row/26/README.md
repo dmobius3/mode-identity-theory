@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Einstein's equations are imported unchanged, so the Newton limit is inherited rather than earned in-platform
+🚧 Not separately addressed: Einstein's equations are imported unchanged, so the Newton limit is inherited, not in-platform, and there is no source: the map from mode content to a stress tensor is open, and the slot action holds the metric fixed. G stays measured; inverting the mass formula for G is a closure on calibrated inputs, not a prediction
 
 ## Simplest Test
 
@@ -24,13 +24,13 @@ attractive 1/r² between masses, via the GEM route; the strength (G) credited on
 
 - A stress tensor from MIT's own mode content, with its placement declared: the [stress-tensor bridge](/files/framework/files/working/files/stress-tensor-bridge.md)'s program.
 - Configurations the process returns to be the masses, localized well inside the curvature radius, where under the frozen action they're disfavoured and none is established ([row 2](/files/tools/files/openwave/row/02/), [row 4](/files/tools/files/openwave/row/04/); UA, UB).
-- A law to carry the attraction: Einstein's equations come in by import, and whether that is reading 3's supplied piece is the maintainer's question (Finding 5 of the [recon](files/recon_2026-12-11.md)).
+- A law to carry the attraction: Einstein's equations come in by import, and whether that is reading 3's supplied piece is read at review when a result is filed, with no mark ahead of an artifact ([#792](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736), answer 5; Finding 5 of the [recon](files/recon_2026-12-11.md)).
 - For the strength, G from MIT's own mechanism ([thread 1](files/threads.md)).
 - The arena ([row 30](/files/tools/files/openwave/row/30/)), with the sources well inside its injectivity radius, πR/10 ([thread 2](files/threads.md); UA).
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row. [The review](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736)'s answer 5, on the reading 3 question, gives #783's rule: "No mark is given ahead of an artifact"; a result with a source of the model's own and the field equations still imported would be read then, against the #723 reply.
 
 **Fails if:** any of these.
 

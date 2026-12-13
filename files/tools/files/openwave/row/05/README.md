@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed
+🚧 Not addressed: the Standard Model's particle content is kept, so the electron's spin and g ≈ 2 are carried over, not derived, and α is a calibration input. The slot action has no electromagnetic field, its slot fields carry no spinor index, and it has no particle state
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ intrinsic magnetostatics: a stationary state sources a static dipole B from inte
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-09.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** the candidate sources no static dipole field, its g or Larmor response misses the registered criterion, or the moment comes out only through a Dirac field and minimal coupling put in by hand (the Standard Model's g = 2 restated) or a fitted charge unit.
 

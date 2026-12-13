@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 α read from the first Fibonacci well is input-and-output (the author's Cycle 2: a consistency check, not a prediction); no force-level computation
+🚧 Not addressed: the slot action has no electromagnetic field, so no charge sources a potential, and its charge isn't identified with e. The α formula lands 0.4% from measured α with measured Λ as the anchor, and is circular with α as the anchor (Cycle 2): either way a formula value, with no force for it to be the strength of
 
 ## Simplest Test
 
@@ -31,7 +31,7 @@ far-field 1/r potential at charge e; the strength (α) credited only when it fol
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 

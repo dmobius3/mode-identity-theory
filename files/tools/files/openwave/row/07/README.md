@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 2I ⊂ SU(2) carries the ordinary spinor sign: its central −I acts as −1 on half-integer-spin representations, distinct from the Möbius orientation sign. On MIT's projective carrier one loop carries both, making the spin sign geometric; this derives neither spin-statistics nor anticommutation. No field realization yet
+🚧 2I's central −I acts as −1 on half-integer-spin representations; on the carrier one loop carries it with the Möbius sign, making the spin sign geometric without deriving spin-statistics. Declared, not returned: scalar fields in the slot action's spinorial slots carry it, with no fermionic statistics. On the electron's seat, R₇, −I acts as +1, the sign the T₃ gate uses. No particle state to exchange
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ a measured sign of −1 under a 2π rotation or under the exchange of two cores;
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-09.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** the −1 comes only from the bundle's declared holonomy or a representation chosen by hand, or appears on a slot other than the electron's without a reason given beforehand, or is read off as a global factor that no observable sees, rather than measured.
 

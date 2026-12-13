@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed
+🚧 Not addressed: no baryon state (see Baryons: bound state), so no proton and neutron to order by mass; charges are assigned, not returned (see Charge quantization), so no charge profile to read
 
 ## Simplest Test
 
@@ -28,14 +28,14 @@ m_n > m_p; positive core, negative shell
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](/files/tools/files/openwave/row/13/files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 
 - The neutron-assigned state isn't heavier, or is heavier only through calibrated inputs, as in M10's "The ordering follows from calibrated inputs".
 - The neutron's charge density isn't positive inside and negative outside.
 
-Which density the test means is for the maintainer before this row is registered: in Miller's transverse density the neutron has a small negative core inside its positive region (UA, UB; *Charge Densities of the Neutron and Proton*, Phys. Rev. Lett. 99, 112001, 2007). A value supplied beside a state the process does return is `MODELS.md`'s ⚠️ case: "a value the model is calibrated to earns nothing by itself; a state the process returns once that value is set can".
+Which density the test means: the maintainer chooses none, and asks that a result filed on this row say which density it returns, so that it is compared with the measurement in that same convention ([#792](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736), answer 3). In Miller's transverse density the neutron has a small negative core inside its positive region (UA, UB; *Charge Densities of the Neutron and Proton*, Phys. Rev. Lett. 99, 112001, 2007). A value supplied beside a state the process does return is `MODELS.md`'s ⚠️ case: "a value the model is calibrated to earns nothing by itself; a state the process returns once that value is set can".
 
 ## Tasks
 

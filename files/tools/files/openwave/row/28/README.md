@@ -10,7 +10,7 @@
 
 ## Summary
 
-⚠️ Spectral seed validated: M8.1 (blind two-agent eigensolve, audited 6/6) confirmed 2/R² at 10-digit precision. Under the stated Gauss lift, 6/R²; with the de Sitter ½ imported, ΛR² = 3. Two gaps: scale R (two routes, 1.7-3.2× apart) and physical identification, gated on an undetermined stress tensor. Test: Λ_obs R_ind² = 3; >5σ falsifies
+🚧 Spectral seed, not Λ: M8.1's blind, audited eigensolve confirmed the band's first positive level 2/R², its curvature. Gauss and GR's de Sitter ½ give a round time-symmetric S³(R) vacuum ΛR² = 3. R is calibrated on Λ; from α, Λ_ref is 23% low, the mass routes' R 1.7-3.2× larger. Identification awaits a stress tensor. Test: Λ_obs R_ind² = 3, >5σ falsifies; unscored pending R's error budget
 
 ## Simplest Test
 
@@ -30,7 +30,7 @@
 
 **Route:** for the coefficient, none in MIT's present content: the stress-tensor bridge has "no bridge leg derived (no X→g_eff, no X→T_eff, no action)". For R, the R problem's two routes, the α route and the mass routes, neither with an error budget yet (UB).
 
-**Next step:** new text and an icon for this row's OpenWave cell, and a label in M8's briefing, queued in M8 housekeeping as proposals for the maintainer, the icon as a request for adjudication with the ⚠️ standing until ruled ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell if it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move it back. The cell moved from ⚠️ to 🚧 on [the review](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736)'s answer 1: what the row names comes from the declared geometry and the imported relation, the #723 reply's second reading: "A row stays 🚧 when what it names comes from a declared piece and not from the run." M8.1 stays verified in the briefing, as "Λ's spectral seed".
 
 **Fails if:** any of these.
 

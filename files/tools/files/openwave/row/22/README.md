@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 The analytic 4/R² adjoint gap on S³/2I is verified in-platform (M8.1.1: blind, adversarially audited, with the single 36/R² exception across the whole ADE family). Icon stays 🚧 deliberately: that is a spectral gap at a flat connection, not the linear inter-charge potential this row tests
+🚧 The analytic 4/R² adjoint gap on S³/2I is verified in-platform (M8.1.1: blind, adversarially audited, with the single 36/R² exception across the ADE family). It is a linearized spectral gap at a flat connection, not the linear inter-charge potential this row tests. α_s is a formula value; no colour field or potential is computed
 
 ## Simplest Test
 
@@ -22,7 +22,7 @@ linear inter-charge potential, ~1 GeV/fm (Cornell)
 
 **Depends on:** these pieces.
 
-- Colour charges the process returns ([row 12](/files/tools/files/openwave/row/12/)'s thread 3), or static charges supplied as probes, which earn at least ⚠️; whether probes allow the full reading is the maintainer's to rule (below).
+- Colour charges the process returns ([row 12](/files/tools/files/openwave/row/12/)'s thread 3), or static charges supplied as probes, whose standing is read at review when a result is filed (below).
 - A field or interaction between them, which the frozen [slot action](/files/framework/files/working/files/slot-action.md) lacks ([row 13](/files/tools/files/openwave/row/13/)'s thread 1; thread 1 here).
 - A static state the process selects with two such charges held apart, whose energy is read against their separation.
 - A hadronic scale from the process, since a tension in GeV/fm needs one. MIT's mass ladder reaches the hadronic range through its declared hierarchy exponent (UA): "$`(\sqrt{\Omega_\Lambda})^{\,\text{dist}/30}`$" on the vacuum floor puts rank 16 at 0.418 GeV and rank 17 at 4.89 GeV. In a quantized Yang-Mills theory the scale would come with the coupling's running, which is open ([row 23](/files/tools/files/openwave/row/23/); thread 2) (UB).
@@ -30,7 +30,7 @@ linear inter-charge potential, ~1 GeV/fm (Cornell)
 
 **Route:** None in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer, with the question of whether static colour charges supplied as probes allow the full reading ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 
@@ -38,7 +38,7 @@ linear inter-charge potential, ~1 GeV/fm (Cornell)
 - The tension is calibrated to 1 GeV/fm and then read as a result.
 - The gauge gap, or α_s, is read as the potential.
 
-Static colour charges supplied as external probes are the standard way to read a confining potential, as a Wilson loop does. They are a piece supplied beside the result: with the rise and the tension returned, that is at least the ⚠️ case, as M7's "the source is external" is on [row 20](/files/tools/files/openwave/row/20/) (UB). Whether it can be the full reading is the maintainer's to rule. Confinement in pure Yang-Mills is defined by what happens between static probes, so the probes may count as the measuring instrument and not a piece of the result (UA). A linear rise returned by the process, with its tension set by a supplied scale, would be the ⚠️ case at most, as M5's ⚠️ is on a linear form with its tension ansatz-grade.
+Static colour charges supplied as external probes are the standard way to read a confining potential, as a Wilson loop does. They are a piece supplied beside the result, as M7's "the source is external" is on [row 20](/files/tools/files/openwave/row/20/) (UB). The maintainer's answer: the tail's "two returned colour charges" names one sufficient route, keeping it is no ruling on probes, and whether probes cap a result is read when one is filed, with ⚠️ no floor ahead of it ([#792](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736), answer 7). Confinement in pure Yang-Mills is defined by what happens between static probes, so the probes may count as the measuring instrument and not a piece of the result (UA). A linear rise returned by the process, with its tension set by a supplied scale, would be the ⚠️ case at most, as M5's ⚠️ is on a linear form with its tension ansatz-grade.
 
 ## Tasks
 

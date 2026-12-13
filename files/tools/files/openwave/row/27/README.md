@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 No MIT-specific calculation of light bending, gravitational time dilation or Shapiro delay. MIT imports Einstein's equations unchanged, but importing field equations is not importing a solution: sources, boundary conditions and the local metric are still required
+🚧 No light bending, gravitational time dilation or Shapiro delay is computed. Einstein's equations are imported unchanged, but importing field equations is not importing a solution: sources, boundary conditions and the local metric are still required, and there is no source yet (see Newton limit). Standard GR results are inherited once those are supplied, not earned
 
 ## Simplest Test
 
@@ -18,7 +18,7 @@ light bending, gravitational time dilation / Shapiro delay
 
 ## Game Plan
 
-**Gap:** MIT computes none of the three. Its local metric is general relativity's, by import, and it has no source to put in it (row 26). Its black-hole page reads its sampling amplitude on general relativity's redshift factor, which it takes as given.
+**Gap:** MIT computes none of the three. It imports Einstein's equations, not a solution: it has no source to put in them (row 26), and no local metric is solved from one. Its black-hole page reads its sampling amplitude on general relativity's redshift factor, which it takes as given.
 
 **Depends on:** these pieces.
 
@@ -29,7 +29,7 @@ light bending, gravitational time dilation / Shapiro delay
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](/files/tools/files/openwave/row/26/files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row. [The review](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736)'s answer 5, on the reading 3 question, gives #783's rule: "No mark is given ahead of an artifact"; a result with a source of the model's own and the field equations still imported would be read then, against the #723 reply.
 
 **Fails if:** any of these.
 

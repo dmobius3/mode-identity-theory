@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Group-theoretic assignment from the 2I stabilizer structure (Z₃ face stabilizers: color triplet vs singlet), not an integrated winding; the in-platform comparison with a winding-type charge rode the M8.4 lineage, which closed unresolved 2026-08-26 with no target configuration executed
+🚧 Assigned, not returned: Q = T₃ + Y/2, with T₃ from the isospin gate, the color channels from the Z₃ face stabilizers, and Y the Standard Model's. The slot action's Noether charge is continuous, and the electron's normalized complex slot field has no nontrivial degree sectors
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ integer topological charge; a split e → e/2 + e/2 impossible
 
 **Route:** none in MIT's present content. [The Slot Degree Sectors](/files/framework/files/working/files/slot-degree-sectors.md) closes the degree mechanism on the charged leptons' slots: each has one sector, and in R1 and R2, where degree sectors exist, the frozen dynamics changes the degree at arbitrarily small energy. Restricted order parameters are a separate question; the one named, a structured vacuum on R7, needs a new action and would return a declared integer ([threads](files/threads.md)).
 
-**Next step:** new text for this row's OpenWave cell, which names color where the row asks for charge. It is queued in M8 housekeeping as a proposal for the maintainer, with the briefing's two lines that carry the same wording. MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row. [The review](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736)'s answer 2: the cell keeps its briefing link, and the briefing's Charge row now links [the Slot Degree Sectors](/files/framework/files/working/files/slot-degree-sectors.md) at `e3902ca5`.
 
 **Fails if:** a proposed process lets a unit split into half units on the electron's slot, or selects no discrete conserved charge. An integer that holds only because its target space was declared to carry it leaves the row at ⚠️ at best, as M5's does. Closing one mechanism closes that mechanism, not the row.
 

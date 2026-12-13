@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 The Waltz clock dt/dτ_H = S^(−1/2) is not derived from the postulate: its exponent enters through the GR correspondence and is empirically unique in its family (Δχ² > 60); deriving a clock from dynamics on the arena is part of the M8 program
+🚧 No particle clock: no electron state, and no oscillation at mc²/ℏ. In the slot action, standing waves rotate in phase at frequencies rising with amplitude from the curvature scale; their charge is conserved and must be supplied, and nothing selects mc²/ℏ. The Waltz clock, dt/dτ_H = S^(−1/2), is cosmological
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ self-starting frequency-rigid internal oscillation at ω = mc²/ℏ
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell and two lines of the M8 briefing, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-08.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** the oscillation is imposed rather than returned by the dynamics, or its frequency follows a charge or amplitude the data choose, or a fitted scale, rather than being fixed by the dynamics.
 

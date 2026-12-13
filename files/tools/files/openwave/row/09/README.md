@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 The R1 sector is an ordered ladder (0.87/7.3/66.7 meV) in qualitative resemblance to the lightest/solar/atmospheric scales, not a hard per-generation assignment; as absolute masses the NuFIT 6.0 splittings exclude it. Falsified if a global fit favors inverted ordering at χ²_NO − χ²_IO ≥ 9. Analytic only
+🚧 Analytic, corrected in-platform (M8.3): the R1 sector is an ordered ladder (0.87/7.3/66.4 meV) resembling the lightest/solar/atmospheric scales, proxy comparisons, not assignments; as absolute masses the NuFIT 6.0 splittings exclude it. The comparison assumes normal ordering; a fit favoring inverted at `χ²_NO − χ²_IO ≥ 9` falsifies it. Charge 0 is assigned, Y adopted. The slot action couples no two slots: no decay between them
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ light charge-0 states released in decays
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-09.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row. The maintainer set the ladder's third entry to M8.3's table, 66.4 meV; MIT's mass pages print 66.7 ([thread 5](files/threads.md)).
 
 **Fails if:** the decay that releases the state is imposed rather than carried by the dynamics. Charge or masses put in by hand rather than returned stay in the cell's text and earn nothing; they don't by themselves bar credit for a decay the dynamics returns, which, with them still supplied, is `MODELS.md`'s ⚠️ case: "a value the model is calibrated to earns nothing by itself; a state the process returns once that value is set can" (UA, UB). The splittings are row 10's test (UB).
 

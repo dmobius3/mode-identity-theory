@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed
+🚧 Not addressed: the neutron is retained from the Standard Model's particle content, with no nucleon state (see Baryons: bound state) and no beta decay derived. The weak content is a coupling value, and the gate's T₃ is weak isospin, its left-handedness assigned. The arena is chiral, a theorem about the declared cell; its link to parity violation is open
 
 ## Simplest Test
 
@@ -18,7 +18,7 @@ n → p + e + ν̄, parity-violating (needs a neutron)
 
 ## Game Plan
 
-**Gap:** MIT retains the neutron from the Standard Model, derives no beta decay, and puts forward no nucleon state, so there's no neutron to decay. Its weak content is a coupling value, its left-handedness a reading of the gate's T₃, and its arena's chirality a theorem it leaves untied to the weak force (UB). The frozen slot action couples no two slots, and its fields are spacetime scalars.
+**Gap:** MIT retains the neutron from the Standard Model, derives no beta decay, and puts forward no nucleon state, so there's no neutron to decay. Its weak content is a coupling value, the gate's T₃ weak isospin with its left-handedness assigned, and its arena's chirality a theorem it leaves untied to the weak force (UB). The frozen slot action couples no two slots, and its fields are spacetime scalars.
 
 **Depends on:** these pieces.
 
@@ -30,7 +30,7 @@ n → p + e + ν̄, parity-violating (needs a neutron)
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](/files/tools/files/openwave/row/24/files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 

@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed
+🚧 Not addressed: the proton and neutron are carried over from the Standard Model, not derived, and there is no quark state (see Quarks). The slot action has one field per slot and no term coupling two, so nothing in it acts between the quarks' slots; its one self-interaction is defocusing
 
 ## Simplest Test
 
@@ -29,7 +29,7 @@ a stable three-quark composite
 
 **Route:** none in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 

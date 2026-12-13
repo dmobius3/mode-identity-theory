@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 No native field equation exists; supplying one on S³/2I remains the M8 program's central goal. M8.4 closed unresolved 2026-08-26 with no target configuration executed
+🚧 No field equation for physical matter, derived or declared; supplying one on S³/2I is the M8 program's central goal. The slot action, a massless cubic Klein–Gordon equation there, is motivated, not derived, and not the physical matter action. Its free levels, ω²/c² = k(k+2)/R², are the declared operator's: installed, not emergent
 
 ## Simplest Test
 
@@ -29,7 +29,7 @@ emergent ω² = k² + m² for matter waves
 
 **Route:** None in MIT's present content.
 
-**Next step:** new text for this row's OpenWave cell, queued in M8 housekeeping as a proposal for the maintainer ([recon](files/recon_2026-12-11.md)). MIT's Criteria line and this page's Summary follow the cell when it changes.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 

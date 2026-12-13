@@ -28,10 +28,10 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md), shared by rows 
 
 ## From Other Rows
 
-- **Row 19: an imported field equation under reading 3.** Its [item for rows 26 and 27](/files/tools/files/openwave/row/19/files/threads.md), the reading 3 question. Read in Finding 5 of the [recon](recon_2026-12-11.md). The queue carries it with item 33. A pointer was added there on 2026-12-11.
+- **Row 19: an imported field equation under reading 3.** Its [item for rows 26 and 27](/files/tools/files/openwave/row/19/files/threads.md), the reading 3 question. Read in Finding 5 of the [recon](recon_2026-12-11.md). The queue carries it with item 33. A pointer was added there on 2026-12-11. The maintainer answered it on [#792](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736) on 2026-12-13, answer 5: no mark is given ahead of an artifact; a result with a source of the model's own and the field equations still imported is read at review, against the #723 reply.
 - **Row 21: covariance.** Its [item for rows 26 and 27](/files/tools/files/openwave/row/21/files/threads.md): "MIT keeps Einstein's equations unchanged, so the covariance of its gravity is GR's." Read in Finding 1. A pointer was added there on 2026-12-11.
 - **Row 23: G stays measured.** Its [item for row 26](/files/tools/files/openwave/row/23/files/threads.md): "Newton's constant stays measured", from MIT's spectrum index, with a G that varies with scale as a further step. Read in Finding 2 and thread 1 above. A pointer was added there on 2026-12-11.
-- **The section read: the reading 3 question.** Its [list of outside items](/files/tools/files/openwave/row/particle-full-spectrum.md#left-as-they-are): "rows 26 and 27: row 19's reading 3 question". Read in Finding 5.
+- **The section read: the reading 3 question.** Its [list of outside items](/files/tools/files/openwave/row/particle-full-spectrum.md#left-as-they-are): "rows 26 and 27: row 19's reading 3 question". Read in Finding 5. The maintainer answered it on [#792](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736) on 2026-12-13, answer 5: no mark is given ahead of an artifact; a result with a source of the model's own and the field equations still imported is read at review, against the #723 reply.
 
 ## Outside these rows
 
