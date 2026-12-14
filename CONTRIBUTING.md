@@ -5,7 +5,7 @@
 
 # 🧩 Contributing
 
-Mode Identity Theory has open problems in geometry, analysis, representation theory, cosmology and particle physics. They're sorted the way the repository is: [framework](/files/framework/), [dynamics](/files/framework/files/dynamics/), [cosmos](/files/cosmos/) and [spectrum](/files/spectrum/), then two problems in pure geometry, then the simulator the runs are filed with. Each entry states what is already proved, what is open, what would count as closing it, and where the source lives. Most can be worked on without accepting the physical interpretation; the entries that ask for something new to be proposed carry an admission rule. [The Research Roadmap](/files/framework/files/working/files/research-roadmap.md) maps what the physical development waits on. To start somewhere small, take [the first self-intersection width](#the-first-self-intersection-width).
+Mode Identity Theory has open problems in geometry, analysis, representation theory, cosmology and particle physics. Each entry states what is already proved, what is open, what would count as closing it, and where the source lives. Most can be worked on without accepting the physical interpretation; the entries that ask for something new to be proposed carry an admission rule. [The Research Roadmap](/files/framework/files/working/files/research-roadmap.md) maps what the physical development waits on.
 
 **A negative result is a result.** Declare the class you are working in before you compute, and do not tune a functional, extension, operator, pose or threshold after seeing whether it helps the theory. A no-go theorem, or a pre-registered test that fails, closes a problem as surely as a positive answer.
 
@@ -16,7 +16,7 @@ Mode Identity Theory has open problems in geometry, analysis, representation the
 <a id="framework"></a>
 ## 📐 Framework
 
-The [framework](/files/framework/)'s carrier is a Möbius band in the projective layer of the three-sphere, and the [bedrock](/files/framework/files/bedrock/) papers put operators on it and on the quotient $`S^3/2I`$. Both problems here use the band.
+The framework's carrier is a Möbius band in the projective layer of the three-sphere, and the bedrock papers put operators on it and on the quotient $`S^3/2I`$. Both problems here use the band.
 
 **The band.** Write $`S^3`$ as the unit quaternions, with the binary icosahedral group $`2I`$ (order 120) acting by left multiplication, and let $`\Sigma`$ be the great 2-sphere of purely imaginary quaternions. Pick orthonormal $`N, e \in \Sigma`$. For $`0 < W < \pi/2`$ let $`D(W) \subset \Sigma`$ be the double lune of points within longitude $`W`$, about the poles $`\pm N`$, of the great circle through $`N`$ and $`e`$. Its quotient $`M(W) = D(W)/\{\pm 1\}`$ is a Möbius band embedded in $`\mathbb{RP}^3 = S^3/\{\pm 1\}`$, pinched to a point $`p_c`$, the cone point, at the image of $`\pm N`$, where two sectors meet. On a sphere of radius $`R`$ the widths run up to $`\pi R/2`$. The Laplacian on sections of the band's orientation line bundle, equivalently functions on $`D(W)`$ that are odd under $`x \mapsto -x`$, with the Neumann condition on the edge, has more than one self-adjoint realization at $`p_c`$: the Friedrichs realization, which decouples the two sectors there and which the framework adopts, and transmitting ones that couple them.
 
@@ -50,7 +50,7 @@ The [framework](/files/framework/)'s carrier is a Möbius band in the projective
 
 ## 🌊 Dynamics
 
-The [dynamics](/files/framework/files/dynamics/) stand on one effective theory, [the Slot Action](/files/framework/files/working/files/slot-action.md): fields carrying the eight nontrivial irreducible representations of $`2I`$, its McKay slots, on $`\mathbb{R} \times S^3/2I`$, under one common action chosen and frozen before the runs that test it. It's the theory the runs use, not the framework's matter action. For a slot $`\rho`$ the field $`\psi`$ is a section of the flat bundle $`E_\rho`$ over $`X = S^3/2I`$, of volume $`V`$, and it moves by
+The dynamics stand on one effective theory, [the Slot Action](/files/framework/files/working/files/slot-action.md): fields carrying the eight nontrivial irreducible representations of $`2I`$, its McKay slots, on $`\mathbb{R} \times S^3/2I`$, under one common action chosen and frozen before the runs that test it. It's the theory the runs use, not the framework's matter action. For a slot $`\rho`$ the field $`\psi`$ is a section of the flat bundle $`E_\rho`$ over $`X = S^3/2I`$, of volume $`V`$, and it moves by
 
 ```math
 \frac{1}{c^2}\,\partial_T^2\psi \;-\; \Delta\psi \;+\; g_4\,\lvert\psi\rvert^2\psi \;=\; 0 , \qquad g_4 > 0 ,
@@ -94,7 +94,7 @@ with a first-order time derivative and a real-linear stationary operator $`L`$. 
 
 ## 🪐 Cosmos
 
-The [cosmos](/files/cosmos/) is the same space seen whole: a three-sphere of radius $`R`$, with no boundary. One problem here waits on data, the other on a number.
+The cosmos is the same space seen whole: a three-sphere of radius $`R`$, with no boundary. One problem here waits on data, the other on a number.
 
 >### Score the Euclid predictions when the data arrive
 
@@ -118,7 +118,7 @@ Five predictions were deposited on Zenodo before Euclid's first data release, ea
 
 ## 🌈 Spectrum
 
-The [spectrum](/files/spectrum/) is the near boundary of the same space: the fields, particles and forces the framework reads off $`S^3/2I`$.
+The spectrum is the near boundary of the same space: the fields, particles and forces the framework reads off $`S^3/2I`$.
 
 >### Can two slots act on each other
 
@@ -154,7 +154,7 @@ Two problems about the band itself, apart from the physics: one computational, a
 
 >### The first self-intersection width
 
-**Setting.** Take the double lune $`D(W)`$ and the band $`M(W)`$ of [the Framework section](#framework), at unit radius.
+**Setting.** Take the double lune $`D(W)`$ and the band $`M(W)`$ of the Framework section, at unit radius.
 
 **Question.** Let $`W_*(N, e)`$ be the infimum of the $`W`$ at which two points of $`D(W)`$, not related by $`\pm 1`$, lie in one $`2I`$-orbit. Its value at every pose and its maximum are known. Its shape over the family of poses is not: the regions on which a given rotation axis sets the value, the walls between them, and any local maxima other than the global one. Start with one slice. Fix $`N`$ on a rotation axis and turn $`e`$ about it: which axis sets $`W_*`$ along the turn, where does it change, and does the slice have local maxima?
 
