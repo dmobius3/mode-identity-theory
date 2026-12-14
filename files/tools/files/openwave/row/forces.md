@@ -145,6 +145,7 @@ The rows leave other routes open: row 23's Game Plan lets a classical form facto
   - the compact arena's rest frame (item 35);
   - static colour charges as probes (item 36);
   - row 28's icon (item 42).
+- **The time arm.** What Every Row Waits On says M8's time arm didn't qualify (M8.20). After this read its successor and last qualification, [M8.20.1](/files/tools/files/openwave/files/m8-20-1/README.md), qualified in R₁, R₂, R₃ and R₅ and not in R₄ ([#797](https://github.com/openwave-labs/openwave/pull/797)).
 
 ---
 

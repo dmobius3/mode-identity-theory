@@ -62,7 +62,7 @@ mode-identity-theory/
     │   ├─ dark-energy                  ← what evolves is not Λ but perception
     │   ├─ early-galaxies               ← early massive galaxies in a static geometry
     │   ├─ hubble-tension               ← H₀ as an edge mode & the 8.4% lattice step
-    │   ├─ black-holes                  ← black holes as topological nodes of the wave
+    │   ├─ black-hole                   ← black holes as topological nodes of the wave
     │   └─ euclid-dr1                   ← the falsification gate
     ├─ spectrum/                     ← the near boundary: matter & gauge on S³/2I
     │   ├─ yang-mills                   ← the linearized gauge gap & three vacua

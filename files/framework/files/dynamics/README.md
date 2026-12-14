@@ -45,7 +45,7 @@ Dynamics is one problem with two halves: how the wave content moves, and how tha
 
 ### [Slot Dynamics in Time](/files/tools/files/openwave/files/m8-20/README.md)
 
-**The Evolution:** How the branches move in time under the frozen slot action. The first step is an instrument built to keep the continuous symmetry: M8.16.1's Galerkin discretization with a time arm that keeps the phase, right-SU(2) and, in the quaternionic slots, Sp(1) charges exactly in exact arithmetic, and the instrument's cubic computed by FFT once it agrees with the instrument's own. The question it serves is whether the small-amplitude spectral types predict the response to perturbation.
+**The Evolution:** How the branches move in time under the frozen slot action. The first step is an instrument built to keep the continuous symmetry: M8.16.1's Galerkin discretization with a time arm that keeps the phase, right-SU(2) and, in the quaternionic slots, Sp(1) charges exactly in exact arithmetic, and the instrument's cubic computed by FFT once it agrees with the instrument's own. The question it serves is whether the small-amplitude spectral types predict the response to perturbation. The arm's qualification on OpenWave, M8.20, qualified no slot ([#771](https://github.com/openwave-labs/openwave/pull/771)); its successor and the arm's last qualification, [M8.20.1](/files/tools/files/openwave/files/m8-20-1/README.md), qualified it in R₁, R₂, R₃ and R₅ and not in R₄, which is not offered to the arm again ([#797](https://github.com/openwave-labs/openwave/pull/797)). The branches' dynamics are M8.21's, drafted only in those four slots.
 
 ### [Slot Degree Sectors](../working/files/slot-degree-sectors.md)
 

@@ -25,7 +25,7 @@
 - A muon-like and an electron-like state the process returns ([row 2](/files/tools/files/openwave/row/02/), [row 4](/files/tools/files/openwave/row/04/), [row 11](/files/tools/files/openwave/row/11/)).
 - A neutral state for the ejecta ([row 9](/files/tools/files/openwave/row/09/)).
 - A native transition between them, possibly through a term coupling two slots, with vacuum dependence where needed, both of which the slot action's §VIII names ([row 9's thread 2](/files/tools/files/openwave/row/09/files/threads.md); UA, UB).
-- Time evolution that qualifies in-platform, which M8's time arm didn't (M8.20), and the arena ([row 30](/files/tools/files/openwave/row/30/)).
+- Time evolution that qualifies in-platform, and the arena ([row 30](/files/tools/files/openwave/row/30/)). M8's time arm qualified no slot in [M8.20](/files/tools/files/openwave/files/m8-20/); its successor and last qualification, [M8.20.1](/files/tools/files/openwave/files/m8-20-1/README.md), qualified in R₁, R₂, R₃ and R₅ and not in R₄ ([#797](https://github.com/openwave-labs/openwave/pull/797)).
 - For the rate, a weak scale ([thread 1](files/threads.md)).
 
 **Route:** none in MIT's present content.
