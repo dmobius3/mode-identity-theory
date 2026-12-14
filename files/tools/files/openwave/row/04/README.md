@@ -20,7 +20,7 @@ the particle state persists in free evolution
 
 **Gap:** MIT puts forward no particle state. Under the frozen slot action its orbitally stable fixed-charge ground-state sets ([Slot Ground States](/files/framework/files/working/files/slot-ground-states.md)) are uniform or nearly uniform over S³/2I: global standing waves, not particles. Localized standing waves vanish in flat space.
 
-**Depends on:** a state MIT's text puts forward as its particle, with a reason; the test asks for persistence, not compactness (M5's ✅ has a core that follows the box), but a strongly localized candidate would not be a ground state at its charge ([row 2](/files/tools/files/openwave/row/02/)'s open localized state on the electron's slot); a route ruled on #512; the arena (row 30) for anything in-platform.
+**Depends on:** a state MIT's text puts forward as its particle, with a reason; the test asks for persistence, not compactness (M5's ✅ has a core that follows the box), but a strongly localized candidate would not be a ground state at its charge ([row 2](/files/tools/files/openwave/row/02/)'s open localized state on the electron's slot); a route ruled on [#512](https://github.com/openwave-labs/openwave/discussions/512); the arena (row 30) for anything in-platform.
 
 **Route:** none in MIT's present content.
 

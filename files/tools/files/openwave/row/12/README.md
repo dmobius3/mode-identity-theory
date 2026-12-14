@@ -36,7 +36,7 @@ fractional charge as partial winding on a quark string
 - The thirds come from an adopted $`Y`$ or another declared value.
 - The charge isn't quantized in thirds: the process admits a continuously varying charge, like the frozen action's N, without selecting the thirds (UA, UB).
 
-A declared reading earns nothing "whichever picture comes with it" (#783). A value supplied beside a charge the process does return is `MODELS.md`'s ⚠️ case: "a value the model is calibrated to earns nothing by itself; a state the process returns once that value is set can".
+A declared reading earns nothing "whichever picture comes with it" ([#783](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690)). A value supplied beside a charge the process does return is `MODELS.md`'s ⚠️ case: "a value the model is calibrated to earns nothing by itself; a state the process returns once that value is set can".
 
 ## Tasks
 

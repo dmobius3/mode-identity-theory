@@ -22,9 +22,9 @@
 
 **Depends on:** these pieces.
 
-- States the process selects as the pion and kaon, by any route: from row 12's quarks or another construction (#783 names no route for this row). They're identified by their masses and quantum numbers, spin and parity 0⁻ among them (UB).
+- States the process selects as the pion and kaon, by any route: from row 12's quarks or another construction ([#783](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) names no route for this row). They're identified by their masses and quantum numbers, spin and parity 0⁻ among them (UB).
 - Something in MIT's process binding them, if they're composites ([row 13's thread 1](/files/tools/files/openwave/row/13/files/threads.md); [row 22](/files/tools/files/openwave/row/22/)).
-- For the decay, a Λ⁰ and a proton ([row 13](/files/tools/files/openwave/row/13/)), and a strangeness-changing transition from its process connecting them (UA). The Standard Model's route is nonleptonic, s → u $`d\bar u`$, beside [row 25](/files/tools/files/openwave/row/25/)'s d → u, with quark mixing across generations (UA, UB). Under #783 that route isn't required; the reading is the amplitude (UA).
+- For the decay, a Λ⁰ and a proton ([row 13](/files/tools/files/openwave/row/13/)), and a strangeness-changing transition from its process connecting them (UA). The Standard Model's route is nonleptonic, s → u $`d\bar u`$, beside [row 25](/files/tools/files/openwave/row/25/)'s d → u, with quark mixing across generations (UA, UB). Under [#783](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) that route isn't required; the reading is the amplitude (UA).
 - A physical energy normalization, as for [row 15](/files/tools/files/openwave/row/15/): the slot action sets g₄ = 1, and the masses and the threshold need absolute energies.
 - The arena ([row 30](/files/tools/files/openwave/row/30/)), for anything in-platform.
 

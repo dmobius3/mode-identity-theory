@@ -48,7 +48,7 @@ The frozen [slot action](/files/framework/files/working/files/slot-action.md) ha
   - Rows 8, 9, 11 and 12, and row 19's first clause, wait on [row 4](/files/tools/files/openwave/row/04/).
   - Row 13 waits on row 12's quarks.
   - Rows 14 to 17 wait on row 13's nucleons, and so does row 18's decay. Row 18's pion and kaon can come "by any route", from row 12's quarks or another construction.
-- **Something acting between the parts.** Rows 13, 16 and 17 list something in MIT's process binding their constituents, and row 18 does if its mesons are composites. Rows 8 and 9 need something to annihilate or decay into, with "a coupling between slots being one candidate" (row 9). In the frozen action, parts in separate slots have nothing between them, so a term coupling slots is the candidate the rows share (thread 3). It isn't required: #783 leaves each row's route open (UA).
+- **Something acting between the parts.** Rows 13, 16 and 17 list something in MIT's process binding their constituents, and row 18 does if its mesons are composites. Rows 8 and 9 need something to annihilate or decay into, with "a coupling between slots being one candidate" (row 9). In the frozen action, parts in separate slots have nothing between them, so a term coupling slots is the candidate the rows share (thread 3). It isn't required: [#783](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) leaves each row's route open (UA).
 - **A weak current.** Rows 9, 10, 17 and 18 point to rows 24 and 25 (thread 4).
 - **An energy scale.** Rows 15 to 18 need one. Rows 15, 16 and 18 cite the slot action's g₄ = 1, and row 17's binding curve and levels need the same (tidied below): absolute energies "would make g₄ physical again and need a separately motivated value" (§IV item 8). It is the electron section's *scale*.
 - **The arena** (row 30), for anything in-platform.
@@ -93,7 +93,7 @@ Threads: row 9's 1, row 11's 2, row 12's 2, row 19's 2.
 - **Row 13:** products of stable single-slot states are stable but unbound. Rows 16 to 18 inherit that for composites built across independent slots (UA).
 - **Row 10:** a coupling is one route, not required, since oscillation needs a flavour basis that differs from the propagating one.
 
-The Slot Action names the change in §VIII, "a motivated term coupling two sectors (the Surviving Ray's unposed mixed problem)". Its §I defers another content, "one complex field on the cover, whose components fill every slot at once". That term is the candidate the rows share, not a requirement: #783 leaves each row's route open, and rows 9 and 10 each count a coupling as one route among others (UA). One term would serve several rows, but each asks something different of it:
+The Slot Action names the change in §VIII, "a motivated term coupling two sectors (the Surviving Ray's unposed mixed problem)". Its §I defers another content, "one complex field on the cover, whose components fill every slot at once". That term is the candidate the rows share, not a requirement: [#783](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) leaves each row's route open, and rows 9 and 10 each count a coupling as one route among others (UA). One term would serve several rows, but each asks something different of it:
 - an annihilation channel (8);
 - a decay that conserves what a weak decay conserves (9);
 - an energy below the sum of the parts (13, 16, 17);
