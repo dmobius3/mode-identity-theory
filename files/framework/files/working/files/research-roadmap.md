@@ -170,6 +170,7 @@ A source for the metric: the stress tensor, the metric's response, and Λ as phy
 - No barotropic perfect fluid with ρ₀ + p₀ > 0 passed the fixed-radius check as the static source (the Frontier's recorded nulls).
 - `gate:galactic-curvature-sourcing`, for row 19's galaxies: what sources the curvature K_g at galactic scale ([Research Gates](../README.md)).
 - Einstein's equations are imported, so the Newton limit and the post-Newtonian parameters are inherited, and "Newton's constant stays measured" ([the spectrum index](/files/spectrum/README.md)).
+- A second-order operator on symmetric 2-tensors that keeps the domain's symmetry can meet one invariant full rotations don't allow, which splits the eigenvalues of its transverse-traceless symbol by direction; a candidate built with a further homogeneous tensor of $`A_5`$'s symmetry declares whether it carries it ([the Propagation Theorem's note of 2026-12-13](propagation-theorem.md#iv-what-it-does-not-close)).
 
 **Candidates.** The bridge's variational route, R6, preferred for the construction step and gated by `gate:variational-independence-bar`.
 
@@ -190,10 +191,11 @@ From the static quotient to the space light crosses ([Waves read](/files/tools/f
 - "Flat slices therefore need a carrier outside that class, a representative that gives up the symmetry on an open patch, or no such metricization" ([CMB Anomalies](/files/cosmos/files/cmb-anomalies.md#v-the-curvature-scale) §V).
 - P2, light crossing S³/2I itself, would make the sky repeat under 2I, which the circle search rules out (Step Two).
 - The projection is "a spatial projection from the static quotient to fields on flat effective space, which MIT does not derive and whose search through the existing geometry is closed" ([The R Problem](r-problem.md)).
+- The first-order Maxwell system with a local linear constitutive law that keeps the domain's symmetry, which the Waves read's thread 6 places in the Propagation Theorem's "named open case", has only round sheets: for a 1-form field the case closes by counting ([the theorem's note of 2026-12-13](propagation-theorem.md#iv-what-it-does-not-close)).
 
 **Candidates.** The bridge's route for the spatial projection, R7, beside R6 and not gated by it, with every candidate declaring the fluctuation map it induces ([The Stress-Tensor Bridge](stress-tensor-bridge.md)).
 
-**Next test.** Two parts. The Propagation Theorem's "named open case", matrix principal symbols (§IV), for the first-order Maxwell system, which the Waves read's thread 6 places there: whether its physical characteristic set supplies anything beyond the round cone, on which ordinary Maxwell theory's transverse modes already propagate. And on R7, a spatial projection with the fluctuation map it induces, including whether it carries the signed curl information [row 29's thread 3](/files/tools/files/openwave/row/29/files/threads.md) asks about.
+**Next test.** On R7, a spatial projection with the fluctuation map it induces, including whether it carries the signed curl information [row 29's thread 3](/files/tools/files/openwave/row/29/files/threads.md) asks about.
 
 ---
 

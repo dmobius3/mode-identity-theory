@@ -1,0 +1,12 @@
+PASS 1 groups: |A5| = 60, |A4| = 12, |S4| = 24, each closed; the product of the six five-fold axes is A5-invariant
+PASS arm: the five-fold rotation alone generates 5, not 60
+PASS 2 a 1-form field, A5 against SO(3), block by block: spatial k k (2, 2); spatial omega k (1, 1); spatial omega^2 (1, 1); time component k k (1, 1); time component omega^2 (1, 1); mixed k k (0, 0); mixed omega k (1, 1); mixed omega^2 (0, 0); constitutive block (1, 1)
+PASS 2 controls: scalar quartic (1, 1), scalar sextic (2, 1), as in propagation_check.py
+PASS arm: spatial k k: A4 (2T) 5, S4 (2O) 3, against SO(3) 2, so the 1-form count is specific to A5
+PASS 3 a symmetric 2-tensor, symmetric bilinear symbol k k . h h: A5 5, SO(3) 4; general symbol: A5 6, SO(3) 5
+PASS arm: S4 (2O) leaves 9, not 5
+PASS 4 the sextic on transverse-traceless modes: splits at six random directions [0.012866, 0.005424, 0.014245, 0.012683, 0.012333, 0.0112]; along the five-fold and three-fold axes below 1e-12; along a two-fold axis 0.01490712 = sqrt(5)/150
+PASS arm: the isotropic 6-tensor: eigenvalues 0.133333, equal, at every direction
+PASS 5 the dispersion is (eps mu w^2 - k^2)^2 + 4 k^2 mu^2 s^2 w^2 = 0, free of the axion-like a: a square plus a term positive for real w != 0, and k^4 > 0 at w = 0, so no real w when s != 0
+PASS arm: s = 0: the dispersion is the square (-epsilon*mu*omega**2 + k**2)**2, with the real double root w = k/(sqrt(epsilon)*sqrt(mu))
+6 checks and 5 arms; 0 FAIL
