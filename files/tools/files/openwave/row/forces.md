@@ -70,7 +70,7 @@ Whether an imported law is a piece supplied beside a result, under the ruling's 
 **2. Couplings without forces** (rows 20, 22, 23, 24, 25). MIT's couplings are values at fixed scales: α at q² = 0, and α_s and α_W at $`M_Z`$. Each is a strength with no force in MIT for it to measure:
 - **Row 20:** α is "a value fixed before any run, with no force for it to be the strength of".
 - **Row 22:** α_s is a coupling, not a tension, and the gauge gap sits some 41 orders below $`\sqrt\sigma`$.
-- **Row 23:** MIT calls its α formula "a base-value comparison, not a theory of energy-dependent running". Row 23's thread 1 found that a common scale-dependent hierarchy can't give α and α_s opposite running.
+- **Row 23:** Under the Λ-anchored reading, MIT calls its α formula "a base-value comparison, not a theory of energy-dependent running". Row 23's thread 1 found that a common scale-dependent hierarchy can't give α and α_s opposite running.
 - **Rows 24 and 25:** α_W, their one weak content, comes with no weak scale (UB).
 
 The scale each value is read at reaches past its row. Row 23's thread 2 asks for one evaluation scale, and read at $`M_Z`$, α moves the α route's Λ by a factor of about 61. Row 28's thread 1 asks what would fix that scale apart from the comparison. The two threads now point to each other. Threads: row 22's 2, row 23's 1 and 2, row 24's 1, row 28's 1.

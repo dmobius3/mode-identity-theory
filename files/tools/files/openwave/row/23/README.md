@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: the couplings are formula values at fixed scales, α at q² = 0 (see Electric force), α_s and α_W at M_Z. The α formula is "a base-value comparison, not a theory of energy-dependent running"; conventional running stays an external prescription, and deriving one is open. The slot action is classical, with no field between charges and no particle core
+🚧 Not addressed: the couplings are formula values at fixed scales, α at q² = 0 (see Electric force), α_s and α_W at M_Z. Under the Λ-anchored reading, the α formula is "a base-value comparison, not a theory of energy-dependent running"; conventional running stays an external prescription, and deriving one is open. The slot action is classical, with no field between charges and no particle core
 
 ## Simplest Test
 
@@ -18,7 +18,7 @@ coupling varies with scale (onset at the core radius)
 
 ## Game Plan
 
-**Gap:** MIT's couplings are formula values at fixed scales, and MIT calls its α formula no theory of running. Conventional running stays an external prescription, and deriving a scale-dependent hierarchy is open; a common one couldn't give α and α_s opposite running ([thread 1](files/threads.md)). The frozen slot action is classical, with its one coupling scaled out, no field between charges, and no established particle state with a core.
+**Gap:** MIT's couplings are formula values at fixed scales, and under the Λ-anchored reading MIT calls its α formula a base-value comparison, not a theory of running. Conventional running stays an external prescription, and deriving a scale-dependent hierarchy is open; a common one couldn't give α and α_s opposite running ([thread 1](files/threads.md)). The frozen slot action is classical, with its one coupling scaled out, no field between charges, and no established particle state with a core.
 
 **Depends on:** these pieces.
 
@@ -30,7 +30,7 @@ coupling varies with scale (onset at the core radius)
 
 **Route:** None in MIT's present content. MIT names the step, "deriving a scale-dependent effective hierarchy from MIT", and leaves it open ([thread 1](files/threads.md)).
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and the same day [#796](https://github.com/openwave-labs/openwave/pull/796) gave its quotation the sentence's opening words, "Under the Λ-anchored reading". MIT's Criteria line and this page's Summary carry the cell as it stands. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/3c431667124010b99bb89fbd5f43a24be6d3a091/MODELS.md#mit-m8), names what would move the row.
 
 **Fails if:** any of these.
 
