@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: the slot action has no electromagnetic field, so no charge sources a potential, and its charge isn't identified with e. The α formula lands 0.4% from measured α with measured Λ as the anchor, and is circular with α as the anchor (Cycle 2): either way a formula value, with no force for it to be the strength of
+🚧 [not yet tested]<br>Not addressed: the slot action has no electromagnetic field, so no charge sources a potential, and its charge isn't identified with e. The α formula lands 0.4% from measured α with measured Λ as the anchor, and is circular with α as the anchor (Cycle 2): either way a formula value, with no force for it to be the strength of<br>[`__M8_model_briefing.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/__M8_model_briefing.md)<br>→ moves with: a field the process sources from a charge it returns as e, falling as 1/r, with its strength α derived, never supplied or fitted
 
 ## Simplest Test
 
@@ -31,7 +31,7 @@ far-field 1/r potential at charge e; the strength (α) credited only when it fol
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** any of these.
 

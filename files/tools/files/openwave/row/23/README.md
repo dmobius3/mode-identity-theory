@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: the couplings are formula values at fixed scales, α at q² = 0 (see Electric force), α_s and α_W at M_Z. Under the Λ-anchored reading, the α formula is "a base-value comparison, not a theory of energy-dependent running"; conventional running stays an external prescription, and deriving one is open. The slot action is classical, with no field between charges and no particle core
+🚧 [not yet tested]<br>Not addressed: the couplings are formula values at fixed scales, α at q² = 0 (see Electric force), α_s and α_W at M_Z. Under the Λ-anchored reading, the α formula is "a base-value comparison, not a theory of energy-dependent running"; conventional running stays an external prescription, and deriving one is open. The slot action is classical, with no field between charges and no particle core<br>[`__M8_model_briefing.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/__M8_model_briefing.md)<br>→ moves with: a returned coupling, read as a physical interaction strength, varying with the scale it is probed at, by any route, not written in
 
 ## Simplest Test
 
@@ -30,7 +30,7 @@ coupling varies with scale (onset at the core radius)
 
 **Route:** None in MIT's present content. MIT names the step, "deriving a scale-dependent effective hierarchy from MIT", and leaves it open ([thread 1](files/threads.md)).
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and the same day [#796](https://github.com/openwave-labs/openwave/pull/796) gave its quotation the sentence's opening words, "Under the Λ-anchored reading". MIT's Criteria line and this page's Summary carry the cell as it stands. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/3c431667124010b99bb89fbd5f43a24be6d3a091/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and the same day [#796](https://github.com/openwave-labs/openwave/pull/796) gave its quotation the sentence's opening words, "Under the Λ-anchored reading". MIT's Criteria line and this page's Summary carry the whole cell as it stands, from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/3c431667124010b99bb89fbd5f43a24be6d3a091/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** any of these.
 

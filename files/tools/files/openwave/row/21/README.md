@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 The slot action, the effective model M8 runs use, is written covariantly on a static S³/2I: a declared symmetry. The compact arena keeps a global rest frame, and no localized particle state is established to boost. Einstein's equations and the Standard Model's particle content are kept unchanged; no run is filed on this row
+🚧 [not yet tested]<br>The slot action, the effective model M8 runs use, is written covariantly on a static S³/2I: a declared symmetry. The compact arena keeps a global rest frame, and no localized particle state is established to boost. Einstein's equations and the Standard Model's particle content are kept unchanged; no run is filed on this row<br>[`m8_background.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_background.md)<br>→ moves with: a returned state that, set moving, persists contracted by γ and stays c-limited, with no frame preferred at scales well below the arena's
 
 ## Simplest Test
 
@@ -29,7 +29,7 @@ Lorentz-invariant action, no preferred frame; boosted states contract, c-limited
 
 **Route:** The frozen [slot action](/files/framework/files/working/files/slot-action.md), in a run filed on [#512](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-18415036)'s terms, if a localized state is found; its §VII allows "a local boost test". MIT's physics has none.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** any of these.
 

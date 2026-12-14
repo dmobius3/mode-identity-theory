@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 m_e is the mass-sector calibration anchor, not a prediction: entering from measured Λ reproduces it to ~2%. The mass formula assigns the value; no dynamics selects a state there, and the slot action has no localized particle state and no absolute energy. With m_e the one anchor, the muon comes out ~4% low (analytic; 3% in M8.3's Λ-anchored table)
+🚧 [not yet tested]<br>m_e is the mass-sector calibration anchor, not a prediction: entering from measured Λ reproduces it to ~2%. The mass formula assigns the value; no dynamics selects a state there, and the slot action has no localized particle state and no absolute energy. With m_e the one anchor, the muon comes out ~4% low (analytic; 3% in M8.3's Λ-anchored table)<br>[`m8_3_method_note.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/findings/m8_3_method_note.md), [`__M8_model_briefing.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/__M8_model_briefing.md)<br>→ moves with: a localized state the dynamics selects on S³/2I, set to 511 keV by the one anchor, and a second number that anchor fixes agreeing with measurement
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ a localized state the dynamics selects, set to 511 keV by one anchor; validated 
 
 **Route:** none in MIT's present content. Analytically, the muon is a second quantity the anchor fixes. With m_e as the anchor it comes out about 4% low, and the formula carries no error budget to score that against. Cycle 7's mass route to R is the same miss, amplified.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** the proposed state is put in by hand rather than selected by the dynamics, needs a second measured scale besides the one anchor and the constants ħ, c and G, or its second quantity misses measurement by more than an error budget stated beforehand.
 

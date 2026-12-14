@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: spin is carried over from the Standard Model. The slot action conserves three right-SU(2) charges, from isometries of S³/2I that rotate about no point. On rigid lowest-level standing waves their ratio to the charge's magnitude runs from 0 to 2 on the electron's slot R₇ and is always ½ on R₁. No physical spin is identified
+🚧 [not yet tested]<br>Not addressed: spin is carried over from the Standard Model. The slot action conserves three right-SU(2) charges, from isometries of S³/2I that rotate about no point. On rigid lowest-level standing waves their ratio to the charge's magnitude runs from 0 to 2 on the electron's slot R₇ and is always ½ on R₁. No physical spin is identified<br>[`__M8_model_briefing.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/__M8_model_briefing.md)<br>→ moves with: intrinsic angular momentum ℏ/2 on an electron state, returned, not declared
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ field-carried J = ℏ/2 on the electron state
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** J = ℏ/2 comes only from a spin-½ field or representation put in by hand, or from a slot other than the one MIT assigns the electron without a reason given beforehand.
 

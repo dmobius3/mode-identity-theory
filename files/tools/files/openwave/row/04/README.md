@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 In the slot action, localized standing waves vanish in flat space (Pohozaev), and nonzero-charge ground-state sets on S³/2I are orbitally stable, nearly uniform in density. The platform holds small-amplitude branch spectra, reproduced blind (M8.1.3), linear type where decided, and nine persistence tests over registered times, all Persist (M8.15, M8.19). None is a particle state. No route is authorized
+🚧 [not yet tested, re-based 2026-11-21]<br>In the slot action, localized standing waves vanish in flat space (Pohozaev), and nonzero-charge ground-state sets on S³/2I are orbitally stable, nearly uniform in density. The platform holds small-amplitude branch spectra, reproduced blind (M8.1.3), linear type where decided, and nine persistence tests over registered times, all Persist (M8.15, M8.19). None is a particle state. No route is authorized<br>[`m8_background.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_background.md)<br>→ moves with: a state MIT's text puts forward as this row's particle state, persisting in free evolution under the frozen slot action, on a route ruled on [#512](https://github.com/openwave-labs/openwave/discussions/512)
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ the particle state persists in free evolution
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** the state MIT puts forward fails its registered persistence criterion under free evolution. MIT also counts it as failing if it is named the particle only after a run has found it, a stricter discipline than the maintainer's (M10 holds ⚠️ with the caveat "The record pattern was chosen knowing this row's criterion").
 

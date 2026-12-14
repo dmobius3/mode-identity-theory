@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: atoms are carried over with the Standard Model's particle content, not derived. Nothing binds a charge: there is no field equation for physical matter (see Quantum wave equation) and nothing acting between charges (see Electric force). The orbital is "the standing wave resolved at one atomic nucleus", a picture with no levels
+🚧 [not yet tested]<br>Not addressed: atoms are carried over with the Standard Model's particle content, not derived. Nothing binds a charge: there is no field equation for physical matter (see Quantum wave equation) and nothing acting between charges (see Electric force). The orbital is "the standing wave resolved at one atomic nucleus", a picture with no levels<br>[`m8_background.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_background.md)<br>→ moves with: discrete levels of a charge bound by a returned force, on a selected state, read against hydrogen's −1/n² series for orbits well inside the arena
 
 ## Simplest Test
 
@@ -29,7 +29,7 @@ hydrogen-like discrete levels from standing waves
 
 **Route:** None in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row. [The review](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736)'s answer 8 reads the route split, *from standing waves* as the route and the levels as the reading, as a fair one, settled at review when a result is filed; the cell stays 🚧 either way.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row. [The review](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736)'s answer 8 reads the route split, *from standing waves* as the route and the levels as the reading, as a fair one, settled at review when a result is filed; the cell stays 🚧 either way.
 
 **Fails if:** any of these.
 

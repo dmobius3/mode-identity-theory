@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 The analytic 4/R² adjoint gap on S³/2I is verified in-platform (M8.1.1: blind, adversarially audited, with the single 36/R² exception across the ADE family). It is a linearized spectral gap at a flat connection, not the linear inter-charge potential this row tests. α_s is a formula value; no colour field or potential is computed
+🚧 [not yet tested]<br>The analytic 4/R² adjoint gap on S³/2I is verified in-platform (M8.1.1: blind, adversarially audited, with the single 36/R² exception across the ADE family). It is a linearized spectral gap at a flat connection, not the linear inter-charge potential this row tests. α_s is a formula value; no colour field or potential is computed<br>[`m8_1_1_method_note.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/findings/m8_1_1_method_note.md)<br>→ moves with: a static potential between two returned colour charges, rising linearly with their separation, with a tension near 1 GeV/fm not supplied or fitted
 
 ## Simplest Test
 
@@ -30,7 +30,7 @@ linear inter-charge potential, ~1 GeV/fm (Cornell)
 
 **Route:** None in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** any of these.
 

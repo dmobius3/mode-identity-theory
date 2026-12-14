@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: no nucleon or deuteron (see Baryons: bound state; Deuteron), so no nucleus whose binding curve or levels could be read; helium appears only in the cosmology. The halo lifetimes, the row's dynamic part, would also need a returned decay (see Weak force: beta decay)
+🚧 [not yet tested]<br>Not addressed: no nucleon or deuteron (see Baryons: bound state; Deuteron), so no nucleus whose binding curve or levels could be read; helium appears only in the cosmology. The halo lifetimes, the row's dynamic part, would also need a returned decay (see Weak force: beta decay)<br>(none yet)<br>→ moves with: nuclei the process selects from its nucleons, with a binding curve and levels it returns, and halo-nucleus lifetimes from its dynamics
 
 ## Simplest Test
 
@@ -29,7 +29,7 @@ binding curve, levels, halo-nuclei lifetimes
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** any of these.
 

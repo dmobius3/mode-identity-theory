@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 No field equation for physical matter, derived or declared; supplying one on S³/2I is the M8 program's central goal. The slot action, a massless cubic Klein–Gordon equation there, is motivated, not derived, and not the physical matter action. Its free levels, ω²/c² = k(k+2)/R², are the declared operator's: installed, not emergent
+🚧 [not yet tested]<br>No field equation for physical matter, derived or declared; supplying one on S³/2I is the M8 program's central goal. The slot action, a massless cubic Klein–Gordon equation there, is motivated, not derived, and not the physical matter action. Its free levels, ω²/c² = k(k+2)/R², are the declared operator's: installed, not emergent<br>[`m8_background.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_background.md)<br>→ moves with: the dispersion of small perturbations about a selected state, read in a time evolution of the model's own matter dynamics, giving ω² = k² + m² with the relation and m returned, not installed
 
 ## Simplest Test
 
@@ -29,7 +29,7 @@ emergent ω² = k² + m² for matter waves
 
 **Route:** None in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** any of these.
 

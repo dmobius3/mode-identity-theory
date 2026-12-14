@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: no baryon state (see Baryons: bound state), so no proton and neutron to order by mass; charges are assigned, not returned (see Charge quantization), so no charge profile to read
+🚧 [not yet tested]<br>Not addressed: no baryon state (see Baryons: bound state), so no proton and neutron to order by mass; charges are assigned, not returned (see Charge quantization), so no charge profile to read<br>(none yet)<br>→ moves with: a neutron heavier than the proton, with charge positive inside and negative outside, on states the process selects as them, from no calibrated input
 
 ## Simplest Test
 
@@ -28,7 +28,7 @@ m_n > m_p; positive core, negative shell
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** any of these.
 

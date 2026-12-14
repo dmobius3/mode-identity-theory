@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: the muon is retained from the Standard Model's particle content; no decay of it is derived. The weak content is a coupling value, α_W at M_Z, whose grid assignment is a motivated selection rule, with no weak scale or rate. The muon is a mass entry (see Lepton mass spectrum), and the slot action couples no two slots
+🚧 [not yet tested]<br>Not addressed: the muon is retained from the Standard Model's particle content; no decay of it is derived. The weak content is a coupling value, α_W at M_Z, whose grid assignment is a motivated selection rule, with no weak scale or rate. The muon is a mass entry (see Lepton mass spectrum), and the slot action couples no two slots<br>(none yet)<br>→ moves with: a returned muon-like state that relaxes, in its own time evolution, to an electron-like state and neutral ejecta; for the rate, a lifetime not supplied or fitted
 
 ## Simplest Test
 
@@ -30,7 +30,7 @@
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** any of these.
 

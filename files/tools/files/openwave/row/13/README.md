@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: the proton and neutron are carried over from the Standard Model, not derived, and there is no quark state (see Quarks). The slot action has one field per slot and no term coupling two, so nothing in it acts between the quarks' slots; its one self-interaction is defocusing
+🚧 [not yet tested]<br>Not addressed: the proton and neutron are carried over from the Standard Model, not derived, and there is no quark state (see Quarks). The slot action has one field per slot and no term coupling two, so nothing in it acts between the quarks' slots; its one self-interaction is defocusing<br>[`m8_background.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_background.md)<br>→ moves with: a stable bound state the process selects as the proton or the neutron, with three quarks' valence content
 
 ## Simplest Test
 
@@ -29,7 +29,7 @@ a stable three-quark composite
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** any of these.
 

@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not separately addressed: Einstein's equations are imported unchanged, so the Newton limit is inherited, not in-platform, and there is no source: the map from mode content to a stress tensor is open, and the slot action holds the metric fixed. G stays measured; inverting the mass formula for G is a closure on calibrated inputs, not a prediction
+🚧 [not yet tested]<br>Not separately addressed: Einstein's equations are imported unchanged, so the Newton limit is inherited, not in-platform, and there is no source: the map from mode content to a stress tensor is open, and the slot action holds the metric fixed. G stays measured; inverting the mass formula for G is a closure on calibrated inputs, not a prediction<br>[`__M8_model_briefing.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/__M8_model_briefing.md)<br>→ moves with: an attraction falling as 1/r² between two returned configurations, sourced by a stress tensor from the model's own mode content; for the strength, G from its own mechanism, never fitted
 
 ## Simplest Test
 
@@ -30,7 +30,7 @@ attractive 1/r² between masses, via the GEM route; the strength (G) credited on
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row. [The review](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736)'s answer 5, on the reading 3 question, gives #783's rule: "No mark is given ahead of an artifact"; a result with a source of the model's own and the field equations still imported would be read then, against the #723 reply.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row. [The review](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736)'s answer 5, on the reading 3 question, gives #783's rule: "No mark is given ahead of an artifact"; a result with a source of the model's own and the field equations still imported would be read then, against the #723 reply.
 
 **Fails if:** any of these.
 

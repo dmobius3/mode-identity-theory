@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: no baryon state to weigh (see Baryons: bound state). The mass formula gives single modes at (ρ, σ) addresses, lined up against the fundamental fermions, and none of M8.3's 24 lies within 2× of 938 MeV. The valence quarks' current masses sum to about 1% of the nucleons', so a returned mass needs the composite's rest energy
+🚧 [not yet tested]<br>Not addressed: no baryon state to weigh (see Baryons: bound state). The mass formula gives single modes at (ρ, σ) addresses, lined up against the fundamental fermions, and none of M8.3's 24 lies within 2× of 938 MeV. The valence quarks' current masses sum to about 1% of the nucleons', so a returned mass needs the composite's rest energy<br>[`m8_3_method_note.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/findings/m8_3_method_note.md)<br>→ moves with: proton and neutron masses the process returns on states it selects as them, neither a calibration input
 
 ## Simplest Test
 
@@ -29,7 +29,7 @@
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** any of these.
 

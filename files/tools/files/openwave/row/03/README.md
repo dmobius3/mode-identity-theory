@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 No particle clock: no electron state, and no oscillation at mc²/ℏ. In the slot action, standing waves rotate in phase at frequencies rising with amplitude from the curvature scale; their charge is conserved and must be supplied, and nothing selects mc²/ℏ. The Waltz clock, dt/dτ_H = S^(−1/2), is cosmological
+🚧 [not yet tested]<br>No particle clock: no electron state, and no oscillation at mc²/ℏ. In the slot action, standing waves rotate in phase at frequencies rising with amplitude from the curvature scale; their charge is conserved and must be supplied, and nothing selects mc²/ℏ. The Waltz clock, dt/dτ_H = S^(−1/2), is cosmological<br>[`__M8_model_briefing.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/__M8_model_briefing.md)<br>→ moves with: an oscillation at mc²/ℏ the dynamics returns on an electron state. ✅ also needs it to start itself and hold that frequency
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ self-starting frequency-rigid internal oscillation at ω = mc²/ℏ
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** the oscillation is imposed rather than returned by the dynamics, or its frequency follows a charge or amplitude the data choose, or a fitted scale, rather than being fixed by the dynamics.
 

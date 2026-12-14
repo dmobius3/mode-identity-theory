@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 2I's central −I acts as −1 on half-integer-spin representations; on the carrier one loop carries it with the Möbius sign, making the spin sign geometric without deriving spin-statistics. Declared, not returned: scalar fields in the slot action's spinorial slots carry it, with no fermionic statistics. On the electron's seat, R₇, −I acts as +1, the sign the T₃ gate uses. No particle state to exchange
+🚧 [not yet tested]<br>2I's central −I acts as −1 on half-integer-spin representations; on the carrier one loop carries it with the Möbius sign, making the spin sign geometric without deriving spin-statistics. Declared, not returned: scalar fields in the slot action's spinorial slots carry it, with no fermionic statistics. On the electron's seat, R₇, −I acts as +1, the sign the T₃ gate uses. No particle state to exchange<br>[`m8_theory_canonical.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_theory_canonical.md)<br>→ moves with: a sign of −1 under a 2π rotation or an exchange, measured on an electron state
 
 ## Simplest Test
 
@@ -24,7 +24,7 @@ a measured sign of −1 under a 2π rotation or under the exchange of two cores;
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** the −1 comes only from the bundle's declared holonomy or a representation chosen by hand, or appears on a slot other than the electron's without a reason given beforehand, or is read off as a global factor that no observable sees, rather than measured.
 

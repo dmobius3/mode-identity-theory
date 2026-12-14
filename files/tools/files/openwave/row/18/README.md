@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: no quark state (see Quarks), no baryon (see Baryons: bound state), and no pion, kaon or Λ⁰ state. The strange quark is a mass at the muon's address, and the weak content, a coupling value with the Standard Model's current and no quark mixing, gives no decay amplitude
+🚧 [not yet tested]<br>Not addressed: no quark state (see Quarks), no baryon (see Baryons: bound state), and no pion, kaon or Λ⁰ state. The strange quark is a mass at the muon's address, and the weak content, a coupling value with the Standard Model's current and no quark mixing, gives no decay amplitude<br>(none yet)<br>→ moves with: pion and kaon states the process selects, and a Λ⁰ above p + π⁻ with an amplitude for that decay the process returns, none of them fitted
 
 ## Simplest Test
 
@@ -30,7 +30,7 @@
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row. [The review](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736)'s answer 4 finds the row's static reading "a fair one for M8's cell, in both halves": a Λ⁰ above p + π⁻ with a nonzero amplitude for the decay and no rate, and a pion and a kaon identified with their spin and parity. It adds: "The mark is decided at review from the artifact".
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row. [The review](https://github.com/openwave-labs/openwave/pull/792#pullrequestreview-6320617736)'s answer 4 finds the row's static reading "a fair one for M8's cell, in both halves": a Λ⁰ above p + π⁻ with a nonzero amplitude for the decay and no rate, and a pion and a kaon identified with their spin and parity. It adds: "The mark is decided at review from the artifact".
 
 **Fails if:** any of these.
 

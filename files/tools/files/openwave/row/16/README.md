@@ -10,7 +10,7 @@
 
 ## Summary
 
-🚧 Not addressed: no proton or neutron (see Baryons: bound state), so no two-nucleon state whose mass could fall below m_p + m_n or whose quadrupole could be read. Nothing treats a nucleus or a force between nucleons, and the slot action has no term coupling two slots
+🚧 [not yet tested]<br>Not addressed: no proton or neutron (see Baryons: bound state), so no two-nucleon state whose mass could fall below m_p + m_n or whose quadrupole could be read. Nothing treats a nucleus or a force between nucleons, and the slot action has no term coupling two slots<br>(none yet)<br>→ moves with: a deuteron the process selects from its proton and neutron, lighter than the two apart and with its electric quadrupole moment, both returned, not fitted
 
 ## Simplest Test
 
@@ -30,7 +30,7 @@ m_d < m_p + m_n; the electric quadrupole moment
 
 **Route:** none in MIT's present content.
 
-**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry it. Its tail, in [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), names what would move the row.
+**Next step:** none queued. The cell's text landed on OpenWave on 2026-12-13 in [#792](https://github.com/openwave-labs/openwave/pull/792), and MIT's Criteria line and this page's Summary carry the whole cell from [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/794d297e2230515415021ffefe118566ca9b2485/MODELS.md#mit-m8), ending in the line that names what would move the row.
 
 **Fails if:** any of these.
 
