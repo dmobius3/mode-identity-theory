@@ -25,7 +25,7 @@ emergent ω² = k² + m² for matter waves
 - MIT's own dynamics for its physical matter, not an effective model for a run. It needn't be derived, as M5's action isn't, but the relation and its mass must come out about a state the process selects (UA, UB).
 - A mass the process returns, told apart from the curvature coupling ([thread 1](files/threads.md)).
 - For the matter waves of MIT's matter, its slots' masses at a field's levels, a physical scale and an energy-frequency correspondence (UA), with a quantization as one route ([thread 2](files/threads.md); [the Forces read](/files/tools/files/openwave/row/forces.md#common-threads), thread 7).
-- Time evolution that qualifies in-platform, which M8's time arm didn't ([M8.20](/files/tools/files/openwave/files/m8-20/)).
+- Time evolution that qualifies in-platform. M8's time arm qualified no slot in [M8.20](/files/tools/files/openwave/files/m8-20/); its successor and last qualification, [M8.20.1](/files/tools/files/openwave/files/m8-20-1/README.md), qualified in R₁, R₂, R₃ and R₅ and not in R₄ ([#797](https://github.com/openwave-labs/openwave/pull/797)).
 
 **Route:** None in MIT's present content.
 
