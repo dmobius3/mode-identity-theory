@@ -99,6 +99,8 @@ With $`R = 1`$, `scripts/smoothed-cone-limit/cross_check.py` computes the four l
 
 - **What it does not do.** The numbers check the analysis and do not decide it (§III), and they cover only the $`n = 0`$ sector.
 
+**Note (2026-12-14), on necks cut in the band's plane.** A second kind of neck lies outside the class declared in §II, and its question, stated on the Contribute tab until 2026-12-14, is kept here. Fill a small region about the pinch so that the two sectors join through a neck of width $`\varepsilon`$, keeping the band inside its totally geodesic $`\mathbb{RP}^2`$, with the Neumann condition on the neck's new edge arcs and the metric and boundary data unchanged elsewhere, and let $`\varepsilon \to 0`$. For which classes of necks does the Laplacian converge to the Friedrichs realization, in a generalized norm-resolvent sense with identification maps between the changing spaces, or at least in its eigenvalues? Which scalings, if any, give a transmitting limit? Capping each sector separately would disconnect them, so the question is about necks. In two dimensions a point has zero capacity, which supports decoupling in shrinking-neck limits. Such necks keep the Laplacian nonnegative, so, as in §V, no limit of them can be a bridging realization at a finite $`\delta_0`$ in the twisted class: a transmitting limit of necks would be a nonnegative realization.
+
 ## Files
 
 In [`scripts/smoothed-cone-limit/`](scripts/smoothed-cone-limit/), with the SHA-256 of every other file in `SHA256SUMS`:
