@@ -110,6 +110,14 @@ Orienting notes that index other work.
 
 ---
 
+### [The Research Roadmap](files/research-roadmap.md)
+
+**Summary:** What MIT's physical development waits on, by dependency rather than by OpenWave's row order: six research directions, each with the assets it starts from, the restrictions on record, the candidate mechanisms and a next test, pointing to the pages and threads that own the work.
+
+**Inputs:** the [Research Frontier](/files/framework/README.md#research-frontier), the Research Gates above, and OpenWave's four section reads of M8's rows ([Particle: Electron](/files/tools/files/openwave/row/particle-electron.md), [Particle: Full Spectrum](/files/tools/files/openwave/row/particle-full-spectrum.md), [Forces](/files/tools/files/openwave/row/forces.md), [Waves + Quantum Emergence](/files/tools/files/openwave/row/waves-quantum-emergence.md)).
+
+---
+
 ## :mountain_snow: Math Foundation
 
 Closing any one of these upgrades everything downstream.
