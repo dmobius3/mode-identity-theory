@@ -30,7 +30,7 @@ $`M=S^3/2I=\Sigma(2,3,5)`$, round radius $`R`$, $`2I`$ acting by left translatio
 
 The primary invariant is the APS odd-signature rho invariant $`\rho_{\mathrm{ad}\rho}(M)`$, the boundary quantity the index theorem on $`W`$ requires in Step 4.
 
-> **Remark (relation to the adjoint curl $`\ast d_\nabla`$).** The odd signature operator acts on $`\Omega^0\oplus\Omega^1(M;\mathrm{ad})`$. Acyclicity removes the harmonic representatives ($`h=0`$), not the exact spectral ladder: the exact $`1`$-forms $`d_\nabla f`$ still carry the positive twisted-function spectrum. That sector is invisible to the spectral asymmetry. (For $`\Delta_\nabla f=\lambda f`$, $`\lambda>0`$, the operator exchanges $`(f,0)`$ and $`(0,\,d_\nabla f/\sqrt\lambda)`$ with opposite signs, so its eigenvalues on that pair are $`\pm\sqrt\lambda`$, which cancel in the signed count.) The asymmetry lives entirely on the coexact sector, where the operator restricts to $`\ast d_\nabla`$ with signed spectrum $`\pm m/R`$; so $`\eta(\text{odd signature})=\eta(\ast d_\nabla\ \text{coexact})`$, and with $`h=0`$ this is $`\rho`$.
+> **Remark (relation to the adjoint curl $`\ast d_\nabla`$).** The odd signature operator acts on $`\Omega^0\oplus\Omega^1(M;\mathrm{ad})`$. Acyclicity removes the harmonic representatives ($`h=0`$), not the exact spectral ladder: the exact $`1`$-forms $`d_\nabla f`$ still carry the positive twisted-function spectrum. That sector is invisible to the spectral asymmetry. (For $`\Delta_\nabla f=\lambda f`$, $`\lambda>0`$, the operator exchanges $`(f,0)`$ and $`(0,\,d_\nabla f/\sqrt\lambda)`$ with opposite signs, so its eigenvalues on that pair are $`\pm\sqrt\lambda`$, which cancel in the signed count.) The asymmetry lives entirely on the coexact sector, where the operator restricts to $`\ast d_\nabla`$ with signed spectrum $`\pm m/R`$; so $`\eta(\text{odd signature})=\eta(\ast d_\nabla\ \text{coexact})`$, and by the Convention $`\rho_{\mathrm{ad}\rho}`$ is this $`\eta`$ less $`3\,\eta_{\mathrm{triv}}`$.
 
 ## 2. The tool
 
@@ -100,7 +100,7 @@ The $`G`$-signature computation gives $`\rho_{\mathrm{ad}Q'}-\rho_{\mathrm{ad}Q}
 <a id="all-nine-seats"></a>
 ## All nine seats (2026-12-15)
 
-*Added after the Step 1 verdict. No section above is edited, and the test and its verdict stand as run. The table and the sign rule are DERIVED.*
+*Added after the Step 1 verdict. The test and its verdict stand as run. The table and the sign rule are DERIVED.*
 
 The tool of §2 applies to every irreducible flat bundle on $`S^3/2I`$, not only the two adjoints. In the orientation Step 2 fixes, the boundary of the minimal resolution, the per-element factor of §2 is $`+\cot^2(\phi_g/2)`$, and for each irreducible $`\alpha`$
 ```math
