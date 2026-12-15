@@ -26,7 +26,7 @@ The threads that the [recon of 2026-12-11](recon_2026-12-11.md) left open for th
 
    [Row 29's thread 2](/files/tools/files/openwave/row/29/files/threads.md) asks the same of the gauge gap: a level or a mass (the [section read](/files/tools/files/openwave/row/waves-quantum-emergence.md#common-threads), thread 4).
 
-   Start: the [Slot Action](/files/framework/files/working/files/slot-action.md) §IV items 4, 5 and 8 and §VIII; the [standing-wave paper](/files/framework/files/working/files/standing-wave-branches.md)'s Theorem 3.7 and § 4.1; the time-arm prototype's control 6, which read Theorem 3.7's frequencies in time ([M8.20's folder](/files/tools/files/openwave/files/m8-20/)); [row 21's thread 1](/files/tools/files/openwave/row/21/files/threads.md) on ξ; the [recon](recon_2026-12-11.md)'s Findings 3 and 4.
+   Start: the [Slot Action](/files/framework/files/working/files/slot-action.md) §IV items 4, 5 and 8 and §VIII; the [standing-wave paper](/files/framework/files/dynamics/files/standing-wave-branches.md)'s Theorem 3.7 and § 4.1; the time-arm prototype's control 6, which read Theorem 3.7's frequencies in time ([M8.20's folder](/files/tools/files/openwave/files/m8-20/)); [row 21's thread 1](/files/tools/files/openwave/row/21/files/threads.md) on ξ; the [recon](recon_2026-12-11.md)'s Findings 3 and 4.
 
 2. **Matter waves for MIT's matter.** MIT's particles are slots with masses from its mass formula, "assigned by structure, not evolved", and the slot fields are amplitudes for a run, not MIT's matter. What would make a slot's formula mass the m of a wave? Three pieces would be needed:
    - a field whose levels on that slot carry the mass;

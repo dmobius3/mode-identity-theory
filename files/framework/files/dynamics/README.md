@@ -11,7 +11,7 @@ Dynamics is one problem with two halves: how the wave content moves, and how tha
 
 ---
 
-## [Standing-Wave Branches](../working/files/standing-wave-branches.md)
+## [Standing-Wave Branches](files/standing-wave-branches.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/swb-hero.png?raw=true" width="99%" alt="Three ranges. The eight slots on the affine E8 graph, five rigid whose ground states are the lowest-level family, all spectrally stable, and three soft. At small amplitude, the thirteen critical orbits in R4 and R5, six spectrally stable from the coherent orbit to the hexagon and seven unstable. At finite amplitude, numerical on OpenWave, nine branches born elliptic followed to their slots' gaps: two Elliptic at every sampled amplitude, three with a bracketed change of type, four ending at the instruments' limits"></p>
 

@@ -5,7 +5,7 @@
 
 # 🏄‍♂️ M8.1.3: A Blind Run on the Standing-Wave Branches
 
-M8.1.3 is a blind verification on OpenWave of what the [Standing-Wave Branches](/files/framework/files/working/files/standing-wave-branches.md) carries, in five blocks, all five accepted when its filing merged as [#731](https://github.com/openwave-labs/openwave/pull/731) on 2026-11-16. It ran the same day, and every frozen claim reproduced blind, in all five blocks ([#732](https://github.com/openwave-labs/openwave/pull/732)). Its files live in this folder, as [M8 on OpenWave](/files/tools/files/openwave/README.md) sets out.
+M8.1.3 is a blind verification on OpenWave of what the [Standing-Wave Branches](/files/framework/files/dynamics/files/standing-wave-branches.md) carries, in five blocks, all five accepted when its filing merged as [#731](https://github.com/openwave-labs/openwave/pull/731) on 2026-11-16. It ran the same day, and every frozen claim reproduced blind, in all five blocks ([#732](https://github.com/openwave-labs/openwave/pull/732)). Its files live in this folder, as [M8 on OpenWave](/files/tools/files/openwave/README.md) sets out.
 
 ## The question
 

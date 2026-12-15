@@ -90,7 +90,7 @@ with a first-order time derivative and a real-linear stationary operator $`L`$. 
 
 **Why it matters.** The action adopts no mass, and OpenWave's row 30 asks for $`\omega^2 = k^2 + m^2`$ to emerge for matter waves ([row 30](/files/tools/files/openwave/row/30/)). A mass returned by fluctuations about a selected state would come out of the process instead of being written into the law. The Slot Action isn't the framework's matter action, so it would be a mass of the effective theory, a step short of matter.
 
-**Skills:** linearized stability, spectral theory, harmonic analysis on SU(2). **Difficulty:** research. **Source:** [the standing-wave paper](/files/framework/files/working/files/standing-wave-branches.md), Theorem 3.7 and § 4.1; [the Slot Action](/files/framework/files/working/files/slot-action.md), §IV items 4, 5 and 8 and §VIII; [row 30's thread 1](/files/tools/files/openwave/row/30/files/threads.md) and its [recon](/files/tools/files/openwave/row/30/files/recon_2026-12-11.md), Finding 3.
+**Skills:** linearized stability, spectral theory, harmonic analysis on SU(2). **Difficulty:** research. **Source:** [the standing-wave paper](/files/framework/files/dynamics/files/standing-wave-branches.md), Theorem 3.7 and § 4.1; [the Slot Action](/files/framework/files/working/files/slot-action.md), §IV items 4, 5 and 8 and §VIII; [row 30's thread 1](/files/tools/files/openwave/row/30/files/threads.md) and its [recon](/files/tools/files/openwave/row/30/files/recon_2026-12-11.md), Finding 3.
 
 ## 🪐 Cosmos
 
