@@ -1,0 +1,670 @@
+{
+ "judged": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "not_judged": {},
+ "counts": {
+  "fwd_admits": 2,
+  "bwd_admits": 5,
+  "two_admits": 5,
+  "two_agrees": 5,
+  "pattern": 5
+ },
+ "two_holds": false,
+ "fwd_holds": false,
+ "bwd_holds": false,
+ "reading": "The two-way read stops",
+ "N": 32,
+ "jobs": {
+  "1": "end 2026-12-15T21:32:33Z: done",
+  "2": "end 2026-12-15T21:20:08Z: done",
+  "3": "end 2026-12-15T21:16:54Z: done",
+  "4": "end 2026-12-15T21:21:04Z: done"
+ },
+ "repro": {
+  "source": "out/run_20261214T184437Z",
+  "files": {
+   "set_fwd_1.json": {
+    "sha256": "4d8e5b6ef0587e887cd32941b13f1086daf7ed5dab91b4044d38f44ab546f84a",
+    "landed": true
+   },
+   "set_bwd_1.json": {
+    "sha256": "2921537ac2d88a3f8f88c8bdce5e067c7fd3115cd0db52af571853c59cb82f4f",
+    "landed": true
+   }
+  },
+  "excluded": [],
+  "fits": {
+   "fwd full": {
+    "record_rank": 924,
+    "rank": 924,
+    "six": true,
+    "largest_bg": 0.0,
+    "within": true,
+    "bit_for_bit": true
+   },
+   "fwd floor": {
+    "record_rank": 925,
+    "rank": 925,
+    "six": true,
+    "largest_bg": 0.0,
+    "within": true,
+    "bit_for_bit": true
+   },
+   "bwd full": {
+    "record_rank": 990,
+    "rank": 990,
+    "six": true,
+    "largest_bg": 0.0,
+    "within": true,
+    "bit_for_bit": true
+   },
+   "bwd floor": {
+    "record_rank": 970,
+    "rank": 970,
+    "six": true,
+    "largest_bg": 0.0,
+    "within": true,
+    "bit_for_bit": true
+   }
+  },
+  "passed": true
+ },
+ "r1": {
+  "rev": 4.887843206246011e-14,
+  "line": 1e-10,
+  "passed": true,
+  "why": null,
+  "seconds": 1261.0,
+  "set": 1
+ },
+ "sets": {
+  "1": {
+   "judged": true,
+   "excluded": [],
+   "fwd_admits": false,
+   "bwd_admits": true,
+   "two_admits": true,
+   "two_agrees": true,
+   "pattern": true,
+   "refusals": {
+    "fwd": {
+     "full": "match: stored group 0, real of size 3: its eigenvalues right of the imaginary axis not mirrored on the left within b_g, 8.04e-05 off",
+     "floor": "match: stored group 0, real of size 3: its eigenvalues right of the imaginary axis not mirrored on the left within b_g, 6.6e-05 off"
+    },
+    "bwd": {}
+   },
+   "two_refusals": {}
+  },
+  "2": {
+   "judged": true,
+   "excluded": [],
+   "fwd_admits": false,
+   "bwd_admits": false,
+   "two_admits": false,
+   "two_agrees": false,
+   "pattern": false,
+   "refusals": {
+    "fwd": {
+     "full": "rank: 5 admitted slow eigenvalues against 6 for the stored groups",
+     "floor": "rank: 5 admitted slow eigenvalues against 6 for the stored groups"
+    },
+    "bwd": {
+     "full": "rank: 5 admitted slow eigenvalues against 6 for the stored groups"
+    }
+   },
+   "two_refusals": {
+    "full": "the forward and the backward fits do not hold six slow eigenvalues passing the gates, three on each side of the axis",
+    "floor": "the forward fit does not hold six slow eigenvalues passing the gates, three on each side of the axis"
+   }
+  },
+  "3": {
+   "judged": true,
+   "excluded": [],
+   "fwd_admits": true,
+   "bwd_admits": true,
+   "two_admits": true,
+   "two_agrees": true,
+   "pattern": true,
+   "refusals": {
+    "fwd": {},
+    "bwd": {}
+   },
+   "two_refusals": {}
+  },
+  "4": {
+   "judged": true,
+   "excluded": [],
+   "fwd_admits": false,
+   "bwd_admits": false,
+   "two_admits": false,
+   "two_agrees": false,
+   "pattern": false,
+   "refusals": {
+    "fwd": {
+     "full": "rank: 5 admitted slow eigenvalues against 6 for the stored groups",
+     "floor": "rank: 5 admitted slow eigenvalues against 6 for the stored groups"
+    },
+    "bwd": {
+     "full": "rank: 5 admitted slow eigenvalues against 6 for the stored groups"
+    }
+   },
+   "two_refusals": {
+    "full": "the forward and the backward fits do not hold six slow eigenvalues passing the gates, three on each side of the axis",
+    "floor": "the forward fit does not hold six slow eigenvalues passing the gates, three on each side of the axis"
+   }
+  },
+  "5": {
+   "judged": true,
+   "excluded": [],
+   "fwd_admits": false,
+   "bwd_admits": true,
+   "two_admits": true,
+   "two_agrees": true,
+   "pattern": true,
+   "refusals": {
+    "fwd": {
+     "full": "match: stored group 0, real of size 3: its eigenvalues right of the imaginary axis not mirrored on the left within b_g, 2.71e-05 off"
+    },
+    "bwd": {}
+   },
+   "two_refusals": {}
+  },
+  "6": {
+   "judged": true,
+   "excluded": [],
+   "fwd_admits": false,
+   "bwd_admits": true,
+   "two_admits": true,
+   "two_agrees": true,
+   "pattern": true,
+   "refusals": {
+    "fwd": {
+     "full": "match: stored group 0, real of size 3: its eigenvalues right of the imaginary axis not mirrored on the left within b_g, 2.05e-05 off"
+    },
+    "bwd": {}
+   },
+   "two_refusals": {}
+  },
+  "7": {
+   "judged": true,
+   "excluded": [],
+   "fwd_admits": true,
+   "bwd_admits": true,
+   "two_admits": true,
+   "two_agrees": true,
+   "pattern": true,
+   "refusals": {
+    "fwd": {},
+    "bwd": {}
+   },
+   "two_refusals": {}
+  }
+ },
+ "missing": [],
+ "centres": {
+  "1": {
+   "fwd": null,
+   "bwd": {
+    "centre": [
+     0.019100691235703293,
+     0.0
+    ],
+    "centre_floor": [
+     0.019100627305046164,
+     4.0432242418511255e-08
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.02512331431876465,
+    "bound": 3.857946114075996e-05,
+    "error_bg": 0.5418948959184768,
+    "floor_bg": 0.0038057255672832428,
+    "bound_bg": 1.9409916970475702,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   },
+   "two": {
+    "centre": [
+     0.01910069620367961,
+     2.6610534521074966e-10
+    ],
+    "centre_floor": [
+     0.01910062265816434,
+     2.458560651060995e-08
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.02512331431876465,
+    "bound": 3.857946114075996e-05,
+    "error_bg": 0.5421448425708609,
+    "floor_bg": 0.0038972380333663296,
+    "bound_bg": 1.9409916970475702,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   }
+  },
+  "2": {
+   "fwd": null,
+   "bwd": null,
+   "two": null
+  },
+  "3": {
+   "fwd": {
+    "centre": [
+     0.019102949204953777,
+     1.3644790263764064e-06
+    ],
+    "centre_floor": [
+     0.019102886543816467,
+     0.0
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.025123314318832846,
+    "bound": 3.85794611408615e-05,
+    "error_bg": 0.659081725353004,
+    "floor_bg": 0.06872137675910467,
+    "bound_bg": 1.9409916970526786,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   },
+   "bwd": {
+    "centre": [
+     0.019100616930391022,
+     1.2826791909712542e-08
+    ],
+    "centre_floor": [
+     0.019100619774766583,
+     1.645259881691768e-08
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.025123314318832846,
+    "bound": 3.85794611408615e-05,
+    "error_bg": 0.5381568689385874,
+    "floor_bg": 0.0002318534554092332,
+    "bound_bg": 1.9409916970526786,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   },
+   "two": {
+    "centre": [
+     0.019100619067262372,
+     3.6224326292643976e-09
+    ],
+    "centre_floor": [
+     0.01910062141879628,
+     1.2539636207276355e-08
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.025123314318832846,
+    "bound": 3.85794611408615e-05,
+    "error_bg": 0.5382640221284503,
+    "floor_bg": 0.0004639755092352743,
+    "bound_bg": 1.9409916970526786,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   }
+  },
+  "4": {
+   "fwd": null,
+   "bwd": null,
+   "two": null
+  },
+  "5": {
+   "fwd": null,
+   "bwd": {
+    "centre": [
+     0.01910061269152161,
+     2.249983367590446e-09
+    ],
+    "centre_floor": [
+     0.019100625705493177,
+     1.928598995255003e-08
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.0251233143188248,
+    "bound": 3.857946114084952e-05,
+    "error_bg": 0.5379432299155746,
+    "floor_bg": 0.0010785798979680088,
+    "bound_bg": 1.9409916970520762,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   },
+   "two": {
+    "centre": [
+     0.019100616296509214,
+     2.4552506987597973e-09
+    ],
+    "centre_floor": [
+     0.019100615028211795,
+     4.996953008472613e-09
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.0251233143188248,
+    "bound": 3.857946114084952e-05,
+    "error_bg": 0.5381246046232581,
+    "floor_bg": 0.00014291334205711567,
+    "bound_bg": 1.9409916970520762,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   }
+  },
+  "6": {
+   "fwd": null,
+   "bwd": {
+    "centre": [
+     0.019100632022276888,
+     7.758576796487473e-09
+    ],
+    "centre_floor": [
+     0.019100625072519372,
+     2.761063344712301e-09
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.025123314318697902,
+    "bound": 3.857946114066058e-05,
+    "error_bg": 0.5389159192365055,
+    "floor_bg": 0.0004306686621134939,
+    "bound_bg": 1.9409916970425702,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   },
+   "two": {
+    "centre": [
+     0.01910063120925244,
+     6.620875004190687e-10
+    ],
+    "centre_floor": [
+     0.019100628797628527,
+     5.109183619736387e-10
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.025123314318697902,
+    "bound": 3.857946114066058e-05,
+    "error_bg": 0.5388748743955866,
+    "floor_bg": 0.00012157062544491343,
+    "bound_bg": 1.9409916970425702,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   }
+  },
+  "7": {
+   "fwd": {
+    "centre": [
+     0.019102810005415027,
+     7.088632223158667e-07
+    ],
+    "centre_floor": [
+     0.019101756164216683,
+     7.023475522553137e-07
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.025123314318743255,
+    "bound": 3.8579461140728106e-05,
+    "error_bg": 0.649473373666252,
+    "floor_bg": 0.05302137592197513,
+    "bound_bg": 1.9409916970459675,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   },
+   "bwd": {
+    "centre": [
+     0.019100627681739313,
+     9.586839737652476e-09
+    ],
+    "centre_floor": [
+     0.019100621725720583,
+     2.7272862214176606e-08
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.025123314318743255,
+    "bound": 3.8579461140728106e-05,
+    "error_bg": 0.5386976147142345,
+    "floor_bg": 0.0009389128281380254,
+    "bound_bg": 1.9409916970459675,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   },
+   "two": {
+    "centre": [
+     0.019100620581671057,
+     3.7088447936080516e-09
+    ],
+    "centre_floor": [
+     0.019100626641293354,
+     9.638384038444812e-09
+    ],
+    "stored": [
+     0.019089920446157278,
+     0.0
+    ],
+    "h0": 0.025123314318743255,
+    "bound": 3.8579461140728106e-05,
+    "error_bg": 0.5383402158306885,
+    "floor_bg": 0.00042654700434016245,
+    "bound_bg": 1.9409916970459675,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   }
+  }
+ },
+ "controls": {
+  "1": {
+   "fwd": {
+    "excluded": [],
+    "control1": 1.0514145273906793e-15,
+    "control7": 1.3485379795192073e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119870889,
+     7.071116119870883,
+     7.071116119870991
+    ]
+   },
+   "bwd": {
+    "excluded": [],
+    "control1": 1.071042841896372e-15,
+    "control7": 1.746969655287971e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119872294,
+     7.071116119872322,
+     7.071116119872458
+    ]
+   }
+  },
+  "2": {
+   "fwd": {
+    "excluded": [],
+    "control1": 9.927297494620396e-16,
+    "control7": 1.2872407986328618e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119870782,
+     7.071116119870872,
+     7.071116119870856
+    ]
+   },
+   "bwd": {
+    "excluded": [],
+    "control1": 9.762533803370182e-16,
+    "control7": 9.194577133092593e-15,
+    "past_cbar": null,
+    "rotation": [
+     7.07111611987219,
+     7.071116119872336,
+     7.071116119872299
+    ]
+   }
+  },
+  "3": {
+   "fwd": {
+    "excluded": [],
+    "control1": 1.0323887973866048e-15,
+    "control7": 1.517105226959897e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119870922,
+     7.071116119870962,
+     7.071116119870926
+    ]
+   },
+   "bwd": {
+    "excluded": [],
+    "control1": 1.1170212562997467e-15,
+    "control7": 1.057376370304627e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119872405,
+     7.071116119872425,
+     7.0711161198723875
+    ]
+   }
+  },
+  "4": {
+   "fwd": {
+    "excluded": [],
+    "control1": 1.0093341747542334e-15,
+    "control7": 9.654305989749981e-15,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119870894,
+     7.071116119870855,
+     7.07111611987089
+    ]
+   },
+   "bwd": {
+    "excluded": [],
+    "control1": 9.970293354609437e-16,
+    "control7": 1.348537979519607e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119872345,
+     7.071116119872312,
+     7.07111611987232
+    ]
+   }
+  },
+  "5": {
+   "fwd": {
+    "excluded": [],
+    "control1": 1.2971228016850185e-15,
+    "control7": 1.1033492559703406e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119870883,
+     7.071116119870905,
+     7.071116119870894
+    ]
+   },
+   "bwd": {
+    "excluded": [],
+    "control1": 1.2467166286411057e-15,
+    "control7": 1.59372670306827e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119872343,
+     7.071116119872331,
+     7.071116119872347
+    ]
+   }
+  },
+  "6": {
+   "fwd": {
+    "excluded": [],
+    "control1": 1.0801241274686116e-15,
+    "control7": 1.563078112625292e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119870808,
+     7.071116119870787,
+     7.071116119870956
+    ]
+   },
+   "bwd": {
+    "excluded": [],
+    "control1": 1.187536339701274e-15,
+    "control7": 1.5017809317376727e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119872233,
+     7.071116119872183,
+     7.071116119872411
+    ]
+   }
+  },
+  "7": {
+   "fwd": {
+    "excluded": [],
+    "control1": 1.0250947897389034e-15,
+    "control7": 1.1493221416358015e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119870815,
+     7.071116119870851,
+     7.071116119870843
+    ]
+   },
+   "bwd": {
+    "excluded": [],
+    "control1": 1.0250947897389034e-15,
+    "control7": 1.8235911313954508e-14,
+    "past_cbar": null,
+    "rotation": [
+     7.071116119872197,
+     7.071116119872304,
+     7.071116119872264
+    ]
+   }
+  }
+ }
+}

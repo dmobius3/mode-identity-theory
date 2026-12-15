@@ -1,0 +1,8 @@
+Paper 3 two-way read, assemble, REHEARSAL at N = 16, start 2026-12-15T15:43:41Z; twoway_read.py eaf386ffde6b8ee71f55d362ff3bb63c17f417ef0f3bd43c910eaeb41a6748df; c3_read.py b27c687ef70d9306c003f01ad0dbb6e0447e84595cfbea369b5ab86d7c22acc6; design 1d8e6c0f767dae1aef87e1e02ea5172d3bf1bb9c724fe32e188cb1b5d8a94b96
+MIT checkout 2eb8c823a148700d8ca92b05ff6b1e03782fbc16 (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, trees the pin's {'files/tools/files/openwave/files/m8-20-1': True, 'files/tools/files/openwave/files/m8-20': True, 'files/framework/files/working/files/scripts/soft-slot-dynamics-m8-16-1': True}, blobs {'member.py': True, 'readcore.py': True, 'loader.py': True, 'driver.py': True, 'guard.py': True, 'qcontrols.py': True, 'controls.py': True, 'timearm.py': True, 'fftcubic.py': True, 'score.py': True, 'C3_eps2_N16.json': True}, at pins {'readcore.py': True, 'member.py': True}, c3_read.py {'frozen': True, 'landed': True}, numpy 2.5.0
+sha256 2b0c5c2e32c9379560c712fea2e42a7735df3b32204050e3f1d2500752c5cde9 reading.json
+job 2: no log
+job 3: no log
+job 4: gone without an ending line
+judged [1, 6]; counts {'fwd_admits': 1, 'bwd_admits': 2, 'two_admits': 2, 'two_agrees': 2, 'pattern': 1}; not judged {2: 'missing', 3: 'missing', 4: 'missing', 5: 'missing', 7: 'missing'}
+READING: none: the run is incomplete: sets [2, 3, 4, 5, 7] have no output

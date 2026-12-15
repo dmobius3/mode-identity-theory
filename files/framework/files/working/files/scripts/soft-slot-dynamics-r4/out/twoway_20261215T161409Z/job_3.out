@@ -1,0 +1,22 @@
+Paper 3 two-way read, job 3, start 2026-12-15T16:14:10Z; twoway_read.py eaf386ffde6b8ee71f55d362ff3bb63c17f417ef0f3bd43c910eaeb41a6748df; c3_read.py b27c687ef70d9306c003f01ad0dbb6e0447e84595cfbea369b5ab86d7c22acc6; design 1d8e6c0f767dae1aef87e1e02ea5172d3bf1bb9c724fe32e188cb1b5d8a94b96
+MIT checkout 2eb8c823a148700d8ca92b05ff6b1e03782fbc16 (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, trees the pin's {'files/tools/files/openwave/files/m8-20-1': True, 'files/tools/files/openwave/files/m8-20': True, 'files/framework/files/working/files/scripts/soft-slot-dynamics-m8-16-1': True}, blobs {'member.py': True, 'readcore.py': True, 'loader.py': True, 'driver.py': True, 'guard.py': True, 'qcontrols.py': True, 'controls.py': True, 'timearm.py': True, 'fftcubic.py': True, 'score.py': True, 'C3_eps2_N16.json': True}, at pins {'readcore.py': True, 'member.py': True}, c3_read.py {'frozen': True, 'landed': True}, numpy 2.5.0
+step 1 held (1736.5 s): lam 49.999999999988226, seed {'Q': 1.2237762237762257, 'crit': 1.8217050654858454e-16, 'k': 4, 'r': 4, 'sigma_sv': array([1.3466065e-17, 1.3466065e-17, 0.0000000e+00, 0.0000000e+00])}, solved [{'eps': 0.25, 'eps_reached': 0.2499999245785176, 'lam': 48.24999992457852, 'accepted': True}, {'eps': 0.5, 'eps_reached': 0.49999988772872683, 'lam': 48.49999988772873, 'accepted': True}, {'eps': 1.0, 'eps_reached': 0.9999995577218002, 'lam': 48.9999995577218, 'accepted': True}, {'eps': 2.0, 'eps_reached': 1.9999999999882263, 'lam': 49.999999999988226, 'accepted': True}]
+control 1 at the point 1.025e-15; k 3, delta's scale np.float64(9.143604614722048e-05); held to fixed.json: h0 0.025123314318710174 (bit for bit), cbar 9.392055000776248 (bit for bit), wbar 63.68586483863821 (bit for bit), H0 81.14735520670675 (bit for bit); n0 6256
+the point at N = 32: b_g 1.9876159799881126e-05, the stored centre (0.019089920446157278+0j); the N = 16 dependency's error 5.008780670618385e-05 at h16 0.05814318277984338; (R1) places a ladder here: False
+set 4: H0 81.14735520609005, h0 0.02512331431878003, C-bar 9.39205500070487, n0 6256, excitation share [0.49839854305855824, 0.4963443698363948, 0.4908022426029813]
+set 4 fwd: runs 4019.1 s, control 1 1.0093341747542334e-15, control 7 9.654305989749981e-15, past C-bar False, rotation [7.071116119870894, 7.071116119870855, 7.07111611987089], excluded no
+set 4 bwd: runs 3977.4 s, control 1 9.970293354609437e-16, control 7 1.348537979519607e-14, past C-bar False, rotation [7.071116119872345, 7.071116119872312, 7.07111611987232], excluded no
+waiting for the reproduction before the first fit
+the reproduction passed
+  set 4 fwd: full: rank 912, six False, admitted False; floor: rank 912, six False, admitted False
+  set 4 bwd: full: rank 986, six False, admitted False; floor: rank 964, six True, admitted True
+  set 4 two-way: full: formed False, admitted False; floor: formed False, admitted False
+sha256 8b740ebe153b1c506090e7b29634afdfb19b246fa822ef4b79e88ba72f37612a set_4.json
+set 5: H0 81.14735520569481, h0 0.0251233143188248, C-bar 9.392055000659125, n0 6256, excitation share [0.4986946597764285, 0.4984472694164813, 0.49449062186961495]
+set 5 fwd: runs 4000.7 s, control 1 1.2971228016850185e-15, control 7 1.1033492559703406e-14, past C-bar False, rotation [7.071116119870883, 7.071116119870905, 7.071116119870894], excluded no
+set 5 bwd: runs 4168.5 s, control 1 1.2467166286411057e-15, control 7 1.59372670306827e-14, past C-bar False, rotation [7.071116119872343, 7.071116119872331, 7.071116119872347], excluded no
+  set 5 fwd: full: rank 905, six True, admitted False; floor: rank 903, six True, admitted True
+  set 5 bwd: full: rank 987, six True, admitted True; floor: rank 968, six True, admitted True; centre 0.5379 b_g, floor 0.00108 b_g, agrees True
+  set 5 two-way: full: formed True, admitted True; floor: formed True, admitted True; centre 0.5381 b_g, floor 0.000143 b_g against 1.941, agrees True
+sha256 8518b35769b7f3419da4b5f8cb9c598b1cdcff47145561bf2ee4b9ab725a8d1d set_5.json
+end 2026-12-15T21:16:54Z: done

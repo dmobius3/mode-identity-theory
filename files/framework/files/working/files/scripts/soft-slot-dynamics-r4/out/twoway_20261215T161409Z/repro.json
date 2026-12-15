@@ -1,0 +1,49 @@
+{
+ "source": "out/run_20261214T184437Z",
+ "files": {
+  "set_fwd_1.json": {
+   "sha256": "4d8e5b6ef0587e887cd32941b13f1086daf7ed5dab91b4044d38f44ab546f84a",
+   "landed": true
+  },
+  "set_bwd_1.json": {
+   "sha256": "2921537ac2d88a3f8f88c8bdce5e067c7fd3115cd0db52af571853c59cb82f4f",
+   "landed": true
+  }
+ },
+ "excluded": [],
+ "fits": {
+  "fwd full": {
+   "record_rank": 924,
+   "rank": 924,
+   "six": true,
+   "largest_bg": 0.0,
+   "within": true,
+   "bit_for_bit": true
+  },
+  "fwd floor": {
+   "record_rank": 925,
+   "rank": 925,
+   "six": true,
+   "largest_bg": 0.0,
+   "within": true,
+   "bit_for_bit": true
+  },
+  "bwd full": {
+   "record_rank": 990,
+   "rank": 990,
+   "six": true,
+   "largest_bg": 0.0,
+   "within": true,
+   "bit_for_bit": true
+  },
+  "bwd floor": {
+   "record_rank": 970,
+   "rank": 970,
+   "six": true,
+   "largest_bg": 0.0,
+   "within": true,
+   "bit_for_bit": true
+  }
+ },
+ "passed": true
+}

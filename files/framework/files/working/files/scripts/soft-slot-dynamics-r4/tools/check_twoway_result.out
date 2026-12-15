@@ -1,0 +1,18 @@
+PASS  1  no em or en dash in the result
+PASS  1  the result's status and its registered outcome
+PASS  2  every log opens with the script's, c3_read.py's and the design's SHA-256, at N = 32, and a clean checkout at the pin's trees
+PASS  2  every output at the SHA-256 its job logged, and nothing else in the folder
+PASS  2  the C3 read's run files at their logged and landed SHA-256s, and c3_read.py at its landed one
+PASS  2  every job ended done, and the memory sampled for its four processes
+PASS  3  § 4's lines and readcore's gates as the check reads them
+PASS  3  every set regraded: the gates, the draws, the admissions, the two-way six and the centres as written
+PASS  3  the reading regraded: The two-way read stops
+PASS  4  the reproduction recomputed: the record's set's four fits the C3 read's bit for bit, within 10⁻² b_g, not excluded; passed
+PASS  4  the round trip on set 1 within 10⁻¹⁰
+PASS  4  controls 1 and 7 within their lines in every set and read, no run past C-bar, every run finished
+PASS  5  RESULT_twoway.md is its generator's output from these files, byte for byte
+PASS  5  the table of the sixth below the gate, recomputed: every eigenvalue inside the slow circle below the fraction gate
+PASS  5  item 1's distance between the backward and two-way centres, and item 4's ordering, recomputed
+PASS  5  the outcome's counts, recomputed
+PASS  5  what follows quotes § 4 for this reading, and the note claims no reading beyond it
+--- 17 checks, 0 failed; ALL PASS

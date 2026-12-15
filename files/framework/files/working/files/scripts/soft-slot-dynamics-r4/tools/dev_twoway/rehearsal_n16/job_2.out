@@ -1,0 +1,21 @@
+Paper 3 two-way read, job 2, REHEARSAL at N = 16, start 2026-12-15T15:43:59Z; twoway_read.py eaf386ffde6b8ee71f55d362ff3bb63c17f417ef0f3bd43c910eaeb41a6748df; c3_read.py b27c687ef70d9306c003f01ad0dbb6e0447e84595cfbea369b5ab86d7c22acc6; design 1d8e6c0f767dae1aef87e1e02ea5172d3bf1bb9c724fe32e188cb1b5d8a94b96
+MIT checkout 2eb8c823a148700d8ca92b05ff6b1e03782fbc16 (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, trees the pin's {'files/tools/files/openwave/files/m8-20-1': True, 'files/tools/files/openwave/files/m8-20': True, 'files/framework/files/working/files/scripts/soft-slot-dynamics-m8-16-1': True}, blobs {'member.py': True, 'readcore.py': True, 'loader.py': True, 'driver.py': True, 'guard.py': True, 'qcontrols.py': True, 'controls.py': True, 'timearm.py': True, 'fftcubic.py': True, 'score.py': True, 'C3_eps2_N16.json': True}, at pins {'readcore.py': True, 'member.py': True}, c3_read.py {'frozen': True, 'landed': True}, numpy 2.5.0
+step 1 held (12.8 s): lam 49.99999999999594, seed {'Q': 1.2237762237762266, 'crit': 2.048844727541276e-16, 'k': 4, 'r': 4, 'sigma_sv': array([1.3466065e-17, 1.3466065e-17, 0.0000000e+00, 0.0000000e+00])}, solved [{'eps': 0.25, 'eps_reached': 0.24999995678244602, 'lam': 48.249999956782446, 'accepted': True}, {'eps': 0.5, 'eps_reached': 0.49999993544442134, 'lam': 48.49999993544442, 'accepted': True}, {'eps': 1.0, 'eps_reached': 0.999999743942972, 'lam': 48.99999974394297, 'accepted': True}, {'eps': 2.0, 'eps_reached': 1.9999999999959428, 'lam': 49.99999999999594, 'accepted': True}]
+control 1 at the point 3.429e-16; k 3, delta's scale np.float64(9.14023325885509e-05); held to fixed.json: h0 0.05814318277984338 (bit for bit), cbar 9.38510741679243 (bit for bit), wbar 27.518273398591372 (bit for bit), H0 81.08732808108657 (bit for bit); n0 2690
+the point at N = 16: b_g 1.987615979995781e-05, the stored centre (0.019186720402220442+0j); the N = 16 dependency's error 5.008780670618385e-05 at h16 0.05814318277984338; (R1) places a ladder here: True
+set 2: H0 81.08732808111128, h0 0.0581431827798379, C-bar 9.38510741679529, n0 2690, excitation share [0.47480588053826694, 0.4883331673534018, 0.48052923471762116]
+set 2 fwd: runs 122.4 s, control 1 2.1199529030095698e-15, control 7 9.048005165239798e-15, past C-bar False, rotation [7.071320954357862, 7.071320954357679, 7.0713209543575175], excluded no
+set 2 bwd: runs 120.8 s, control 1 1.0800837843486887e-15, control 7 4.754036612240809e-15, past C-bar False, rotation [7.071320954359281, 7.071320954358977, 7.071320954358724], excluded no
+the reproduction passed
+  set 2 fwd: full: rank 192, six True, admitted False; floor: rank 192, six True, admitted True
+  set 2 bwd: full: rank 192, six True, admitted True; floor: rank 192, six True, admitted True; centre 2.466 b_g, floor 0.00116 b_g, agrees True
+  set 2 two-way: full: formed True, admitted True; floor: formed True, admitted True; centre 2.458 b_g, floor 0.00117 b_g against 6.04, agrees True
+sha256 d66358264f9c272bb24e92998274a51d912b515b7c86fa07cace479c966f4e40 set_2.json
+set 3: H0 81.08732808124617, h0 0.05814318277980793, C-bar 9.385107416810902, n0 2690, excitation share [0.4844053148407531, 0.4631128499890885, 0.4797086396022257]
+set 3 fwd: runs 128.3 s, control 1 1.464676431070509e-15, control 7 5.0607486517423605e-15, past C-bar False, rotation [7.071320954357864, 7.071320954357874, 7.071320954357968], excluded no
+set 3 bwd: runs 136.8 s, control 1 1.3470274740234351e-15, control 7 7.361088947985225e-15, past C-bar False, rotation [7.071320954359216, 7.071320954359167, 7.071320954359439], excluded no
+  set 3 fwd: full: rank 192, six True, admitted False; floor: rank 192, six True, admitted False
+  set 3 bwd: full: rank 192, six True, admitted True; floor: rank 192, six True, admitted True; centre 2.465 b_g, floor 0.00323 b_g, agrees True
+  set 3 two-way: full: formed True, admitted True; floor: formed True, admitted True; centre 2.456 b_g, floor 0.00361 b_g against 6.04, agrees True
+sha256 cfa11283c5da102d7ce6cf478eeebd90f24703498ec86b179029531dd3f690ed set_3.json
+end 2026-12-15T15:52:43Z: done

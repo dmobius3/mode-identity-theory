@@ -1,0 +1,23 @@
+Paper 3 two-way read, job 1, REHEARSAL at N = 16, start 2026-12-15T15:43:59Z; twoway_read.py eaf386ffde6b8ee71f55d362ff3bb63c17f417ef0f3bd43c910eaeb41a6748df; c3_read.py b27c687ef70d9306c003f01ad0dbb6e0447e84595cfbea369b5ab86d7c22acc6; design 1d8e6c0f767dae1aef87e1e02ea5172d3bf1bb9c724fe32e188cb1b5d8a94b96
+MIT checkout 2eb8c823a148700d8ca92b05ff6b1e03782fbc16 (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, trees the pin's {'files/tools/files/openwave/files/m8-20-1': True, 'files/tools/files/openwave/files/m8-20': True, 'files/framework/files/working/files/scripts/soft-slot-dynamics-m8-16-1': True}, blobs {'member.py': True, 'readcore.py': True, 'loader.py': True, 'driver.py': True, 'guard.py': True, 'qcontrols.py': True, 'controls.py': True, 'timearm.py': True, 'fftcubic.py': True, 'score.py': True, 'C3_eps2_N16.json': True}, at pins {'readcore.py': True, 'member.py': True}, c3_read.py {'frozen': True, 'landed': True}, numpy 2.5.0
+step 1 held (12.8 s): lam 49.99999999999594, seed {'Q': 1.2237762237762266, 'crit': 2.048844727541276e-16, 'k': 4, 'r': 4, 'sigma_sv': array([1.3466065e-17, 1.3466065e-17, 0.0000000e+00, 0.0000000e+00])}, solved [{'eps': 0.25, 'eps_reached': 0.24999995678244602, 'lam': 48.249999956782446, 'accepted': True}, {'eps': 0.5, 'eps_reached': 0.49999993544442134, 'lam': 48.49999993544442, 'accepted': True}, {'eps': 1.0, 'eps_reached': 0.999999743942972, 'lam': 48.99999974394297, 'accepted': True}, {'eps': 2.0, 'eps_reached': 1.9999999999959428, 'lam': 49.99999999999594, 'accepted': True}]
+control 1 at the point 3.429e-16; k 3, delta's scale np.float64(9.14023325885509e-05); held to fixed.json: h0 0.05814318277984338 (bit for bit), cbar 9.38510741679243 (bit for bit), wbar 27.518273398591372 (bit for bit), H0 81.08732808108657 (bit for bit); n0 2690
+the point at N = 16: b_g 1.987615979995781e-05, the stored centre (0.019186720402220442+0j); the N = 16 dependency's error 5.008780670618385e-05 at h16 0.05814318277984338; (R1) places a ladder here: True
+set record fwd: runs 117.1 s, control 1 1.4374443231291157e-15, control 7 9.201361184982757e-15, past C-bar False, rotation [7.071320954357934, 7.071320954357925, 7.071320954357599], excluded no
+set record bwd: runs 124.5 s, control 1 1.7952123601293154e-15, control 7 1.0121497303481035e-14, past C-bar False, rotation [7.071320954359295, 7.071320954359332, 7.07132095435891], excluded no
+  set record fwd: full: rank 192, six True, admitted True; floor: rank 192, six True, admitted True; centre 2.52 b_g, floor 0.0958 b_g, agrees True
+  set record bwd: full: rank 192, six True, admitted True; floor: rank 192, six True, admitted True; centre 2.457 b_g, floor 0.00161 b_g, agrees True
+  set record two-way: full: formed True, admitted True; floor: formed True, admitted True; centre 2.455 b_g, floor 0.00169 b_g against 6.04, agrees True
+sha256 df1e42bedab6c129fb11a349be2196ce78920f9db3cd3f61dd13f9dea53e7cf3 set_record.json
+sha256 26f20a4b76807616a5f86d8816adc95b10244751b3fd38412dd4807c760dc143 repro.json
+the reproduction passed: fwd full: ranks 192/192, six within 0.0 b_g, bit for bit True; fwd floor: ranks 192/192, six within 0.0 b_g, bit for bit True; bwd full: ranks 192/192, six within 0.0 b_g, bit for bit True; bwd floor: ranks 192/192, six within 0.0 b_g, bit for bit True; excluded no; landed [True, True]
+the round trip: 5.4684086662053935e-14 of |(q, p)| against 1e-10, passed (37.1 s)
+sha256 f385c436188b0ff06fe256f8741e50d6d28a25deee9242d930f9b7e35fde69c1 r1.json
+set 1: H0 81.08732808144723, h0 0.058143182779763256, C-bar 9.385107416834172, n0 2690, excitation share [0.4816445995574736, 0.4462381488405335, 0.497824299934448]
+set 1 fwd: runs 128.0 s, control 1 1.3103413699688357e-15, control 7 7.821157007229946e-15, past C-bar False, rotation [7.071320954357902, 7.071320954357983, 7.071320954357682], excluded no
+set 1 bwd: runs 130.1 s, control 1 1.3103413699688357e-15, control 7 7.054376908481913e-15, past C-bar False, rotation [7.071320954359288, 7.071320954359425, 7.071320954358955], excluded no
+  set 1 fwd: full: rank 192, six True, admitted False; floor: rank 192, six True, admitted False
+  set 1 bwd: full: rank 192, six True, admitted True; floor: rank 192, six True, admitted True; centre 2.435 b_g, floor 0.00323 b_g, agrees True
+  set 1 two-way: full: formed True, admitted True; floor: formed True, admitted True; centre 2.456 b_g, floor 0.00278 b_g against 6.04, agrees True
+sha256 93b3d7e06993689bc0fa566ddad6fcc09c6866d9259a2452daba723f5fc9a409 set_1.json
+end 2026-12-15T15:53:11Z: done

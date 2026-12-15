@@ -13,4 +13,9 @@ RED   arm item 4: the superset rerun reordered -> red items [4]
 RED   arm item 4: a rerun exits 1 -> red items [4]
 RED   arm item 2: a logged pin flag False -> red items [1, 2]
 RED   arm item 1: a rehearsal output edited, SHA256SUMS made to agree -> red items [1]
-arms: 15 of 15 red
+RED   arm item 1: a two-way output edited, SHA256SUMS made to agree -> red items [1]
+RED   arm item 2: a two-way log names another design -> red items [1, 2]
+RED   arm item 2: a two-way log with c3_read.py not landed -> red items [1, 2]
+RED   arm item 3: a two-way figure in RECORD.md -> red items [1, 3]
+RED   arm item 4: RESULT_twoway.md edited -> red items [1, 3, 4]
+arms: 20 of 20 red

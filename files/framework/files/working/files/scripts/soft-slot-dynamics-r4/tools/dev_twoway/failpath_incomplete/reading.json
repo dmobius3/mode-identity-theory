@@ -1,0 +1,293 @@
+{
+ "judged": [
+  1,
+  6
+ ],
+ "not_judged": {
+  "2": "missing",
+  "3": "missing",
+  "4": "missing",
+  "5": "missing",
+  "7": "missing"
+ },
+ "counts": {
+  "fwd_admits": 1,
+  "bwd_admits": 2,
+  "two_admits": 2,
+  "two_agrees": 2,
+  "pattern": 1
+ },
+ "reading": null,
+ "why": "the run is incomplete: sets [2, 3, 4, 5, 7] have no output",
+ "N": 16,
+ "jobs": {
+  "1": "end 2026-12-15T15:43:40Z: done",
+  "2": "no log",
+  "3": "no log",
+  "4": "gone without an ending line"
+ },
+ "repro": {
+  "source": "tools/dev_c3/rehearsal_n16",
+  "files": {
+   "set_fwd_1.json": {
+    "sha256": "313653996413135883f5985725ef78f50886da97c3f9867a15c2fee2eb778d0a",
+    "landed": true
+   },
+   "set_bwd_1.json": {
+    "sha256": "20d0805f55e9fbdfb9852dba3093bcc0b6cf79249c327f42f9b9bc80043b78b4",
+    "landed": true
+   }
+  },
+  "excluded": [],
+  "fits": {
+   "fwd full": {
+    "record_rank": 192,
+    "rank": 192,
+    "six": true,
+    "largest_bg": 0.0,
+    "within": true,
+    "bit_for_bit": true
+   },
+   "fwd floor": {
+    "record_rank": 192,
+    "rank": 192,
+    "six": true,
+    "largest_bg": 0.0,
+    "within": true,
+    "bit_for_bit": true
+   },
+   "bwd full": {
+    "record_rank": 192,
+    "rank": 192,
+    "six": true,
+    "largest_bg": 0.0,
+    "within": true,
+    "bit_for_bit": true
+   },
+   "bwd floor": {
+    "record_rank": 192,
+    "rank": 192,
+    "six": true,
+    "largest_bg": 0.0,
+    "within": true,
+    "bit_for_bit": true
+   }
+  },
+  "passed": true
+ },
+ "r1": {
+  "rev": 5.4684086662053935e-14,
+  "line": 1e-10,
+  "passed": true,
+  "why": null,
+  "seconds": 37.1,
+  "set": 1
+ },
+ "sets": {
+  "1": {
+   "judged": true,
+   "excluded": [],
+   "fwd_admits": false,
+   "bwd_admits": true,
+   "two_admits": true,
+   "two_agrees": true,
+   "pattern": true,
+   "refusals": {
+    "fwd": {
+     "full": "match: stored group 0, real of size 3: its eigenvalues right of the imaginary axis not mirrored on the left within b_g, 4.23e-05 off",
+     "floor": "match: stored group 0, real of size 3: its eigenvalues right of the imaginary axis not mirrored on the left within b_g, 2.78e-05 off"
+    },
+    "bwd": {}
+   },
+   "two_refusals": {}
+  },
+  "6": {
+   "judged": true,
+   "excluded": [],
+   "fwd_admits": true,
+   "bwd_admits": true,
+   "two_admits": true,
+   "two_agrees": true,
+   "pattern": false,
+   "refusals": {
+    "fwd": {},
+    "bwd": {}
+   },
+   "two_refusals": {}
+  }
+ },
+ "missing": [
+  2,
+  3,
+  4,
+  5,
+  7
+ ],
+ "centres": {
+  "1": {
+   "fwd": null,
+   "bwd": {
+    "centre": [
+     0.019235125642308476,
+     7.210410498681476e-10
+    ],
+    "centre_floor": [
+     0.01923518991563012,
+     0.0
+    ],
+    "stored": [
+     0.019186720402220442,
+     0.0
+    ],
+    "h0": 0.058143182779763256,
+    "bound": 0.00012005177321204942,
+    "error_bg": 2.435341664616079,
+    "floor_bg": 0.0032338925935206236,
+    "bound_bg": 6.039988328746696,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   },
+   "two": {
+    "centre": [
+     0.019235533621191424,
+     7.210410498681476e-10
+    ],
+    "centre_floor": [
+     0.01923547841947118,
+     0.0
+    ],
+    "stored": [
+     0.019186720402220442,
+     0.0
+    ],
+    "h0": 0.058143182779763256,
+    "bound": 0.00012005177321204942,
+    "error_bg": 2.455867706216116,
+    "floor_bg": 0.0027775198877654592,
+    "bound_bg": 6.039988328746696,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   }
+  },
+  "6": {
+   "fwd": {
+    "centre": [
+     0.019236470459700488,
+     1.2818459097054744e-06
+    ],
+    "centre_floor": [
+     0.019234130844930954,
+     0.0
+    ],
+    "stored": [
+     0.019186720402220442,
+     0.0
+    ],
+    "h0": 0.05814318277983016,
+    "bound": 0.00012005177321227996,
+    "error_bg": 2.5038321829082597,
+    "floor_bg": 0.1342189236253316,
+    "bound_bg": 6.0399883287582945,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   },
+   "bwd": {
+    "centre": [
+     0.019233314664446256,
+     0.0
+    ],
+    "centre_floor": [
+     0.01923359146230945,
+     0.0
+    ],
+    "stored": [
+     0.019186720402220442,
+     0.0
+    ],
+    "h0": 0.05814318277983016,
+    "bound": 0.00012005177321227996,
+    "error_bg": 2.3442285982181215,
+    "floor_bg": 0.01392612385784961,
+    "bound_bg": 6.0399883287582945,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   },
+   "two": {
+    "centre": [
+     0.019235551755275956,
+     2.6655314426538533e-09
+    ],
+    "centre_floor": [
+     0.019235484083213315,
+     0.0
+    ],
+    "stored": [
+     0.019186720402220442,
+     0.0
+    ],
+    "h0": 0.05814318277983016,
+    "bound": 0.00012005177321227996,
+    "error_bg": 2.456780063137206,
+    "floor_bg": 0.0034073251180318015,
+    "bound_bg": 6.0399883287582945,
+    "value": true,
+    "resolved": true,
+    "agrees": true
+   }
+  }
+ },
+ "controls": {
+  "1": {
+   "fwd": {
+    "excluded": [],
+    "control1": 1.3103413699688357e-15,
+    "control7": 7.821157007229946e-15,
+    "past_cbar": null,
+    "rotation": [
+     7.071320954357902,
+     7.071320954357983,
+     7.071320954357682
+    ]
+   },
+   "bwd": {
+    "excluded": [],
+    "control1": 1.3103413699688357e-15,
+    "control7": 7.054376908481913e-15,
+    "past_cbar": null,
+    "rotation": [
+     7.071320954359288,
+     7.071320954359425,
+     7.071320954358955
+    ]
+   }
+  },
+  "6": {
+   "fwd": {
+    "excluded": [],
+    "control1": 2.091286522653751e-15,
+    "control7": 6.594308849234394e-15,
+    "past_cbar": null,
+    "rotation": [
+     7.0713209543577715,
+     7.07132095435764,
+     7.071320954358109
+    ]
+   },
+   "bwd": {
+    "excluded": [],
+    "control1": 1.4930882392518127e-15,
+    "control7": 5.214104671493018e-15,
+    "past_cbar": null,
+    "rotation": [
+     7.071320954359084,
+     7.071320954358993,
+     7.071320954359483
+    ]
+   }
+  }
+ }
+}

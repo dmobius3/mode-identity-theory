@@ -1,0 +1,10 @@
+run folder /Users/blake/Desktop/MIT/Stress Tensor/m8_carry_home/dynamics/paper3_r4/out/twoway_20261215T161409Z
+jobs 1 to 4: pids 49442 49443 49444 49445
+job 1: end 2026-12-15T21:32:33Z: done
+job 2: end 2026-12-15T21:20:08Z: done
+job 3: end 2026-12-15T21:16:54Z: done
+job 4: end 2026-12-15T21:21:04Z: done
+assembly exit 0
+sha256 deb16fc58fa1490b495bc61c28fc2f50b613be2a17f8c50645d1ce63e46b6829 reading.json
+judged [1, 2, 3, 4, 5, 6, 7]; counts {'fwd_admits': 2, 'bwd_admits': 5, 'two_admits': 5, 'two_agrees': 5, 'pattern': 5}; not judged {}
+READING: The two-way read stops

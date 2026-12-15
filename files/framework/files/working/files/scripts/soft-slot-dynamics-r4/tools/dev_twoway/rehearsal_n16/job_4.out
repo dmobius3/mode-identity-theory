@@ -1,0 +1,22 @@
+Paper 3 two-way read, job 4, REHEARSAL at N = 16, start 2026-12-15T15:43:59Z; twoway_read.py eaf386ffde6b8ee71f55d362ff3bb63c17f417ef0f3bd43c910eaeb41a6748df; c3_read.py b27c687ef70d9306c003f01ad0dbb6e0447e84595cfbea369b5ab86d7c22acc6; design 1d8e6c0f767dae1aef87e1e02ea5172d3bf1bb9c724fe32e188cb1b5d8a94b96
+MIT checkout 2eb8c823a148700d8ca92b05ff6b1e03782fbc16 (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, trees the pin's {'files/tools/files/openwave/files/m8-20-1': True, 'files/tools/files/openwave/files/m8-20': True, 'files/framework/files/working/files/scripts/soft-slot-dynamics-m8-16-1': True}, blobs {'member.py': True, 'readcore.py': True, 'loader.py': True, 'driver.py': True, 'guard.py': True, 'qcontrols.py': True, 'controls.py': True, 'timearm.py': True, 'fftcubic.py': True, 'score.py': True, 'C3_eps2_N16.json': True}, at pins {'readcore.py': True, 'member.py': True}, c3_read.py {'frozen': True, 'landed': True}, numpy 2.5.0
+step 1 held (11.9 s): lam 49.99999999999594, seed {'Q': 1.2237762237762266, 'crit': 2.048844727541276e-16, 'k': 4, 'r': 4, 'sigma_sv': array([1.3466065e-17, 1.3466065e-17, 0.0000000e+00, 0.0000000e+00])}, solved [{'eps': 0.25, 'eps_reached': 0.24999995678244602, 'lam': 48.249999956782446, 'accepted': True}, {'eps': 0.5, 'eps_reached': 0.49999993544442134, 'lam': 48.49999993544442, 'accepted': True}, {'eps': 1.0, 'eps_reached': 0.999999743942972, 'lam': 48.99999974394297, 'accepted': True}, {'eps': 2.0, 'eps_reached': 1.9999999999959428, 'lam': 49.99999999999594, 'accepted': True}]
+control 1 at the point 3.429e-16; k 3, delta's scale np.float64(9.14023325885509e-05); held to fixed.json: h0 0.05814318277984338 (bit for bit), cbar 9.38510741679243 (bit for bit), wbar 27.518273398591372 (bit for bit), H0 81.08732808108657 (bit for bit); n0 2690
+the point at N = 16: b_g 1.987615979995781e-05, the stored centre (0.019186720402220442+0j); the N = 16 dependency's error 5.008780670618385e-05 at h16 0.05814318277984338; (R1) places a ladder here: True
+set 6: H0 81.08732808114607, h0 0.05814318277983016, C-bar 9.385107416799316, n0 2690, excitation share [0.4887804695463763, 0.4555175630387294, 0.4887276047516198]
+set 6 fwd: runs 115.9 s, control 1 2.091286522653751e-15, control 7 6.594308849234394e-15, past C-bar False, rotation [7.0713209543577715, 7.07132095435764, 7.071320954358109], excluded no
+set 6 bwd: runs 119.4 s, control 1 1.4930882392518127e-15, control 7 5.214104671493018e-15, past C-bar False, rotation [7.071320954359084, 7.071320954358993, 7.071320954359483], excluded no
+waiting for the reproduction before the first fit
+the reproduction passed
+  set 6 fwd: full: rank 192, six True, admitted True; floor: rank 192, six True, admitted True; centre 2.504 b_g, floor 0.134 b_g, agrees True
+  set 6 bwd: full: rank 192, six True, admitted True; floor: rank 192, six True, admitted True; centre 2.344 b_g, floor 0.0139 b_g, agrees True
+  set 6 two-way: full: formed True, admitted True; floor: formed True, admitted True; centre 2.457 b_g, floor 0.00341 b_g against 6.04, agrees True
+sha256 ee9880e04399c848e085fc0f6dac9d7eb2d1e3000636ec283b5530624fd3d2b3 set_6.json
+set 7: H0 81.08732808075852, h0 0.058143182779916265, C-bar 9.385107416754462, n0 2690, excitation share [0.4936683869421172, 0.4969274891753047, 0.4905311028984037]
+set 7 fwd: runs 133.7 s, control 1 1.2473306953378364e-15, control 7 5.67417273074224e-15, past C-bar False, rotation [7.0713209543578435, 7.071320954357991, 7.07132095435802], excluded no
+set 7 bwd: runs 131.1 s, control 1 1.2473306953378364e-15, control 7 4.9073926319872256e-15, past C-bar False, rotation [7.071320954359337, 7.071320954359421, 7.071320954359464], excluded no
+  set 7 fwd: full: rank 192, six True, admitted True; floor: rank 192, six True, admitted True; centre 2.464 b_g, floor 0.0788 b_g, agrees True
+  set 7 bwd: full: rank 192, six True, admitted True; floor: rank 192, six True, admitted True; centre 2.459 b_g, floor 0.000646 b_g, agrees True
+  set 7 two-way: full: formed True, admitted True; floor: formed True, admitted True; centre 2.455 b_g, floor 0.00157 b_g against 6.04, agrees True
+sha256 6aff63bf08016a81cba245f5d50ab6c52c0d7784fec2e3176657c3889b335bf1 set_7.json
+end 2026-12-15T15:53:04Z: done

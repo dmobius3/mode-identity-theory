@@ -1,11 +1,12 @@
 """The record's own check: run from the record's folder, standard library only.
 
-Items: 1 the files against SHA256SUMS; every output the C3 read's and the rehearsal's logs name by SHA-256, kept at it, and
-the ones not kept exactly those the record names; 2 every run, rehearsal and development log opens with the SHA-256 of the
-scripts and design here, and the checkout at its pin, clean, every file at its pin and blob; 3 RECORD.md: every hash, time,
-tally and figure it quotes, against the files; 4 every check here rerun on a copy of the folder, with its arms, exiting 0 and
-equal to its logged output byte for byte (the v4 design check's log by the superset rule below), and RESULT_c3.md rewritten
-byte for byte; 5 RECORD.md's links; 6 RECORD.md's prose.
+Items: 1 the files against SHA256SUMS; every output the C3 read's, the two-way read's and their rehearsals' logs name by
+SHA-256, kept at it, and the ones not kept exactly those the record names; 2 every run, rehearsal and development log opens
+with the SHA-256 of the scripts and design here, and the checkout at its pin, clean, every file at its pin and blob, or for
+the two-way read, the checkout with the pin's code folders, clean, and c3_read.py frozen and landed; 3 RECORD.md: every hash,
+time, tally and figure it quotes, against the files; 4 every check here rerun on a copy of the folder, with its arms, exiting 0
+and equal to its logged output byte for byte (the v4 design check's log by the superset rule below), and RESULT_c3.md and
+RESULT_twoway.md rewritten byte for byte; 5 RECORD.md's links; 6 RECORD.md's prose.
 Usage: python3 -I -B tools/check_record.py <folder> [--arms]
 Its outputs, tools/check_record.out and tools/check_record_arms.out, are left out of SHA256SUMS with SHA256SUMS itself.
 """
@@ -18,8 +19,14 @@ SYN = 'out/run_20261214T152302Z'
 C3 = 'out/run_20261214T184437Z'
 REH = 'tools/dev_c3/rehearsal_n16'
 OUTPUT_LOGS = ['start.out', 'job_fwd.out', 'job_bwd.out', 'job_fwd8.out', 'job_bwd8.out', 'jacobian/run.out', 'assemble.out']
+TW = 'out/twoway_20261215T161409Z'
+TWDEV = 'tools/dev_twoway'
+TW_LOGS = ['start.out', 'job_1.out', 'job_2.out', 'job_3.out', 'job_4.out', 'assemble.out']
+TW_ROOTS = [TW, TWDEV + '/rehearsal_n16', TWDEV + '/failpath_gate', TWDEV + '/failpath_incomplete']
+TW_NAMED = ['twoway_read.py', 'c3_read.py', 'DESIGN_twoway_v3.md']
 NOT_KEPT = {C3: [C3 + '/jacobian/before.npz'],
-            REH: [REH + '/jacobian/before.json', REH + '/jacobian/before.npz', REH + '/jacobian/spectra.json']}
+            REH: [REH + '/jacobian/before.json', REH + '/jacobian/before.npz', REH + '/jacobian/spectra.json'],
+            **{r: [] for r in TW_ROOTS}}
 LOGS = {  # log: (its first line's marker, the files whose SHA-256 it must carry)
     SYN + '/run.out': ('run;', ['r4_halves.py', 'DESIGN_v4.md']),
     'tools/r4_halves_dev.out': ('dev;', ['r4_halves.py', 'DESIGN_v4.md']),
@@ -34,7 +41,15 @@ LOGS = {  # log: (its first line's marker, the files whose SHA-256 it must carry
     'tools/dev_c3/read_dev.out': ('dev,', ['c3_read.py', 'DESIGN_c3_v3.md', 'c3_jacobian.py']),
     **{REH + '/' + f: ('REHEARSAL', ['c3_jacobian.py', 'DESIGN_c3_v3.md'] + ([] if f.startswith('jacobian') else ['c3_read.py']))
        for f in OUTPUT_LOGS},
+    **{TW + '/' + f: ('two-way read, %s, start' % f[:-4].replace('_', ' '), TW_NAMED) for f in TW_LOGS},
+    **{r + '/' + f: ('two-way read, %s, REHEARSAL at N = 16, start' % f[:-4].replace('_', ' '), TW_NAMED)
+       for r in TW_ROOTS[1:] for f in TW_LOGS},
+    TWDEV + '/dev.out': ('two-way read, dev, start', TW_NAMED),
 }
+LOGS = {k: v for k, v in LOGS.items() if not any(k.startswith(r + '/') for r in TW_ROOTS[2:])
+        or k.split('/')[-1] in {TW_ROOTS[2]: ['start.out', 'job_1.out', 'job_2.out', 'assemble.out'],
+                                TW_ROOTS[3]: ['start.out', 'job_1.out', 'job_4.out', 'assemble.out']}[k.rsplit('/', 1)[0]]}
+TW_DONE = [TW + '/job_%d.out' % j for j in range(1, 5)] + [TW_ROOTS[1] + '/job_%d.out' % j for j in range(1, 5)]
 RERUNS = [  # (logged output, command after python3 -I -B)
     ('check_design_v4.out', ['tools/check_design.py', '.', 'v4']),
     ('check_design_v4_arms.out', ['tools/check_design.py', '.', 'v4', '--arms']),
@@ -44,10 +59,14 @@ RERUNS = [  # (logged output, command after python3 -I -B)
     ('tools/check_c3_v3_arms.out', ['tools/check_c3.py', '.', '--arms']),
     ('tools/check_c3_result.out', ['tools/check_c3_result.py', '.']),
     ('tools/check_c3_result_arms.out', ['tools/check_c3_result.py', '.', '--arms']),
+    ('tools/check_twoway_result.out', ['tools/check_twoway_result.py', '.']),
+    ('tools/check_twoway_result_arms.out', ['tools/check_twoway_result.py', '.', '--arms']),
 ]
+REWRITES = [('tools/make_result_c3.py', 'RESULT_c3.md'), ('tools/make_result_twoway.py', 'RESULT_twoway.md')]
 HASHED = {  # RECORD.md's short hashes: the file each one names
     'r4_halves.py': 'r4_halves.py', 'DESIGN_v4.md': 'DESIGN_v4.md', 'c3_read.py': 'c3_read.py',
     'c3_jacobian.py': 'c3_jacobian.py', 'DESIGN_c3_v3.md': 'DESIGN_c3_v3.md',
+    'twoway_read.py': 'twoway_read.py', 'DESIGN_twoway_v3.md': 'DESIGN_twoway_v3.md',
 }
 SUPERSET = {  # logged before sources/ gained the C3 read's files: rerun, it adds one line per source added since
     'check_design_v4.out': re.compile(r'^PASS  2  source (\S+) matches its pin$'),
@@ -67,6 +86,14 @@ QUOTES = [  # (what RECORD.md says, the note it comes from, what the note says)
     ('No row of the design\'s table takes that outcome.', 'RESULT_c3.md', ["No row of § 4's table takes that"]),
     ('all 24 fits count', 'RESULT_c3.md', ['All 24 fits count']),
     ('the C3 read 9 h 16 min', 'RESULT_c3.md', ['In all, 9 h 16 min']),
+    ('**The two-way read stops.**', 'RESULT_twoway.md', ['## The registered outcome\n\n**The two-way read stops.**']),
+    ('It admits the triple, its centre agreeing, in five of the seven fresh sets, 1, 3, 5, 6 and 7', 'RESULT_twoway.md',
+     ['| The two-way read admits, its centre agreeing | 5 of 7: sets 1, 3, 5, 6 and 7 |', '| Sets judged | 7 of 7 |']),
+    ('in sets 2 and 4 its six are not formed', 'RESULT_twoway.md', ['in sets 2 and 4 its six are not formed']),
+    ('its fitted fraction at `t = 0` below the gate of 10⁻³', 'RESULT_twoway.md', ['| 2 | forward | all | 175 | 1.3 × 10⁻⁴ |',
+     '| 4 | forward | first nine tenths | 20.0 | 7.3 × 10⁻⁴ |']),
+    ('Read alone, the forward read admits in sets 3 and 7.', 'RESULT_twoway.md', ['| The forward read admits | 2 of 7: sets 3 and 7 |']),
+    ('the two-way read 5 h 18 min', 'RESULT_twoway.md', ['5 h 18 min in all']),
 ]
 NOT_KEPT_SAID = ("The rehearsal's `jacobian/before.json`, `before.npz` and `spectra.json` are not here; "
                  "`tools/dev_c3/rehearsal_n16/jacobian/run.out` names them by their SHA-256s.")
@@ -77,7 +104,7 @@ def sha(b):
 
 
 def gather(folder):
-    F = {'files': {}, 'sums': None, 'reruns': {}, 'rc': {}, 'rewrite': None, 'folder': folder}
+    F = {'files': {}, 'sums': None, 'reruns': {}, 'rc': {}, 'rewrite': {}, 'folder': folder}
     for d, _, fs in os.walk(folder):
         for f in fs:
             p = os.path.relpath(os.path.join(d, f), folder)
@@ -93,8 +120,10 @@ def gather(folder):
             r = subprocess.run([sys.executable, '-I', '-B'] + cmd, cwd=work, capture_output=True)
             F['reruns'][out] = r.stdout
             F['rc'][out] = r.returncode
-        r = subprocess.run([sys.executable, '-I', '-B', 'tools/make_result_c3.py', '.', '--force'], cwd=work, capture_output=True)
-        F['rewrite'] = (r.returncode, open(os.path.join(work, 'RESULT_c3.md'), 'rb').read())
+        F['rewrite'] = {}
+        for tool, note in REWRITES:
+            r = subprocess.run([sys.executable, '-I', '-B', tool, '.', '--force'], cwd=work, capture_output=True)
+            F['rewrite'][note] = (r.returncode, open(os.path.join(work, note), 'rb').read())
     finally:
         shutil.rmtree(tmp)
     return F
@@ -124,22 +153,36 @@ def checks(F):
     add(1, 'its SHA-256 is logged in jacobian/run.out', len(npz) == 1)
     for root, gone in NOT_KEPT.items():
         logged = {}
-        for log in OUTPUT_LOGS:
+        for log in (TW_LOGS if root in TW_ROOTS else OUTPUT_LOGS):
             for hx, q in re.findall(r'^sha256 ([0-9a-f]{64}) (\S+)$', fl.get(root + '/' + log, b'').decode(), re.M):
                 logged[root + '/' + q] = hx
         absent = sorted(q for q in logged if q not in fl)
         wrong = [q for q in logged if q in fl and sha(fl[q]) != logged[q]]
         add(1, 'every output %s\'s logs name by SHA-256 and keep is at it (%d logged, %d kept, %d differ)'
             % (root, len(logged), len(logged) - len(absent), len(wrong)), logged and not wrong)
-        add(1, 'the outputs %s\'s logs name and do not keep are exactly %s' % (root, ', '.join(gone)), absent == sorted(gone))
+        add(1, 'the outputs %s\'s logs name and do not keep are exactly %s' % (root, ', '.join(gone) or 'none'), absent == sorted(gone))
 
     # 2. the logs
     for log, (mark, named) in LOGS.items():
         lines = fl.get(log, b'').decode().splitlines() or ['', '']
         first, second = lines[0], lines[1] if len(lines) > 1 else ''
         add(2, '%s opens with %s' % (log, ', '.join(named)), mark in first and all(sha(fl.get(n, b'')) in first for n in named))
-        if '/job_' in log or '/console_' in log and 'assemble' not in log or log.endswith('jacobian/run.out'):
+        if log.startswith(TWDEV + '/failpath_'):
+            pass
+        elif log in TW_DONE:
+            add(2, '%s ends done' % log, re.fullmatch(r'end \S+Z: done', lines[-1]))
+        elif '/job_' in log or '/console_' in log and 'assemble' not in log or log.endswith('jacobian/run.out'):
             add(2, '%s ends done' % log, lines[-1].endswith(': done') or any(x.startswith('end 20') for x in lines[-2:]))
+        if any(log.startswith(r + '/') for r in TW_ROOTS) or log == TWDEV + '/dev.out':
+            m = re.match(r"MIT checkout (2eb8c823[0-9a-f]{32}) \(pin (7a1ef221[0-9a-f]{32})\), clean True, trees the pin's (\{[^}]*\}), "
+                         r"blobs (\{[^}]*\}), at pins (\{[^}]*\}), c3_read.py (\{[^}]*\}), numpy \S+$", second)
+            try:
+                flags = [ast.literal_eval(m.group(k)) for k in (3, 4, 5, 6)] if m else []
+            except (ValueError, SyntaxError):
+                flags = []
+            add(2, '%s: the checkout at 2eb8c823, clean, the pin\'s code folders, every file at its pin and blob, c3_read.py frozen and landed'
+                % log, len(flags) == 4 and all(d and all(v is True for v in d.values()) for d in flags) and flags[3] == {'frozen': True, 'landed': True})
+            continue
         m = re.match(r'MIT checkout (7a1ef221[0-9a-f]{32}) \(pin \1\), clean True, at pins (\{[^}]*\}), blobs (\{[^}]*\})', second)
         try:
             flags = [ast.literal_eval(m.group(2)), ast.literal_eval(m.group(3))] if m else []
@@ -165,6 +208,13 @@ def checks(F):
                     for j in ('fwd', 'bwd', 'fwd8', 'bwd8'))
     a0 = re.match(r'.*start (\S+Z);', fl.get(C3 + '/assemble.out', b' start xZ;').decode().split('\n')[0]).group(1)
     add(3, 'the C3 read\'s times, from its logs', ('%s to %s' % (starts[0], a0)) in rec)
+    t0 = re.match(r'.*start (\S+Z);', fl.get(TW + '/start.out', b' start xZ;').decode().split('\n')[0]).group(1)
+    t1 = re.match(r'.*start (\S+Z);', fl.get(TW + '/assemble.out', b' start xZ;').decode().split('\n')[0]).group(1)
+    add(3, 'the two-way read\'s times, from its logs', ('%s, %s to %s' % (t0[:10], t0[11:], t1[11:])) in rec)
+    full2 = re.search(r'commit/(2eb8c823[0-9a-f]{32})\)', rec)
+    add(3, 'RECORD.md links the two-way read\'s checkout in full, as its logs name it',
+        full2 and all(full2.group(1) in fl.get(log, b'').decode() for log in LOGS if '2eb8c823' in fl.get(log, b'').decode()[:2000])
+        and all(full2.group(1) in fl.get(TW + '/' + f, b'').decode() for f in TW_LOGS))
     for out, _ in RERUNS:
         tail = fl.get(out, b'').decode().strip().split('\n')[-1]
         m = re.search(r'(\d+) checks(?: in (\d+) items)?[,:]', tail) or re.search(r'(\d+)(?:/| of )(\d+) (?:arms )?red', tail)
@@ -200,8 +250,9 @@ def checks(F):
             enamed == pins - lnamed and sum(extra.values()) == len(enamed) and ('%d more' % len(enamed)) in rec)
         add(4, '%s rerun: both footers count their own lines, ALL PASS' % c,
             g[-1] == '--- %d checks, 0 failed; ALL PASS' % (len(g) - 1) and l[-1] == '--- %d checks, 0 failed; ALL PASS' % (len(l) - 1))
-    rc, body = F['rewrite']
-    add(4, 'make_result_c3.py rewrites RESULT_c3.md byte for byte', rc == 0 and body == fl.get('RESULT_c3.md'))
+    for tool, note in REWRITES:
+        rc, body = F['rewrite'].get(note, (1, b''))
+        add(4, '%s rewrites %s byte for byte' % (tool.split('/')[-1], note), rc == 0 and body == fl.get(note))
 
     # 5. links
     for t in re.findall(r'\]\(([^)#\s]+)(?:#[^)]*)?\)', rec):
@@ -271,6 +322,12 @@ ARMS = [
     (2, 'a logged pin flag False', lambda F: flip(F, C3 + '/job_fwd.out', "'member.py': True", "'member.py': False")),
     (1, 'a rehearsal output edited, SHA256SUMS made to agree', lambda F: resummed(
         flip(F, REH + '/reading.json', '{', '{ '), REH + '/reading.json')),
+    (1, 'a two-way output edited, SHA256SUMS made to agree', lambda F: resummed(
+        flip(F, TW + '/r1.json', '{', '{ '), TW + '/r1.json')),
+    (2, 'a two-way log names another design', lambda F: flip(F, TW + '/job_3.out', 'design 1d8e', 'design 1d8f')),
+    (2, 'a two-way log with c3_read.py not landed', lambda F: flip(F, TWDEV + '/failpath_gate/job_2.out', "'landed': True", "'landed': False")),
+    (3, 'a two-way figure in RECORD.md', lambda F: flip(F, 'RECORD.md', 'sets 3 and 7', 'sets 3 and 6')),
+    (4, 'RESULT_twoway.md edited', lambda F: flip(F, 'RESULT_twoway.md', 'The two-way read stops', 'The two-way read stop')),
 ]
 
 

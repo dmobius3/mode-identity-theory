@@ -1,0 +1,62 @@
+{
+ "judged": [],
+ "not_judged": {
+  "1": "missing",
+  "2": "the reproduction failed or was not made, so nothing else is run or fitted",
+  "3": "missing",
+  "4": "missing",
+  "5": "missing",
+  "6": "missing",
+  "7": "missing"
+ },
+ "counts": {
+  "fwd_admits": 0,
+  "bwd_admits": 0,
+  "two_admits": 0,
+  "two_agrees": 0,
+  "pattern": 0
+ },
+ "reading": null,
+ "why": "the reproduction failed or was not made: nothing else is read, and the difference is the finding",
+ "N": 16,
+ "jobs": {
+  "1": "gone without an ending line",
+  "2": "end 2026-12-15T15:37:46Z: stopped at the reproduction",
+  "3": "no log",
+  "4": "no log"
+ },
+ "repro": null,
+ "r1": null,
+ "sets": {
+  "2": {
+   "judged": false,
+   "why": "the reproduction failed or was not made, so nothing else is run or fitted"
+  }
+ },
+ "missing": [
+  1,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "centres": {
+  "2": null
+ },
+ "controls": {
+  "2": {
+   "fwd": {
+    "excluded": [],
+    "control1": 2.1199529030095698e-15,
+    "control7": 9.048005165239798e-15,
+    "past_cbar": null,
+    "rotation": [
+     7.071320954357862,
+     7.071320954357679,
+     7.0713209543575175
+    ]
+   }
+  }
+ }
+}
