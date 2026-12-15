@@ -1,0 +1,5 @@
+Paper 3 C3 read, assemble, start 2026-12-15T04:01:15Z; c3_read.py b27c687ef70d9306c003f01ad0dbb6e0447e84595cfbea369b5ab86d7c22acc6; design 3ef97c1a56c96120750b4c12204b89f5485b4ed07a4f2c91fa3fc0c5a35491a1; c3_jacobian.py cbf69914c2a54036f54d2bfa7293233d67eb5a1402f414ddc829eb986d7941f1
+MIT checkout 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, at pins {'readcore.py': True, 'member.py': True}, blobs {'member.py': True, 'readcore.py': True, 'loader.py': True, 'driver.py': True, 'guard.py': True, 'qcontrols.py': True, 'controls.py': True, 'timearm.py': True, 'fftcubic.py': True}, numpy 2.5.0
+sha256 eb2b28168fe8356b1ca044eae75c4ea7a4b2b2e9efcfba1d9ea161b9c5b39d02 reading.json
+the ladder: falls ({'full': 0.01289214403902442, 'floor': 0.00757273754123755}); the backward read at h0: neither; the reversed-order fit at h0: no swap
+READING: none: reported as it falls

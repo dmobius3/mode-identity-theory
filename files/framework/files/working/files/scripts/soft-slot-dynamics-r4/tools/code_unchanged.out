@@ -1,0 +1,10 @@
+MIT dfca3565c95c87e36cb808eb42f92ac32dff4c49 (M8.20.1's registered run) against 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a (this read's pin)
+files/tools/files/openwave/files/m8-20/prototype tree 042c92d16d1684718244c7ee26cf82d282cf8541 042c92d16d1684718244c7ee26cf82d282cf8541 same
+files/tools/files/openwave/files/m8-20-1/run/*.py: 0 files differ
+files/tools/files/openwave/files/m8-20-1/run, files that differ outside record/: files/tools/files/openwave/files/m8-20-1/run/dev/runs/20261210T182005Z/console.out 
+files/tools/files/openwave/files/m8-20-1/run/member.py 85d7d3250dfcf1658c0b94f5f938bea95f30a290003cbc5ec30d6097e685dbfc 85d7d3250dfcf1658c0b94f5f938bea95f30a290003cbc5ec30d6097e685dbfc same
+files/tools/files/openwave/files/m8-20-1/run/readcore.py e8f566ae3daa76787465e3ff0cac4af43e496e26f8d6c0f76af86ba9c2b0171a e8f566ae3daa76787465e3ff0cac4af43e496e26f8d6c0f76af86ba9c2b0171a same
+files/tools/files/openwave/files/m8-20-1/run/loader.py 20b8f565f7220797453656ef452fb2f2477e3af41769311954c131443e003b46 20b8f565f7220797453656ef452fb2f2477e3af41769311954c131443e003b46 same
+files/tools/files/openwave/files/m8-20-1/run/driver.py 2f56a915bae46ade5a61d73d150025390daceb74c14dacf96252391d616abcfb 2f56a915bae46ade5a61d73d150025390daceb74c14dacf96252391d616abcfb same
+files/tools/files/openwave/files/m8-20/prototype/timearm.py 975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015 975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015 same
+numpy 2.5.0 here on 2026-12-14T16:41:24Z; the record does not log numpy's version

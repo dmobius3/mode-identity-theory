@@ -1,0 +1,25 @@
+# R4 halves: how `r4_halves.py` implements DESIGN_v4
+
+**Status (2026-12-14):** the implementation of the final design, `DESIGN_v4.md`, for review with its development checks. Each choice the design left to the script is named here, with what checks it.
+
+## The code it runs
+
+- **Imported read-only** from the MIT checkout at `7a1ef221`, which the script checks is the pinned commit and clean in the folders it reads:
+  - the read that read `R4`: M8.20.1's `run/readcore.py`, `run/member.py` and `run/loader.py`;
+  - test 2's `test_read.py` (M8.20's), for `stored()` and the directions;
+  - the synthetic diagnostic's `tier1.py`, at its pinned SHA-256, for the octahedral system, the drift's first-order maps, the trajectories and the pair.
+- **The same modules.** The read is imported before `tier1.py`, so that `tier1.py`'s own imports bind the read's modules; the script asserts they do. The modules' SHA-256s and git blobs are logged at each start.
+- **Threads:** one per process, as Tier 1 sets them; the run's 32 trajectory sets go to four processes.
+
+## Choices the design left to the script
+
+1. **The context at `N = 32`.** `tier1.context` is fixed at `N = 16`, so the script builds the same context at `N = 32`: the same draws in the same order, the step's and the cubic's forms drawn and unused, from a new stream, `default_rng([7302020, 32, 200, ...])`. The step's and the cubic's calibrations are left out; the test uses neither. **Check:** at `N = 16` on Tier 1's own stream, the script's context and forward read reproduce Tier 1's run 2 reads (the development run).
+2. **The group sizes `N = 32` holds and `N = 16` did not.** C3's stored groups at `N = 32` include sizes 4, 6 and 8 (2, 4 and 4 groups, all fast and imaginary), which Tier 1's sector map does not carry; its construction refuses them. The script carries them by Tier 1's own rule for size 5 (`T` and `E`): the fewest octahedral sectors, largest first, so 4 is `T` and `A`, 6 is `T` and `T`, 8 is `T`, `T` and `E`. Every sector's count of degrees of freedom stays even, as the construction needs. INFERRED, as Tier 1's assignment is: it sets the fast-mode couplings and the drift frequencies, not the triple's own sector. Tier 1 takes the drift's frequencies from the `A` sector (`tier1.py`, line 234), so the two groups of size 4 give two of its 47.
+3. **The backward maps.** Over each observation interval run backward from `t_j = -j h₀`: the exact map `expm(-h₀ G)`, and the drift's first-order term `-η/√K Σ_k Re[e^{i(Ω_k t_j + φ_k)} F_k^b]`, with `F_k^b = duhamel(-G, Q_k, -Ω_k, h₀)`: Duhamel's formula for the backward flow, the drift's cosines continued to negative `t`. `tier1.trajectories` runs them, given the backward maps and times and `-η`.
+4. **The backward read's frame stage.** The pair is built at the observations' own times, `0, -h₀, -2h₀, …`, and `member.to_frame` is given those times (its time step `-h₀`), so that it measures the carrier's rotation and demodulates as the forward read does. The fit then takes the observations in the order taken at `h₀`, so every `λ` changes sign, as the design says. **Check:** the exact flow's backward read gives the forward read's slow eigenvalues with their signs changed.
+5. **The reversed-order fit.** The forward read's projected observations, fitted last to first: all of them, and for the refit the first nine tenths in time, reversed. **Check:** on the exact flow, the forward read's slow eigenvalues with their signs changed.
+6. **The backward check.** The maps are the transposes `run_sectors` applies, `Eᵀ` plus the drift's term on the identity, assembled from `tier1`'s `Fst` blocks. **Check:** the assembly against `tier1.drift_terms` on the identity, forward and backward. The check's floor, fall and margin are as the design states; it runs at `N = 16` in the development run and at `N = 32` first in the run.
+7. **The halves.** In each fit the admitted slow eigenvalues (`readcore.Fit.admitted`) are split at the imaginary axis and named by the forward dynamics: in the forward read the growing half is right of the axis; in the backward read and the reversed-order fit, left. Per half: the range of the real parts, their mean `|Re|`, the largest `|Im|`, and each mode's fraction; per fit, the mirror (`readcore.measures`), the rank and the admission (`readcore.admit`, the refit admitted as `readcore.floor` admits it).
+8. **P1's aggregation.** P1 is tested when each of its three reads has at least two seeds that count. A seed passes when every read in which it counts is within the tolerance in both fits. P1 holds when every seed that counts passes, fails when none does, and is mixed otherwise.
+9. **The other predictions.** As the design states them, a size tested with at least two seeds; P3 marked "not read" when the backward check fails, and the readings then take no backward read.
+10. **The outcome,** in the design's order: P1 first; H supported; the mechanism without the size; the second reading; the third; H not supported; anything else. An untested `η₀` for any of P2 to P5 is reported beside it as H inconclusive.

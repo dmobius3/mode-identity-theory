@@ -1,0 +1,14 @@
+red  item 1, an em dash in RESULT_c3.md: red
+red  item 2, one byte of a set changed: red
+red  item 2, c3_read.py edited after the run: red
+red  item 2, a source off its pin: red
+red  item 3, a backward fit with five slow eigenvalues: red
+red  item 3, reading.json naming a reading: red
+red  item 3, § 4's line at 1000: red
+red  item 4, the record's fit moved 0.05 b_g: red
+red  item 4, control 1 over its line: red
+red  item 5, a ladder figure changed: red
+red  item 5, a cell of the every-fit table changed: red
+red  item 6, a Jacobian frame unresolved: red
+red  item 7, the development run not passing: red
+arms: 13 of 13 red

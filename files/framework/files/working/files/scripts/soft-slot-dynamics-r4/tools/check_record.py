@@ -1,0 +1,296 @@
+"""The record's own check: run from the record's folder, standard library only.
+
+Items: 1 the files against SHA256SUMS; every output the C3 read's and the rehearsal's logs name by SHA-256, kept at it, and
+the ones not kept exactly those the record names; 2 every run, rehearsal and development log opens with the SHA-256 of the
+scripts and design here, and the checkout at its pin, clean, every file at its pin and blob; 3 RECORD.md: every hash, time,
+tally and figure it quotes, against the files; 4 every check here rerun on a copy of the folder, with its arms, exiting 0 and
+equal to its logged output byte for byte (the v4 design check's log by the superset rule below), and RESULT_c3.md rewritten
+byte for byte; 5 RECORD.md's links; 6 RECORD.md's prose.
+Usage: python3 -I -B tools/check_record.py <folder> [--arms]
+Its outputs, tools/check_record.out and tools/check_record_arms.out, are left out of SHA256SUMS with SHA256SUMS itself.
+"""
+import ast, copy, hashlib, json, os, re, shutil, subprocess, sys, tempfile
+from collections import Counter
+
+LEFT_OUT = 'out/run_20261214T184437Z/jacobian/before.npz'
+SELF = ('SHA256SUMS', 'tools/check_record.out', 'tools/check_record_arms.out')
+SYN = 'out/run_20261214T152302Z'
+C3 = 'out/run_20261214T184437Z'
+REH = 'tools/dev_c3/rehearsal_n16'
+OUTPUT_LOGS = ['start.out', 'job_fwd.out', 'job_bwd.out', 'job_fwd8.out', 'job_bwd8.out', 'jacobian/run.out', 'assemble.out']
+NOT_KEPT = {C3: [C3 + '/jacobian/before.npz'],
+            REH: [REH + '/jacobian/before.json', REH + '/jacobian/before.npz', REH + '/jacobian/spectra.json']}
+LOGS = {  # log: (its first line's marker, the files whose SHA-256 it must carry)
+    SYN + '/run.out': ('run;', ['r4_halves.py', 'DESIGN_v4.md']),
+    'tools/r4_halves_dev.out': ('dev;', ['r4_halves.py', 'DESIGN_v4.md']),
+    **{C3 + '/job_%s.out' % j: ('job %s,' % j, ['c3_read.py', 'DESIGN_c3_v3.md', 'c3_jacobian.py']) for j in ('fwd', 'bwd', 'fwd8', 'bwd8')},
+    C3 + '/jacobian/run.out': ('run;', ['c3_jacobian.py', 'DESIGN_c3_v3.md']),
+    C3 + '/assemble.out': ('assemble,', ['c3_read.py', 'DESIGN_c3_v3.md']),
+    C3 + '/start.out': ('start,', ['c3_read.py', 'DESIGN_c3_v3.md']),
+    **{C3 + '/console_%s.txt' % j: ('job %s,' % j, ['c3_read.py', 'DESIGN_c3_v3.md', 'c3_jacobian.py']) for j in ('fwd', 'bwd', 'fwd8', 'bwd8')},
+    C3 + '/console_jacobian.txt': ('run;', ['c3_jacobian.py', 'DESIGN_c3_v3.md']),
+    C3 + '/console_assemble.txt': ('assemble,', ['c3_read.py', 'DESIGN_c3_v3.md']),
+    'tools/dev_c3/jacobian_dev.out': ('dev;', ['c3_jacobian.py', 'DESIGN_c3_v3.md']),
+    'tools/dev_c3/read_dev.out': ('dev,', ['c3_read.py', 'DESIGN_c3_v3.md', 'c3_jacobian.py']),
+    **{REH + '/' + f: ('REHEARSAL', ['c3_jacobian.py', 'DESIGN_c3_v3.md'] + ([] if f.startswith('jacobian') else ['c3_read.py']))
+       for f in OUTPUT_LOGS},
+}
+RERUNS = [  # (logged output, command after python3 -I -B)
+    ('check_design_v4.out', ['tools/check_design.py', '.', 'v4']),
+    ('check_design_v4_arms.out', ['tools/check_design.py', '.', 'v4', '--arms']),
+    ('tools/check_result.out', ['tools/check_result.py', '.']),
+    ('tools/check_result_arms.out', ['tools/check_result.py', '.', '--arms']),
+    ('tools/check_c3_v3.out', ['tools/check_c3.py', '.']),
+    ('tools/check_c3_v3_arms.out', ['tools/check_c3.py', '.', '--arms']),
+    ('tools/check_c3_result.out', ['tools/check_c3_result.py', '.']),
+    ('tools/check_c3_result_arms.out', ['tools/check_c3_result.py', '.', '--arms']),
+]
+HASHED = {  # RECORD.md's short hashes: the file each one names
+    'r4_halves.py': 'r4_halves.py', 'DESIGN_v4.md': 'DESIGN_v4.md', 'c3_read.py': 'c3_read.py',
+    'c3_jacobian.py': 'c3_jacobian.py', 'DESIGN_c3_v3.md': 'DESIGN_c3_v3.md',
+}
+SUPERSET = {  # logged before sources/ gained the C3 read's files: rerun, it adds one line per source added since
+    'check_design_v4.out': re.compile(r'^PASS  2  source (\S+) matches its pin$'),
+}
+QUOTES = [  # (what RECORD.md says, the note it comes from, what the note says)
+    ("H is not supported: the drift does not make the pattern at the chain's sizes.", 'RESULT.md',
+     ["H is not supported: the drift does not make the pattern at the chain's sizes."]),
+    ('P1 and P5 hold; P2, P3 and P4 fail.', 'RESULT.md',
+     ['| P1, the exact flow | holds |', '| P2, the drift, forward | fails |', '| P3, the drift, backward | fails |',
+      '| P4, reverse order, at `η₀` | fails |', '| P5, the size, at `η₀` | holds |']),
+    ('No reading, reported as it falls.', 'RESULT_c3.md', ['so the read is reported as it falls']),
+    ('The forward ladder falls, 1/78 and 1/132 against the line of 1/8', 'RESULT_c3.md',
+     ['| 1/78 | 1/132 | falls |', 'against the line of 1/8']),
+    ('shows no swap, 4,680 and 730', 'RESULT_c3.md', ['| 4,680 | 730 | no swap |']),
+    ('neither half is spread against the other, 2.3 and 6.5 against the line of 100', 'RESULT_c3.md',
+     ['| 2.3 | 6.5 | neither |', 'by 2.3 and 6.5 times, against the line of 100']),
+    ('No row of the design\'s table takes that outcome.', 'RESULT_c3.md', ["No row of § 4's table takes that"]),
+    ('all 24 fits count', 'RESULT_c3.md', ['All 24 fits count']),
+    ('the C3 read 9 h 16 min', 'RESULT_c3.md', ['In all, 9 h 16 min']),
+]
+NOT_KEPT_SAID = ("The rehearsal's `jacobian/before.json`, `before.npz` and `spectra.json` are not here; "
+                 "`tools/dev_c3/rehearsal_n16/jacobian/run.out` names them by their SHA-256s.")
+
+
+def sha(b):
+    return hashlib.sha256(b).hexdigest()
+
+
+def gather(folder):
+    F = {'files': {}, 'sums': None, 'reruns': {}, 'rc': {}, 'rewrite': None, 'folder': folder}
+    for d, _, fs in os.walk(folder):
+        for f in fs:
+            p = os.path.relpath(os.path.join(d, f), folder)
+            if '__pycache__' in p or f == '.DS_Store':
+                continue
+            F['files'][p] = open(os.path.join(d, f), 'rb').read()
+    F['sums'] = F['files'].get('SHA256SUMS', b'').decode()
+    tmp = tempfile.mkdtemp()
+    try:
+        work = os.path.join(tmp, 'r')
+        shutil.copytree(folder, work, ignore=shutil.ignore_patterns('__pycache__', '.DS_Store'))
+        for out, cmd in RERUNS:
+            r = subprocess.run([sys.executable, '-I', '-B'] + cmd, cwd=work, capture_output=True)
+            F['reruns'][out] = r.stdout
+            F['rc'][out] = r.returncode
+        r = subprocess.run([sys.executable, '-I', '-B', 'tools/make_result_c3.py', '.', '--force'], cwd=work, capture_output=True)
+        F['rewrite'] = (r.returncode, open(os.path.join(work, 'RESULT_c3.md'), 'rb').read())
+    finally:
+        shutil.rmtree(tmp)
+    return F
+
+
+def checks(F):
+    fl, rows = F['files'], []
+
+    def add(item, name, ok):
+        rows.append((item, name, bool(ok)))
+
+    # 1. the files
+    listed = {}
+    for line in F['sums'].splitlines():
+        m = re.fullmatch(r'([0-9a-f]{64})  (.+)', line)
+        add(1, 'SHA256SUMS line well formed: %s' % line[:80], m)
+        if m:
+            listed[m.group(2)] = m.group(1)
+    want = sorted(p for p in fl if p not in SELF)
+    add(1, 'SHA256SUMS lists every file but itself and the check\'s output, sorted, once each',
+        list(listed) == want and len(F['sums'].splitlines()) == len(want))
+    bad = [p for p in want if listed.get(p) != sha(fl[p])]
+    add(1, 'every file at its SHA-256 (%d files; %d differ)' % (len(want), len(bad)), not bad)
+    add(1, '%s is left out' % LEFT_OUT, LEFT_OUT not in fl)
+    jr = fl.get(C3 + '/jacobian/run.out', b'').decode()
+    npz = re.findall(r'^sha256 ([0-9a-f]{64}) jacobian/before\.npz$', jr, re.M)
+    add(1, 'its SHA-256 is logged in jacobian/run.out', len(npz) == 1)
+    for root, gone in NOT_KEPT.items():
+        logged = {}
+        for log in OUTPUT_LOGS:
+            for hx, q in re.findall(r'^sha256 ([0-9a-f]{64}) (\S+)$', fl.get(root + '/' + log, b'').decode(), re.M):
+                logged[root + '/' + q] = hx
+        absent = sorted(q for q in logged if q not in fl)
+        wrong = [q for q in logged if q in fl and sha(fl[q]) != logged[q]]
+        add(1, 'every output %s\'s logs name by SHA-256 and keep is at it (%d logged, %d kept, %d differ)'
+            % (root, len(logged), len(logged) - len(absent), len(wrong)), logged and not wrong)
+        add(1, 'the outputs %s\'s logs name and do not keep are exactly %s' % (root, ', '.join(gone)), absent == sorted(gone))
+
+    # 2. the logs
+    for log, (mark, named) in LOGS.items():
+        lines = fl.get(log, b'').decode().splitlines() or ['', '']
+        first, second = lines[0], lines[1] if len(lines) > 1 else ''
+        add(2, '%s opens with %s' % (log, ', '.join(named)), mark in first and all(sha(fl.get(n, b'')) in first for n in named))
+        if '/job_' in log or '/console_' in log and 'assemble' not in log or log.endswith('jacobian/run.out'):
+            add(2, '%s ends done' % log, lines[-1].endswith(': done') or any(x.startswith('end 20') for x in lines[-2:]))
+        m = re.match(r'MIT checkout (7a1ef221[0-9a-f]{32}) \(pin \1\), clean True, at pins (\{[^}]*\}), blobs (\{[^}]*\})', second)
+        try:
+            flags = [ast.literal_eval(m.group(2)), ast.literal_eval(m.group(3))] if m else []
+        except (ValueError, SyntaxError):
+            flags = []
+        add(2, '%s: the checkout at its pin, clean, every file at its pin and blob' % log,
+            len(flags) == 2 and all(d and all(v is True for v in d.values()) for d in flags))
+
+    # 3. RECORD.md's quotes
+    rec = fl.get('RECORD.md', b'').decode()
+    for name, f in HASHED.items():
+        add(3, 'RECORD.md names %s by its SHA-256' % name, ('`%s` `%s`' % (name, sha(fl.get(f, b''))[:8])) in rec)
+    add(3, 'RECORD.md names before.npz by its logged SHA-256', npz and ('`%s`' % npz[0][:8]) in rec)
+    full = re.search(r'commit/(7a1ef221[0-9a-f]{32})\)', rec)
+    add(3, 'RECORD.md links the checkout\'s commit in full, as the logs name it',
+        full and all(full.group(1) in fl.get(log, b'').decode() for log in LOGS))
+    syn = fl.get(SYN + '/run.out', b'').decode()
+    s0 = re.search(r'start (\S+)Z, run;', syn)
+    s1 = re.search(r'end (\S+)Z$', syn.strip())
+    add(3, 'the synthetic run\'s times, from its log', s0 and s1 and
+        ('%s, %sZ to %sZ' % (s0.group(1)[:10], s0.group(1)[11:], s1.group(1)[11:])) in rec)
+    starts = sorted(re.match(r'.*start (\S+Z);', fl.get(C3 + '/job_%s.out' % j, b' start xZ;').decode().split('\n')[0]).group(1)
+                    for j in ('fwd', 'bwd', 'fwd8', 'bwd8'))
+    a0 = re.match(r'.*start (\S+Z);', fl.get(C3 + '/assemble.out', b' start xZ;').decode().split('\n')[0]).group(1)
+    add(3, 'the C3 read\'s times, from its logs', ('%s to %s' % (starts[0], a0)) in rec)
+    for out, _ in RERUNS:
+        tail = fl.get(out, b'').decode().strip().split('\n')[-1]
+        m = re.search(r'(\d+) checks(?: in (\d+) items)?[,:]', tail) or re.search(r'(\d+)(?:/| of )(\d+) (?:arms )?red', tail)
+        quoted = (('%s checks' % m.group(1)) if 'checks' in tail else ('%s of %s arms red' % (m.group(1), m.group(2)))) if m else None
+        add(3, 'RECORD.md quotes %s\'s tally as logged (%s)' % (out, quoted), quoted and quoted in rec and
+            ('ALL PASS' in tail or 'red' in tail))
+    for said, note, src in QUOTES:
+        txt = fl.get(note, b'').decode()
+        add(3, 'RECORD.md: "%s", as %s has it' % (said[:60], note), said in rec and all(x in txt for x in src))
+    add(3, 'RECORD.md names the rehearsal\'s outputs not kept', NOT_KEPT_SAID in rec)
+
+    # 4. reruns
+    pins = set(json.loads(fl.get('sources/pins.json', b'{}') or b'{}')) - {'mit_commit', 'method_note_from'}
+    for out, cmd in RERUNS:
+        got, logged = F['reruns'].get(out, b''), fl.get(out, b'')
+        c = ' '.join(cmd)
+        add(4, '%s exits 0' % c, F['rc'].get(out) == 0)
+        if out not in SUPERSET:
+            add(4, '%s rerun equals %s byte for byte' % (c, out), got == logged)
+            continue
+        rx = SUPERSET[out]
+        g, l = got.decode().splitlines() or [''], logged.decode().splitlines() or ['']
+        add(4, '%s rerun: every line but the sources\' as %s logs them, in order' % (c, out),
+            [x for x in g[:-1] if not rx.match(x)] == [x for x in l[:-1] if not rx.match(x)])
+        gsrc, lsrc = Counter(x for x in g[:-1] if rx.match(x)), Counter(x for x in l[:-1] if rx.match(x))
+        lnamed = {rx.match(x).group(1) for x in lsrc}
+        extra = gsrc - lsrc
+        enamed = {rx.match(x).group(1) for x in extra}
+        add(4, '%s rerun: every source line logged, once each, all pinned' % c,
+            not (lsrc - gsrc) and all(n == 1 for n in gsrc.values()) and lnamed <= pins)
+        add(4, '%s rerun: the %d lines more name exactly the pinned sources the log does not, and the record says %d more'
+            % (c, sum(extra.values()), len(enamed)),
+            enamed == pins - lnamed and sum(extra.values()) == len(enamed) and ('%d more' % len(enamed)) in rec)
+        add(4, '%s rerun: both footers count their own lines, ALL PASS' % c,
+            g[-1] == '--- %d checks, 0 failed; ALL PASS' % (len(g) - 1) and l[-1] == '--- %d checks, 0 failed; ALL PASS' % (len(l) - 1))
+    rc, body = F['rewrite']
+    add(4, 'make_result_c3.py rewrites RESULT_c3.md byte for byte', rc == 0 and body == fl.get('RESULT_c3.md'))
+
+    # 5. links
+    for t in re.findall(r'\]\(([^)#\s]+)(?:#[^)]*)?\)', rec):
+        if re.match(r'[a-z]+:', t):
+            continue
+        p = os.path.normpath(os.path.join(F['folder'], t))
+        inside = not t.startswith('../')
+        add(5, 'RECORD.md link %s resolves%s' % (t, '' if inside else ' (outside the folder)'),
+            (t in fl or any(k.startswith(t.rstrip('/') + '/') for k in fl)) if inside else os.path.exists(p))
+
+    # 6. prose
+    add(6, 'RECORD.md has no em or en dash', '—' not in rec and '–' not in rec)
+    add(6, 'RECORD.md is one line per paragraph', not re.search(r'[^\n|]\n[a-z]', rec))
+    return rows
+
+
+def report(rows):
+    lines = ['%s  item %d: %s' % ('ok  ' if ok else 'BAD ', i, n) for i, n, ok in rows]
+    bad = [r for r in rows if not r[2]]
+    items = len({i for i, _, _ in rows})
+    lines.append('%d checks in %d items: %s' % (len(rows), items, 'ALL PASS' if not bad else '%d BAD' % len(bad)))
+    return '\n'.join(lines), bad
+
+
+def rerun_lines(F, out, fn):
+    G = copy.deepcopy(F)
+    lines = G['reruns'][out].decode().split('\n')
+    G['reruns'][out] = '\n'.join(fn(lines)).encode()
+    return G
+
+
+def swap_first_two(lines):
+    i = [k for k, x in enumerate(lines) if x.startswith('PASS  3')][:2]
+    lines[i[0]], lines[i[1]] = lines[i[1]], lines[i[0]]
+    return lines
+
+
+def resummed(G, path):
+    G['sums'] = '\n'.join(('%s  %s' % (sha(G['files'][path]), path)) if l.endswith('  ' + path) else l
+                          for l in G['sums'].split('\n'))
+    return G
+
+
+def flip(F, path, old, new):
+    G = copy.deepcopy(F)
+    b = G['files'][path]
+    assert old.encode() in b, (path, old)
+    G['files'][path] = b.replace(old.encode(), new.encode(), 1)
+    return G
+
+
+ARMS = [
+    (1, 'a byte of a carried file', lambda F: flip(F, 'c3_read.py', 'import', 'imporT')),
+    (1, 'before.npz put back', lambda F: {**F, 'files': {**F['files'], LEFT_OUT: b'x'}}),
+    (2, 'a log names another design', lambda F: flip(F, C3 + '/job_bwd8.out', 'design 3ef9', 'design 3ef8')),
+    (3, 'a figure in RECORD.md', lambda F: flip(F, 'RECORD.md', '1/132', '1/123')),
+    (3, 'a tally in RECORD.md', lambda F: flip(F, 'RECORD.md', '97 checks', '96 checks')),
+    (4, 'a logged output', lambda F: flip(F, 'tools/check_c3_v3_arms.out', 'arms red', 'arms  red')),
+    (4, 'a line of the superset log', lambda F: flip(F, 'check_design_v4.out', 'PASS  3', 'PASS 3')),
+    (4, 'RESULT_c3.md edited', lambda F: flip(F, 'RESULT_c3.md', 'falls', 'fall')),
+    (5, 'a broken link', lambda F: flip(F, 'RECORD.md', '](RESULT.md)', '](RESULTS.md)')),
+    (6, 'a dash', lambda F: flip(F, 'RECORD.md', 'outside M8', 'outside M8 —')),
+    (4, 'the superset rerun\'s footer at 999 checks', lambda F: rerun_lines(F, 'check_design_v4.out', lambda L: [
+        re.sub(r'^--- \d+ checks', '--- 999 checks', x) for x in L])),
+    (4, 'the superset rerun reordered', lambda F: rerun_lines(F, 'check_design_v4.out', swap_first_two)),
+    (4, 'a rerun exits 1', lambda F: {**F, 'rc': {**F['rc'], 'tools/check_result.out': 1}}),
+    (2, 'a logged pin flag False', lambda F: flip(F, C3 + '/job_fwd.out', "'member.py': True", "'member.py': False")),
+    (1, 'a rehearsal output edited, SHA256SUMS made to agree', lambda F: resummed(
+        flip(F, REH + '/reading.json', '{', '{ '), REH + '/reading.json')),
+]
+
+
+def main(argv):
+    F = gather(os.path.abspath(argv[1]))
+    if '--arms' in argv:
+        lines, red = [], 0
+        for item, name, f in ARMS:
+            G = f(F)
+            bad = sorted({i for i, _, ok in checks(G) if not ok})
+            hit = item in bad
+            red += hit
+            lines.append('%s  arm item %d: %s -> red items %s' % ('RED ' if hit else 'MISS', item, name, bad))
+        lines.append('arms: %d of %d red' % (red, len(ARMS)))
+        print('\n'.join(lines))
+        return 0 if red == len(ARMS) else 1
+    text, bad = report(checks(F))
+    print(text)
+    return 0 if not bad else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))

@@ -1,0 +1,21 @@
+M8.20.1 Jacobian, the run at C3, start 2026-12-06T03:24:50Z; jacobian.py a61dc34c0a2ffa740c3457b8bb2cde7c8bdd39d43bb8b05453207d1bbcf0053f; synthetic/tier1.py bd010efc40eae9ebb51c1229e751ba91df9e6c36f875f5eca20de2e9499177de
+stored: h0 0.05814318277992533, C-bar 9.385107416749738, gamma 0.019186720402220442, pnorm 1.0301257633919858, b_g 1.987615979995781e-05, M8.20's rotation 7.071320954357771
+step 1 held (11.4 s): lam 49.99999999999594, the partner group at 1.08e-15
+P: rank 192 of 200, singular values 1.000e+00 and 9.071e-16 across the cut
+h0/1: w 7.067479721160162 (w - omega -3.588e-03), check 7.37e-12 passed, read: |dM_P| 1.01e-15, couplings 1.49e-02 and 1.78e-04, U before 4.800e-14, continuum: |dM_P| 1.03e-15, couplings 1.22e-02 and 1.83e-04, U before 4.799e-14, m820: |dM_P| 7.94e-16, couplings 1.20e-02 and 1.83e-04, U before 4.799e-14 (11.3 s)
+h0/2: w 7.070097526551911 (w - omega -9.703e-04), check 7.23e-12 passed, read: |dM_P| 4.27e-16, couplings 1.92e-03 and 2.39e-05, U before 5.527e-14, continuum: |dM_P| 4.49e-16, couplings 1.54e-03 and 2.46e-05, U before 5.526e-14 (10.8 s)
+h0/4: w 7.0708205655051435 (w - omega -2.472e-04), check 7.46e-12 passed, read: |dM_P| 1.22e-15, couplings 2.42e-04 and 3.04e-06, U before 8.674e-14, continuum: |dM_P| 9.55e-16, couplings 1.94e-04 and 3.13e-06, U before 6.769e-14 (10.3 s)
+h0/8: w 7.071005706560269 (w - omega -6.211e-05), check 1.28e-11 passed, read: |dM_P| 2.32e-16, couplings 3.03e-05 and 3.82e-07, U before 7.079e-14, continuum: |dM_P| 1.35e-16, couplings 2.42e-05 and 3.93e-07, U before 7.079e-14 (10.6 s)
+h0/16: w 7.071052267157848 (w - omega -1.554e-05), check 1.51e-11 passed, read: |dM_P| 1.11e-16, couplings 3.78e-06 and 4.78e-08, U before 9.833e-14, continuum: |dM_P| 2.58e-16, couplings 3.03e-06 and 4.91e-08, U before 9.833e-14 (10.0 s)
+h0/32: w 7.071063924539159 (w - omega -3.887e-06), check 1.10e-11 passed, read: |dM_P| 6.33e-17, couplings 4.73e-07 and 5.98e-09, U before 1.598e-13, continuum: |dM_P| 4.49e-17, couplings 3.79e-07 and 6.14e-09, U before 1.598e-13 (10.4 s)
+before.json a9bad5650a350269a0367cc090b9292438a37d66be01ea4609be64cb4e84632f, written before any eigenvalue
+before.npz aed22b34370423a8832fa748e07fe80b3101ffe77cc9044dae64aa6d032d5510, written before any eigenvalue
+h0/1: resolved, split 1.928e-14 = 9.698e-10 b_g, U 3.895e-12, 10 U not reached; the full M's slow eigenvalues 14
+h0/2: resolved, split 0.000e+00 = 0.000e+00 b_g, U 3.562e-12, 10 U not reached; the full M's slow eigenvalues 14
+h0/4: resolved, split 0.000e+00 = 0.000e+00 b_g, U 1.242e-12, 10 U not reached; the full M's slow eigenvalues 14
+h0/8: resolved, split 0.000e+00 = 0.000e+00 b_g, U 1.540e-12, 10 U not reached; the full M's slow eigenvalues 14
+h0/16: resolved, split 0.000e+00 = 0.000e+00 b_g, U 2.959e-12, 10 U not reached; the full M's slow eigenvalues 14
+h0/32: resolved, split 0.000e+00 = 0.000e+00 b_g, U 6.195e-12, 10 U not reached; the full M's slow eigenvalues 14
+the read frame: row 1, resolved [1, 2, 4, 8, 16, 32], detected []
+spectra.json c0107f04c1cd32b4e94e9ee7b37420c62b8fa70796d611b10ab3659ddd2bb3ed
+result.json b1d0a10bed29aa92fd93c0fbd4f2e7f187a2b419b55811d25b7104312625f061

@@ -1,0 +1,23 @@
+Paper 3 C3 Jacobian, start 2026-12-14T18:06:17Z, dev; c3_jacobian.py cbf69914c2a54036f54d2bfa7293233d67eb5a1402f414ddc829eb986d7941f1; design 3ef97c1a56c96120750b4c12204b89f5485b4ed07a4f2c91fa3fc0c5a35491a1; jacobian.py a61dc34c0a2ffa740c3457b8bb2cde7c8bdd39d43bb8b05453207d1bbcf0053f
+MIT checkout 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, at pins {'jacobian.py': True, 'tier1.py': True}, blobs {'jacobian.py': True, 'member.py': True, 'readcore.py': True, 'loader.py': True, 'tier1.py': True}, numpy 2.5.0
+stored triple at N = 16, this file's against jacobian.stored_values: {'index': True, 'cls': True, 'size': True, 'centre': True, 'gamma': True, 'pnorm': True, 'cond': True, 'b': True, 'lam_stored': True}
+stored at N = 32: h0 0.025123314318710174, C-bar 9.392055000776248, rotation 7.071116119870837, centre (0.019089920446157278+0j), pnorm 1.0295705553304888, b_g 1.9876159799881126e-05, im820 nan
+jacobian.member_point at N = 16 (6.3 s): V0 8, P rank 192
+h0/1: h 0.05814318277992533, w 7.067479721160162 (w - omega -3.588e-03), check 7.37e-12 passed, one_step at 7.067479721160162: |dM_P| 1.01e-15, U before 4.800e-14, continuum at 7.071067811865189: |dM_P| 1.03e-15, U before 4.799e-14, measured at 7.071320954357771: |dM_P| 7.94e-16, U before 4.799e-14 (6.4 s)
+h0/8: h 0.007267897847490666, w 7.071005706560269 (w - omega -6.211e-05), check 1.28e-11 passed, one_step at 7.071005706560269: |dM_P| 2.32e-16, U before 7.079e-14, continuum at 7.071067811865189: |dM_P| 1.35e-16, U before 7.079e-14, measured at 7.071320954357771: |dM_P| 1.38e-16, U before 7.079e-14 (5.9 s)
+before.json 7f0e19a254286c9696b87ee4321d7e91c9a4a7526fb78d3f8719ae8e85d5d96f, written before any eigenvalue
+before.npz d5782ef38982e4c778fa3b91238d7a2d850568f0445766e8089280075effb76f, written before any eigenvalue
+h0/1, one_step: resolved, U 3.895e-12; ranges 9.021e-09 and 6.733e-10 b_g, largest |Im| 9.698e-10 b_g, centre 0.017872425190951485
+h0/1, continuum: resolved, U 3.422e-12; ranges 7.293e-09 and 1.443e-09 b_g, largest |Im| 0.000e+00 b_g, centre 0.0191627140582754
+h0/1, measured: resolved, U 2.090e-12; ranges 4.798e-09 and 4.520e-09 b_g, largest |Im| 0.000e+00 b_g, centre 0.019225203606717128
+h0/8, one_step: resolved, U 1.540e-12; ranges 2.920e-08 and 3.690e-08 b_g, largest |Im| 0.000e+00 b_g, centre 0.019171645044372704
+h0/8, continuum: resolved, U 2.445e-12; ranges 1.844e-08 and 2.921e-08 b_g, largest |Im| 0.000e+00 b_g, centre 0.019186383036686957
+h0/8, measured: resolved, U 1.461e-12; ranges 8.453e-08 and 2.998e-08 b_g, largest |Im| 0.000e+00 b_g, centre 0.01924426509463313
+h0/1, read: the whole spectrum record against the N = 16 run's: the same
+h0/1, continuum: the whole spectrum record against the N = 16 run's: the same
+h0/1, m820: the whole spectrum record against the N = 16 run's: the same
+h0/8, read: the whole spectrum record against the N = 16 run's: the same
+h0/8, continuum: the whole spectrum record against the N = 16 run's: the same
+h0/8 has the measured frame here (True) and not in the N = 16 run (False), at 7.071320954357771 in this check
+outputs in /var/folders/hl/yxygp24d6s1djnzfc3qcygs40000gn/T/c3-jacobian-dev-csek41q4: {'before.json': '7f0e19a254286c9696b87ee4321d7e91c9a4a7526fb78d3f8719ae8e85d5d96f', 'before.npz': 'd5782ef38982e4c778fa3b91238d7a2d850568f0445766e8089280075effb76f', 'spectra.json': 'e237f904694f02ea05d8fb8a454e9e9fc2220fc348005f04423d52aad9ed1b45', 'summary.json': '3442f98a2bfedf274bea8e22d462b9ecd2a6b6fe53a1c3678e80ebefba09a3af'}
+dev: ALL PASS

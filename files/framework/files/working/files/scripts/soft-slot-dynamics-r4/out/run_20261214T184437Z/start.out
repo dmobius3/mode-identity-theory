@@ -1,0 +1,3 @@
+Paper 3 C3 read, start, start 2026-12-14T18:44:37Z; c3_read.py b27c687ef70d9306c003f01ad0dbb6e0447e84595cfbea369b5ab86d7c22acc6; design 3ef97c1a56c96120750b4c12204b89f5485b4ed07a4f2c91fa3fc0c5a35491a1; c3_jacobian.py cbf69914c2a54036f54d2bfa7293233d67eb5a1402f414ddc829eb986d7941f1
+MIT checkout 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, at pins {'readcore.py': True, 'member.py': True}, blobs {'member.py': True, 'readcore.py': True, 'loader.py': True, 'driver.py': True, 'guard.py': True, 'qcontrols.py': True, 'controls.py': True, 'timearm.py': True, 'fftcubic.py': True}, numpy 2.5.0
+run folder /Users/blake/Desktop/MIT/Stress Tensor/m8_carry_home/dynamics/paper3_r4/out/run_20261214T184437Z

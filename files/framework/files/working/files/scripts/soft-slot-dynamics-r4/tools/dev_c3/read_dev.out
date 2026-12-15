@@ -1,0 +1,21 @@
+Paper 3 C3 read, dev, start 2026-12-14T18:24:27Z; c3_read.py b27c687ef70d9306c003f01ad0dbb6e0447e84595cfbea369b5ab86d7c22acc6; design 3ef97c1a56c96120750b4c12204b89f5485b4ed07a4f2c91fa3fc0c5a35491a1; c3_jacobian.py cbf69914c2a54036f54d2bfa7293233d67eb5a1402f414ddc829eb986d7941f1
+MIT checkout 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, at pins {'readcore.py': True, 'member.py': True}, blobs {'member.py': True, 'readcore.py': True, 'loader.py': True, 'driver.py': True, 'guard.py': True, 'qcontrols.py': True, 'controls.py': True, 'timearm.py': True, 'fftcubic.py': True}, numpy 2.5.0
+the readings table, 12 rows: as written
+the terms on 11 planted cases: as written
+N = 16 into /var/folders/hl/yxygp24d6s1djnzfc3qcygs40000gn/T/c3-read-dev-ubgslwlp
+step 1 held (6.3 s): lam 49.99999999999594, seed {'Q': 1.2237762237762266, 'crit': 2.048844727541276e-16, 'k': 4, 'r': 4, 'sigma_sv': array([1.3466065e-17, 1.3466065e-17, 0.0000000e+00, 0.0000000e+00])}, solved [{'eps': 0.25, 'eps_reached': 0.24999995678244602, 'lam': 48.249999956782446, 'accepted': True}, {'eps': 0.5, 'eps_reached': 0.49999993544442134, 'lam': 48.49999993544442, 'accepted': True}, {'eps': 1.0, 'eps_reached': 0.999999743942972, 'lam': 48.99999974394297, 'accepted': True}, {'eps': 2.0, 'eps_reached': 1.9999999999959428, 'lam': 49.99999999999594, 'accepted': True}]
+control 1 at the point 3.429e-16; k 3, delta's scale np.float64(9.14023325885509e-05); held to fixed.json: h0 0.05814318277984338 (bit for bit), cbar 9.38510741679243 (bit for bit), wbar 27.518273398591372 (bit for bit), H0 81.08732808108657 (bit for bit); n0 2690
+fwd_1 at N = 16: runs 102.0 s, control 1 1.4374443231291157e-15, control 7 9.201361184982757e-15, rotation [7.071320954357934, 7.071320954357925, 7.071320954357599], excluded no
+  its rotation is the record's bit for bit: True
+  R0 at N = 16: full: ranks 192/192, six within 0.0 b_g, pattern True, whole spectrum 0.0 b_g, bit for bit True; floor: ranks 192/192, six within 0.0 b_g, pattern True, whole spectrum 0.0 b_g, bit for bit True
+  fraction_at on the first observation is Fit's fraction bit for bit: True
+  the reversed fit keeps the last observation's fractions (True); smallest admitted fraction 0.06437671579349326, against Fit's own first-column 0.00021480369401189842
+bwd_1 at N = 16: runs 100.0 s, control 1 1.7952123601293154e-15, control 7 1.0121497303481035e-14, rotation [7.071320954359295, 7.071320954359332, 7.07132095435891], excluded no
+  fwd: full: rank 192, six True, growing 0.0007322518079052214, decaying 1.0959733076465084 b_g, admitted True; floor: rank 192, six True, growing 0.0019821534134122033, decaying 0.6055464904217412 b_g, admitted True
+  rev: full: rank 192, six True, growing 0.0007197633756659356, decaying 1.0277918260221897 b_g, admitted True; floor: rank 192, six True, growing 0.0022653005902998225, decaying 0.9062207423778235 b_g, admitted True
+  bwd: full: rank 192, six True, growing 0.018476549068887644, decaying 0.0020877938086063196 b_g, admitted True; floor: rank 192, six True, growing 0.007973856392593272, decaying 0.0245513021491446 b_g, admitted True
+R1 at N = 16: 5.865530115597336e-15, passed (34.7 s)
+step 1 held (936.9 s): lam 49.999999999988226, seed {'Q': 1.2237762237762257, 'crit': 1.8217050654858454e-16, 'k': 4, 'r': 4, 'sigma_sv': array([1.3466065e-17, 1.3466065e-17, 0.0000000e+00, 0.0000000e+00])}, solved [{'eps': 0.25, 'eps_reached': 0.2499999245785176, 'lam': 48.24999992457852, 'accepted': True}, {'eps': 0.5, 'eps_reached': 0.49999988772872683, 'lam': 48.49999988772873, 'accepted': True}, {'eps': 1.0, 'eps_reached': 0.9999995577218002, 'lam': 48.9999995577218, 'accepted': True}, {'eps': 2.0, 'eps_reached': 1.9999999999882263, 'lam': 49.999999999988226, 'accepted': True}]
+control 1 at the point 1.025e-15; k 3, delta's scale np.float64(9.143604614722048e-05); held to fixed.json: h0 0.025123314318710174 (bit for bit), cbar 9.392055000776248 (bit for bit), wbar 63.68586483863821 (bit for bit), H0 81.14735520670675 (bit for bit); n0 6256
+N = 32 setup held: n0 6256, P (1264, 1264), b_g 1.9876159799881126e-05, control 7's ceiling 1e-10, assembly's b_g the same True
+dev: ALL PASS

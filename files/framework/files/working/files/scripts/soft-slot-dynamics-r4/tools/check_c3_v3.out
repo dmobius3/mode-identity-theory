@@ -1,0 +1,47 @@
+PASS  1  no em or en dash
+PASS  1  title and status
+PASS  1  five sections in order
+PASS  2  every captured source at its pin
+PASS  2  the twelve N = 16 reads at their run's logged SHA-256
+PASS  2  the Jacobian's spectra at its run's logged SHA-256
+PASS  3  b_g
+PASS  3  the record's table
+PASS  3  the record's read time
+PASS  4  every N = 16 fit to h0/8 holds six
+PASS  4  the ratio at h0, 60 to 744
+PASS  4  the fall to h0/8, 29 to 66
+PASS  4  single halvings 2.2 to 6.8
+PASS  4  A and B within 0.02 per cent
+PASS  4  the remainder estimate
+PASS  4  the spread along each set of directions
+PASS  4  the Jacobian's triple
+PASS  4  the reads turn at M8.20's rotation
+PASS  4  the Jacobian's centre in each frame
+PASS  4  the frame's rotation alone, in b_g
+PASS  4  the reversed fit's fractions
+PASS  4  the read's decaying range at h0
+PASS  4  the synthetic test's ratios
+PASS  5  each quotation in its source
+PASS  5  control 4's row
+PASS  5  the synthetic test's outcome
+PASS  6  timearm.strang's lines 50 to 74
+PASS  6  member's constants
+PASS  6  the functions named, in member.py and the driver
+PASS  6  the record's fixed parameters
+PASS  6  the code unchanged since the registered run
+PASS  6  readcore.Fit's share, lines 35 to 41
+PASS  6  the controls' lines
+PASS  6  the Jacobian's code and constants
+PASS  7  the timing as logged
+PASS  7  the steps and hours
+PASS  7  the record's read beyond its runs
+PASS  7  the memory
+PASS  7  the Jacobian's cost
+PASS  8  the line and the terms
+PASS  8  the readings table, six rows, each combination once
+PASS  8  the controls
+PASS  8  the Jacobian's fixtures
+PASS  8  the readings by pattern
+PASS  8  the count of sets and reads
+PASS  8  the ladder
+--- 46 checks, 0 failed; ALL PASS

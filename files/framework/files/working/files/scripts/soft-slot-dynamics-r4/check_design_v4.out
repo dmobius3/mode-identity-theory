@@ -1,0 +1,97 @@
+PASS  1  no em or en dash
+PASS  1  status says design v4, final, and nothing has run
+PASS  1  says it steps no member and reads no registered point
+PASS  1  one line per paragraph (no line wrapped mid-sentence)
+PASS  2  source fits_1_C3_eps2_N32.json matches its pin
+PASS  2  source fixed_C3_eps2_N32.json matches its pin
+PASS  2  source m8_20_1_RECORD.md matches its pin
+PASS  2  source m8_20_1_method_note.md matches its pin
+PASS  2  source m8_20_README.md matches its pin
+PASS  2  source synthetic_README.md matches its pin
+PASS  2  source synthetic_run2_run.out matches its pin
+PASS  2  source fits_1_C3_eps2_N16.json matches its pin
+PASS  2  source fits_8_C3_eps2_N16.json matches its pin
+PASS  2  source fits_16_C3_eps2_N16.json matches its pin
+PASS  2  source fits_32_C3_eps2_N16.json matches its pin
+PASS  2  source fixed_C3_eps2_N16.json matches its pin
+PASS  2  source timearm.py matches its pin
+PASS  2  source member.py matches its pin
+PASS  2  source readcore.py matches its pin
+PASS  2  source tier1.py matches its pin
+PASS  2  source driver.py matches its pin
+PASS  2  source instrument_linear.py matches its pin
+PASS  2  source synthetic_run2_tier1_results.json matches its pin
+PASS  2  source m8_20_INSTRUMENT.sha256 matches its pin
+PASS  2  every captured source is pinned
+PASS  3  b_g 1.9876e-5 from the fit file, 10^-3 L_g, the record printing 1.988e-05
+PASS  3  fits are full then floor
+PASS  3  ranks 924 and 925
+PASS  3  full fit growing range 1.8e-9, 0.0001 b_g
+PASS  3  floor growing range 3.1e-9, 0.0002 b_g
+PASS  3  full fit decaying range 1.32e-5, 0.664 b_g
+PASS  3  floor decaying range 2.92e-5, 1.468 b_g, as the record has it
+PASS  3  growing centre 0.0191006 in both
+PASS  3  growing centre moved 1.5e-9, decaying 1.39e-5
+PASS  3  decaying centres 0.0190967 and 0.0191106
+PASS  3  full fit off-axis pair 4.6e-6, 0.23 b_g, on the decaying side
+PASS  3  about four orders apart
+PASS  3  h0 0.025123
+PASS  3  6,256 steps, 157.17 time units, the stored 157.15 rounded up to a whole step
+PASS  3  k = 3
+PASS  4  N = 16 spreads and mirrors
+PASS  4  eps 1 N 24 spread 0.051
+PASS  4  method note quotation
+PASS  4  exact flow spread at most 3.3e-3, at N = 16
+PASS  4  the conditioning correction keeps the N = 16 figure, without ruling out
+PASS  4  the frame channel, the synthetic diagnostic's, with its kernel leak among its limits
+PASS  4  mirror quotation
+PASS  4  item 4 quotation
+PASS  4  the N = 16 read passed both
+PASS  4  the registered split 0.133
+PASS  4  the signature quotation and the fall as h^2
+PASS  4  scans held six at 4 seeds at 1e-5 and 0 at 1e-4
+PASS  4  eta0 7.28e-6 in the diagnostic
+PASS  4  symmetric step moves the triple along the axis
+PASS  4  control 4: the splitting within 6e-15
+PASS  4  controls 1 and 2: the cubic is the energy gradient within 9e-16
+PASS  4  the diagnostic took two minutes
+PASS  4  seed 7302020
+PASS  4  loader holds C3 at N = 32
+PASS  5  amplitude factor about 400, its square about 1.6e5
+PASS  5  eta0 = 2 e eps / lambda
+PASS  5  10 eta0 = 7.3e-5, between 1e-5 and 1e-4
+PASS  5  40 reads = 4 seeds x 10, the exact flow and the drift at eta0 in reverse order
+PASS  5  gamma 0.0191
+PASS  6  each N = 16 fit at its SHA-256 in the record
+PASS  6  the ladder observed every h0 over the same window
+PASS  6  the member's rank 192 at N = 16, 924 at N = 32
+PASS  6  run 2's results at the diagnostic's SHA-256; the exact flow's ranks at eps 2 187, 193, 193, 192, dimension 204
+PASS  6  both N = 16 fits admitted, six slow, three a side
+PASS  6  spread on the decaying half, growing range 0.0007 and 0.002
+PASS  6  ladder decaying range 0.0107, 0.0026, 0.00053, falling 4.1 and 5.0 per halving
+PASS  6  ten fits' half ratios 218 to 9,300
+PASS  6  observation step 2.3 times shorter at N = 32
+PASS  7  strang at lines 50 to 74: three shears, the kick, the rotation again
+PASS  7  omega_complement at lines 70 to 74, the W-complement along V0
+PASS  7  to_frame at the measured rotation by default (line 245)
+PASS  7  the driver projects with the point's record (line 526) and demodulates at the measured rotation (line 559)
+PASS  7  linear_record forms W at sqrt(lam) (line 62)
+PASS  7  the instrument's first_order puts 2 omega J0 into W, the file at its pin in M8.20's INSTRUMENT.sha256
+PASS  7  tier1 models the step's carrier off sqrt(lam) (line 342)
+PASS  7  the mirror's identity is no longer claimed in the read's coordinates; the spectrum, in the step's own frame
+PASS  7  the mode fraction is each mode's share of a trajectory's start
+PASS  7  lambda = log(mu)/dt and the first nine tenths
+PASS  7  tier1.py at the SHA-256 the diagnostic records
+PASS  7  tier1's drift first order over each observation interval
+PASS  7  run/ read and driver byte for byte the same at 309de849, dfca3565 and the pin, and the captured copies those blobs
+PASS  7  the six functions tier1.py imports identical to R4's read
+PASS  7  rule (a)'s class line is the read's
+PASS  8  spread against needs a nonzero range
+PASS  8  P1: the exact flow forward, backward and in reverse order; its failure stated as the tolerance
+PASS  8  P5 by its median
+PASS  8  the other readings: both contrasts shown, at eta0, on common seeds
+PASS  8  the backward check: declared norm, drift-free floor, one halving from 10 eta0, 100 times above the floor
+PASS  8  P1 holds only with two seeds counting in each of its three reads
+PASS  8  a failed backward check stops the drift's backward reads in P3 and in the readings
+PASS  8  wording: the drift alone, the caveat once
+--- 96 checks, 0 failed; ALL PASS

@@ -1,0 +1,18 @@
+run/readcore.py blob at 309de849, dfca3565, 7a1ef221: 5bfe48ccfb20 5bfe48ccfb20 5bfe48ccfb20; same
+run/member.py blob at 309de849, dfca3565, 7a1ef221: cfced5f89384 cfced5f89384 cfced5f89384; same
+run/driver.py blob at 309de849, dfca3565, 7a1ef221: acd2a941c8ef acd2a941c8ef acd2a941c8ef; same
+readcore.py Fit: m8-20 at 2c349157 against run/ at 309de849: identical
+readcore.py mirror: m8-20 at 2c349157 against run/ at 309de849: identical
+readcore.py admit: m8-20 at 2c349157 against run/ at 309de849: identical
+member.py pair_runs: m8-20 at 2c349157 against run/ at 309de849: identical
+member.py to_frame: m8-20 at 2c349157 against run/ at 309de849: identical
+member.py omega_complement: m8-20 at 2c349157 against run/ at 309de849: identical
+rule (a) copy against run/readcore.py at 309de849: 13 functions compared, differing: admit_kept, floor, measures, pairs, spectrum
+  admit_kept: only in run/
+  floor, rule (a) only: def floor(trajectories, dt, stored, centres, share=FLOOR_SHARE, radius=SLOW_RADIUS): | c2, _ = admit(Fit(cut, dt), stored, radius=radius)
+  floor, run/ only: def floor(trajectories, dt, stored, centres, share=FLOOR_SHARE, radius=SLOW_RADIUS, fits=None): | c2, _ = admit_kept(Fit(cut, dt), stored, radius, fits, 'floor')
+  measures: only in run/
+  pairs, rule (a) only: import score | line = 1.0 * g['b']
+  pairs, run/ only: line = CLASS_LINE * g['b']
+  spectrum: only in run/
+run/readcore.py at 309de849: CLASS_LINE = 1.0

@@ -1,0 +1,17 @@
+Paper 3 C3 read, job bwd, start 2026-12-14T18:44:47Z; c3_read.py b27c687ef70d9306c003f01ad0dbb6e0447e84595cfbea369b5ab86d7c22acc6; design 3ef97c1a56c96120750b4c12204b89f5485b4ed07a4f2c91fa3fc0c5a35491a1; c3_jacobian.py cbf69914c2a54036f54d2bfa7293233d67eb5a1402f414ddc829eb986d7941f1
+MIT checkout 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, at pins {'readcore.py': True, 'member.py': True}, blobs {'member.py': True, 'readcore.py': True, 'loader.py': True, 'driver.py': True, 'guard.py': True, 'qcontrols.py': True, 'controls.py': True, 'timearm.py': True, 'fftcubic.py': True}, numpy 2.5.0
+step 1 held (1741.8 s): lam 49.999999999988226, seed {'Q': 1.2237762237762257, 'crit': 1.8217050654858454e-16, 'k': 4, 'r': 4, 'sigma_sv': array([1.3466065e-17, 1.3466065e-17, 0.0000000e+00, 0.0000000e+00])}, solved [{'eps': 0.25, 'eps_reached': 0.2499999245785176, 'lam': 48.24999992457852, 'accepted': True}, {'eps': 0.5, 'eps_reached': 0.49999988772872683, 'lam': 48.49999988772873, 'accepted': True}, {'eps': 1.0, 'eps_reached': 0.9999995577218002, 'lam': 48.9999995577218, 'accepted': True}, {'eps': 2.0, 'eps_reached': 1.9999999999882263, 'lam': 49.999999999988226, 'accepted': True}]
+control 1 at the point 1.025e-15; k 3, delta's scale np.float64(9.143604614722048e-05); held to fixed.json: h0 0.025123314318710174 (bit for bit), cbar 9.392055000776248 (bit for bit), wbar 63.68586483863821 (bit for bit), H0 81.14735520670675 (bit for bit); n0 6256
+R1: 6.234874680229904e-14 of |(q, p)| against 1e-10, passed (1303.5 s)
+sha256 8aa6da52ae7eea5b3487ff1ee870d7c50cee765e1ab9436304c2e15b8e60664d r1.json
+bwd_1: runs 4132.6 s, control 1 1.0288983197044281e-15, control 7 1.0573763703054023e-14, past C-bar False, rotation [7.071116119872445, 7.071116119872073, 7.071116119872219], excluded no
+R0 passed, read after 0 s of waiting
+  bwd_1 bwd: full: rank 990, six True, growing 0.0015089581724322934, decaying 0.0035150754290152104 b_g, admitted True; floor: rank 970, six True, growing 0.001034207816892327, decaying 0.00677108036578068 b_g, admitted True
+sha256 2921537ac2d88a3f8f88c8bdce5e067c7fd3115cd0db52af571853c59cb82f4f set_bwd_1.json
+bwd_2: runs 8027.7 s, control 1 1.055619192078469e-15, control 7 1.7776182457306747e-14, past C-bar False, rotation [7.071079863221682, 7.071079863221315, 7.071079863221455], excluded no
+  bwd_2 bwd: full: rank 904, six True, growing 0.00036800133537893704, decaying 0.000978562853854219 b_g, admitted True; floor: rank 883, six True, growing 0.0003763919221917143, decaying 0.0016784291566069739 b_g, admitted True
+sha256 3130716d3c5d34dcc736463f4beab0bef52e1dcc35828f43f5617d88e65d6692 set_bwd_2.json
+bwd_4: runs 15178.4 s, control 1 1.2218487228655348e-15, control 7 2.3752657593815047e-14, past C-bar False, rotation [7.071070823115915, 7.071070823115545, 7.071070823115687], excluded no
+  bwd_4 bwd: full: rank 844, six True, growing 9.352719958282886e-05, decaying 0.00024032189793384595 b_g, admitted True; floor: rank 822, six True, growing 9.69253862802156e-05, decaying 0.00045984222134978715 b_g, admitted True
+sha256 b8313776cb760731d80e0e9d6d689d3b0df151cf3b92239905ef78005cb030ad set_bwd_4.json
+end 2026-12-15T03:12:00Z: done

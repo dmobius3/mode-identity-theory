@@ -1,0 +1,20 @@
+Paper 3 C3 Jacobian, start 2026-12-14T18:23:33Z, run, REHEARSAL at N = 16; c3_jacobian.py cbf69914c2a54036f54d2bfa7293233d67eb5a1402f414ddc829eb986d7941f1; design 3ef97c1a56c96120750b4c12204b89f5485b4ed07a4f2c91fa3fc0c5a35491a1; jacobian.py a61dc34c0a2ffa740c3457b8bb2cde7c8bdd39d43bb8b05453207d1bbcf0053f
+MIT checkout 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, at pins {'jacobian.py': True, 'tier1.py': True}, blobs {'jacobian.py': True, 'member.py': True, 'readcore.py': True, 'loader.py': True, 'tier1.py': True}, numpy 2.5.0
+stored: h0 0.05814318277984338, C-bar 9.38510741679243, gamma 0.019186720402220442, pnorm 1.0301257633919858, b_g 1.987615979995781e-05, the record's rotation at h0 7.0713209543578195, this read's at h0/8 [7.07107171075993, 7.07107171075992, 7.071071710759594]
+step 1 held (6.7 s): lam 49.99999999999594, the partner group at 1.08e-15, V0 8
+P: rank 192 of 200, singular values 1.000e+00 and 9.071e-16 across the cut
+h0/1: h 0.05814318277984338, w 7.067479721160174 (w - omega -3.588e-03), check 7.37e-12 passed, one_step at 7.067479721160174: |dM_P| 2.59e-15, U before 4.800e-14, continuum at 7.071067811865189: |dM_P| 2.92e-15, U before 5.182e-14, measured at 7.0713209543578195: |dM_P| 2.88e-15, U before 5.100e-14 (6.4 s)
+h0/8: h 0.007267897847480422, w 7.071005706560268 (w - omega -6.211e-05), check 9.29e-12 passed, one_step at 7.071005706560268: |dM_P| 9.42e-16, U before 1.336e-13, continuum at 7.071067811865189: |dM_P| 6.01e-16, U before 8.518e-14, measured at 7.071071710759814: |dM_P| 5.49e-16, U before 7.783e-14 (5.6 s)
+before.json eb0cecb0cb81ade67afc27b4a8871e9ab12af70f152d88eaf6771f16db1d952e, written before any eigenvalue
+before.npz bf05be2290eb1a3c883f088f0064b559b1e3624bc3d4db7afcb81d4c87c21c54, written before any eigenvalue
+h0/1, one_step: resolved, U 3.177e-12; ranges 5.182e-09 and 5.289e-09 b_g, largest |Im| 0.000e+00 b_g, centre 0.01787242519099069
+h0/1, continuum: resolved, U 8.673e-13; ranges 7.677e-09 and 4.135e-09 b_g, largest |Im| 0.000e+00 b_g, centre 0.019162714058284944
+h0/1, measured: resolved, U 1.566e-12; ranges 8.061e-09 and 2.212e-09 b_g, largest |Im| 0.000e+00 b_g, centre 0.01922520360677575
+h0/8, one_step: resolved, U 1.580e-12; ranges 3.996e-08 and 3.536e-08 b_g, largest |Im| 0.000e+00 b_g, centre 0.019171645044341257
+h0/8, continuum: resolved, U 1.719e-12; ranges 3.842e-08 and 5.381e-09 b_g, largest |Im| 0.000e+00 b_g, centre 0.019186383036731803
+h0/8, measured: resolved, U 1.450e-12; ranges 4.611e-08 and 4.381e-08 b_g, largest |Im| 0.000e+00 b_g, centre 0.019187301185300498
+sha256 eb0cecb0cb81ade67afc27b4a8871e9ab12af70f152d88eaf6771f16db1d952e jacobian/before.json
+sha256 bf05be2290eb1a3c883f088f0064b559b1e3624bc3d4db7afcb81d4c87c21c54 jacobian/before.npz
+sha256 244ef8ce9dc4b11bed812a8cfe3ee1a6f7586c21d599af3d042494f208fa6467 jacobian/spectra.json
+sha256 da2abd0c3f689261549fe7a80753b397f93c013bbda05b00b6e7bcb75126cd4b jacobian/summary.json
+end 2026-12-14T18:23:52Z

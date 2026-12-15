@@ -1,0 +1,69 @@
+{
+ "full": {
+  "rank": 924,
+  "record_rank": 924,
+  "six": true,
+  "largest_bg": 0.0,
+  "within": true,
+  "halves": {
+   "six": true,
+   "grow": {
+    "range_bg": 8.982990780296967e-05,
+    "centre": 0.019100620847414033,
+    "im_bg": 3.874837815548866e-05,
+    "fractions": [
+     1.018726204933096,
+     1.0187262049330952,
+     0.8316890512127045
+    ]
+   },
+   "decay": {
+    "range_bg": 0.6643939079541867,
+    "centre": 0.01909668974199309,
+    "im_bg": 0.2303007422550541,
+    "fractions": [
+     0.05024597628737207,
+     0.050245976287332725,
+     0.018653893370693828
+    ]
+   }
+  },
+  "pattern": true,
+  "spectrum_largest_bg": 0.0,
+  "bit_for_bit": true
+ },
+ "floor": {
+  "rank": 925,
+  "record_rank": 925,
+  "six": true,
+  "largest_bg": 0.0,
+  "within": true,
+  "halves": {
+   "six": true,
+   "grow": {
+    "range_bg": 0.00015775423410052946,
+    "centre": 0.01910062230416167,
+    "im_bg": 0.0,
+    "fractions": [
+     0.6749727812237626,
+     1.7344860107412237,
+     1.586155381032256
+    ]
+   },
+   "decay": {
+    "range_bg": 1.4676781893939372,
+    "centre": 0.019110577417021195,
+    "im_bg": 0.0,
+    "fractions": [
+     0.049524198077031616,
+     0.030577911513583664,
+     0.00963373537092575
+    ]
+   }
+  },
+  "pattern": true,
+  "spectrum_largest_bg": 0.0,
+  "bit_for_bit": true
+ },
+ "passed": true
+}

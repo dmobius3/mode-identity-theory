@@ -1,0 +1,3 @@
+MIT checkout 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a; 2026-12-14T16:33:19Z
+slot R4, N = 16: m = 50; the splitting at h = 0.058143, 400 steps: 6.47 ms a step
+slot R4, N = 32: m = 316; the splitting at h = 0.025123, 200 steps: 72.03 ms a step

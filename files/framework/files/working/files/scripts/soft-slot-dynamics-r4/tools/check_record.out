@@ -1,0 +1,254 @@
+ok    item 1: SHA256SUMS line well formed: 3ef97c1a56c96120750b4c12204b89f5485b4ed07a4f2c91fa3fc0c5a35491a1  DESIGN_c3_v3.m
+ok    item 1: SHA256SUMS line well formed: 8dfbb06ca932ace63bfeeaa7e47aa8d36a56c7442d401eaa5b700aa9b0d74698  DESIGN_v4.md
+ok    item 1: SHA256SUMS line well formed: 4de1f03ad70440ccbfdaa95d1a5c696d54a91c36aecabed53eb48cc13a241e82  IMPLEMENTATION
+ok    item 1: SHA256SUMS line well formed: e60bcb9c28249f1b58c36a6f43f6933fb164c5f5de85ef3fb0993a8ba5968e17  IMPLEMENTATION
+ok    item 1: SHA256SUMS line well formed: e59c1a3209211d684ba254e2acecb3eec174f3d6b6fae6be8f60dae5b54913cf  RECORD.md
+ok    item 1: SHA256SUMS line well formed: bccca5224344f45c262c97beee4c2bc34cf9545408a40dbc6c3b5470b73533ee  RESULT.md
+ok    item 1: SHA256SUMS line well formed: ac6625c40522ce53a8a86d0b7d9df3d0a552c716a7d63904f445ff32dba5cf4e  RESULT_c3.md
+ok    item 1: SHA256SUMS line well formed: cbf69914c2a54036f54d2bfa7293233d67eb5a1402f414ddc829eb986d7941f1  c3_jacobian.py
+ok    item 1: SHA256SUMS line well formed: b27c687ef70d9306c003f01ad0dbb6e0447e84595cfbea369b5ab86d7c22acc6  c3_read.py
+ok    item 1: SHA256SUMS line well formed: 7a13082d8044946285bbafeef7331152f8927455a9ea938eb80fcc271b710492  check_design_v
+ok    item 1: SHA256SUMS line well formed: af5cb93abee4824888904107ae3305c4d92bac1a440f7508896e22795a2bd865  check_design_v
+ok    item 1: SHA256SUMS line well formed: 2a51b5811e0ed0a95bd3f262038367202221d54bd32494b921bb4cf0f99bf6b3  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 8992ebd0703bab75df384bce819c80525a50b65edfc67515d763cc9e3027bef7  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 4bae43b59f9fbdb76820fe51a6893c5f69a9e350d199e2e64b675a229b47ecab  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 4bae43b59f9fbdb76820fe51a6893c5f69a9e350d199e2e64b675a229b47ecab  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 376e5a81cd6411bd000dda3f83a4e55c04a43ba28a3bb75a45c53e989728c523  out/run_202612
+ok    item 1: SHA256SUMS line well formed: a55e4d0d3977aa97af1978547269db7fee3d836d044c0d7f0c92987d290ec40d  out/run_202612
+ok    item 1: SHA256SUMS line well formed: b69dc2feaf27cf1143a93aa14744c5ecb7571ef628ad67da0cf0284f751083a4  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 1b2d88fde7d7b93457eaee47a584e2ad031bd51d72038c46c85bbc7aea3e99aa  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 04f5661fef93e006c564a6c162add6ec9dae8384b97396ffecc6c2bf39c7b786  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 919687ce4486adda3e43489bc2e1f643ec8b858117409d74127e233defb445d6  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 83809abe3ccd2b5484291b5aac7e3078f18f6d431caad04ba3d047370277d547  out/run_202612
+ok    item 1: SHA256SUMS line well formed: bed722d49599c9039d0200aced953ea2290634fa98562c250e401d1d9ab09758  out/run_202612
+ok    item 1: SHA256SUMS line well formed: e1c16df08404cb7825021d013408f0c618714c503e9f6e12c19b071caba1e127  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 376e5a81cd6411bd000dda3f83a4e55c04a43ba28a3bb75a45c53e989728c523  out/run_202612
+ok    item 1: SHA256SUMS line well formed: a55e4d0d3977aa97af1978547269db7fee3d836d044c0d7f0c92987d290ec40d  out/run_202612
+ok    item 1: SHA256SUMS line well formed: b69dc2feaf27cf1143a93aa14744c5ecb7571ef628ad67da0cf0284f751083a4  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 1b2d88fde7d7b93457eaee47a584e2ad031bd51d72038c46c85bbc7aea3e99aa  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 78839322cf7479d12e0402f4c70bb69ff8a4be9a605a93befd76e75b8427ed3c  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 8aa6da52ae7eea5b3487ff1ee870d7c50cee765e1ab9436304c2e15b8e60664d  out/run_202612
+ok    item 1: SHA256SUMS line well formed: eb2b28168fe8356b1ca044eae75c4ea7a4b2b2e9efcfba1d9ea161b9c5b39d02  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 2921537ac2d88a3f8f88c8bdce5e067c7fd3115cd0db52af571853c59cb82f4f  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 3130716d3c5d34dcc736463f4beab0bef52e1dcc35828f43f5617d88e65d6692  out/run_202612
+ok    item 1: SHA256SUMS line well formed: b8313776cb760731d80e0e9d6d689d3b0df151cf3b92239905ef78005cb030ad  out/run_202612
+ok    item 1: SHA256SUMS line well formed: b32e9ba2fd2dd1a8cebc146116ad367f6bf80021ba28cb0f1fadb0ceb51f6f8d  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 4d8e5b6ef0587e887cd32941b13f1086daf7ed5dab91b4044d38f44ab546f84a  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 1b2b2d6bc91a8e2b03be19d011f28282eef3816fa2abd764d4b7c12271ccdfc9  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 52f81d3adeffe4215f9f5442fd14e66751aa68dff70284a605c514b3e1961b04  out/run_202612
+ok    item 1: SHA256SUMS line well formed: 0eeafe2628b9c5d758cf5f39e86aa1c843198c10e9e946430f3078d3990a95f9  out/run_202612
+ok    item 1: SHA256SUMS line well formed: af9768b86f6f4c5238a08d10a5667dfe9450ff9c4c2d5a3948e00ce9c72f90b0  out/run_202612
+ok    item 1: SHA256SUMS line well formed: e8c1fe55565f7734dd268511228fa16766a74e6cb97f24980c5d13d53fae18ae  r4_halves.py
+ok    item 1: SHA256SUMS line well formed: 2f56a915bae46ade5a61d73d150025390daceb74c14dacf96252391d616abcfb  sources/driver
+ok    item 1: SHA256SUMS line well formed: 4e5461f4142fbd45cda1844d5d3b5de638df5a7b60a7561e14564d0f1b4752ee  sources/fits_1
+ok    item 1: SHA256SUMS line well formed: 8c35b864b56bba113a495da9fc16b6e865038171c043157602d41c18ae2f29d5  sources/fits_1
+ok    item 1: SHA256SUMS line well formed: 88a5562900a51e5df286714c64483b892e35d8d6e8b4e24d7ff441418809dd3f  sources/fits_1
+ok    item 1: SHA256SUMS line well formed: 4be8e365f45299849491126b85b67d4aa2b5a3fb0ed0095c7aed891e5500cc95  sources/fits_3
+ok    item 1: SHA256SUMS line well formed: 389b351e5f3b18118f8399841d0ae9654234c367c9a3fe84a24a027307e7abab  sources/fits_8
+ok    item 1: SHA256SUMS line well formed: c96ab5ce12ac538fd7853fc26ebdc91da36366666000a051d9a63133afb9dfe2  sources/fixed_
+ok    item 1: SHA256SUMS line well formed: 7d64b6ec24aed75735a04246343dcacfef054e8f5b15130deee1bbc4cadf49ff  sources/fixed_
+ok    item 1: SHA256SUMS line well formed: e0fce88f3ed8374f94f6ba329813cfb639f05a2407f9a313f66cbe79744f11c2  sources/instru
+ok    item 1: SHA256SUMS line well formed: a61dc34c0a2ffa740c3457b8bb2cde7c8bdd39d43bb8b05453207d1bbcf0053f  sources/jacobi
+ok    item 1: SHA256SUMS line well formed: 20b8f565f7220797453656ef452fb2f2477e3af41769311954c131443e003b46  sources/loader
+ok    item 1: SHA256SUMS line well formed: b94ba12b7fdc092caba93b08bf5cedf7ffc8f45bfba44b0252937a994de94db4  sources/m8_20_
+ok    item 1: SHA256SUMS line well formed: 1097604303474289d81a9e0f3a9db2b1cc7e08c3d5b328121065a5c6401cb843  sources/m8_20_
+ok    item 1: SHA256SUMS line well formed: 9ad683e0aa715c404bc0d75f3e174e430c9e109fd4ece309cb4697273f9fa300  sources/m8_20_
+ok    item 1: SHA256SUMS line well formed: 199321ecb5048f4f5d57aa8908e558d021d0257cfbed060a33393ba7fd035ac7  sources/m8_20_
+ok    item 1: SHA256SUMS line well formed: 765dc9c1045f7da71b4c6986b9717c5245942d32fb164908510dbcc607f32ada  sources/m8_20_
+ok    item 1: SHA256SUMS line well formed: 30aba78bfb8b9050699efc8bdf013558dfe0f58b2e3382ed56637c255eaf895c  sources/m8_20_
+ok    item 1: SHA256SUMS line well formed: 85d7d3250dfcf1658c0b94f5f938bea95f30a290003cbc5ec30d6097e685dbfc  sources/member
+ok    item 1: SHA256SUMS line well formed: 1ea721c76f7188631ce2b63b28789cd6e1b65512016d198b392991d218faa13a  sources/n16_ja
+ok    item 1: SHA256SUMS line well formed: c0107f04c1cd32b4e94e9ee7b37420c62b8fa70796d611b10ab3659ddd2bb3ed  sources/n16_ja
+ok    item 1: SHA256SUMS line well formed: 2d6cd90bd36c2431ed09a4fe1048aa5aba9799acde069d162e8ac2c67fe15a9c  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: 4d44f448b316e9cb2f3e9d4dd9ca829ecea1d89202f1e46e0a6efeca43f1ecc9  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: 4c83663a301ce6a2de6de6dc90db40c2090835dad6d11afbe49d9cdbd8ef131e  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: 260dca07788421c3e5ac4bc9dd6acb8175b5ff0eee63151bab80a9f47694797d  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: 438bc39b60adf14f1f40fa9b6809dec5b1c689b1484f85782bde65561265aab3  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: 37527759b42a862129e60840c0f305adab32aa6051036cdeb5e715c06b41e812  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: 81e82689d9f0a3031a8c07e6e08b59061daf185d9a7d62598b9e8b374714f87e  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: a6d7b09deb01bfa306e5bc799647dcf2ffadac0adb51ccf78fb4611a410e7870  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: 2f8684e8e7bcc6af1000851b234bbffe4703fd83e9e6c215e0a506b31709aee4  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: 8bbb0f88502deffc2dce167c783f074efaac7df2b157eea76ff2335654add388  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: b01b6a1cf3d0db8f13eec90b1b1ae8b4f867bb8029f2d33333c23cb1c95328db  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: 6f6c02be28e622ea987df90dcde871bd4eaf8ab34a876eb9424be4a81d817f73  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: 82bd24bacb3476d5dab75ef538ff6e71e8d421d1059b633cf6bc21d5cbbe4f93  sources/n16_re
+ok    item 1: SHA256SUMS line well formed: fec7d7f8147ca2f50ca76acbb1d12e8d0a97eeeece84eb0b198b351d9ae138cd  sources/pins.j
+ok    item 1: SHA256SUMS line well formed: 6190d2ac3ea680f674745a341b59b4fdcc3bc1dd405f2d4c78a84b995aacd291  sources/point_
+ok    item 1: SHA256SUMS line well formed: e8f566ae3daa76787465e3ff0cac4af43e496e26f8d6c0f76af86ba9c2b0171a  sources/readco
+ok    item 1: SHA256SUMS line well formed: beffe0c3b117b0ddbd95786e1a60d702754d6956c748bc0b9fe6f07f6b3e6bd8  sources/report
+ok    item 1: SHA256SUMS line well formed: 217b2b7feed92c3c9b09334a869af01091239842b7ec5ed2efb4fb5340600a54  sources/synthe
+ok    item 1: SHA256SUMS line well formed: 31bbb14c9e164ec3302f00b55f94bce696826b35233886ce0892309d9fb4b8ff  sources/synthe
+ok    item 1: SHA256SUMS line well formed: 575f4136c316c7d76584a0102680416bdaa6331c466a11de49b55b425c230ec8  sources/synthe
+ok    item 1: SHA256SUMS line well formed: bd150f5a8518e19e4974dcbb87198730ba66ae1cfa98cfe87e2d0a979cdd9bf5  sources/test_c
+ok    item 1: SHA256SUMS line well formed: c75f098e3f1aecabe5e0c7bb921cfb00d6b9a6e537c2f5eb05c6c91a540dcbee  sources/test_r
+ok    item 1: SHA256SUMS line well formed: bd010efc40eae9ebb51c1229e751ba91df9e6c36f875f5eca20de2e9499177de  sources/tier1.
+ok    item 1: SHA256SUMS line well formed: 975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015  sources/timear
+ok    item 1: SHA256SUMS line well formed: 39e8a404e65b520c57c01236ba66c89cbff775121a619ce0230f6b48f5ddcf73  tools/check_c3
+ok    item 1: SHA256SUMS line well formed: f0290b8bf5ec4ae266aa36ca54ff17fa6d0d7c357df47e59c3e9ff1ba3dc0803  tools/check_c3
+ok    item 1: SHA256SUMS line well formed: d1b1f0f94d0a570f87842c341810ca5bb6194ebe5846dbf3602ef13f6e53947f  tools/check_c3
+ok    item 1: SHA256SUMS line well formed: eedf4acc7e40827d4987127687a4c56d1a94054d2e37970626ff3ca3f3d2ba20  tools/check_c3
+ok    item 1: SHA256SUMS line well formed: 883e20040978d481953cf44e1c3d6b15a99e95bfc789842a8d909ed7996c33c4  tools/check_c3
+ok    item 1: SHA256SUMS line well formed: c893aa335d694890a61ca9a2c5a4338cab6c9670d5194ccee2799edce05613c3  tools/check_c3
+ok    item 1: SHA256SUMS line well formed: 0181b48ccfe0ec98ddeb1f9688483f09262c2228c377e00cc2a2402059be3f6c  tools/check_de
+ok    item 1: SHA256SUMS line well formed: d741f0fcae4dafc8d0f464c04802af5a4841f97078ca62693ea0e4c9fa6d4d14  tools/check_re
+ok    item 1: SHA256SUMS line well formed: 74bd8cbeeaf252accba35f3a3f0c1a713a24009c0779fe301cc2379e36ffcbc5  tools/check_re
+ok    item 1: SHA256SUMS line well formed: 3b9e4060a28203f37b420ba4224c3e90f08794be17c1d15ca4b637b1daf6d89e  tools/check_re
+ok    item 1: SHA256SUMS line well formed: 27cbeb5bc8359da12b2086fbe8de006506fac5134f51c4f9e657a0318271fdc4  tools/check_re
+ok    item 1: SHA256SUMS line well formed: c1e5ffabca5e2a8cf7c2d4ce96a2db115d357f6a8eab80fdd6a881448cb1bdc8  tools/code_ide
+ok    item 1: SHA256SUMS line well formed: f1e39e703f1cb0a308e002b1ebd01839a47c5b3f23ba5e7c7d8b99ca512251fe  tools/code_ide
+ok    item 1: SHA256SUMS line well formed: 74da77563550db861e043fe5dc64cc3ce5cb5dce0c0893b49776699a9c3e186f  tools/code_unc
+ok    item 1: SHA256SUMS line well formed: 9080a761c5cfe3239ce572f36ed63f64e46087e381c4e2dac9cb7a22b0378e1f  tools/dev_c3/j
+ok    item 1: SHA256SUMS line well formed: 51d9c9e257eb606b55f559d95957c99330381fb6360d3202f69ef67fef9656ff  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: c4d6f587b52a2fbe353a3eae454a4509ad930973456e2de148dc268ed6ac1c95  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: 53692758b09ad2e1af10dcd89cc9cf5dcab1e1763b1a7472373b6f96ec6ec65b  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: da2abd0c3f689261549fe7a80753b397f93c013bbda05b00b6e7bcb75126cd4b  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: ce49bed0e993c4795ca7518267552f7b8b83d533effc831e77042cdc73f3c269  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: c608deb9f02359a4b70625089bf3c93440f82d07ec79b42de95c40fa76be7160  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: 29aade5072a9295c4dd5137bfeb0452c5c872b8d729f179acc28d0dc66666967  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: 36f12f5c803a142f71b8d160ea090d2a36152023cf0a5dd7232b81d7a500b09b  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: 085b1c51a068908581214b9cf0a418a8f5ee0f91a50e1ebc4119687772911f8c  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: 57cf035e0e74cad4a8b7795d9ea0b466127f2efbcdc42b8c252d05252084ff83  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: fcd4ebe21a4fa0bdf46bc12a8c5afa523df8ec6a9ba301b925607bb8864b479f  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: 20d0805f55e9fbdfb9852dba3093bcc0b6cf79249c327f42f9b9bc80043b78b4  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: d9f8389d5bc0137fcb8ddc000ca9f0625f6bd69b7dd0bfaa5fa6053c2877c9be  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: a1a5dee77ed5ce7d9f54dd1f6157d3f5742d7a85d0029fcd151125c1e493bfd6  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: ea8ef731962efb4774cc2bd99f62542628ba319e47e57b541d3bb12678b97e7d  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: 313653996413135883f5985725ef78f50886da97c3f9867a15c2fee2eb778d0a  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: bd5f2601388d9a0b552835f486c75c1193a36c510887f0d2736eba4607f9f072  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: 3c1bc3707e62887426c3cbb7788debca3394969b4ab49eed43cd4572a8308d2c  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: 2093dc99c793f8b306a984552f37eb677e84407c0f2586432133aa4d9cd42cf6  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: c64a0e8bb34f61163180c26c65259e69c375f9ab883ba72baad88cc1f9876e84  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: e221cdd69f29ed9dde59584fe3ef4154cae6317d395cb81e17e436a3fe128f1c  tools/loader_c
+ok    item 1: SHA256SUMS line well formed: 2ebf3c8c8c98de165f419af93161683ff5834bed5782711db66bce26a2a3052e  tools/loader_c
+ok    item 1: SHA256SUMS line well formed: b6fdf8bf24d10ed3a771e370d51e4458de84bd763d9faefeaad7f0e7e2673021  tools/make_res
+ok    item 1: SHA256SUMS line well formed: 9518a8288cfcfff8cdc8776c7b9e6d1dc0fd8b709418458504c41c19a13b0b9a  tools/r4_halve
+ok    item 1: SHA256SUMS line well formed: 5a49d0ee841bc06036dd4bc2c0a9b06c3058765631d10d134b510c7552d55f29  tools/time_ste
+ok    item 1: SHA256SUMS line well formed: 9bb4b926f8e9d983261d8542760364307c9e6ae35066346b9a9864c14202f6f4  tools/time_ste
+ok    item 1: SHA256SUMS lists every file but itself and the check's output, sorted, once each
+ok    item 1: every file at its SHA-256 (126 files; 0 differ)
+ok    item 1: out/run_20261214T184437Z/jacobian/before.npz is left out
+ok    item 1: its SHA-256 is logged in jacobian/run.out
+ok    item 1: every output out/run_20261214T184437Z's logs name by SHA-256 and keep is at it (15 logged, 14 kept, 0 differ)
+ok    item 1: the outputs out/run_20261214T184437Z's logs name and do not keep are exactly out/run_20261214T184437Z/jacobian/before.npz
+ok    item 1: every output tools/dev_c3/rehearsal_n16's logs name by SHA-256 and keep is at it (15 logged, 12 kept, 0 differ)
+ok    item 1: the outputs tools/dev_c3/rehearsal_n16's logs name and do not keep are exactly tools/dev_c3/rehearsal_n16/jacobian/before.json, tools/dev_c3/rehearsal_n16/jacobian/before.npz, tools/dev_c3/rehearsal_n16/jacobian/spectra.json
+ok    item 2: out/run_20261214T152302Z/run.out opens with r4_halves.py, DESIGN_v4.md
+ok    item 2: out/run_20261214T152302Z/run.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: tools/r4_halves_dev.out opens with r4_halves.py, DESIGN_v4.md
+ok    item 2: tools/r4_halves_dev.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/job_fwd.out opens with c3_read.py, DESIGN_c3_v3.md, c3_jacobian.py
+ok    item 2: out/run_20261214T184437Z/job_fwd.out ends done
+ok    item 2: out/run_20261214T184437Z/job_fwd.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/job_bwd.out opens with c3_read.py, DESIGN_c3_v3.md, c3_jacobian.py
+ok    item 2: out/run_20261214T184437Z/job_bwd.out ends done
+ok    item 2: out/run_20261214T184437Z/job_bwd.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/job_fwd8.out opens with c3_read.py, DESIGN_c3_v3.md, c3_jacobian.py
+ok    item 2: out/run_20261214T184437Z/job_fwd8.out ends done
+ok    item 2: out/run_20261214T184437Z/job_fwd8.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/job_bwd8.out opens with c3_read.py, DESIGN_c3_v3.md, c3_jacobian.py
+ok    item 2: out/run_20261214T184437Z/job_bwd8.out ends done
+ok    item 2: out/run_20261214T184437Z/job_bwd8.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/jacobian/run.out opens with c3_jacobian.py, DESIGN_c3_v3.md
+ok    item 2: out/run_20261214T184437Z/jacobian/run.out ends done
+ok    item 2: out/run_20261214T184437Z/jacobian/run.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/assemble.out opens with c3_read.py, DESIGN_c3_v3.md
+ok    item 2: out/run_20261214T184437Z/assemble.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/start.out opens with c3_read.py, DESIGN_c3_v3.md
+ok    item 2: out/run_20261214T184437Z/start.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/console_fwd.txt opens with c3_read.py, DESIGN_c3_v3.md, c3_jacobian.py
+ok    item 2: out/run_20261214T184437Z/console_fwd.txt ends done
+ok    item 2: out/run_20261214T184437Z/console_fwd.txt: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/console_bwd.txt opens with c3_read.py, DESIGN_c3_v3.md, c3_jacobian.py
+ok    item 2: out/run_20261214T184437Z/console_bwd.txt ends done
+ok    item 2: out/run_20261214T184437Z/console_bwd.txt: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/console_fwd8.txt opens with c3_read.py, DESIGN_c3_v3.md, c3_jacobian.py
+ok    item 2: out/run_20261214T184437Z/console_fwd8.txt ends done
+ok    item 2: out/run_20261214T184437Z/console_fwd8.txt: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/console_bwd8.txt opens with c3_read.py, DESIGN_c3_v3.md, c3_jacobian.py
+ok    item 2: out/run_20261214T184437Z/console_bwd8.txt ends done
+ok    item 2: out/run_20261214T184437Z/console_bwd8.txt: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/console_jacobian.txt opens with c3_jacobian.py, DESIGN_c3_v3.md
+ok    item 2: out/run_20261214T184437Z/console_jacobian.txt ends done
+ok    item 2: out/run_20261214T184437Z/console_jacobian.txt: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: out/run_20261214T184437Z/console_assemble.txt opens with c3_read.py, DESIGN_c3_v3.md
+ok    item 2: out/run_20261214T184437Z/console_assemble.txt: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: tools/dev_c3/jacobian_dev.out opens with c3_jacobian.py, DESIGN_c3_v3.md
+ok    item 2: tools/dev_c3/jacobian_dev.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: tools/dev_c3/read_dev.out opens with c3_read.py, DESIGN_c3_v3.md, c3_jacobian.py
+ok    item 2: tools/dev_c3/read_dev.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: tools/dev_c3/rehearsal_n16/start.out opens with c3_jacobian.py, DESIGN_c3_v3.md, c3_read.py
+ok    item 2: tools/dev_c3/rehearsal_n16/start.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: tools/dev_c3/rehearsal_n16/job_fwd.out opens with c3_jacobian.py, DESIGN_c3_v3.md, c3_read.py
+ok    item 2: tools/dev_c3/rehearsal_n16/job_fwd.out ends done
+ok    item 2: tools/dev_c3/rehearsal_n16/job_fwd.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: tools/dev_c3/rehearsal_n16/job_bwd.out opens with c3_jacobian.py, DESIGN_c3_v3.md, c3_read.py
+ok    item 2: tools/dev_c3/rehearsal_n16/job_bwd.out ends done
+ok    item 2: tools/dev_c3/rehearsal_n16/job_bwd.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: tools/dev_c3/rehearsal_n16/job_fwd8.out opens with c3_jacobian.py, DESIGN_c3_v3.md, c3_read.py
+ok    item 2: tools/dev_c3/rehearsal_n16/job_fwd8.out ends done
+ok    item 2: tools/dev_c3/rehearsal_n16/job_fwd8.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: tools/dev_c3/rehearsal_n16/job_bwd8.out opens with c3_jacobian.py, DESIGN_c3_v3.md, c3_read.py
+ok    item 2: tools/dev_c3/rehearsal_n16/job_bwd8.out ends done
+ok    item 2: tools/dev_c3/rehearsal_n16/job_bwd8.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: tools/dev_c3/rehearsal_n16/jacobian/run.out opens with c3_jacobian.py, DESIGN_c3_v3.md
+ok    item 2: tools/dev_c3/rehearsal_n16/jacobian/run.out ends done
+ok    item 2: tools/dev_c3/rehearsal_n16/jacobian/run.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 2: tools/dev_c3/rehearsal_n16/assemble.out opens with c3_jacobian.py, DESIGN_c3_v3.md, c3_read.py
+ok    item 2: tools/dev_c3/rehearsal_n16/assemble.out: the checkout at its pin, clean, every file at its pin and blob
+ok    item 3: RECORD.md names r4_halves.py by its SHA-256
+ok    item 3: RECORD.md names DESIGN_v4.md by its SHA-256
+ok    item 3: RECORD.md names c3_read.py by its SHA-256
+ok    item 3: RECORD.md names c3_jacobian.py by its SHA-256
+ok    item 3: RECORD.md names DESIGN_c3_v3.md by its SHA-256
+ok    item 3: RECORD.md names before.npz by its logged SHA-256
+ok    item 3: RECORD.md links the checkout's commit in full, as the logs name it
+ok    item 3: the synthetic run's times, from its log
+ok    item 3: the C3 read's times, from its logs
+ok    item 3: RECORD.md quotes check_design_v4.out's tally as logged (96 checks)
+ok    item 3: RECORD.md quotes check_design_v4_arms.out's tally as logged (29 of 29 arms red)
+ok    item 3: RECORD.md quotes tools/check_result.out's tally as logged (34 checks)
+ok    item 3: RECORD.md quotes tools/check_result_arms.out's tally as logged (14 of 14 arms red)
+ok    item 3: RECORD.md quotes tools/check_c3_v3.out's tally as logged (46 checks)
+ok    item 3: RECORD.md quotes tools/check_c3_v3_arms.out's tally as logged (33 of 33 arms red)
+ok    item 3: RECORD.md quotes tools/check_c3_result.out's tally as logged (97 checks)
+ok    item 3: RECORD.md quotes tools/check_c3_result_arms.out's tally as logged (13 of 13 arms red)
+ok    item 3: RECORD.md: "H is not supported: the drift does not make the pattern at t", as RESULT.md has it
+ok    item 3: RECORD.md: "P1 and P5 hold; P2, P3 and P4 fail.", as RESULT.md has it
+ok    item 3: RECORD.md: "No reading, reported as it falls.", as RESULT_c3.md has it
+ok    item 3: RECORD.md: "The forward ladder falls, 1/78 and 1/132 against the line of", as RESULT_c3.md has it
+ok    item 3: RECORD.md: "shows no swap, 4,680 and 730", as RESULT_c3.md has it
+ok    item 3: RECORD.md: "neither half is spread against the other, 2.3 and 6.5 agains", as RESULT_c3.md has it
+ok    item 3: RECORD.md: "No row of the design's table takes that outcome.", as RESULT_c3.md has it
+ok    item 3: RECORD.md: "all 24 fits count", as RESULT_c3.md has it
+ok    item 3: RECORD.md: "the C3 read 9 h 16 min", as RESULT_c3.md has it
+ok    item 3: RECORD.md names the rehearsal's outputs not kept
+ok    item 4: tools/check_design.py . v4 exits 0
+ok    item 4: tools/check_design.py . v4 rerun: every line but the sources' as check_design_v4.out logs them, in order
+ok    item 4: tools/check_design.py . v4 rerun: every source line logged, once each, all pinned
+ok    item 4: tools/check_design.py . v4 rerun: the 23 lines more name exactly the pinned sources the log does not, and the record says 23 more
+ok    item 4: tools/check_design.py . v4 rerun: both footers count their own lines, ALL PASS
+ok    item 4: tools/check_design.py . v4 --arms exits 0
+ok    item 4: tools/check_design.py . v4 --arms rerun equals check_design_v4_arms.out byte for byte
+ok    item 4: tools/check_result.py . exits 0
+ok    item 4: tools/check_result.py . rerun equals tools/check_result.out byte for byte
+ok    item 4: tools/check_result.py . --arms exits 0
+ok    item 4: tools/check_result.py . --arms rerun equals tools/check_result_arms.out byte for byte
+ok    item 4: tools/check_c3.py . exits 0
+ok    item 4: tools/check_c3.py . rerun equals tools/check_c3_v3.out byte for byte
+ok    item 4: tools/check_c3.py . --arms exits 0
+ok    item 4: tools/check_c3.py . --arms rerun equals tools/check_c3_v3_arms.out byte for byte
+ok    item 4: tools/check_c3_result.py . exits 0
+ok    item 4: tools/check_c3_result.py . rerun equals tools/check_c3_result.out byte for byte
+ok    item 4: tools/check_c3_result.py . --arms exits 0
+ok    item 4: tools/check_c3_result.py . --arms rerun equals tools/check_c3_result_arms.out byte for byte
+ok    item 4: make_result_c3.py rewrites RESULT_c3.md byte for byte
+ok    item 5: RECORD.md link RESULT.md resolves
+ok    item 5: RECORD.md link RESULT_c3.md resolves
+ok    item 5: RECORD.md link out/run_20261214T152302Z/ resolves
+ok    item 5: RECORD.md link out/run_20261214T184437Z/ resolves
+ok    item 5: RECORD.md link out/ resolves
+ok    item 5: RECORD.md link sources/ resolves
+ok    item 5: RECORD.md link tools/ resolves
+ok    item 6: RECORD.md has no em or en dash
+ok    item 6: RECORD.md is one line per paragraph
+253 checks in 6 items: ALL PASS

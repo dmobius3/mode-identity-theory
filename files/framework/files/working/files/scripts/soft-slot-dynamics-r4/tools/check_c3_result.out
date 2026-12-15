@@ -1,0 +1,105 @@
+1 form: pass
+    ok  every file present: 6 texts, 2 scripts, 14 outputs, 8 logs, 44 sources
+    ok  RESULT_c3.md's sections: ['The registered outcome', 'What the reads show', 'Limits', 'What follows', 'Every fit']
+    ok  no em or en dash in RESULT_c3.md
+    ok  the post-hoc section says so: 'Read after the run. Nothing here changes the outcome.'
+2 provenance: pass
+    ok  out/run_20261214T184437Z/job_fwd.out names the scripts and the design at their bytes
+    ok  out/run_20261214T184437Z/job_bwd.out names the scripts and the design at their bytes
+    ok  out/run_20261214T184437Z/job_fwd8.out names the scripts and the design at their bytes
+    ok  out/run_20261214T184437Z/job_bwd8.out names the scripts and the design at their bytes
+    ok  out/run_20261214T184437Z/assemble.out names the scripts and the design at their bytes
+    ok  out/run_20261214T184437Z/jacobian/run.out names the scripts and the design at their bytes
+    ok  tools/dev_c3/read_dev.out names the scripts and the design at their bytes
+    ok  tools/dev_c3/jacobian_dev.out names the scripts and the design at their bytes
+    ok  tools/dev_c3/rehearsal_n16/job_fwd.out names the scripts and the design at their bytes
+    ok  out/run_20261214T184437Z/job_fwd.out: the checkout at its pin, clean, every file at its pin and blob
+    ok  out/run_20261214T184437Z/job_bwd.out: the checkout at its pin, clean, every file at its pin and blob
+    ok  out/run_20261214T184437Z/job_fwd8.out: the checkout at its pin, clean, every file at its pin and blob
+    ok  out/run_20261214T184437Z/job_bwd8.out: the checkout at its pin, clean, every file at its pin and blob
+    ok  out/run_20261214T184437Z/assemble.out: the checkout at its pin, clean, every file at its pin and blob
+    ok  out/run_20261214T184437Z/jacobian/run.out: the checkout at its pin, clean, every file at its pin and blob
+    ok  tools/dev_c3/read_dev.out: the checkout at its pin, clean, every file at its pin and blob
+    ok  tools/dev_c3/jacobian_dev.out: the checkout at its pin, clean, every file at its pin and blob
+    ok  tools/dev_c3/rehearsal_n16/job_fwd.out: the checkout at its pin, clean, every file at its pin and blob
+    ok  the 43 sources against pins.json, at MIT 7a1ef221
+    ok  sources/jacobian.py is the run's jacobian.py
+    ok  set_fwd_1.json held to its logged SHA-256
+    ok  set_fwd_2.json held to its logged SHA-256
+    ok  set_fwd_4.json held to its logged SHA-256
+    ok  set_fwd_8.json held to its logged SHA-256
+    ok  set_bwd_1.json held to its logged SHA-256
+    ok  set_bwd_2.json held to its logged SHA-256
+    ok  set_bwd_4.json held to its logged SHA-256
+    ok  set_bwd_8.json held to its logged SHA-256
+    ok  r0.json held to its logged SHA-256
+    ok  r1.json held to its logged SHA-256
+    ok  reading.json held to its logged SHA-256
+    ok  jacobian/summary.json held to its logged SHA-256
+    ok  jacobian/spectra.json held to its logged SHA-256
+    ok  jacobian/before.json held to its logged SHA-256
+    ok  jacobian/run.out held to its logged SHA-256
+    ok  every job log ends done
+3 the terms and the reading, regraded: pass
+    ok  § 4's lines read from its text (100, 1/8, 1/2, 10⁻², 10⁻¹⁰) and its table's five named rows and the rest
+    ok  every one of the 24 fits counts: 12
+    ok  the ladder: falls ({'full': 0.01289214403902442, 'floor': 0.00757273754123755})
+    ok  R1 passed, so the backward read is judged: neither
+    ok  the reversed-order fit: no swap
+    ok  the reading: none (None), as reading.json has it
+    ok  every half in reading.json as regraded
+    ok  b_g: reading.json's equals the Jacobian's, bit for bit, and the design's 1.9876 × 10⁻⁵
+4 R0, R1 and the controls: pass
+    ok  R0, full: the six within 0 b_g of the record's (line 10⁻²), rank 924 and 924, spectrum bit for bit, pattern 7,396
+    ok  R0, floor: the six within 0 b_g of the record's (line 10⁻²), rank 925 and 925, spectrum bit for bit, pattern 9,304
+    ok  R0's refit fails its admission, as the record's does
+    ok  R1: 6.23e-14 against 10⁻¹⁰
+    ok  fwd_1: control 1 1e-15, control 7 1.1e-14 (ceiling 1e-10), 6256 steps of 0.0251233, not excluded
+    ok  fwd_2: control 1 1.2e-15, control 7 2.4e-14 (ceiling 1e-10), 12512 steps of 0.0125617, not excluded
+    ok  fwd_4: control 1 1.3e-15, control 7 2.7e-14 (ceiling 1e-10), 25024 steps of 0.00628083, not excluded
+    ok  fwd_8: control 1 1.1e-15, control 7 3.4e-14 (ceiling 1e-10), 50048 steps of 0.00314041, not excluded
+    ok  bwd_1: control 1 1e-15, control 7 1.1e-14 (ceiling 1e-10), 6256 steps of -0.0251233, not excluded
+    ok  bwd_2: control 1 1.1e-15, control 7 1.8e-14 (ceiling 1e-10), 12512 steps of -0.0125617, not excluded
+    ok  bwd_4: control 1 1.2e-15, control 7 2.4e-14 (ceiling 1e-10), 25024 steps of -0.00628083, not excluded
+    ok  bwd_8: control 1 1.3e-15, control 7 2.6e-14 (ceiling 1e-10), 50048 steps of -0.00314041, not excluded
+    ok  the forward read's rotation at h0 is the record's, bit for bit
+5 RESULT_c3.md's figures: pass
+    ok  the forward ladder, backward and every-fit tables: 30 rows as recomputed
+    ok  "1/78 of its range at `h₀` on all the observations and 1/132 on the first nine tenths"
+    ok  "by 2.3 and 6.5 times, against the line of 100"
+    ok  "| The reversed-order fit at `h₀` | 4,680 | 730 | no swap |"
+    ok  "| R0: the record's pattern | 7,396 | 9,304 | held |"
+    ok  "returned within 6.2 × 10⁻¹⁴ of `|(q, p)|`"
+    ok  "control 1 at most 1.3 × 10⁻¹⁵"
+    ok  "control 7 at most 3.4 × 10⁻¹⁴"
+    ok  "falls 2.2, 1.05 and 33.5 times on all the observations, and 11.5, 0.73 and 15.8 on the first nine tenths"
+    ok  "is 2,900 to 44,000 times the forward-growing half's forward, and 730 to 340,000 times in reverse order"
+    ok  "falls too, 40 and 117 times"
+    ok  "189 and 217 times below the forward read's"
+    ok  "by 2.7 to 4.6, and the three together by 40 to 73"
+    ok  "stays the larger, by 2.3 to 6.5 times"
+    ok  "lies 0.439 `b_g` above the stored centre; the Jacobian at the read's measured rotation puts it 0.444 above, 0.005 `b_g` away"
+    ok  "At `h₀/8` the read's lies 0.008 above and the Jacobian's 0.007"
+    ok  "the read's lies 0.79 above, 0.34 from the Jacobian's"
+    ok  "it lies 0.54 above at `−h₀` and 0.008 at `−h₀/8`"
+    ok  "present in the forward trajectory's fit, at `N = 32` as at `N = 16`; the backward trajectory's fit holds both halves within 0.007 `b_g`"
+    ok  "passed at 2.2 × 10⁻¹² and 5.7 × 10⁻¹² of its largest entry"
+    ok  "at most 2.7 × 10⁻⁷ `b_g`, and its largest `|Im|` 8.4 × 10⁻⁹ `b_g`"
+    ok  the backward centre's halvings all print 4.0
+6 the Jacobian: pass
+    ok  `h₀`: the check 2.2e-12 of its largest entry, against 10⁻⁶
+    ok  `h₀`, one_step: resolved, the six three and three, ranges and centre as recomputed, no |Im| at 10 U
+    ok  `h₀`, continuum: resolved, the six three and three, ranges and centre as recomputed, no |Im| at 10 U
+    ok  `h₀`, measured: resolved, the six three and three, ranges and centre as recomputed, no |Im| at 10 U
+    ok  `h₀`: the measured frame turns at the read's rotation
+    ok  `h₀/8`: the check 5.7e-12 of its largest entry, against 10⁻⁶
+    ok  `h₀/8`, one_step: resolved, the six three and three, ranges and centre as recomputed, no |Im| at 10 U
+    ok  `h₀/8`, continuum: resolved, the six three and three, ranges and centre as recomputed, no |Im| at 10 U
+    ok  `h₀/8`, measured: resolved, the six three and three, ranges and centre as recomputed, no |Im| at 10 U
+    ok  `h₀/8`: the measured frame turns at the read's rotation
+    ok  the stored centre is the one the run logged
+7 the development run and the rehearsal: pass
+    ok  read_dev.out ends ALL PASS
+    ok  jacobian_dev.out ends ALL PASS
+    ok  the rehearsal at N = 16 is labeled so and names no reading, backward neither
+97 checks in 7 items: ALL PASS

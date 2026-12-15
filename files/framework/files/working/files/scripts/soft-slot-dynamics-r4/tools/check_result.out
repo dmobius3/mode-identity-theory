@@ -1,0 +1,35 @@
+PASS  1  no em or en dash in RESULT.md or IMPLEMENTATION.md
+PASS  1  the retired phrasings gone
+PASS  1  IMPLEMENTATION.md's item 2 names the drift frequencies
+PASS  1  RESULT.md's status names the run, the script's and the design's SHA-256
+PASS  2  the run's log names this script and this design
+PASS  2  the development run's log names this script
+PASS  2  the run read the pinned commit, clean, every file at its pin and blob
+PASS  2  the captured sources match pins.json
+PASS  2  the run's files are the captured sources
+PASS  2  pins.json names the commit the run read
+PASS  3  the run's b_g is the record's
+PASS  3  the half measure gives back the record's spreads
+PASS  3  the record's ratios as RESULT.md gives them
+PASS  3  the record's growing half as RESULT.md gives it
+PASS  3  the line, read from the design
+PASS  4  P1 to P5 as results.json's analysis graded them
+PASS  4  the outcome as results.json's
+PASS  4  the readings' seeds as results.json's
+PASS  4  P5's median as results.json's
+PASS  4  RESULT.md's verdict
+PASS  4  RESULT.md's table
+PASS  5  the drift's ratios
+PASS  5  no drift fit clears 100 in both fits
+PASS  5  the growing half's ranges
+PASS  5  the tenfold growth, at every seed
+PASS  5  the exact flow's lean and P1's largest range
+PASS  5  the backward check
+PASS  5  seed 1 at 10 eta0
+PASS  5  at 10 eta0 only seed 4 backward holds six, not its forward read
+PASS  5  the reverse-order losses, one forward-decaying mode each, in the full fits
+PASS  6  tier1's three reads reproduced exactly
+PASS  6  the backward read and the reversed-order fit sign-changed, within 10⁻³ b_g
+PASS  6  drift_blocks against drift_terms
+PASS  6  the backward check at N = 16 passed
+--- 34 checks, 0 failed; ALL PASS

@@ -1,0 +1,14 @@
+Paper 3 R4 halves, start 2026-12-14T15:21:57Z, dev; script sha256 e8c1fe55565f7734dd268511228fa16766a74e6cb97f24980c5d13d53fae18ae; design sha256 8dfbb06ca932ace63bfeeaa7e47aa8d36a56c7442d401eaa5b700aa9b0d74698
+MIT checkout 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a (pin 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a), clean True, at pins {'tier1.py': True, 'readcore.py': True, 'member.py': True, 'fixed_C3_eps2_N32.json': True}, blobs {'readcore.py': True, 'member.py': True, 'loader.py': True, 'test_read.py': True, 'tier1.py': True}
+N = 16 on tier1's stream: dim 204 (tier1 204), nt 2691 (tier1 2691), wc 7.071088729511481 (tier1 7.071088729511481)
+  eps2/exact/seed1: rank 187 (tier1 187), 6 slow (tier1 6), largest difference 0.0e+00 b_g
+  eps2/drift/eta1e-05/seed1: rank 195 (tier1 195), 6 slow (tier1 6), largest difference 0.0e+00 b_g
+  eps2/drift/eta1e-04/seed2: rank 195 (tier1 195), 9 slow (tier1 9), largest difference 0.0e+00 b_g
+  the exact flow's backward read, seed 1: 6 slow, rank 187; against the forward read's, sign changed, largest difference 1.9e-04 b_g; rotation error 5.3e-12
+  the exact flow's reversed-order fit, seed 1: 6 slow, rank 187; against the forward read's, sign changed, largest difference 2.3e-06 b_g; rotation error 4.3e-10
+  forward: growing half centre 0.0191867, range 1.13e-05 b_g; decaying half centre 0.0191867, range 1.04e-04 b_g
+  backward: growing half centre 0.0191867, range 1.28e-04 b_g; decaying half centre 0.0191867, range 5.84e-06 b_g
+  reversed: growing half centre 0.0191867, range 1.09e-05 b_g; decaying half centre 0.0191867, range 1.04e-04 b_g
+  drift_blocks against tier1.drift_terms, forward and backward, four intervals: largest relative difference 1.9e-17
+  the backward check at N = 16 (eta0 7.28e-06): {'T': {'floor': 7.804648838401597e-16, '7.27956e-05': 3.517136642700585e-09, '3.63978e-05': 8.792841206972279e-10}, 'E': {'floor': 3.403713581958335e-16, '7.27956e-05': 3.565806965897706e-09, '3.63978e-05': 8.914530765913625e-10}, 'A': {'floor': 2.2906763887154214e-16, '7.27956e-05': 2.6107302961501842e-09, '3.63978e-05': 6.526830399621719e-10}}; {'sectors': {'T': {'fall': 4.000000181865759, 'above_floor': 1126615.8656246557, 'ok': True}, 'E': {'fall': 3.999994009255356, 'above_floor': 2619060.197416678, 'ok': True}, 'A': {'fall': 3.999997144558095, 'above_floor': 2849302.691456069, 'ok': True}}, 'ok': True}
+N = 32: dt 0.025123314318710174, duration 157.15099538845317, nt 6257 (the record's steps [6256]), lambda 49.999999999988226, group sizes [1, 2, 3, 4, 5, 6, 8], sectors {'T': 160, 'E': 52, 'A': 50}, dim 1268, drift frequencies 47, wmax dt 1.007, b_g 1.98762e-05, gamma 0.0190899; built in 11 s
