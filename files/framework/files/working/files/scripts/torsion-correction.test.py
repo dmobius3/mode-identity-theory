@@ -18,10 +18,15 @@ combination  log T^2 = zeta'_coex(0) - 2 zeta'_scalar(0)), and certifies:
   6. the 24-product propagation built from those derived N: the 12 revised
      ranked-table masses follow by the derived torsion ratios (page
      transcription), and the other 12 products are unchanged (ratio 1);
-  7. the ladder splitting numbers quoted in mass-spectrum section V.
+  7. the ladder splitting numbers quoted in mass-spectrum section V;
+  8. the heat-trace residues on both towers: at every seat of rank r the two zeta functions
+     differentiated above have residues r/240 (s = 3/2) and r/480 (s = 1/2) on
+     the scalar tower and r/120 and -r/120 on the coexact one (R = 1), and the
+     Molien series of the seat has (1 - t)^2 M(t) -> r/120 as t -> 1.
 
-Scope: one implementation, validated as above; an independent-method
-reproduction has not yet been performed and is queued on the OpenWave M8 track.
+Scope: one implementation, validated as above. OpenWave M8.8 reproduced the
+closed forms by an independent method, a based chain complex in exact Q(phi)
+arithmetic, adjudicated 2026-08-22 (torsion-correction.md section 6).
 
 Meta-guard: every gate has a stable id; every mutation declares the gate id it
 attacks; the suite FAILS unless (a) the set of mutation targets equals the set
@@ -168,6 +173,29 @@ def torsion_X(jmax, sigma, u_factor=True, co_shift=1, only=None):
     return X, Xco
 
 
+def tower_residues(m0f, mcof, seats=labels):
+    """Residues of the scalar and coexact zeta functions at s = 3/2 and 1/2 (R = 1),
+    read off the quasi-polynomial fits that zeta_prime0 sums. A pole of
+    60^-z zeta(z, a) at z = 1 has residue 1/120 in s when z = 2s + const. The scalar
+    eigenvalue u^2 - 1 adds, through (1 - u^-2)^-s = 1 + s u^-2 + ..., s times the
+    quadratic coefficient to the s = 1/2 pole."""
+    out = {}
+    for l in seats:
+        c0, cc = quasi_quad(m0f(idx[l])), quasi_quad(mcof(idx[l]))
+        out[l] = (sum(a for a, _, _ in c0) / 120,
+                  sum(a / 2 + c for a, _, c in c0) / 120,
+                  sum(a for a, _, _ in cc) / 120,
+                  sum(c for _, _, c in cc) / 120)
+    return out
+
+
+def molien_limit(chi, sizes, i, t=1 - 1e-6):
+    """(1 - t)^2 times the Molien series sum_n mult(i, V_n) t^n, by classes;
+    1 - 2t cos(th) + t^2 is written (1 - t)^2 + 2t(1 - cos(th)) to keep its digits."""
+    return sum(sizes[c] * chi[i][c] * (1 - t) ** 2
+               / ((1 - t) ** 2 + 2 * t * (1 - math.cos(classes[c][0]))) for c in range(9)) / 120
+
+
 def products_from_N(N, singles):
     """T^2(rho x sigma) for sigma in {triv, std=R1, gal=R2}, propagated via derived N."""
     out = {}
@@ -206,7 +234,7 @@ def main():
     jmax = 80 if args.precise else 55
     sigma = mp.mpf("1e-5") if args.precise else mp.mpf("1e-4")
 
-    A, chi, sizes, _, _ = build()
+    A, chi, sizes, m0f, mcof = build()
     N = tensor_N(chi, sizes)
     phi = (1 + mp.sqrt(5)) / 2
     print("=" * 68)
@@ -273,6 +301,13 @@ def main():
     gate("splittings", "section V numbers (5.3e-5, 4.5e-3 eV^2)",
          abs((m2 ** 2 - m1 ** 2) / 5.3e-5 - 1) < 0.02
          and abs((m3 ** 2 - m1 ** 2) / 4.45e-3 - 1) < 0.02)
+    res = tower_residues(m0f, mcof)
+
+    def residue_target(r):
+        return (r / 240, r / 480, r / 120, -r / 120)
+    gate("rank_residues", "heat-trace residues, 9 seats: scalar zeta residues r/240, r/480; coexact r/120, -r/120; Molien r/120",
+         all(max(abs(x - y) for x, y in zip(res[l], residue_target(dims[idx[l]]))) < 1e-9
+             and abs(molien_limit(chi, sizes, idx[l]) - dims[idx[l]] / 120) < 1e-9 for l in labels))
 
     n_fail = sum(1 for _, _, ok in GATES if not ok)
     print(f"GATES: {len(GATES) - n_fail}/{len(GATES)} pass")
@@ -322,6 +357,10 @@ def main():
                  abs((prod_new["R6"]["std"] * mp.mpf("1.01")) / prod_old["R6"]["std"] - 1) >= 1e-8)
         mutation("splittings", "m2 perturbed (7.33 -> 8.0 meV): solar splitting fails",
                  not abs((8.0e-3 ** 2 - m1 ** 2) / 5.3e-5 - 1) < 0.02)
+        _, _, _, m0b, mcob = build(co_shift=2)
+        rb = tower_residues(m0b, mcob, seats=["R3"])
+        mutation("rank_residues", "coexact multiplicity shift 1 -> 2: the s = 1/2 residue moves to -2r/120",
+                 abs(rb["R3"][3] - residue_target(3)[3]) >= 1e-9)
 
         gate_ids = {g for g, _, _ in GATES}
         target_ids = {t for t, _, _ in MUTS}
