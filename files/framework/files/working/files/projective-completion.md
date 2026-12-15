@@ -9,9 +9,9 @@
 **State:** Open
 **Status (2026-12-01):** Parked research direction; no execution authorized. The geometric completion is already part of the adopted projective carrier. Its proposed role as the common surface of a multimode realization, the physical status of its temporal interface, and the connection to the slot dynamics are open. The calculations below are preliminary deductions or established results, with their hypotheses stated. The new deductions have not entered a formal research adjudication. No ruling, frozen term, existing result, or M8 action is amended by this page.
 **Summary:** Whether a closed projective vacuum surface with a Möbius temporal interface can carry full spectral realization and collective slot dynamics.
-**Inputs:** `projective-carrier.md`, `carrier-decisions.md` (1b, 1c and 1g), `postulate-bridge.md`, `carrier-edge-regimes.md`, `first-positive-transfer.md`, `scaling-law-uniqueness.md`, `self-intersection-width.md`, `../../bedrock/files/first-eigenvalue.md`, `../../bedrock/files/surviving-ray.md`, `../../dynamics/files/standing-wave-branches.md`, `scripts/projective-completion/`.
+**Inputs:** `projective-carrier.md`, `carrier-decisions.md` (1b, 1c and 1g), `postulate-bridge.md`, `carrier-edge-regimes.md`, `first-positive-transfer.md`, `scaling-law-uniqueness.md`, `self-intersection-width.md`, `../../bedrock/files/first-eigenvalue.md`, `../../bedrock/files/surviving-ray.md`, `standing-wave-branches.md`, `scripts/projective-completion/`.
 **Parent:** `projective-carrier.md`
-**Related:** [The Postulate Bridge](postulate-bridge.md), [First Eigenvalue](../../bedrock/files/first-eigenvalue.md), [Surviving Ray](../../bedrock/files/surviving-ray.md), [Standing-Wave Branches](../../dynamics/files/standing-wave-branches.md), [The Carrier's Edge Regimes](carrier-edge-regimes.md), [The First-Positive Transfer Run](first-positive-transfer.md), [The Scaling Law as a Separated Measurement Form](scaling-law-uniqueness.md).
+**Related:** [The Postulate Bridge](postulate-bridge.md), [First Eigenvalue](../../bedrock/files/first-eigenvalue.md), [Surviving Ray](../../bedrock/files/surviving-ray.md), [Standing-Wave Branches](standing-wave-branches.md), [The Carrier's Edge Regimes](carrier-edge-regimes.md), [The First-Positive Transfer Run](first-positive-transfer.md), [The Scaling Law as a Separated Measurement Form](scaling-law-uniqueness.md).
 
 ## I. The question
 
@@ -294,7 +294,7 @@ Changing the clock without this chain rule changes the equation. A candidate rel
 
 The [Surviving Ray](../../bedrock/files/surviving-ray.md), Theorem 5.1, treats a density-type cubic self-interaction of a **single block in a single sector** at level 6. The four-dimensional space of spin-3 equivariant cubic maps reduces, for that interaction, to $`\mathrm{span}\{M_0,M_6\}`$, with $`M_0`$ radial and the nonradial coefficient nonzero. Modulo the radial direction the selected map is the ray $`[M_6]`$. The theorem follows from the invariant-degree filter (density ranks 0 and 6 survive in that window), multiplicity-free branching and the nonzero coefficient. It does not project the entire state space onto a line. A different invariant quartic gives a different interaction plane. The rank-six density multipole and a critical state ray are different objects; neither is the universal field.
 
-[Standing-Wave Branches](../../dynamics/files/standing-wave-branches.md) supplies the dynamical setting, not a claim that every available branch is physically occupied. Its adopted independent-slot action gives the following lowest levels:
+[Standing-Wave Branches](standing-wave-branches.md) supplies the dynamical setting, not a claim that every available branch is physically occupied. Its adopted independent-slot action gives the following lowest levels:
 
 | Slot | Dimension | Lowest degree | Type |
 |---|---:|---:|---|
@@ -363,7 +363,7 @@ Let $`N_i=c^{-2}\int_X\mathrm{Im}(\psi_i^*\dot\psi_i)`$, $`m_i=\int_X|\psi_i|^2`
 
 The last inequality is equality when $`m_i/m=|N_i|/Q`$. The final expression is strictly convex for $`m>0`$ and has one minimum satisfying $`c^2Q^2/m^2=\lambda_*+g_4m/V`$. Choose $`\|u\|^2=m/V`$ and $`\omega_i=\mathrm{sgn}(N_i)c^2Q/m`$. The complementary pair has the required mass ratio, each field lies in its lowest eigenspace, its combined density is constant, and $`\dot\psi_i=i\omega_i\psi_i`$ saturates the kinetic inequalities and realizes the prescribed charges. All inequalities are equalities. This proves attainment and minimality for the proposed classical action if the stated space and normalizations are used. It also characterizes the equality conditions: lowest-level fields, constant combined density, the specified ratio, and the indicated velocities.
 
-**The equality cases (preliminary deduction, numerically checked).** In the convention of [Standing-Wave Branches](../../dynamics/files/standing-wave-branches.md), §2.4, write the lowest-level fields as $`\varphi_4(x)=P_3D^3(x/R)\,u_4`$ and $`\varphi_5(x)=P_4D^3(x/R)\,u_5`$, with $`u_4,u_5\in V_3`$ free; the matched pair is $`u_4=u_5`$. Under conjugation each projector has spin components only at 0 and 6, with $`(P_3)_6=-(P_4)_6\neq0`$ (that paper's Lemma 3.1 and its proof). The varying part of the combined density is then a matrix coefficient of the irreducible spin-6 representation, so the density is constant exactly when
+**The equality cases (preliminary deduction, numerically checked).** In the convention of [Standing-Wave Branches](standing-wave-branches.md), §2.4, write the lowest-level fields as $`\varphi_4(x)=P_3D^3(x/R)\,u_4`$ and $`\varphi_5(x)=P_4D^3(x/R)\,u_5`$, with $`u_4,u_5\in V_3`$ free; the matched pair is $`u_4=u_5`$. Under conjugation each projector has spin components only at 0 and 6, with $`(P_3)_6=-(P_4)_6\neq0`$ (that paper's Lemma 3.1 and its proof). The varying part of the combined density is then a matrix coefficient of the irreducible spin-6 representation, so the density is constant exactly when
 
 ```math
 (u_4u_4^\dagger)_6=(u_5u_5^\dagger)_6 ,
@@ -440,7 +440,7 @@ Sources are cited as they stand at MIT commit [`3348af02`](https://github.com/dm
 | [Cosmological Constant](/files/cosmos/files/cosmological-constant.md) | §§III to V |
 | [Black Holes](/files/cosmos/files/black-hole.md) | §§II, IV.A, V, VII, VIII |
 | [Surviving Ray](../../bedrock/files/surviving-ray.md) | §§2.4, 5, 8.1 |
-| [Standing-Wave Branches](../../dynamics/files/standing-wave-branches.md) | §§1, 2, 3.1, 3.3, 4, 6 |
+| [Standing-Wave Branches](standing-wave-branches.md) | §§1, 2, 3.1, 3.3, 4, 6 |
 | [First Self-Intersection Width](self-intersection-width.md) | Theorem 3 and scope |
 | [Working Files metadata](/files/framework/files/working/README.md) | Header schema |
 | [OpenWave M8 roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_roadmap.md) | Context for the independent ongoing dynamics track; no new status assessment made here |
