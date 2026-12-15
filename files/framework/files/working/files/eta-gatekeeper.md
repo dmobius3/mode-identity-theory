@@ -8,9 +8,9 @@
 **Type:** Test
 **State:** Closed
 **Verdict:** Positive
-**Status (2026-07-01):** Step 1 closed: the boundary spectral asymmetry $`\rho_{\mathrm{ad}Q'} - \rho_{\mathrm{ad}Q} = -8/5`$ is nonzero and Galois-sourced, so the gate opens; Steps 2 to 4 have since run, and the staged route closed as a route-specific split (Step 4, part two).
-**Summary:** Computes the odd-signature rho-invariant difference between the Galois-conjugate flat connections Q and Q' on S³/2I, the Step-1 gate the bridge must clear.
-**Inputs:** `../../bedrock/files/galois-pair.md`, BHKK (arXiv:math/9908020)
+**Status (2026-12-15):** Step 1 closed: the boundary spectral asymmetry $`\rho_{\mathrm{ad}Q'} - \rho_{\mathrm{ad}Q} = -8/5`$ is nonzero and Galois-sourced, so the gate opens; Steps 2 to 4 have since run, and the staged route closed as a route-specific split (Step 4, part two). A section added 2026-12-15 tabulates η and ρ for all nine irreducible flat bundles, with the curl sign of each one's lowest coexact level.
+**Summary:** Computes the odd-signature rho-invariant difference between the Galois-conjugate flat connections Q and Q' on S³/2I, the Step-1 gate the bridge must clear, and the eta and rho of all nine irreducible flat bundles.
+**Inputs:** `../../bedrock/files/galois-pair.md`, `../../bedrock/files/coexact-gap.md`, BHKK (arXiv:math/9908020)
 **Parent:** `postulate-bridge.md`
 **Frozen:** 2026-07-01 the convention block (the rho normalization, fixed before computing)
 
@@ -96,6 +96,35 @@ The Floer gradings $`1,5\bmod 8`$ are consistent (two distinct connections). **S
 ## Verdict: the gate is open
 
 The $`G`$-signature computation gives $`\rho_{\mathrm{ad}Q'}-\rho_{\mathrm{ad}Q}=8/5`$ in magnitude (unreduced APS odd-signature normalization); Step 2 fixes the sign to $`-8/5`$ on the resolution-boundary orientation. The difference is nonzero and supported entirely on the golden conjugacy classes. The CS/McKay computation independently matches the residue class $`3/5\pmod{\mathbb Z}`$ under the stated APS/CS convention, supporting the normalization (Appendix A). The Step-1 gate is open, and Steps 2-3 (framework, sign, interior classes) are done; the coupling identity, revised by [Step 3](step3-interior-classes.md) to a three-ingredient test, remains Step 4.
+
+<a id="all-nine-seats"></a>
+## All nine seats (2026-12-15)
+
+*Added after the Step 1 verdict. No section above is edited, and the test and its verdict stand as run. The table and the sign rule are DERIVED.*
+
+The tool of §2 applies to every irreducible flat bundle on $`S^3/2I`$, not only the two adjoints. In the orientation Step 2 fixes, the boundary of the minimal resolution, the per-element factor of §2 is $`+\cot^2(\phi_g/2)`$, and for each irreducible $`\alpha`$
+```math
+\eta_\alpha=\frac{1}{120}\sum_{1\neq g\in 2I}\chi_\alpha(g)\cot^2\tfrac{\phi_g}{2},\qquad \rho_\alpha=\eta_\alpha-\dim(\alpha)\,\eta_{\mathrm{triv}}.
+```
+The cancellation of the positive scalar and exact spectra in the Remark of §1 holds for every flat unitary twist, with harmonic zero modes omitted from η. Thus $`\eta_\alpha`$ is the η of the twisted curl $`\ast d_\nabla`$ on coexact forms; [Mass Spectrum](../../../../spectrum/files/mass-spectrum.md#3-the-eta-sign-gate) §IV.3 tabulates the Dirac η by address. The seats carry the labels of [Mass Spectrum](../../../../spectrum/files/mass-spectrum.md) §II.3, fixed by dimension and McKay distance $`d`$, so that $`R_1=Q`$, $`R_2=Q'`$, $`R_3=\mathrm{Sym}^2Q`$ and $`R_4=\mathrm{Sym}^2Q'`$.
+
+| Seat | dim | $`d`$ | $`\eta`$ | $`\rho`$ | lowest coexact level $`m`$ | curl sign there | modes there |
+|---|---|---|---|---|---|---|---|
+| $`R_0`$ | 1 | 0 | $`361/180`$ | $`0`$ | 2 | as $`R_0`$ | 3 |
+| $`R_1`$ | 2 | 1 | $`92/45`$ | $`-59/30`$ | 3 | as $`R_0`$ | 4 |
+| $`R_3`$ | 3 | 2 | $`23/20`$ | $`-73/15`$ | 2 | opposite | 1 |
+| $`R_6`$ | 4 | 3 | $`16/45`$ | $`-23/3`$ | 3 | opposite | 2 |
+| $`R_7`$ | 5 | 4 | $`-11/36`$ | $`-31/3`$ | 4 | opposite | 3 |
+| $`R_8`$ | 6 | 5 | $`-4/5`$ | $`-77/6`$ | 5 | opposite | 4 |
+| $`R_4`$ | 3 | 6 | $`-9/20`$ | $`-97/15`$ | 6 | opposite | 5 |
+| $`R_5`$ | 4 | 6 | $`-29/45`$ | $`-26/3`$ | 6 | opposite | 5 |
+| $`R_2`$ | 2 | 7 | $`-16/45`$ | $`-131/30`$ | 7 | opposite | 6 |
+
+In rows $`R_0`$ to $`R_4`$, $`\eta_{\mathrm{triv}}`$ and the ρ reproduce values already in MIT. $`\eta_{\mathrm{triv}}=361/180`$ is the average of $`\cot^2(\alpha_g/2)`$ over $`2I`$ in [The Mirror](../../../../spectrum/files/the-mirror.md). The ρ of $`R_1`$ to $`R_4`$ are those of [Galois Pair](../../bedrock/files/galois-pair.md) Proposition 3.3, on the same orientation, and $`\rho_{R_4}-\rho_{R_3}=-8/5`$ is the difference [Step 2](step2-analytic-setup.md) fixes. Weighted by dimension the η sum to zero, since the regular character vanishes off the identity.
+
+**The lowest level's sign.** On $`S^3`$ the coexact level $`m`$ splits as $`(V_m\boxtimes V_{m-2})\oplus(V_{m-2}\boxtimes V_m)`$, with one curl sign on each summand ([Coexact Gap](../../bedrock/files/coexact-gap.md) §3.1). With twist $`\alpha`$ the two summands carry $`(m-1)\,m_m(\alpha)`$ and $`(m+1)\,m_{m-2}(\alpha)`$ modes, where $`m_N(\alpha)`$ is the multiplicity of $`\alpha`$ in $`V_N`$. A seat at McKay distance $`d`$ lies in $`V_N`$ only for $`N\equiv d\pmod 2`$, by central parity, and first in $`V_d`$. So the second summand first fills at $`m=d+2`$, and the first at the least $`m\ge2`$ with $`\alpha\subset V_m`$. For $`d\ge2`$ that is $`m=d`$: the lowest level lies on the first summand alone, and its eigenvalue $`d^2/R^2`$ is the rule §1 states for the two adjoints. For $`d=0`$ and $`d=1`$ the first summand fills above $`d+2`$, since $`V_2`$ and $`V_3`$ restrict irreducibly to $`2I`$, as $`R_3`$ and $`R_6`$; the lowest level is $`m=d+2`$, on the second summand alone. So $`R_0`$ and $`R_1`$ have their lowest coexact modes at one curl sign, and the other seven seats at the opposite sign. Which sign is which depends on the orientation; the split does not. For $`R_0`$ this is the lowest level of the spectral proof of chirality in [CMB Anomalies](../../../../cosmos/files/cmb-anomalies.md#iii-chirality-theorem) §III.
+
+**Verification.** [`eta-gatekeeper.test.py`](scripts/eta-gatekeeper.test.py) rebuilds the nine characters from $`V_N`$ in exact $`\mathbb{Q}(\sqrt5)`$ arithmetic, standard library only, and checks the table, the reproductions above and each step of the sign rule: 9 gates with stable ids, and a mutation registry whose meta-guard requires every gate to be attacked and every mutation to turn its gate red (9 mutations, all red).
 
 ## Appendix A. Fundamental Chern-Simons via the affine $`E_8`$ solve
 
