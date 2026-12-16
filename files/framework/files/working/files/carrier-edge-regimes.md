@@ -108,7 +108,7 @@ The fixed edge of carrier §IX remains the one regime here shown to hold $`M(W)`
 - Bent competitors in the full class: bent critical bands, and the infimum over bent bands. For $`\sigma > 0`$ the negative for $`M(W)`$ does not wait on them, since an in-plane cut already lowers the energy.
 - The minimizers at the upper end of Proposition 1(3)'s window, $`\bar\kappa = 0`$, which is $`\int H^2`$.
 - Supports that are not totally geodesic, and which supports the framework would supply.
-- A derived ground for $`\Gamma = 0`$, a ground for keeping the conic band's own pinch that does not come from the target, and any mechanism that selects $`W`$.
+- A derived ground for $`\Gamma = 0`$, a ground for keeping the conic band's own pinch that does not come from the target, and any mechanism that selects $`W`$. Selecting $`W`$ is tracked in [Issue #25](https://github.com/dmobius3/mode-identity-theory/issues/25).
 - Regimes the ground floor does not name are not treated here.
 
 ## Files

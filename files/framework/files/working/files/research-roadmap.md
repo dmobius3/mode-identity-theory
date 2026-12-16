@@ -60,7 +60,7 @@ What MIT's fields physically are, and the dynamics of its own matter and light. 
 - Gauging the slot phase, with the field's dynamics not written in ([row 20's thread 1](/files/tools/files/openwave/row/20/files/threads.md), [row 29's thread 1](/files/tools/files/openwave/row/29/files/threads.md)).
 - The two field contents the Slot Action's scope defers (§I): "one doublet whose covariants give the slot fields", and "one complex field on the cover, whose components fill every slot at once".
 
-**Next test.** [Row 30's thread 1](/files/tools/files/openwave/row/30/files/threads.md): whether the long-wavelength spectrum about a ground-state family is of Klein-Gordon form despite the rotating-frame terms, and whether its effective mass can be told apart from the state's amplitude and frequency and from ξ, carrying Theorem 3.7 across amplitudes and levels. On the light side, row 29's thread 1 asks what would give a gauged slot field dynamics not written in. [Row 31's thread 1](/files/tools/files/openwave/row/31/files/threads.md), a 1/r potential well below R that binds another slot's wave, follows from the two.
+**Next test.** [Row 30's thread 1](/files/tools/files/openwave/row/30/files/threads.md): whether the long-wavelength spectrum about a ground-state family is of Klein-Gordon form despite the rotating-frame terms, and whether its effective mass can be told apart from the state's amplitude and frequency and from ξ, carrying Theorem 3.7 across amplitudes and levels. The question is tracked in [Issue #27](https://github.com/dmobius3/mode-identity-theory/issues/27). On the light side, row 29's thread 1 asks what would give a gauged slot field dynamics not written in. [Row 31's thread 1](/files/tools/files/openwave/row/31/files/threads.md), a 1/r potential well below R that binds another slot's wave, follows from the two.
 
 ---
 
@@ -86,7 +86,7 @@ Most rows wait on [row 4](/files/tools/files/openwave/row/04/), two links deep f
 - A minimizer at fixed N and fixed J outside the ball ([row 4's thread 1](/files/tools/files/openwave/row/04/files/threads.md)).
 - A particle at the level of the slot rather than a localized state (row 4's thread 3).
 
-**Next test.** Whether a minimizer exists at fixed N and J with |J| > (n/2)|N|, on R₇ |J| > 2|N|: Theorem A's compactness argument, unchecked, where Lemma 2's limit step holds for N and not for J. Since the free theory attains nothing there, a minimizer would come from the quartic (row 4's thread 1; the Electron read's thread 4).
+**Next test.** Whether a minimizer exists at fixed N and J with |J| > (n/2)|N|, on R₇ |J| > 2|N|: Theorem A's compactness argument, unchecked, where Lemma 2's limit step holds for N and not for J. Since the free theory attains nothing there, a minimizer would come from the quartic (row 4's thread 1; the Electron read's thread 4). The question is tracked in [Issue #26](https://github.com/dmobius3/mode-identity-theory/issues/26).
 
 ### Which sector is realized
 
@@ -128,7 +128,7 @@ Something acting between charges and slots: binding, decay, annihilation and a f
 - The topology of a gauge field, or of several slot fields together, neither of them classified (row 1's thread 5).
 - One field on the cover (direction 1), or a field acting on the quarks' slots, an SU(3) the face stabilizer would have to supply ([row 22's thread 1](/files/tools/files/openwave/row/22/files/threads.md)).
 
-**Next test.** [Row 13's thread 1](/files/tools/files/openwave/row/13/files/threads.md): a coupling motivated under the frozen action's discipline, with its own action frozen before a run, tested on whether a composite across slots comes out below the sum of its parts.
+**Next test.** [Row 13's thread 1](/files/tools/files/openwave/row/13/files/threads.md): a coupling motivated under the frozen action's discipline, with its own action frozen before a run, tested on whether a composite across slots comes out below the sum of its parts. The question is tracked in [Issue #30](https://github.com/dmobius3/mode-identity-theory/issues/30).
 
 ---
 
