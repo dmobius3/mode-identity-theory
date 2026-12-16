@@ -1,0 +1,44 @@
+step 1 held (1857.9 s): lam 49.999999999988226, seed {'Q': 1.2237762237762257, 'crit': 1.8217050654858454e-16, 'k': 4, 'r': 4, 'sigma_sv': array([1.3466065e-17, 1.3466065e-17, 0.0000000e+00, 0.0000000e+00])}, solved [{'eps': 0.25, 'eps_reached': 0.2499999245785176, 'lam': 48.24999992457852, 'accepted': True}, {'eps': 0.5, 'eps_reached': 0.49999988772872683, 'lam': 48.49999988772873, 'accepted': True}, {'eps': 1.0, 'eps_reached': 0.9999995577218002, 'lam': 48.9999995577218, 'accepted': True}, {'eps': 2.0, 'eps_reached': 1.9999999999882263, 'lam': 49.999999999988226, 'accepted': True}]
+control 1 at the point 1.025e-15; k 3, delta's scale np.float64(9.143604614722048e-05); held to fixed.json: h0 0.025123314318710174 (bit for bit), cbar 9.392055000776248 (bit for bit), wbar 63.68586483863821 (bit for bit), H0 81.14735520670675 (bit for bit); n0 6256
+setup 1873 s
+target [71, 72, 73] centre (0.019089920446157278+0j) | record groups at minus it: [((-0.019089920446156473+0j), 'real', [68, 69, 70])] | nearest three: [68, 69, 70]
+target eigenvector basis's singular values ['1.1775', '0.9999', '0.7834']
+mirror eigenvector basis's singular values ['1.2976', '0.9910', '0.5780']
+the replica of member.directions gives its directions bit for bit: True
+the replica of member.directions gives its directions bit for bit: True
+kind 0 set 0 against member.excitation: largest relative difference 7.1e-14
+kind 0 set 1 against member.excitation: largest relative difference 9.4e-15
+kind 0: 1000 sets, 1886 s
+kind 1 set 0 against member.excitation: largest relative difference 2.0e-14
+kind 1 set 1 against member.excitation: largest relative difference 2.2e-14
+kind 1: 1000 sets, 1897 s
+kind 2 set 0 against member.excitation: largest relative difference 1.3e-15
+kind 2 set 1 against member.excitation: largest relative difference 1.3e-15
+kind 2: 1000 sets, 1908 s
+kind 0 target excitation   s1 median 0.1717 | s3 1% 5.39e-04 5% 3.10e-03 10% 5.85e-03 median 3.23e-02 max 1.01e-01
+kind 0 target orthonormal  s1 median 0.1601 | s3 1% 5.00e-04 5% 3.12e-03 10% 5.80e-03 median 3.20e-02 max 1.08e-01
+kind 0 mirror excitation   s1 median 0.0101 | s3 1% 1.40e-05 5% 7.56e-05 10% 1.98e-04 median 1.16e-03 max 6.54e-03
+kind 0 mirror orthonormal  s1 median 0.0082 | s3 1% 1.11e-05 5% 7.53e-05 10% 1.93e-04 median 1.13e-03 max 5.44e-03
+kind 1 target excitation   s1 median 0.1270 | s3 1% 4.37e-04 5% 1.88e-03 10% 3.35e-03 median 1.89e-02 max 8.05e-02
+kind 1 target orthonormal  s1 median 0.1194 | s3 1% 4.52e-04 5% 1.92e-03 10% 3.30e-03 median 1.90e-02 max 8.45e-02
+kind 1 mirror excitation   s1 median 0.1532 | s3 1% 2.69e-04 5% 1.42e-03 10% 3.16e-03 median 1.98e-02 max 7.83e-02
+kind 1 mirror orthonormal  s1 median 0.1202 | s3 1% 2.75e-04 5% 1.40e-03 10% 3.09e-03 median 1.94e-02 max 8.75e-02
+kind 2 target excitation   s1 median 0.1041 | s3 1% 6.24e-02 5% 6.33e-02 10% 6.42e-02 median 6.80e-02 max 7.82e-02
+kind 2 target orthonormal  s1 median 0.0863 | s3 1% 7.25e-02 5% 7.30e-02 10% 7.34e-02 median 7.61e-02 max 9.03e-02
+kind 2 mirror excitation   s1 median 0.1404 | s3 1% 5.66e-02 5% 5.75e-02 10% 5.82e-02 median 6.19e-02 max 7.03e-02
+kind 2 mirror orthonormal  s1 median 0.0863 | s3 1% 7.25e-02 5% 7.30e-02 10% 7.34e-02 median 7.60e-02 max 9.05e-02
+kind 1 line 1.0e-03: a set clears it with both triples 0.937; all seven 0.634; at least five of seven 0.993
+kind 1 line 2.0e-03: a set clears it with both triples 0.880; all seven 0.409; at least five of seven 0.958
+kind 1 line 5.0e-03: a set clears it with both triples 0.737; all seven 0.118; at least five of seven 0.729
+kind 1 line 7.1e-03: a set clears it with both triples 0.650; all seven 0.049; at least five of seven 0.532
+kind 1 line 1.0e-02: a set clears it with both triples 0.526; all seven 0.011; at least five of seven 0.271
+kind 1 line 2.0e-02: a set clears it with both triples 0.231; all seven 0.000; at least five of seven 0.009
+kind 1 line 5.0e-02: a set clears it with both triples 0.002; all seven 0.000; at least five of seven 0.000
+kind 2 line 1.0e-03: a set clears it with both triples 1.000; all seven 1.000; at least five of seven 1.000
+kind 2 line 2.0e-03: a set clears it with both triples 1.000; all seven 1.000; at least five of seven 1.000
+kind 2 line 5.0e-03: a set clears it with both triples 1.000; all seven 1.000; at least five of seven 1.000
+kind 2 line 7.1e-03: a set clears it with both triples 1.000; all seven 1.000; at least five of seven 1.000
+kind 2 line 1.0e-02: a set clears it with both triples 1.000; all seven 1.000; at least five of seven 1.000
+kind 2 line 2.0e-02: a set clears it with both triples 1.000; all seven 1.000; at least five of seven 1.000
+kind 2 line 5.0e-02: a set clears it with both triples 1.000; all seven 1.000; at least five of seven 1.000
+done 1908 s

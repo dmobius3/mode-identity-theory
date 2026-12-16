@@ -1,0 +1,29 @@
+{
+ "source": "tools/dev_c3/rehearsal_n16",
+ "files": {
+  "set_fwd_1.json": {
+   "sha256": "313653996413135883f5985725ef78f50886da97c3f9867a15c2fee2eb778d0a",
+   "landed": true
+  }
+ },
+ "excluded": [],
+ "fits": {
+  "full": {
+   "record_rank": 192,
+   "rank": 192,
+   "six": true,
+   "largest_bg": 0.0,
+   "within": true,
+   "bit_for_bit": true
+  },
+  "floor": {
+   "record_rank": 192,
+   "rank": 192,
+   "six": true,
+   "largest_bg": 0.0,
+   "within": true,
+   "bit_for_bit": true
+  }
+ },
+ "passed": true
+}

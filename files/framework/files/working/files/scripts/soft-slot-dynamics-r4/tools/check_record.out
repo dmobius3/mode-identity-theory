@@ -1,17 +1,39 @@
 ok    item 1: SHA256SUMS line well formed: 3ef97c1a56c96120750b4c12204b89f5485b4ed07a4f2c91fa3fc0c5a35491a1  DESIGN_c3_v3.m
+ok    item 1: SHA256SUMS line well formed: 9e04dbc02257c9cc4270ee92c11a37f1c3aeb73bf9b1159293bbe5119df38320  DESIGN_mirror_
 ok    item 1: SHA256SUMS line well formed: 1d8e6c0f767dae1aef87e1e02ea5172d3bf1bb9c724fe32e188cb1b5d8a94b96  DESIGN_twoway_
 ok    item 1: SHA256SUMS line well formed: 8dfbb06ca932ace63bfeeaa7e47aa8d36a56c7442d401eaa5b700aa9b0d74698  DESIGN_v4.md
 ok    item 1: SHA256SUMS line well formed: 4de1f03ad70440ccbfdaa95d1a5c696d54a91c36aecabed53eb48cc13a241e82  IMPLEMENTATION
 ok    item 1: SHA256SUMS line well formed: e60bcb9c28249f1b58c36a6f43f6933fb164c5f5de85ef3fb0993a8ba5968e17  IMPLEMENTATION
+ok    item 1: SHA256SUMS line well formed: 197608eff884a4936d1ad48c9e465a20d1ef14dcb6703e712bc9972d0be0a67c  IMPLEMENTATION
 ok    item 1: SHA256SUMS line well formed: 616b4e4bb2fd9f042d14b86da6860d562071973ed46ed36d683f564ff6249dc2  IMPLEMENTATION
-ok    item 1: SHA256SUMS line well formed: d1f8f0f80cbcef867bc2aadb1a41eb484a5030f71560caca3cbb5bbfbc51f04f  RECORD.md
+ok    item 1: SHA256SUMS line well formed: e22b8db4eca301c11d1d5b5f64b97e1054062df270ce98ac4f73cbbf871fb1f3  RECORD.md
 ok    item 1: SHA256SUMS line well formed: bccca5224344f45c262c97beee4c2bc34cf9545408a40dbc6c3b5470b73533ee  RESULT.md
 ok    item 1: SHA256SUMS line well formed: ac6625c40522ce53a8a86d0b7d9df3d0a552c716a7d63904f445ff32dba5cf4e  RESULT_c3.md
+ok    item 1: SHA256SUMS line well formed: 79d1e5951de05f43a22faa5da1168caabe2e8d19ea73454f6e220c62656cf467  RESULT_mirror.
 ok    item 1: SHA256SUMS line well formed: cd53ad5a602a3bc4ce2353b3585f8c3942a747389623003dd2f2859b6b515ec8  RESULT_twoway.
 ok    item 1: SHA256SUMS line well formed: cbf69914c2a54036f54d2bfa7293233d67eb5a1402f414ddc829eb986d7941f1  c3_jacobian.py
 ok    item 1: SHA256SUMS line well formed: b27c687ef70d9306c003f01ad0dbb6e0447e84595cfbea369b5ab86d7c22acc6  c3_read.py
 ok    item 1: SHA256SUMS line well formed: 7a13082d8044946285bbafeef7331152f8927455a9ea938eb80fcc271b710492  check_design_v
 ok    item 1: SHA256SUMS line well formed: af5cb93abee4824888904107ae3305c4d92bac1a440f7508896e22795a2bd865  check_design_v
+ok    item 1: SHA256SUMS line well formed: 09927e428ebfa4ceec9668ab76e03d5a27b5de4603c26712ef6182f2f61f99b5  mirror_read.py
+ok    item 1: SHA256SUMS line well formed: f3cbde3cf2c91c2d2d1747bdd6286b253b5b323279d9381e8d0043e0b4f75fa1  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: 56bac0b1e16eeb60e8b7679253ed18be847b2eee692d5ba65920dccea38b980a  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: e3c6957d1030296beccb2f8027fc3c395a4a79cd4a6db75948a3874c052818f7  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: 3606f8ab422613781c32f89562a0fbaf8fe1c6ca43f039b6d1624ef0e9385b26  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: 48d96d56f50d124bb3bf936322bdbc351caf26f4094a6fa5affe8b37160d3d5e  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: 7a64d7b6933d73ef177337f875f17672b50ac37663bfc7aae4f4c6210283e96a  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: 7b4e80a98e3b690711b3474869f9a58c42ca3ab23b0fd03f5544e9addcd47f6e  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: 22357d19b91c10eed416df56d408502607ecbfd62384c591f1ac2b2adf496912  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: 72352e3312e3e21e7e84eff597a757b4b8d38e970f9246549bf0d8dca058de94  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: e07f415bb14f9894b779fd87df184dd93fcd8ba137e0b5b0175c49c35664d32e  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: b2872ea2f22c063608eecba38af53216833cbbc01d5dbf5a913478cf0c48e8a7  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: cc4d27dcddc61ad5e2742452359bb1c578fc0bad91c700808f6e9c4812383601  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: 7f3c1c459fcd2cd14ea4737d4529b26dddf52b893d706768bc45a1de4471c32e  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: d071c90664efb1d0d2cd50e9d1e2d32de37b04a27b801a2a94aee6f3ca1e399b  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: 2852fecce70026c564664c0bf8dcc07dc278ab437fb7cac335af4c5c8cb0106e  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: bad7843f53518676cb7abdfeca5e2c19827b32bf22dacd5bbf882da677b35ab0  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: 131245578a85ef3c4450e3bced22e9f1bb35311018ddc220f40a25886d5a29ae  out/mirror_202
+ok    item 1: SHA256SUMS line well formed: 1343ebfa136f24f69adb123f37a7e7fa452726d1b1ebfc490fb816edc51c2fe4  out/mirror_202
 ok    item 1: SHA256SUMS line well formed: 2a51b5811e0ed0a95bd3f262038367202221d54bd32494b921bb4cf0f99bf6b3  out/run_202612
 ok    item 1: SHA256SUMS line well formed: 8992ebd0703bab75df384bce819c80525a50b65edfc67515d763cc9e3027bef7  out/run_202612
 ok    item 1: SHA256SUMS line well formed: 4bae43b59f9fbdb76820fe51a6893c5f69a9e350d199e2e64b675a229b47ecab  out/run_202612
@@ -60,6 +82,16 @@ ok    item 1: SHA256SUMS line well formed: 03a9bc553dfd1456875bea95637bd0216aa1d
 ok    item 1: SHA256SUMS line well formed: 8b1c3f8e5a8b27efa02b5f4588a0c731af09b25f30e3ab0b83c0c59c7be89467  out/twoway_202
 ok    item 1: SHA256SUMS line well formed: 93f478011ce2bd6f4fc9158706b91759c660bdb0b26794dd67a1e7ef0e592365  out/twoway_202
 ok    item 1: SHA256SUMS line well formed: e8c1fe55565f7734dd268511228fa16766a74e6cb97f24980c5d13d53fae18ae  r4_halves.py
+ok    item 1: SHA256SUMS line well formed: c72f16392545fb13e5bcd4208b4a3d0cd9f46fedad2c05abf7d2b24b1124c1df  recon/calib_mi
+ok    item 1: SHA256SUMS line well formed: 2a3a170834f297acd1e185a32fd154cfb042754b68a01e216845a3df8d429a64  recon/calib_mi
+ok    item 1: SHA256SUMS line well formed: 4f0176b0dadf4802a4c3fdc9686b5b39bd44ff9ed0ecc8444eb67c6091c30572  recon/calib_mi
+ok    item 1: SHA256SUMS line well formed: 86aa7f69d87ae56296db8fbf7c82df7643d5f2b4f4f01f2ed4fcb0df9e18e0f3  recon/calib_mi
+ok    item 1: SHA256SUMS line well formed: 82bc140c27aa8a0d8f2e6d3ac320f3f0fca6bce7231ea8ca52b1867a805846d7  recon/calib_mi
+ok    item 1: SHA256SUMS line well formed: c4197eeb48e1d3de2e58d8ea2838211a4b2f4a4f11241154b907250d2e199c2f  recon/calib_pa
+ok    item 1: SHA256SUMS line well formed: fabebc7ad879165da91ae699b665392593b6580d0d732f7b9cf47fdcbc51fb94  recon/calib_pa
+ok    item 1: SHA256SUMS line well formed: 8c1d0c36d72ca51bf88e9d1a21c5d4b1135a57fc503a145e1ab4de6073967615  recon/calib_pa
+ok    item 1: SHA256SUMS line well formed: ffdd923b5fc572fca2ee50d493afbab562e34c9dc4b6e020ad2ea258436ada7c  recon/calib_pa
+ok    item 1: SHA256SUMS line well formed: b1e0c86bb406a93d6ecba45cfb325531ab90619a301bccb85088c477a2188762  recon/calib_pa
 ok    item 1: SHA256SUMS line well formed: 2f56a915bae46ade5a61d73d150025390daceb74c14dacf96252391d616abcfb  sources/driver
 ok    item 1: SHA256SUMS line well formed: 4e5461f4142fbd45cda1844d5d3b5de638df5a7b60a7561e14564d0f1b4752ee  sources/fits_1
 ok    item 1: SHA256SUMS line well formed: 8c35b864b56bba113a495da9fc16b6e865038171c043157602d41c18ae2f29d5  sources/fits_1
@@ -104,6 +136,7 @@ ok    item 1: SHA256SUMS line well formed: bd150f5a8518e19e4974dcbb87198730ba66a
 ok    item 1: SHA256SUMS line well formed: c75f098e3f1aecabe5e0c7bb921cfb00d6b9a6e537c2f5eb05c6c91a540dcbee  sources/test_r
 ok    item 1: SHA256SUMS line well formed: bd010efc40eae9ebb51c1229e751ba91df9e6c36f875f5eca20de2e9499177de  sources/tier1.
 ok    item 1: SHA256SUMS line well formed: 975ff084e1d12e16d47464251e0bfe840b900756f443c3ee5a24c5d6d2635015  sources/timear
+ok    item 1: SHA256SUMS line well formed: e6bdaee7d54d4fcf35756bbd0b43ee9b460e9d07d8272cf7befca4134a0cf1aa  sources_mirror
 ok    item 1: SHA256SUMS line well formed: 9e62a79f1c22a5225e282f34130bf2e6201b3f4e40296a34e48452ca50e5c6a9  sources_twoway
 ok    item 1: SHA256SUMS line well formed: 4fee629f31dc0e7c21afe4f280c700b46a9fe752cd1ba7e695253171abf8fc95  sources_twoway
 ok    item 1: SHA256SUMS line well formed: 0ff9b07e21f7a4f1a5c597c5772562b4a03997ad89177966bf377d1ecfe473c2  sources_twoway
@@ -115,7 +148,13 @@ ok    item 1: SHA256SUMS line well formed: eedf4acc7e40827d4987127687a4c56d1a940
 ok    item 1: SHA256SUMS line well formed: 883e20040978d481953cf44e1c3d6b15a99e95bfc789842a8d909ed7996c33c4  tools/check_c3
 ok    item 1: SHA256SUMS line well formed: c893aa335d694890a61ca9a2c5a4338cab6c9670d5194ccee2799edce05613c3  tools/check_c3
 ok    item 1: SHA256SUMS line well formed: 0181b48ccfe0ec98ddeb1f9688483f09262c2228c377e00cc2a2402059be3f6c  tools/check_de
-ok    item 1: SHA256SUMS line well formed: 60fc47feebe6f3c0b20581ec4995dfe40b9fbf5edf5fe7450e09e77622a0fd83  tools/check_re
+ok    item 1: SHA256SUMS line well formed: a8db7b91eb27197f27475cf98b2d58f2420423bbd45fc4cffaa07205948739b4  tools/check_mi
+ok    item 1: SHA256SUMS line well formed: b92808b2424cade7f85e5d3858ac9e598ba25c89260378d45cefadd93346455d  tools/check_mi
+ok    item 1: SHA256SUMS line well formed: a5d1b4b25f6a0ac1b0645f69b303a82c1c37299c524f58d8e6be7a0f6f2a4d89  tools/check_mi
+ok    item 1: SHA256SUMS line well formed: ac265291f43d80b7bd9fd14f68e26e413fedb7003fbed6790374e6614d7092dc  tools/check_mi
+ok    item 1: SHA256SUMS line well formed: 7724c4f85f136405f683ef13b8e52364644c4336fc3e1531a025e4d2e6edbbc9  tools/check_mi
+ok    item 1: SHA256SUMS line well formed: d733480dde19630a5efed0bf63086b13bc43ab52c52960b90e044ddfe20dc5e6  tools/check_mi
+ok    item 1: SHA256SUMS line well formed: de0d00c9e974d50610708aeccba02ab0ebceee4f61174dd669ac8b605bb94a88  tools/check_re
 ok    item 1: SHA256SUMS line well formed: 74bd8cbeeaf252accba35f3a3f0c1a713a24009c0779fe301cc2379e36ffcbc5  tools/check_re
 ok    item 1: SHA256SUMS line well formed: 3b9e4060a28203f37b420ba4224c3e90f08794be17c1d15ca4b637b1daf6d89e  tools/check_re
 ok    item 1: SHA256SUMS line well formed: 27cbeb5bc8359da12b2086fbe8de006506fac5134f51c4f9e657a0318271fdc4  tools/check_re
@@ -125,6 +164,8 @@ ok    item 1: SHA256SUMS line well formed: 9311a80c48af5641dbb7bce6a36400ffcc6c2
 ok    item 1: SHA256SUMS line well formed: c1e5ffabca5e2a8cf7c2d4ce96a2db115d357f6a8eab80fdd6a881448cb1bdc8  tools/code_ide
 ok    item 1: SHA256SUMS line well formed: f1e39e703f1cb0a308e002b1ebd01839a47c5b3f23ba5e7c7d8b99ca512251fe  tools/code_ide
 ok    item 1: SHA256SUMS line well formed: 74da77563550db861e043fe5dc64cc3ce5cb5dce0c0893b49776699a9c3e186f  tools/code_unc
+ok    item 1: SHA256SUMS line well formed: 16a1a52f00dc5ddbbedfe286b07ef85a7988c15fb5e5f993cfc44d2d0d81bcc2  tools/code_unc
+ok    item 1: SHA256SUMS line well formed: 0ada34ff615bbfc50f340beb367ebc4b2fd87f5a9a84c7bfed7ef7039398a7c7  tools/code_unc
 ok    item 1: SHA256SUMS line well formed: 9080a761c5cfe3239ce572f36ed63f64e46087e381c4e2dac9cb7a22b0378e1f  tools/dev_c3/j
 ok    item 1: SHA256SUMS line well formed: 51d9c9e257eb606b55f559d95957c99330381fb6360d3202f69ef67fef9656ff  tools/dev_c3/r
 ok    item 1: SHA256SUMS line well formed: c4d6f587b52a2fbe353a3eae454a4509ad930973456e2de148dc268ed6ac1c95  tools/dev_c3/r
@@ -146,6 +187,45 @@ ok    item 1: SHA256SUMS line well formed: bd5f2601388d9a0b552835f486c75c1193a36
 ok    item 1: SHA256SUMS line well formed: 3c1bc3707e62887426c3cbb7788debca3394969b4ab49eed43cd4572a8308d2c  tools/dev_c3/r
 ok    item 1: SHA256SUMS line well formed: 2093dc99c793f8b306a984552f37eb677e84407c0f2586432133aa4d9cd42cf6  tools/dev_c3/r
 ok    item 1: SHA256SUMS line well formed: c64a0e8bb34f61163180c26c65259e69c375f9ab883ba72baad88cc1f9876e84  tools/dev_c3/r
+ok    item 1: SHA256SUMS line well formed: aeadf01705a9a14135927f7345b1e65c3043bd0cbc072d10e765be03bba71278  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: ef2305adf8cef1852d4a8b94ce0f2de02203a53f540eef217819af70d89a2d51  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: ab48cea92c108a0332c68b2a6106b99d566444aaa993e0e6a9957369e9c0ff9d  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 49ec431193bb7a6bdd46c4144a5d2382728ae47e347e18f4c641b22cfccc9b09  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: a72160f7a0769c1a4133c301abf39e9d84602ade790041ce6c81a41914954779  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 476167258f2a4dcee0c4815adba4d3bf62e7084fac833dcf40df002218290e68  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: a23f43ea607cd20c6b9570bd408e66f1fb392ec841c179cebc81ef1e7b035480  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: cef0c70128eab6835835aaa61c07d7a9380f277e0bf390c8fb1b59dde153c517  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 1ae057e20dae5671420d545701da1f55b02f910f1623cda32bd2c60fc123cb00  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: a5eb5d5bc5470946e97ef1e140e068e525edc5f935f7b509ca99c39a74ca75a0  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 66d454ab9ced186ed7e23243c2841b3385afd385203bf02cf420a816d216e424  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 63fdb8c78b296dc1e4eb84a61322c933c098209b7a025c17d3d5c53eb5a7de5f  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 9abc470afe7fa312e524ecdd0ad6e99e81e0b0f286b25f355057b4d1e62319cb  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 57d9f65893f85fc4c1da0c3b9df72d6b6e16c1085392118a16eb7d15301194e9  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 73402f11484c9e2cb60aba145f5f84d58b4b38416711cc2571d5fcc24b793d77  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: d8d331f6609308baba77c8b10c19787bc1501c66a308c5781d262fb39dbe6bb5  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 88f189d00f0e431cc28e63bce880ce71cd3ee0212045e08b47b3bc21b2616802  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: eb286eba90f83ada4da94aaec4d0d285435eb87d5d0cbc7bad3ae9f0d55c86dd  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 83494c01b2d4e80457704149f9b9c9d012ea68ac830e88c44a30e8673700b1b2  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: c06637f7da41ae0049308fcd5cdc1c306f94095e8d789e24964d2a14e94faefc  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 97e9c3f1eb74bebf28c82b5c05dd698cf7bc955c1fe3a027d796788b265dbce2  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 5bb0da6f77ba107b7a5db3b4b5d957f6b1de80e53dd69f2dd40b2e2d1aa40069  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 3da847ecc6111723a0dc2a80c2d4d169a60570803e964cdcc39d05815c417eb1  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 5b825db7a48558467a7ed857fa1ae13e677d5e0adf7fe4c766aa7ccf1664fb6e  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 4ae56ebee0ce7cebc89bca882ea6ee1407d97300d80596683726cbecbe83dcd8  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: be88da1c744f8ca37385e553a3bfa980a9fb5e4a9ad01b35efe0c47a58551648  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: abea92ddf4ec18eaa3db5b19d34a5aff48c9a29c456d3aca391ab5a1b1c70b8e  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 36c07ec10ac58cc750f36be64865dc1682cae68ef11d35d0cdacde23eb30baf9  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: d8d331f6609308baba77c8b10c19787bc1501c66a308c5781d262fb39dbe6bb5  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: babef511a78868f54e7b62452c4e19b54c8d852c6d61de8d0dd8f1723b7497cc  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 51a5bc37471ab0104980964168f22216892a5cd72d5ad3493808ccfdbbc9c143  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: d33889eebcaa6f17c53827a6609f5743414d9aab4d7402aa39cada694d2d1657  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 4a618e12bcc836fc95822f7db3ec95a91a393721866004f4f8fb49e7d3343188  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 17457cf8454613f0d7ad23856e521529bad80e8e08e9de164379a67a0fa5f6a9  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: b2684b657bc6e624432175c513a68a492410ec795f31b2ea5613dceb9275ecc1  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: dd2ed86b8fec649cdd0fdde8f9e89cd3ccac7c758d9dd8c1e66ff4fba74e9310  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: a9dfc9b89a880b647307e56eeaa6fd1c635515be960f5f9b28fe5464ad82903c  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: 119626ca428b7d1693a0ed4d93633b8372aa7c22796490a4f30989318a5425d7  tools/dev_mirr
+ok    item 1: SHA256SUMS line well formed: d3f11238e8209e8546f4c6f78cd3de883ae6e567df8caf0cb309062a62442501  tools/dev_mirr
 ok    item 1: SHA256SUMS line well formed: 459a69f89939c9bc325bf03739c576a4140a009b6acd19eb0b1db4e35648bdd9  tools/dev_twow
 ok    item 1: SHA256SUMS line well formed: 16a6a996a8cc6aaf63b12a3d594e2845e3e313f8589c75451834fc333bede2e6  tools/dev_twow
 ok    item 1: SHA256SUMS line well formed: d1545fc20a66bcd544e8ff503a1bc9c8dbb40959293460e816a53fc0fe8b6c3b  tools/dev_twow
@@ -185,15 +265,18 @@ ok    item 1: SHA256SUMS line well formed: 6538368a4887564c47910f45b18bf71a02752
 ok    item 1: SHA256SUMS line well formed: e221cdd69f29ed9dde59584fe3ef4154cae6317d395cb81e17e436a3fe128f1c  tools/loader_c
 ok    item 1: SHA256SUMS line well formed: 2ebf3c8c8c98de165f419af93161683ff5834bed5782711db66bce26a2a3052e  tools/loader_c
 ok    item 1: SHA256SUMS line well formed: b6fdf8bf24d10ed3a771e370d51e4458de84bd763d9faefeaad7f0e7e2673021  tools/make_res
+ok    item 1: SHA256SUMS line well formed: abb54881c8ddcdffcff85f61e018d71cc79be51430937e635a538b06fa935b8e  tools/make_res
 ok    item 1: SHA256SUMS line well formed: 733c7caecb9267b021d72dbb01d4dc27544a029d8162b67423e29f916373178c  tools/make_res
 ok    item 1: SHA256SUMS line well formed: 9518a8288cfcfff8cdc8776c7b9e6d1dc0fd8b709418458504c41c19a13b0b9a  tools/r4_halve
+ok    item 1: SHA256SUMS line well formed: 612db345c8afce16b6091cc7734167431f7b4f7bd7d5955575802536c4fe501b  tools/run_mirr
+ok    item 1: SHA256SUMS line well formed: f5e510167f3b476b1e2dff0023842ebde67cf9dc68d9e8a295c134b47ead23e3  tools/run_mirr
 ok    item 1: SHA256SUMS line well formed: 6abd8c138edcfb5de8d479d8493cdf78849169822fbd6df7ab86f78eec5f4775  tools/run_twow
 ok    item 1: SHA256SUMS line well formed: 9712926d739261bd12b5a997ebae618b5a8b6d55355c8991592a020ef25b6030  tools/run_twow
 ok    item 1: SHA256SUMS line well formed: 5a49d0ee841bc06036dd4bc2c0a9b06c3058765631d10d134b510c7552d55f29  tools/time_ste
 ok    item 1: SHA256SUMS line well formed: 9bb4b926f8e9d983261d8542760364307c9e6ae35066346b9a9864c14202f6f4  tools/time_ste
 ok    item 1: SHA256SUMS line well formed: eaf386ffde6b8ee71f55d362ff3bb63c17f417ef0f3bd43c910eaeb41a6748df  twoway_read.py
 ok    item 1: SHA256SUMS lists every file but itself and the check's output, sorted, once each
-ok    item 1: every file at its SHA-256 (194 files; 0 differ)
+ok    item 1: every file at its SHA-256 (277 files; 0 differ)
 ok    item 1: out/run_20261214T184437Z/jacobian/before.npz is left out
 ok    item 1: its SHA-256 is logged in jacobian/run.out
 ok    item 1: every output out/run_20261214T184437Z's logs name by SHA-256 and keep is at it (15 logged, 14 kept, 0 differ)
@@ -208,6 +291,14 @@ ok    item 1: every output tools/dev_twoway/failpath_gate's logs name by SHA-256
 ok    item 1: the outputs tools/dev_twoway/failpath_gate's logs name and do not keep are exactly none
 ok    item 1: every output tools/dev_twoway/failpath_incomplete's logs name by SHA-256 and keep is at it (6 logged, 6 kept, 0 differ)
 ok    item 1: the outputs tools/dev_twoway/failpath_incomplete's logs name and do not keep are exactly none
+ok    item 1: every output out/mirror_20261216T030043Z's logs name by SHA-256 and keep is at it (1 logged, 1 kept, 0 differ)
+ok    item 1: the outputs out/mirror_20261216T030043Z's logs name and do not keep are exactly none
+ok    item 1: every output tools/dev_mirror/rehearsal_n16's logs name by SHA-256 and keep is at it (1 logged, 1 kept, 0 differ)
+ok    item 1: the outputs tools/dev_mirror/rehearsal_n16's logs name and do not keep are exactly none
+ok    item 1: every output tools/dev_mirror/failpath_gate's logs name by SHA-256 and keep is at it (1 logged, 1 kept, 0 differ)
+ok    item 1: the outputs tools/dev_mirror/failpath_gate's logs name and do not keep are exactly none
+ok    item 1: every output tools/dev_mirror/failpath_incomplete's logs name by SHA-256 and keep is at it (1 logged, 1 kept, 0 differ)
+ok    item 1: the outputs tools/dev_mirror/failpath_incomplete's logs name and do not keep are exactly none
 ok    item 2: out/run_20261214T152302Z/run.out opens with r4_halves.py, DESIGN_v4.md
 ok    item 2: out/run_20261214T152302Z/run.out: the checkout at its pin, clean, every file at its pin and blob
 ok    item 2: tools/r4_halves_dev.out opens with r4_halves.py, DESIGN_v4.md
@@ -321,6 +412,58 @@ ok    item 2: tools/dev_twoway/failpath_incomplete/assemble.out opens with twowa
 ok    item 2: tools/dev_twoway/failpath_incomplete/assemble.out: the checkout at 2eb8c823, clean, the pin's code folders, every file at its pin and blob, c3_read.py frozen and landed
 ok    item 2: tools/dev_twoway/dev.out opens with twoway_read.py, c3_read.py, DESIGN_twoway_v3.md
 ok    item 2: tools/dev_twoway/dev.out: the checkout at 2eb8c823, clean, the pin's code folders, every file at its pin and blob, c3_read.py frozen and landed
+ok    item 2: out/mirror_20261216T030043Z/start.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: out/mirror_20261216T030043Z/start.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: out/mirror_20261216T030043Z/job_1.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: out/mirror_20261216T030043Z/job_1.out ends done
+ok    item 2: out/mirror_20261216T030043Z/job_1.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: out/mirror_20261216T030043Z/job_2.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: out/mirror_20261216T030043Z/job_2.out ends done
+ok    item 2: out/mirror_20261216T030043Z/job_2.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: out/mirror_20261216T030043Z/job_3.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: out/mirror_20261216T030043Z/job_3.out ends done
+ok    item 2: out/mirror_20261216T030043Z/job_3.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: out/mirror_20261216T030043Z/job_4.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: out/mirror_20261216T030043Z/job_4.out ends done
+ok    item 2: out/mirror_20261216T030043Z/job_4.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: out/mirror_20261216T030043Z/assemble.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: out/mirror_20261216T030043Z/assemble.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/rehearsal_n16/start.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/rehearsal_n16/start.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_1.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_1.out ends done
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_1.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_2.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_2.out ends done
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_2.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_3.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_3.out ends done
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_3.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_4.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_4.out ends done
+ok    item 2: tools/dev_mirror/rehearsal_n16/job_4.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/rehearsal_n16/assemble.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/rehearsal_n16/assemble.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/failpath_gate/start.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/failpath_gate/start.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/failpath_gate/job_1.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/failpath_gate/job_1.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/failpath_gate/job_2.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/failpath_gate/job_2.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/failpath_gate/job_3.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/failpath_gate/job_3.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/failpath_gate/assemble.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/failpath_gate/assemble.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/failpath_incomplete/start.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/failpath_incomplete/start.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/failpath_incomplete/job_1.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/failpath_incomplete/job_1.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/failpath_incomplete/job_4.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/failpath_incomplete/job_4.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/failpath_incomplete/assemble.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/failpath_incomplete/assemble.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
+ok    item 2: tools/dev_mirror/dev.out opens with mirror_read.py, twoway_read.py, c3_read.py, DESIGN_mirror_v3.md
+ok    item 2: tools/dev_mirror/dev.out: the checkout at 887910e8, clean, the pin's code folders, every file at its pin and blob, c3_read.py and twoway_read.py frozen and landed
 ok    item 3: RECORD.md names r4_halves.py by its SHA-256
 ok    item 3: RECORD.md names DESIGN_v4.md by its SHA-256
 ok    item 3: RECORD.md names c3_read.py by its SHA-256
@@ -328,12 +471,16 @@ ok    item 3: RECORD.md names c3_jacobian.py by its SHA-256
 ok    item 3: RECORD.md names DESIGN_c3_v3.md by its SHA-256
 ok    item 3: RECORD.md names twoway_read.py by its SHA-256
 ok    item 3: RECORD.md names DESIGN_twoway_v3.md by its SHA-256
+ok    item 3: RECORD.md names mirror_read.py by its SHA-256
+ok    item 3: RECORD.md names DESIGN_mirror_v3.md by its SHA-256
 ok    item 3: RECORD.md names before.npz by its logged SHA-256
 ok    item 3: RECORD.md links the checkout's commit in full, as the logs name it
 ok    item 3: the synthetic run's times, from its log
 ok    item 3: the C3 read's times, from its logs
 ok    item 3: the two-way read's times, from its logs
 ok    item 3: RECORD.md links the two-way read's checkout in full, as its logs name it
+ok    item 3: the mirror read's times, from its logs
+ok    item 3: RECORD.md links the mirror read's checkout in full, as its logs name it
 ok    item 3: RECORD.md quotes check_design_v4.out's tally as logged (96 checks)
 ok    item 3: RECORD.md quotes check_design_v4_arms.out's tally as logged (29 of 29 arms red)
 ok    item 3: RECORD.md quotes tools/check_result.out's tally as logged (34 checks)
@@ -344,6 +491,10 @@ ok    item 3: RECORD.md quotes tools/check_c3_result.out's tally as logged (97 c
 ok    item 3: RECORD.md quotes tools/check_c3_result_arms.out's tally as logged (13 of 13 arms red)
 ok    item 3: RECORD.md quotes tools/check_twoway_result.out's tally as logged (17 checks)
 ok    item 3: RECORD.md quotes tools/check_twoway_result_arms.out's tally as logged (14 of 14 arms red)
+ok    item 3: RECORD.md quotes tools/check_mirror_impl.out's tally as logged (35 checks)
+ok    item 3: RECORD.md quotes tools/check_mirror_impl_arms.out's tally as logged (34 of 34 arms red)
+ok    item 3: RECORD.md quotes tools/check_mirror_result.out's tally as logged (20 checks)
+ok    item 3: RECORD.md quotes tools/check_mirror_result_arms.out's tally as logged (18 of 18 arms red)
 ok    item 3: RECORD.md: "H is not supported: the drift does not make the pattern at t", as RESULT.md has it
 ok    item 3: RECORD.md: "P1 and P5 hold; P2, P3 and P4 fail.", as RESULT.md has it
 ok    item 3: RECORD.md: "No reading, reported as it falls.", as RESULT_c3.md has it
@@ -359,6 +510,12 @@ ok    item 3: RECORD.md: "in sets 2 and 4 its six are not formed", as RESULT_two
 ok    item 3: RECORD.md: "its fitted fraction at `t = 0` below the gate of 10⁻³", as RESULT_twoway.md has it
 ok    item 3: RECORD.md: "Read alone, the forward read admits in sets 3 and 7.", as RESULT_twoway.md has it
 ok    item 3: RECORD.md: "the two-way read 5 h 18 min", as RESULT_twoway.md has it
+ok    item 3: RECORD.md: "**The mirror read holds.**", as RESULT_mirror.md has it
+ok    item 3: RECORD.md: "In each of the eight sets both triples cleared the line", as RESULT_mirror.md has it
+ok    item 3: RECORD.md: "It passes in sets 0, 1, 2, 4, 5 and 6, where the forward rea", as RESULT_mirror.md has it
+ok    item 3: RECORD.md: "and in sets 3 and 7, where it admitted", as RESULT_mirror.md has it
+ok    item 3: RECORD.md: "weak excitation of the forward-decaying triple as a contribu", as DESIGN_mirror_v3.md has it
+ok    item 3: RECORD.md: "the mirror read 3 h 29 min", as RESULT_mirror.md has it
 ok    item 3: RECORD.md names the rehearsal's outputs not kept
 ok    item 4: tools/check_design.py . v4 exits 0
 ok    item 4: tools/check_design.py . v4 rerun: every line but the sources' as check_design_v4.out logs them, in order
@@ -383,18 +540,31 @@ ok    item 4: tools/check_twoway_result.py . exits 0
 ok    item 4: tools/check_twoway_result.py . rerun equals tools/check_twoway_result.out byte for byte
 ok    item 4: tools/check_twoway_result.py . --arms exits 0
 ok    item 4: tools/check_twoway_result.py . --arms rerun equals tools/check_twoway_result_arms.out byte for byte
+ok    item 4: tools/check_mirror_impl.py . exits 0
+ok    item 4: tools/check_mirror_impl.py . rerun equals tools/check_mirror_impl.out byte for byte
+ok    item 4: tools/check_mirror_impl.py . --arms exits 0
+ok    item 4: tools/check_mirror_impl.py . --arms rerun equals tools/check_mirror_impl_arms.out byte for byte
+ok    item 4: tools/check_mirror_result.py . exits 0
+ok    item 4: tools/check_mirror_result.py . rerun equals tools/check_mirror_result.out byte for byte
+ok    item 4: tools/check_mirror_result.py . --arms exits 0
+ok    item 4: tools/check_mirror_result.py . --arms rerun equals tools/check_mirror_result_arms.out byte for byte
 ok    item 4: make_result_c3.py rewrites RESULT_c3.md byte for byte
 ok    item 4: make_result_twoway.py rewrites RESULT_twoway.md byte for byte
+ok    item 4: make_result_mirror.py rewrites RESULT_mirror.md byte for byte
 ok    item 5: RECORD.md link RESULT.md resolves
 ok    item 5: RECORD.md link RESULT_c3.md resolves
 ok    item 5: RECORD.md link RESULT_twoway.md resolves
+ok    item 5: RECORD.md link RESULT_mirror.md resolves
 ok    item 5: RECORD.md link out/run_20261214T152302Z/ resolves
 ok    item 5: RECORD.md link out/run_20261214T184437Z/ resolves
 ok    item 5: RECORD.md link out/twoway_20261215T161409Z/ resolves
+ok    item 5: RECORD.md link out/mirror_20261216T030043Z/ resolves
+ok    item 5: RECORD.md link recon/ resolves
 ok    item 5: RECORD.md link out/ resolves
 ok    item 5: RECORD.md link sources/ resolves
 ok    item 5: RECORD.md link sources_twoway/ resolves
+ok    item 5: RECORD.md link sources_mirror/ resolves
 ok    item 5: RECORD.md link tools/ resolves
 ok    item 6: RECORD.md has no em or en dash
 ok    item 6: RECORD.md is one line per paragraph
-399 checks in 6 items: ALL PASS
+569 checks in 6 items: ALL PASS

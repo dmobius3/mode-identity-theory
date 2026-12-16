@@ -1,0 +1,13 @@
+== gate
+folder /var/folders/hl/yxygp24d6s1djnzfc3qcygs40000gn/T/mirror-rehearsal-3jirgq6o
+assembly while job 1 runs: refused: job 1, 2 still running, with no ending line in its log (exit 2); assemble.out made: no
+job 1 killed (SIGKILL), exit 137
+job 2 ended by itself, exit 1
+job 3, started after the kill, ended by itself, exit 1
+assembly after, exit 0
+== incomplete
+folder /var/folders/hl/yxygp24d6s1djnzfc3qcygs40000gn/T/mirror-rehearsal-ye_1poiv
+job 4 killed (SIGKILL) during set 7, exit 137
+assembly while job 1 runs: refused: job 1 still running, with no ending line in its log (exit 2); assemble.out made: no
+job 1 ended by itself, exit 0
+assembly after, exit 0

@@ -1,0 +1,10 @@
+run folder /Users/blake/Desktop/MIT/Stress Tensor/m8_carry_home/dynamics/paper3_r4/out/mirror_20261216T030043Z
+jobs 1 to 4: pids 81228 81229 81230 81231
+job 1: end 2026-12-16T06:29:39Z: done
+job 2: end 2026-12-16T05:40:47Z: done
+job 3: end 2026-12-16T05:43:27Z: done
+job 4: end 2026-12-16T05:41:31Z: done
+assembly exit 0
+sha256 7b4e80a98e3b690711b3474869f9a58c42ca3ab23b0fd03f5544e9addcd47f6e reading.json
+judged [0, 1, 2, 3, 4, 5, 6, 7]; passing [0, 1, 2, 3, 4, 5, 6, 7]; failing []; counts {'judged': 8, 'passes': 8, 'admits': 8, 'agrees': 8, 'pattern': {'full': 2, 'floor': 1}, 'pattern_either': 3}; pairs {'passes_where_refused': [0, 1, 2, 4, 5, 6], 'fails_where_admitted': []}; the record's paired set {'judged': True, 'passes': True}; not judged {}
+READING: The mirror read holds: the read passes in each of 8 judged sets

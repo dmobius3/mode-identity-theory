@@ -1,0 +1,36 @@
+PASS  1  no em or en dash in the note or the script
+PASS  1  the note's status
+PASS  2  every log opens with the script's, twoway_read.py's, c3_read.py's and the design's SHA-256, and a clean checkout at the pin's trees
+PASS  2  twoway_read.py and c3_read.py at the landed record's SHA-256s, and the C3 read's and the two-way read's rehearsal files at theirs
+PASS  2  every rehearsal output at the SHA-256 its job logged, and nothing else in the folder
+PASS  3  the seed, the sets, the jobs, the line, the give-back, the line of five and the readings' names
+PASS  3  the paired draw as § 3 fixes it: the seed through guard.require_seed, the Haar frame, x and B_d
+PASS  3  the steps after x are member.directions' lines 132 to 137, and the state twoway_read.fresh's lines 178 to 182 and its n0
+PASS  3  the line inclusive on member.excitation's values, both triples; the forward-decaying triple as § 3 finds it
+PASS  3  the pass: both fits' admissions and the two-way read's centre test, unchanged
+PASS  3  the readings in their order: the reproduction, a stop at any number, a complete run, a hold at five
+PASS  3  the reproduction opens the fits; the gate closes once job 1 has ended without it; the assembly refused while a job runs
+PASS  3  the freeze, and the launcher the two-way read's renamed
+PASS  4  the development run passes
+PASS  4  the planted terms, the pairs and the counts
+PASS  4  variant C's draw, the seeds, and the record's N = 16 directions given back
+PASS  4  the triples where § 3 places them, and the eight paired draws at N = 32, each n0 its h0's
+PASS  4  at N = 32: the stored directions given back, the two-way read's sets redrawn and held, the stored values as § 1's table, the reads beside as the record's results
+PASS  5  each set's stored directions from its source, at its SHA-256, the paired ones from this design's seed, set by set, and the steps giving the stored ones back
+PASS  5  each frame orthogonal, and each paired direction of unit norm
+PASS  5  each set's smallest values and its line as its values give them, and n0 its h0's at the stored duration
+PASS  6  the C3 read's rehearsal file at its logged SHA-256
+PASS  6  the reproduction recomputed: every pair within 10⁻² b_g, the spectra bit for bit, no exclusion, passed
+PASS  7  each fit's gated eigenvalues are Fit.admitted's, from its spectrum and fractions
+PASS  7  every admission recomputed by readcore's rules
+PASS  7  every centre and (R1)'s two tests recomputed, from the N = 16 score's error and h0
+PASS  7  the reads beside, recomputed from the two-way read's and the C3 read's rehearsal files
+PASS  8  the reading recomputed from the sets and the reproduction
+PASS  8  the counts, the pairs and the record's set recomputed
+PASS  8  the rehearsal logs end as they should
+PASS  9  job 1 killed: the logs and outputs held, job 1 with no ending line, job 2 stopped at the gate after its run, fitting nothing, job 3, started after, running nothing
+PASS  9  job 1 killed: no reading, the reproduction not made, job 1 reported gone
+PASS  9  job 4 killed during set 7: the logs and outputs held, the reproduction passed, set 7 drawn and not written
+PASS  9  job 4 killed: no reading, the run incomplete, job 4 reported gone
+PASS  9  the early assembly refused in both, nothing written; the kills and the ends as the script records them
+--- 35 checks, 0 failed; ALL PASS

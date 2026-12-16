@@ -1,0 +1,55 @@
+step 1 held (11.6 s): lam 49.99999999999594, seed {'Q': 1.2237762237762266, 'crit': 2.048844727541276e-16, 'k': 4, 'r': 4, 'sigma_sv': array([1.3466065e-17, 1.3466065e-17, 0.0000000e+00, 0.0000000e+00])}, solved [{'eps': 0.25, 'eps_reached': 0.24999995678244602, 'lam': 48.249999956782446, 'accepted': True}, {'eps': 0.5, 'eps_reached': 0.49999993544442134, 'lam': 48.49999993544442, 'accepted': True}, {'eps': 1.0, 'eps_reached': 0.999999743942972, 'lam': 48.99999974394297, 'accepted': True}, {'eps': 2.0, 'eps_reached': 1.9999999999959428, 'lam': 49.99999999999594, 'accepted': True}]
+control 1 at the point 3.429e-16; k 3, delta's scale np.float64(9.14023325885509e-05); held to fixed.json: h0 0.05814318277984338 (bit for bit), cbar 9.38510741679243 (bit for bit), wbar 27.518273398591372 (bit for bit), H0 81.08732808108657 (bit for bit); n0 2690
+setup 12 s
+target [122, 123, 124] | mirror [125, 126, 127]
+target eigenvector basis's singular values ['1.0374', '0.9963', '0.9649']
+mirror eigenvector basis's singular values ['1.3623', '0.9523', '0.4870']
+set record: the steps give the stored direction back within 1.2e-16; the charge removal moves at most 2.6e-14 | old: growing ['0.169', '0.098', '0.0292'], decaying ['0.019', '0.0141', '0.00706']
+   paired target: s1 median 0.1299 | s3 min 2.07e-02 median 2.23e-02 max 2.44e-02 | orthonormal s3 min 2.01e-02 median 2.16e-02
+   paired mirror: s1 median 0.1884 | s3 min 6.00e-02 median 6.53e-02 max 7.25e-02 | orthonormal s3 min 7.31e-02 median 8.03e-02
+   line 5e-03: both triples clear it in 1.000 of the frames
+   line 1e-02: both triples clear it in 1.000 of the frames
+   line 2e-02: both triples clear it in 1.000 of the frames
+set 1: the steps give the stored direction back within 1.2e-16; the charge removal moves at most 2.5e-14 | old: growing ['0.183', '0.0941', '0.00567'], decaying ['0.0317', '0.0185', '0.00795']
+   paired target: s1 median 0.1410 | s3 min 3.94e-03 median 4.36e-03 max 4.90e-03 | orthonormal s3 min 4.05e-03 median 4.49e-03
+   paired mirror: s1 median 0.1893 | s3 min 5.55e-02 median 6.60e-02 max 7.54e-02 | orthonormal s3 min 7.06e-02 median 8.07e-02
+   line 5e-03: both triples clear it in 0.000 of the frames
+   line 1e-02: both triples clear it in 0.000 of the frames
+   line 2e-02: both triples clear it in 0.000 of the frames
+set 2: the steps give the stored direction back within 1.2e-16; the charge removal moves at most 2.7e-14 | old: growing ['0.163', '0.109', '0.0317'], decaying ['0.0338', '0.0202', '0.00307']
+   paired target: s1 median 0.1268 | s3 min 2.25e-02 median 2.45e-02 max 2.75e-02 | orthonormal s3 min 2.29e-02 median 2.49e-02
+   paired mirror: s1 median 0.1871 | s3 min 4.99e-02 median 6.52e-02 max 8.13e-02 | orthonormal s3 min 6.68e-02 median 7.77e-02
+   line 5e-03: both triples clear it in 1.000 of the frames
+   line 1e-02: both triples clear it in 1.000 of the frames
+   line 2e-02: both triples clear it in 1.000 of the frames
+set 3: the steps give the stored direction back within 2.0e-16; the charge removal moves at most 2.5e-14 | old: growing ['0.164', '0.119', '0.0264'], decaying ['0.0284', '0.00566', '0.00231']
+   paired target: s1 median 0.1254 | s3 min 1.89e-02 median 2.02e-02 max 2.17e-02 | orthonormal s3 min 1.96e-02 median 2.09e-02
+   paired mirror: s1 median 0.1876 | s3 min 5.23e-02 median 6.47e-02 max 8.12e-02 | orthonormal s3 min 7.01e-02 median 7.99e-02
+   line 5e-03: both triples clear it in 1.000 of the frames
+   line 1e-02: both triples clear it in 1.000 of the frames
+   line 2e-02: both triples clear it in 0.610 of the frames
+set 4: the steps give the stored direction back within 1.2e-16; the charge removal moves at most 2.6e-14 | old: growing ['0.16', '0.0915', '0.0797'], decaying ['0.0387', '0.0143', '0.00198']
+   paired target: s1 median 0.1229 | s3 min 5.54e-02 median 6.06e-02 max 6.85e-02 | orthonormal s3 min 5.45e-02 median 5.99e-02
+   paired mirror: s1 median 0.1897 | s3 min 5.89e-02 median 6.55e-02 max 7.41e-02 | orthonormal s3 min 7.05e-02 median 8.13e-02
+   line 5e-03: both triples clear it in 1.000 of the frames
+   line 1e-02: both triples clear it in 1.000 of the frames
+   line 2e-02: both triples clear it in 1.000 of the frames
+set 5: the steps give the stored direction back within 1.1e-16; the charge removal moves at most 2.5e-14 | old: growing ['0.165', '0.131', '0.00357'], decaying ['0.0579', '0.0145', '0.00364']
+   paired target: s1 median 0.1261 | s3 min 2.56e-03 median 2.73e-03 max 2.91e-03 | orthonormal s3 min 2.64e-03 median 2.80e-03
+   paired mirror: s1 median 0.1887 | s3 min 5.18e-02 median 6.53e-02 max 7.96e-02 | orthonormal s3 min 6.40e-02 median 7.58e-02
+   line 5e-03: both triples clear it in 0.000 of the frames
+   line 1e-02: both triples clear it in 0.000 of the frames
+   line 2e-02: both triples clear it in 0.000 of the frames
+set 6: the steps give the stored direction back within 1.1e-16; the charge removal moves at most 2.6e-14 | old: growing ['0.168', '0.112', '0.00182'], decaying ['0.0534', '0.0146', '0.00779']
+   paired target: s1 median 0.1295 | s3 min 1.28e-03 median 1.39e-03 max 1.54e-03 | orthonormal s3 min 1.29e-03 median 1.41e-03
+   paired mirror: s1 median 0.1940 | s3 min 5.22e-02 median 6.57e-02 max 7.85e-02 | orthonormal s3 min 6.39e-02 median 7.80e-02
+   line 5e-03: both triples clear it in 0.000 of the frames
+   line 1e-02: both triples clear it in 0.000 of the frames
+   line 2e-02: both triples clear it in 0.000 of the frames
+set 7: the steps give the stored direction back within 2.0e-16; the charge removal moves at most 2.6e-14 | old: growing ['0.163', '0.122', '0.0422'], decaying ['0.0456', '0.00996', '0.0045']
+   paired target: s1 median 0.1248 | s3 min 3.04e-02 median 3.23e-02 max 3.47e-02 | orthonormal s3 min 3.02e-02 median 3.21e-02
+   paired mirror: s1 median 0.1891 | s3 min 5.60e-02 median 6.74e-02 max 7.56e-02 | orthonormal s3 min 6.98e-02 median 7.98e-02
+   line 5e-03: both triples clear it in 1.000 of the frames
+   line 1e-02: both triples clear it in 1.000 of the frames
+   line 2e-02: both triples clear it in 1.000 of the frames
+done 13 s (the draws 1 s)

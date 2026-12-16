@@ -1,12 +1,13 @@
 """The record's own check: run from the record's folder, standard library only.
 
-Items: 1 the files against SHA256SUMS; every output the C3 read's, the two-way read's and their rehearsals' logs name by
-SHA-256, kept at it, and the ones not kept exactly those the record names; 2 every run, rehearsal and development log opens
-with the SHA-256 of the scripts and design here, and the checkout at its pin, clean, every file at its pin and blob, or for
-the two-way read, the checkout with the pin's code folders, clean, and c3_read.py frozen and landed; 3 RECORD.md: every hash,
-time, tally and figure it quotes, against the files; 4 every check here rerun on a copy of the folder, with its arms, exiting 0
-and equal to its logged output byte for byte (the v4 design check's log by the superset rule below), and RESULT_c3.md and
-RESULT_twoway.md rewritten byte for byte; 5 RECORD.md's links; 6 RECORD.md's prose.
+Items: 1 the files against SHA256SUMS; every output the C3 read's, the two-way read's, the mirror read's and their
+rehearsals' logs name by SHA-256, kept at it, and the ones not kept exactly those the record names; 2 every run, rehearsal and
+development log opens with the SHA-256 of the scripts and design here, and the checkout at its pin, clean, every file at its
+pin and blob, or for the two-way read, the checkout with the pin's code folders, clean, and c3_read.py frozen and landed, and
+for the mirror read, twoway_read.py too; 3 RECORD.md: every hash, time, tally and figure it quotes, against the files; 4 every
+check here rerun on a copy of the folder, with its arms, exiting 0 and equal to its logged output byte for byte (the v4 design
+check's log by the superset rule below), and RESULT_c3.md, RESULT_twoway.md and RESULT_mirror.md rewritten byte for byte;
+5 RECORD.md's links; 6 RECORD.md's prose.
 Usage: python3 -I -B tools/check_record.py <folder> [--arms]
 Its outputs, tools/check_record.out and tools/check_record_arms.out, are left out of SHA256SUMS with SHA256SUMS itself.
 """
@@ -24,9 +25,13 @@ TWDEV = 'tools/dev_twoway'
 TW_LOGS = ['start.out', 'job_1.out', 'job_2.out', 'job_3.out', 'job_4.out', 'assemble.out']
 TW_ROOTS = [TW, TWDEV + '/rehearsal_n16', TWDEV + '/failpath_gate', TWDEV + '/failpath_incomplete']
 TW_NAMED = ['twoway_read.py', 'c3_read.py', 'DESIGN_twoway_v3.md']
+MR = 'out/mirror_20261216T030043Z'
+MRDEV = 'tools/dev_mirror'
+MR_ROOTS = [MR, MRDEV + '/rehearsal_n16', MRDEV + '/failpath_gate', MRDEV + '/failpath_incomplete']
+MR_NAMED = ['mirror_read.py', 'twoway_read.py', 'c3_read.py', 'DESIGN_mirror_v3.md']
 NOT_KEPT = {C3: [C3 + '/jacobian/before.npz'],
             REH: [REH + '/jacobian/before.json', REH + '/jacobian/before.npz', REH + '/jacobian/spectra.json'],
-            **{r: [] for r in TW_ROOTS}}
+            **{r: [] for r in TW_ROOTS + MR_ROOTS}}
 LOGS = {  # log: (its first line's marker, the files whose SHA-256 it must carry)
     SYN + '/run.out': ('run;', ['r4_halves.py', 'DESIGN_v4.md']),
     'tools/r4_halves_dev.out': ('dev;', ['r4_halves.py', 'DESIGN_v4.md']),
@@ -45,11 +50,18 @@ LOGS = {  # log: (its first line's marker, the files whose SHA-256 it must carry
     **{r + '/' + f: ('two-way read, %s, REHEARSAL at N = 16, start' % f[:-4].replace('_', ' '), TW_NAMED)
        for r in TW_ROOTS[1:] for f in TW_LOGS},
     TWDEV + '/dev.out': ('two-way read, dev, start', TW_NAMED),
+    **{MR + '/' + f: ('mirror read, %s, start' % f[:-4].replace('_', ' '), MR_NAMED) for f in TW_LOGS},
+    **{r + '/' + f: ('mirror read, %s, REHEARSAL at N = 16, start' % f[:-4].replace('_', ' '), MR_NAMED)
+       for r in MR_ROOTS[1:] for f in TW_LOGS},
+    MRDEV + '/dev.out': ('mirror read, dev, start', MR_NAMED),
 }
-LOGS = {k: v for k, v in LOGS.items() if not any(k.startswith(r + '/') for r in TW_ROOTS[2:])
-        or k.split('/')[-1] in {TW_ROOTS[2]: ['start.out', 'job_1.out', 'job_2.out', 'assemble.out'],
-                                TW_ROOTS[3]: ['start.out', 'job_1.out', 'job_4.out', 'assemble.out']}[k.rsplit('/', 1)[0]]}
+FAIL_LOGS = {TW_ROOTS[2]: ['start.out', 'job_1.out', 'job_2.out', 'assemble.out'],
+             TW_ROOTS[3]: ['start.out', 'job_1.out', 'job_4.out', 'assemble.out'],
+             MR_ROOTS[2]: ['start.out', 'job_1.out', 'job_2.out', 'job_3.out', 'assemble.out'],
+             MR_ROOTS[3]: ['start.out', 'job_1.out', 'job_4.out', 'assemble.out']}
+LOGS = {k: v for k, v in LOGS.items() if k.rsplit('/', 1)[0] not in FAIL_LOGS or k.split('/')[-1] in FAIL_LOGS[k.rsplit('/', 1)[0]]}
 TW_DONE = [TW + '/job_%d.out' % j for j in range(1, 5)] + [TW_ROOTS[1] + '/job_%d.out' % j for j in range(1, 5)]
+MR_DONE = [MR + '/job_%d.out' % j for j in range(1, 5)] + [MR_ROOTS[1] + '/job_%d.out' % j for j in range(1, 5)]
 RERUNS = [  # (logged output, command after python3 -I -B)
     ('check_design_v4.out', ['tools/check_design.py', '.', 'v4']),
     ('check_design_v4_arms.out', ['tools/check_design.py', '.', 'v4', '--arms']),
@@ -61,12 +73,18 @@ RERUNS = [  # (logged output, command after python3 -I -B)
     ('tools/check_c3_result_arms.out', ['tools/check_c3_result.py', '.', '--arms']),
     ('tools/check_twoway_result.out', ['tools/check_twoway_result.py', '.']),
     ('tools/check_twoway_result_arms.out', ['tools/check_twoway_result.py', '.', '--arms']),
+    ('tools/check_mirror_impl.out', ['tools/check_mirror_impl.py', '.']),
+    ('tools/check_mirror_impl_arms.out', ['tools/check_mirror_impl.py', '.', '--arms']),
+    ('tools/check_mirror_result.out', ['tools/check_mirror_result.py', '.']),
+    ('tools/check_mirror_result_arms.out', ['tools/check_mirror_result.py', '.', '--arms']),
 ]
-REWRITES = [('tools/make_result_c3.py', 'RESULT_c3.md'), ('tools/make_result_twoway.py', 'RESULT_twoway.md')]
+REWRITES = [('tools/make_result_c3.py', 'RESULT_c3.md'), ('tools/make_result_twoway.py', 'RESULT_twoway.md'),
+            ('tools/make_result_mirror.py', 'RESULT_mirror.md')]
 HASHED = {  # RECORD.md's short hashes: the file each one names
     'r4_halves.py': 'r4_halves.py', 'DESIGN_v4.md': 'DESIGN_v4.md', 'c3_read.py': 'c3_read.py',
     'c3_jacobian.py': 'c3_jacobian.py', 'DESIGN_c3_v3.md': 'DESIGN_c3_v3.md',
     'twoway_read.py': 'twoway_read.py', 'DESIGN_twoway_v3.md': 'DESIGN_twoway_v3.md',
+    'mirror_read.py': 'mirror_read.py', 'DESIGN_mirror_v3.md': 'DESIGN_mirror_v3.md',
 }
 SUPERSET = {  # logged before sources/ gained the C3 read's files: rerun, it adds one line per source added since
     'check_design_v4.out': re.compile(r'^PASS  2  source (\S+) matches its pin$'),
@@ -94,6 +112,18 @@ QUOTES = [  # (what RECORD.md says, the note it comes from, what the note says)
      '| 4 | forward | first nine tenths | 20.0 | 7.3 × 10⁻⁴ |']),
     ('Read alone, the forward read admits in sets 3 and 7.', 'RESULT_twoway.md', ['| The forward read admits | 2 of 7: sets 3 and 7 |']),
     ('the two-way read 5 h 18 min', 'RESULT_twoway.md', ['5 h 18 min in all']),
+    ('**The mirror read holds.**', 'RESULT_mirror.md', ['## The registered outcome\n\n**The mirror read holds.**']),
+    ('In each of the eight sets both triples cleared the line', 'RESULT_mirror.md',
+     ['In each of the eight sets both triples cleared the line', '| Sets judged | 8 of 8 |',
+      '| The read passes: both fits admit, and the centre agrees | 8 of 8 |']),
+    ('It passes in sets 0, 1, 2, 4, 5 and 6, where the forward read along M8.20.1\'s draw was refused', 'RESULT_mirror.md',
+     ["| Passes where the forward read along M8.20.1's draw was refused | 6: sets 0, 1, 2, 4, 5 and 6 |"]),
+    ('and in sets 3 and 7, where it admitted', 'RESULT_mirror.md', ['| Fails where that read admitted | none of 2: sets 3 and 7 |']),
+    ('weak excitation of the forward-decaying triple as a contributor to the refusals the paired draw resolves, INFERRED, and '
+     'not separated from the normalization\'s scaling', 'DESIGN_mirror_v3.md',
+     ["weak excitation of the forward-decaying triple as a contributor to the refusals the paired draw resolves: INFERRED from this "
+      "read, set by set beside the forward read along M8.20.1's draw, and not separated from the normalization's scaling (§ 5)"]),
+    ('the mirror read 3 h 29 min', 'RESULT_mirror.md', ['3 h 29 min in all']),
 ]
 NOT_KEPT_SAID = ("The rehearsal's `jacobian/before.json`, `before.npz` and `spectra.json` are not here; "
                  "`tools/dev_c3/rehearsal_n16/jacobian/run.out` names them by their SHA-256s.")
@@ -167,12 +197,23 @@ def checks(F):
         lines = fl.get(log, b'').decode().splitlines() or ['', '']
         first, second = lines[0], lines[1] if len(lines) > 1 else ''
         add(2, '%s opens with %s' % (log, ', '.join(named)), mark in first and all(sha(fl.get(n, b'')) in first for n in named))
-        if log.startswith(TWDEV + '/failpath_'):
+        if log.startswith(TWDEV + '/failpath_') or log.startswith(MRDEV + '/failpath_'):
             pass
-        elif log in TW_DONE:
+        elif log in TW_DONE + MR_DONE:
             add(2, '%s ends done' % log, re.fullmatch(r'end \S+Z: done', lines[-1]))
         elif '/job_' in log or '/console_' in log and 'assemble' not in log or log.endswith('jacobian/run.out'):
             add(2, '%s ends done' % log, lines[-1].endswith(': done') or any(x.startswith('end 20') for x in lines[-2:]))
+        if any(log.startswith(r + '/') for r in MR_ROOTS) or log == MRDEV + '/dev.out':
+            m = re.match(r"MIT checkout (887910e8[0-9a-f]{32}) \(pin (7a1ef221[0-9a-f]{32})\), clean True, trees the pin's (\{[^}]*\}), "
+                         r"blobs (\{[^}]*\}), at pins (\{[^}]*\}), c3_read.py (\{[^}]*\}), twoway_read.py (\{[^}]*\}), numpy \S+$", second)
+            try:
+                flags = [ast.literal_eval(m.group(k)) for k in (3, 4, 5, 6, 7)] if m else []
+            except (ValueError, SyntaxError):
+                flags = []
+            add(2, '%s: the checkout at 887910e8, clean, the pin\'s code folders, every file at its pin and blob, c3_read.py and '
+                'twoway_read.py frozen and landed' % log, len(flags) == 5 and all(d and all(v is True for v in d.values()) for d in flags)
+                and flags[3] == flags[4] == {'frozen': True, 'landed': True})
+            continue
         if any(log.startswith(r + '/') for r in TW_ROOTS) or log == TWDEV + '/dev.out':
             m = re.match(r"MIT checkout (2eb8c823[0-9a-f]{32}) \(pin (7a1ef221[0-9a-f]{32})\), clean True, trees the pin's (\{[^}]*\}), "
                          r"blobs (\{[^}]*\}), at pins (\{[^}]*\}), c3_read.py (\{[^}]*\}), numpy \S+$", second)
@@ -215,6 +256,12 @@ def checks(F):
     add(3, 'RECORD.md links the two-way read\'s checkout in full, as its logs name it',
         full2 and all(full2.group(1) in fl.get(log, b'').decode() for log in LOGS if '2eb8c823' in fl.get(log, b'').decode()[:2000])
         and all(full2.group(1) in fl.get(TW + '/' + f, b'').decode() for f in TW_LOGS))
+    m0 = re.match(r'.*start (\S+Z);', fl.get(MR + '/start.out', b' start xZ;').decode().split('\n')[0]).group(1)
+    m1 = re.match(r'.*start (\S+Z);', fl.get(MR + '/assemble.out', b' start xZ;').decode().split('\n')[0]).group(1)
+    add(3, 'the mirror read\'s times, from its logs', ('%s, %s to %s' % (m0[:10], m0[11:], m1[11:])) in rec)
+    full3 = re.search(r'commit/(887910e8[0-9a-f]{32})\)', rec)
+    add(3, 'RECORD.md links the mirror read\'s checkout in full, as its logs name it',
+        full3 and all(full3.group(1) in fl.get(log, b'').decode() for log in LOGS if any(log.startswith(r + '/') for r in MR_ROOTS)))
     for out, _ in RERUNS:
         tail = fl.get(out, b'').decode().strip().split('\n')[-1]
         m = re.search(r'(\d+) checks(?: in (\d+) items)?[,:]', tail) or re.search(r'(\d+)(?:/| of )(\d+) (?:arms )?red', tail)
@@ -328,6 +375,14 @@ ARMS = [
     (2, 'a two-way log with c3_read.py not landed', lambda F: flip(F, TWDEV + '/failpath_gate/job_2.out', "'landed': True", "'landed': False")),
     (3, 'a two-way figure in RECORD.md', lambda F: flip(F, 'RECORD.md', 'sets 3 and 7', 'sets 3 and 6')),
     (4, 'RESULT_twoway.md edited', lambda F: flip(F, 'RESULT_twoway.md', 'The two-way read stops', 'The two-way read stop')),
+    (1, 'a mirror output edited, SHA256SUMS made to agree', lambda F: resummed(
+        flip(F, MR + '/reading.json', '{', '{ '), MR + '/reading.json')),
+    (2, 'a mirror log names another design', lambda F: flip(F, MR + '/job_2.out', 'design 9e04', 'design 9e05')),
+    (2, 'a mirror log with twoway_read.py not landed', lambda F: flip(
+        F, MRDEV + '/failpath_incomplete/job_4.out', "twoway_read.py {'frozen': True, 'landed': True}",
+        "twoway_read.py {'frozen': True, 'landed': False}")),
+    (3, 'a mirror figure in RECORD.md', lambda F: flip(F, 'RECORD.md', 'sets 0, 1, 2, 4, 5 and 6', 'sets 0, 1, 2, 4, 5 and 7')),
+    (4, 'RESULT_mirror.md edited', lambda F: flip(F, 'RESULT_mirror.md', 'The mirror read holds', 'The mirror read hold')),
 ]
 
 

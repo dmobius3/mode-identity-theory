@@ -18,4 +18,9 @@ RED   arm item 2: a two-way log names another design -> red items [1, 2]
 RED   arm item 2: a two-way log with c3_read.py not landed -> red items [1, 2]
 RED   arm item 3: a two-way figure in RECORD.md -> red items [1, 3]
 RED   arm item 4: RESULT_twoway.md edited -> red items [1, 3, 4]
-arms: 20 of 20 red
+RED   arm item 1: a mirror output edited, SHA256SUMS made to agree -> red items [1]
+RED   arm item 2: a mirror log names another design -> red items [1, 2]
+RED   arm item 2: a mirror log with twoway_read.py not landed -> red items [1, 2]
+RED   arm item 3: a mirror figure in RECORD.md -> red items [1, 3]
+RED   arm item 4: RESULT_mirror.md edited -> red items [1, 3, 4]
+arms: 25 of 25 red

@@ -1,0 +1,29 @@
+{
+ "source": "out/run_20261214T184437Z",
+ "files": {
+  "set_fwd_1.json": {
+   "sha256": "4d8e5b6ef0587e887cd32941b13f1086daf7ed5dab91b4044d38f44ab546f84a",
+   "landed": true
+  }
+ },
+ "excluded": [],
+ "fits": {
+  "full": {
+   "record_rank": 924,
+   "rank": 924,
+   "six": true,
+   "largest_bg": 0.0,
+   "within": true,
+   "bit_for_bit": true
+  },
+  "floor": {
+   "record_rank": 925,
+   "rank": 925,
+   "six": true,
+   "largest_bg": 0.0,
+   "within": true,
+   "bit_for_bit": true
+  }
+ },
+ "passed": true
+}

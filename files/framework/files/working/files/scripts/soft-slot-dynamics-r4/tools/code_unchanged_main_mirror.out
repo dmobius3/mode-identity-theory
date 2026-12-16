@@ -1,0 +1,13 @@
+MIT 7a1ef221a7360214f164e5b3a2c2dae87b0c4a3a (the C3 read's pin) against 7767cebf1dd783e48c03583cecac150610644c3c (main, working: Postulate Bridge names why the rho and curl-eta differences agree)
+files/tools/files/openwave/files/m8-20-1 tree c8a9563be518803fc3b8bc0b72fd9c1618140ae5 c8a9563be518803fc3b8bc0b72fd9c1618140ae5 same; 0 files differ
+files/tools/files/openwave/files/m8-20 tree 8bcd1c4ccc481d94bfbfa1191c62c8e8d0559c81 8bcd1c4ccc481d94bfbfa1191c62c8e8d0559c81 same; 0 files differ
+files/framework/files/working/files/scripts/soft-slot-dynamics-m8-16-1 tree 1be4af7a85883160309336c099cbfed59006342d 1be4af7a85883160309336c099cbfed59006342d same; 0 files differ
+files/tools/files/openwave/files/m8-20-1/run/guard.py blob 220af89b50f7ad62cd9df5941d8e04f8f139b538 220af89b50f7ad62cd9df5941d8e04f8f139b538 same
+files/tools/files/openwave/files/m8-20-1/run/driver.py blob acd2a941c8efa41f437a5785e1d9e3c3b8abac5b acd2a941c8efa41f437a5785e1d9e3c3b8abac5b same
+files/tools/files/openwave/files/m8-20-1/run/member.py blob cfced5f893848910c08083a1ac2dfb99dd1c241f cfced5f893848910c08083a1ac2dfb99dd1c241f same
+files/tools/files/openwave/files/m8-20-1/run/readcore.py blob 5bfe48ccfb2065548ddf66da5d58abe1d4a3c1f8 5bfe48ccfb2065548ddf66da5d58abe1d4a3c1f8 same
+files/tools/files/openwave/files/m8-20-1/run/loader.py blob b3cce1a8bc91802e9c24c904b18c7171999df395 b3cce1a8bc91802e9c24c904b18c7171999df395 same
+files/tools/files/openwave/files/m8-20-1/run/score.py blob 51db2a36d7b10a3a9354de11cccbedb92e1964c2 51db2a36d7b10a3a9354de11cccbedb92e1964c2 same
+files/tools/files/openwave/files/m8-20-1/run/record/scores/C3_eps2_N16.json blob 38d6525650d59c6069209750f0a9b0cc630fc597 38d6525650d59c6069209750f0a9b0cc630fc597 same
+files at main holding 20261216 as a number of its own, Python or JSON: 0
+its digits inside longer numbers there: 8 times, in 27.935892202612163

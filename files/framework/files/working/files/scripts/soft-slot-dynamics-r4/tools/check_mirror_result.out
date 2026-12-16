@@ -1,0 +1,21 @@
+PASS  1  no em or en dash in the result
+PASS  1  the result's status and its registered outcome
+PASS  2  every log opens with the script's, twoway_read.py's, c3_read.py's and the design's SHA-256, at N = 32, and a clean checkout at the pin's trees
+PASS  2  every output at the SHA-256 its job logged, and nothing else in the folder
+PASS  2  the C3 read's and the two-way read's run files at their logged and landed SHA-256s; the two scripts and the record's fixed.json at theirs
+PASS  2  every job ended done, and the memory sampled for its four processes
+PASS  3  § 4's lines and readcore's gates as the check reads them
+PASS  3  every set regraded: its source at its SHA-256, the frame, the norms, the values and the line, the gates, the admissions, the centre and the read beside
+PASS  3  the reading regraded by § 4's order: The mirror read holds
+PASS  3  the counts, the pairs and the record's set regraded
+PASS  4  the reproduction recomputed: the record's directions' two forward fits the C3 read's bit for bit, within 10⁻² b_g, step 1 held bit for bit, not excluded; passed
+PASS  4  controls 1 and 7 within their lines in every set, no run past C-bar, every run finished, every n0 its h0's
+PASS  5  RESULT_mirror.md is its generator's output from these files, byte for byte
+PASS  5  the outcome's counts, recomputed
+PASS  5  item 1's centres recomputed: the paired read's, against the two-way read's and the forward read's along M8.20.1's draw
+PASS  5  item 2's table of fractions at t = 0 recomputed from each fit's gated eigenvalues, paired and along M8.20.1's draw
+PASS  5  item 3's ranges, mirror distances and pattern counts recomputed
+PASS  5  what follows quotes § 4 for this reading, and the note claims no other reading
+PASS  6  tools/check_mirror_impl.py on these files: ALL PASS, its script the run's
+PASS  6  the fix after the implementation review in the script that ran: a stop at any number, before a complete run is asked
+--- 20 checks, 0 failed; ALL PASS
