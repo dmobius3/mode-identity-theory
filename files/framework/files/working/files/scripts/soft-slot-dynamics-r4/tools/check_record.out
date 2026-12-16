@@ -6,7 +6,7 @@ ok    item 1: SHA256SUMS line well formed: 4de1f03ad70440ccbfdaa95d1a5c696d54a91
 ok    item 1: SHA256SUMS line well formed: e60bcb9c28249f1b58c36a6f43f6933fb164c5f5de85ef3fb0993a8ba5968e17  IMPLEMENTATION
 ok    item 1: SHA256SUMS line well formed: 197608eff884a4936d1ad48c9e465a20d1ef14dcb6703e712bc9972d0be0a67c  IMPLEMENTATION
 ok    item 1: SHA256SUMS line well formed: 616b4e4bb2fd9f042d14b86da6860d562071973ed46ed36d683f564ff6249dc2  IMPLEMENTATION
-ok    item 1: SHA256SUMS line well formed: e22b8db4eca301c11d1d5b5f64b97e1054062df270ce98ac4f73cbbf871fb1f3  RECORD.md
+ok    item 1: SHA256SUMS line well formed: 1875d7c4bc9a26d5c255a91beec5865b64b2fe3853e2f0d488bbf56489d8e895  RECORD.md
 ok    item 1: SHA256SUMS line well formed: bccca5224344f45c262c97beee4c2bc34cf9545408a40dbc6c3b5470b73533ee  RESULT.md
 ok    item 1: SHA256SUMS line well formed: ac6625c40522ce53a8a86d0b7d9df3d0a552c716a7d63904f445ff32dba5cf4e  RESULT_c3.md
 ok    item 1: SHA256SUMS line well formed: 79d1e5951de05f43a22faa5da1168caabe2e8d19ea73454f6e220c62656cf467  RESULT_mirror.
@@ -154,7 +154,7 @@ ok    item 1: SHA256SUMS line well formed: a5d1b4b25f6a0ac1b0645f69b303a82c1c372
 ok    item 1: SHA256SUMS line well formed: ac265291f43d80b7bd9fd14f68e26e413fedb7003fbed6790374e6614d7092dc  tools/check_mi
 ok    item 1: SHA256SUMS line well formed: 7724c4f85f136405f683ef13b8e52364644c4336fc3e1531a025e4d2e6edbbc9  tools/check_mi
 ok    item 1: SHA256SUMS line well formed: d733480dde19630a5efed0bf63086b13bc43ab52c52960b90e044ddfe20dc5e6  tools/check_mi
-ok    item 1: SHA256SUMS line well formed: de0d00c9e974d50610708aeccba02ab0ebceee4f61174dd669ac8b605bb94a88  tools/check_re
+ok    item 1: SHA256SUMS line well formed: bfef748a7f1d21371ecd7972ac7046980c38b0b14e0bbe56d1e93943ee5ee0d3  tools/check_re
 ok    item 1: SHA256SUMS line well formed: 74bd8cbeeaf252accba35f3a3f0c1a713a24009c0779fe301cc2379e36ffcbc5  tools/check_re
 ok    item 1: SHA256SUMS line well formed: 3b9e4060a28203f37b420ba4224c3e90f08794be17c1d15ca4b637b1daf6d89e  tools/check_re
 ok    item 1: SHA256SUMS line well formed: 27cbeb5bc8359da12b2086fbe8de006506fac5134f51c4f9e657a0318271fdc4  tools/check_re
@@ -495,6 +495,8 @@ ok    item 3: RECORD.md quotes tools/check_mirror_impl.out's tally as logged (35
 ok    item 3: RECORD.md quotes tools/check_mirror_impl_arms.out's tally as logged (34 of 34 arms red)
 ok    item 3: RECORD.md quotes tools/check_mirror_result.out's tally as logged (20 checks)
 ok    item 3: RECORD.md quotes tools/check_mirror_result_arms.out's tally as logged (18 of 18 arms red)
+ok    item 3: RECORD.md: "puts at most 6.4 × 10⁻¹³ on the forward-decaying triple", as DESIGN_mirror_v3.md has it
+ok    item 3: RECORD.md: "that triple's smallest value is 2.7 × 10⁻⁵ to 1.9 × 10⁻³", as DESIGN_mirror_v3.md has it
 ok    item 3: RECORD.md: "H is not supported: the drift does not make the pattern at t", as RESULT.md has it
 ok    item 3: RECORD.md: "P1 and P5 hold; P2, P3 and P4 fail.", as RESULT.md has it
 ok    item 3: RECORD.md: "No reading, reported as it falls.", as RESULT_c3.md has it
@@ -517,6 +519,9 @@ ok    item 3: RECORD.md: "and in sets 3 and 7, where it admitted", as RESULT_mir
 ok    item 3: RECORD.md: "weak excitation of the forward-decaying triple as a contribu", as DESIGN_mirror_v3.md has it
 ok    item 3: RECORD.md: "the mirror read 3 h 29 min", as RESULT_mirror.md has it
 ok    item 3: RECORD.md names the rehearsal's outputs not kept
+ok    item 3: RECORD.md cites r4_halves.py at line 162, and the lines hold what it says
+ok    item 3: RECORD.md cites sources/test_read.py at lines 150 to 169, and the lines hold what it says
+ok    item 3: RECORD.md cites sources/tier1.py at lines 219, 227 and 231, and the lines hold what it says
 ok    item 4: tools/check_design.py . v4 exits 0
 ok    item 4: tools/check_design.py . v4 rerun: every line but the sources' as check_design_v4.out logs them, in order
 ok    item 4: tools/check_design.py . v4 rerun: every source line logged, once each, all pinned
@@ -555,6 +560,9 @@ ok    item 5: RECORD.md link RESULT.md resolves
 ok    item 5: RECORD.md link RESULT_c3.md resolves
 ok    item 5: RECORD.md link RESULT_twoway.md resolves
 ok    item 5: RECORD.md link RESULT_mirror.md resolves
+ok    item 5: RECORD.md link r4_halves.py resolves
+ok    item 5: RECORD.md link sources/test_read.py resolves
+ok    item 5: RECORD.md link sources/tier1.py resolves
 ok    item 5: RECORD.md link out/run_20261214T152302Z/ resolves
 ok    item 5: RECORD.md link out/run_20261214T184437Z/ resolves
 ok    item 5: RECORD.md link out/twoway_20261215T161409Z/ resolves
@@ -567,4 +575,4 @@ ok    item 5: RECORD.md link sources_mirror/ resolves
 ok    item 5: RECORD.md link tools/ resolves
 ok    item 6: RECORD.md has no em or en dash
 ok    item 6: RECORD.md is one line per paragraph
-569 checks in 6 items: ALL PASS
+577 checks in 6 items: ALL PASS

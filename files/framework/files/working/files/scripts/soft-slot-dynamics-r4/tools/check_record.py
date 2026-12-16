@@ -4,7 +4,7 @@ Items: 1 the files against SHA256SUMS; every output the C3 read's, the two-way r
 rehearsals' logs name by SHA-256, kept at it, and the ones not kept exactly those the record names; 2 every run, rehearsal and
 development log opens with the SHA-256 of the scripts and design here, and the checkout at its pin, clean, every file at its
 pin and blob, or for the two-way read, the checkout with the pin's code folders, clean, and c3_read.py frozen and landed, and
-for the mirror read, twoway_read.py too; 3 RECORD.md: every hash, time, tally and figure it quotes, against the files; 4 every
+for the mirror read, twoway_read.py too; 3 RECORD.md: every hash, time, tally, figure and code line it quotes, against the files; 4 every
 check here rerun on a copy of the folder, with its arms, exiting 0 and equal to its logged output byte for byte (the v4 design
 check's log by the superset rule below), and RESULT_c3.md, RESULT_twoway.md and RESULT_mirror.md rewritten byte for byte;
 5 RECORD.md's links; 6 RECORD.md's prose.
@@ -90,6 +90,10 @@ SUPERSET = {  # logged before sources/ gained the C3 read's files: rerun, it add
     'check_design_v4.out': re.compile(r'^PASS  2  source (\S+) matches its pin$'),
 }
 QUOTES = [  # (what RECORD.md says, the note it comes from, what the note says)
+    ('puts at most 6.4 × 10⁻¹³ on the forward-decaying triple', 'DESIGN_mirror_v3.md',
+     ['the columns put at most 6.4 × 10⁻¹³ on the forward-decaying triple']),
+    ("that triple's smallest value is 2.7 × 10⁻⁵ to 1.9 × 10⁻³", 'DESIGN_mirror_v3.md',
+     ["the forward-decaying triple's smallest value is 2.7 × 10⁻⁵ to 1.9 × 10⁻³"]),
     ("H is not supported: the drift does not make the pattern at the chain's sizes.", 'RESULT.md',
      ["H is not supported: the drift does not make the pattern at the chain's sizes."]),
     ('P1 and P5 hold; P2, P3 and P4 fail.', 'RESULT.md',
@@ -272,6 +276,11 @@ def checks(F):
         txt = fl.get(note, b'').decode()
         add(3, 'RECORD.md: "%s", as %s has it' % (said[:60], note), said in rec and all(x in txt for x in src))
     add(3, 'RECORD.md names the rehearsal\'s outputs not kept', NOT_KEPT_SAID in rec)
+    for path, cited, lines in CODE_LINES:
+        body = fl.get(path, b'').decode().split('\n')
+        add(3, 'RECORD.md cites %s at %s, and the lines hold what it says' % (path, cited),
+            ('[`%s`](%s), %s' % (path, path, cited)) in rec
+            and all(len(body) >= n and body[n - 1].strip() == s for n, s in lines))
 
     # 4. reruns
     pins = set(json.loads(fl.get('sources/pins.json', b'{}') or b'{}')) - {'mit_commit', 'method_note_from'}
@@ -351,6 +360,16 @@ def flip(F, path, old, new):
     return G
 
 
+CODE_LINES = [  # (file, how RECORD.md cites its lines, (line, its text) the citation rests on)
+    ('r4_halves.py', 'line 162', [(162, 'dirs = {sd: t2.System.directions(sysm, 3, np.random.default_rng(key + [sd])) for sd in seeds}')]),
+    ('sources/test_read.py', 'lines 150 to 169', [(150, 'def directions(self, k, rng):'),
+                                                 (158, 'a = self.Qt @ rng.normal(size=self.Qt.shape[1])'), (169, 'return out')]),
+    ('sources/tier1.py', 'lines 219, 227 and 231', [(219, "sq, sp = coords(('ell', 'rea'), slow_only=True)"),
+                                                   (227, 'self.Vt = self.S[:, np.concatenate([sq, sp])]'),
+                                                   (231, 'self.Qt = np.linalg.qr(self.Vt)[0]')]),
+]
+
+
 ARMS = [
     (1, 'a byte of a carried file', lambda F: flip(F, 'c3_read.py', 'import', 'imporT')),
     (1, 'before.npz put back', lambda F: {**F, 'files': {**F['files'], LEFT_OUT: b'x'}}),
@@ -383,6 +402,10 @@ ARMS = [
         "twoway_read.py {'frozen': True, 'landed': False}")),
     (3, 'a mirror figure in RECORD.md', lambda F: flip(F, 'RECORD.md', 'sets 0, 1, 2, 4, 5 and 6', 'sets 0, 1, 2, 4, 5 and 7')),
     (4, 'RESULT_mirror.md edited', lambda F: flip(F, 'RESULT_mirror.md', 'The mirror read holds', 'The mirror read hold')),
+    (3, 'an excitation figure in RECORD.md', lambda F: flip(F, 'RECORD.md', '2.7 × 10⁻⁵ to 1.9', '2.7 × 10⁻⁴ to 1.9')),
+    (3, 'a cited code line moved in RECORD.md', lambda F: flip(F, 'RECORD.md', 'lines 219, 227 and 231', 'lines 219, 228 and 231')),
+    (3, 'a cited code line changed in its file', lambda F: flip(F, 'sources/tier1.py', 'self.Vt = self.S[:, np.concatenate([sq, sp])]',
+                                                               'self.Vt = self.S[:, np.concatenate([sp, sq])]')),
 ]
 
 
