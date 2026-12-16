@@ -28,7 +28,7 @@ By area:
 - [`spectrum`](https://github.com/dmobius3/mode-identity-theory/labels/spectrum). The spectrum is the near boundary of the same space: the fields, particles and forces the framework reads off $`S^3/2I`$.
 - [`mobius-bands`](https://github.com/dmobius3/mode-identity-theory/labels/mobius-bands). Möbius bands in the three-sphere, apart from the physics.
 
-By difficulty: [`good first issue`](https://github.com/dmobius3/mode-identity-theory/labels/good%20first%20issue), a starter; [`advanced`](https://github.com/dmobius3/mode-identity-theory/labels/advanced); and [`research`](https://github.com/dmobius3/mode-identity-theory/labels/research), a research problem.
+By difficulty: [`good first issue`](https://github.com/dmobius3/mode-identity-theory/labels/good%20first%20issue); [`advanced`](https://github.com/dmobius3/mode-identity-theory/labels/advanced); and [`research`](https://github.com/dmobius3/mode-identity-theory/labels/research).
 
 Two labels say how a problem runs:
 
