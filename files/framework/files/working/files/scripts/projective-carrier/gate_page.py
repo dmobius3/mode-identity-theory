@@ -618,7 +618,7 @@ def main():
     lam = "files/cosmos/files/cosmological-constant.md"
     bridge = WF + "/postulate-bridge.md"
     waltz = "files/spectrum/files/the-waltz.md"
-    contributing = "CONTRIBUTING.md"
+    width = WF + "/self-intersection-width.md"
     slot_action = WF + "/slot-action.md"
     big = "\n" + "$`" + "{" * 2100 + "}" * 2100 + "`$\n"
     arms = [  # (check, where the defect is planted, the family, the context)
@@ -652,7 +652,7 @@ def main():
         ("P13", "the Λ page", fam, with_("P13", source=(lam, src(lam).replace("projective-carrier.md#ii-lemma-1", "projective-carrier.md#ii-lemma-one", 1)))),
         ("P13", "the bridge", fam, with_("P13", source=(bridge, re.sub(r"\n\n\*\*Scope under the ruling \([^)]*\)\.\*\* Both walls stand\.[^\n]*", "", src(bridge), count=1)))),
         ("P13", "the Waltz", fam, with_("P13", source=(waltz, src(waltz).replace("working/files/projective-carrier.md", "working/files/plato-twist.md", 1)))),
-        ("P14", "CONTRIBUTING's link to section XI", fam, with_("P14", source=(contributing, src(contributing).replace("projective-carrier.md#xi-the-ruling", "projective-carrier.md#xi-the-rulings", 1)))),
+        ("P14", "the self-intersection page's link to section XI", fam, with_("P14", source=(width, src(width).replace("projective-carrier.md#xi-the-ruling", "projective-carrier.md#xi-the-rulings", 1)))),
         ("P14", "the list of files scanned", fam, with_("P14", markdown=[])),
         ("P15", "the pointer under Proposition 6", on("page", "(carrier-proofs.md#proposition-6)", "(carrier-proofs.md#proposition-7)"), ctx),
         ("P15", "section X's link", on("page", "It is now [The Projective Carrier: Scope Inventory](carrier-inventory.md), moved", "It is now The Projective Carrier: Scope Inventory, moved"), ctx),

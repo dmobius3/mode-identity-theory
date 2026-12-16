@@ -1,0 +1,39 @@
+name: Error in a page or a script
+description: A wrong number or step, a broken link, or a script that fails or disagrees with its record.
+labels: ["bug"]
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Path
+      description: The file, from the repository's root.
+      placeholder: files/framework/files/working/files/slot-action.md
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Line or output
+      description: The line, the section, or the line of output that is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What shows it
+      description: The source, the computation or the rerun that shows the error, with enough to repeat it.
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Commit
+      description: The commit you read or ran (git rev-parse HEAD), or the date you read the page.
+    validations:
+      required: false

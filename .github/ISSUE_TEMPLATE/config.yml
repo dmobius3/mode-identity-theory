@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Open problems
+    url: https://github.com/dmobius3/mode-identity-theory/labels/open-problem
+    about: Each open problem is an Issue. Work on one, and ask about it, in its own thread.
+  - name: Propose a problem or an idea
+    url: https://github.com/dmobius3/mode-identity-theory/discussions/categories/ideas
+    about: New problems and ideas start in Discussions.
+  - name: Ask a question
+    url: https://github.com/dmobius3/mode-identity-theory/discussions/categories/q-a
+    about: Questions that are not about a listed problem.
