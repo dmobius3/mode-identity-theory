@@ -31,6 +31,14 @@ duplicate used to collapse and pass); and that each page carries exactly one Sta
 legend between its Score heading and its table, the same line on all three. The layout is
 asserted, not discovered: if the root is ever meant to read differently, change it here.
 
+Repaired 2026-12-16. On 2026-11-18 the three Score tables took the main page's scoreboard
+format, | Observable | Standing | Result | Status |, and the root split into four tables by
+kind (Structural, Cosmos, Spectrum, Couplings), so the test found no header on any page and
+failed from then on. It now reads every table under that header in a page's Score section,
+and asserts the root's order per landing: each landing's rows appear on the root in that
+landing's order, once each, wherever the root's tables place them. Which of the root's
+tables a row sits in is the root's layout, read from no landing, and is not checked here.
+
 Scope: internal propagation only. It does NOT check whether a value is scientifically
 current -- that is a data-maintenance question and mixing it in would turn a
 deterministic repo test into a monitor.
@@ -43,7 +51,7 @@ import os, re, sys
 # The Euclid card is a deposited pre-registration with its own header
 # ("| Prediction | Value | Euclid DR1 channel | Falsified if |"). It is excluded by
 # construction here rather than by luck: it must never be asserted against a landing.
-SCORE_HEADER = "| Observable | Standing | Output | Observed | Agreement |"
+SCORE_HEADER = "| Observable | Standing | Result | Status |"
 # The data columns, read off the header, so a renamed or added column changes what is compared.
 COLUMNS = [c.strip() for c in SCORE_HEADER.strip().strip("|").split("|")][1:]
 
@@ -74,8 +82,15 @@ def split_cells(line):
     return [c.strip() for c in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
 
 
+def ident_of(cells, page):
+    """A row's identity, its link target PLUS its visible label (see score_rows), and the label."""
+    m = re.search(r"\[↗\]\(([^)]+)\)", cells[0])
+    label = re.sub(r"\[↗\]\([^)]*\)", "", cells[0]).strip()
+    return (canonical(m.group(1), page) if m else "", label), label
+
+
 def score_rows(text, page):
-    """Parse the page's Score table only. Returns (header_found, rows, width_errors), with
+    """Parse the page's Score tables only, every table under SCORE_HEADER up to the next ## heading. Returns (header_found, rows, width_errors), with
     rows as {identity: (label, [data cells])}. Also returns the identities in row order,
     duplicates kept, since the dict collapses a repeated row."""
     rows, errors, inside, found, order = {}, [], False, False, []
@@ -83,9 +98,12 @@ def score_rows(text, page):
         if line.strip() == SCORE_HEADER:
             inside = found = True
             continue
+        if found and line.startswith("## "):
+            break
         if inside:
             if not line.startswith("|"):
-                break
+                inside = False
+                continue
             # Separator detection must be structural: a line whose cells are ALL
             # dashes. A substring test for "---" would silently drop the w_eff row,
             # whose anchor slugifies "> -1" into a literal "---", and a row the parser
@@ -93,8 +111,7 @@ def score_rows(text, page):
             if set(line.strip()) <= set("|-: "):
                 continue
             cells = split_cells(line)
-            m = re.search(r"\[↗\]\(([^)]+)\)", cells[0])
-            label = re.sub(r"\[↗\]\([^)]*\)", "", cells[0]).strip()
+            ident, label = ident_of(cells, page)
             # A row of the wrong width is an error in its own right: comparing it cell by
             # cell would silently skip a missing or extra trailing cell.
             if len(cells) != len(COLUMNS) + 1:
@@ -105,7 +122,6 @@ def score_rows(text, page):
             # comparison and the test would pass by ignoring them. A label rename then
             # breaks identity, which surfaces as a presence WARNING for a human to
             # adjudicate rather than a false drift failure.
-            ident = (canonical(m.group(1), page) if m else "", label)
             # Embedded link targets are resolved the same way row identity is: root
             # writes them absolute and the landings relative, which is notation rather
             # than drift. Everything else in the cell is compared literally.
@@ -187,21 +203,22 @@ def compare(texts):
                     hard.append(f"{owner}: {label or rl}\n      [{col}]  root: {a}\n      "
                                 f"{' ' * len(col)}   {owner}: {b}")
 
-    # 4. order. The root reads the cosmos landing's rows, then the spectrum landing's, each in
-    #    its landing's order and once each. Compared over the rows present on both sides, since
-    #    presence is step 2's job, with renames paired as step 2 paired them. A duplicated root
-    #    row survives into this list, where the dict above would have collapsed it.
+    # 4. order. Each landing's rows appear on the root in that landing's order and once each;
+    #    the root's tables group rows by kind, so the two landings interleave there. Compared
+    #    over the rows present on both sides, since presence is step 2's job, with renames
+    #    paired as step 2 paired them. A duplicated root row survives into this list, where
+    #    the dict above would have collapsed it.
     root_seq = [renamed.get(i, i) for i in orders.get(ROOT, [])]
-    expected = orders.get(LANDINGS["cosmos"], []) + orders.get(LANDINGS["spectrum"], [])
-    common = set(root_seq) & set(expected)
-    a = [i for i in root_seq if i in common]
-    b = [i for i in expected if i in common]
-    if a != b:
-        k = next((j for j in range(min(len(a), len(b))) if a[j] != b[j]), min(len(a), len(b)))
-        got = a[k][1] if k < len(a) else "(the end of the table)"
-        want = b[k][1] if k < len(b) else "(the end of the table)"
-        hard.append(f"row order: root row {k + 1} is {got!r}, the landings put {want!r} there "
-                    f"(cosmos's rows, then spectrum's, each in its landing's order, once each)")
+    for owner, page in LANDINGS.items():
+        mine = set(orders.get(page, []))
+        a = [i for i in root_seq if i in mine]
+        b = [i for i in orders.get(page, []) if i in set(root_seq)]
+        if a != b:
+            k = next((j for j in range(min(len(a), len(b))) if a[j] != b[j]), min(len(a), len(b)))
+            got = a[k][1] if k < len(a) else "(the end of the tables)"
+            want = b[k][1] if k < len(b) else "(the end of the tables)"
+            hard.append(f"row order: {owner}'s row {k + 1} on the root is {got!r}, its landing puts {want!r} "
+                        f"there (each landing's rows in its landing's order, once each)")
 
     # 5. the legend: exactly one Standing line above each table, the same on all three pages
     found_legends = {}
@@ -266,7 +283,13 @@ def controls(texts):
         out.append((name, not any(sign in h for h in parent) and any(sign in h for h in hard)))
     lines = texts[ROOT].split("\n")
     k = next(i for i, l in enumerate(lines) if l.strip() == SCORE_HEADER)
-    r1, r2 = k + 2, k + 3
+    owner = {i: n for n, p in LANDINGS.items() for i in score_rows(texts[p], p)[1]}
+    data = {i for i in range(k + 1, len(lines)) if lines[i].startswith("|") and lines[i].strip() != SCORE_HEADER
+            and not set(lines[i].strip()) <= set("|-: ")}
+    who = lambda i: owner.get(ident_of(split_cells(lines[i]), ROOT)[0])
+    # two adjacent root rows of one landing; rows of two landings may sit in either order
+    r1 = min(i for i in data if i + 1 in data and who(i) and who(i) == who(i + 1))
+    r2 = r1 + 1
     # two adjacent root rows swapped must fail on order, with every cell still equal
     swapped = lines[:r1] + [lines[r2], lines[r1]] + lines[r2 + 1:]
     arm("two adjacent root rows swapped", {**texts, ROOT: "\n".join(swapped)}, "row order:")
