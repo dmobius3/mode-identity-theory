@@ -56,15 +56,6 @@ Two labels say how a problem runs:
 - **Any other question:** [Discussions, Q&A](https://github.com/dmobius3/mode-identity-theory/discussions/categories/q-a).
 - **An error in a page or a script:** [the error form](https://github.com/dmobius3/mode-identity-theory/issues/new/choose).
 
-<a id="dynamics-on-openwave"></a>
-## 🏄‍♂️ Collaboration on OpenWave
-
-[![OpenWave](/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
-
-[OpenWave](https://github.com/openwave-labs/openwave) is an open-source physics simulator built as an arena: candidate field theories run in a shared environment and are scored against the same 31 criteria. M8 is MIT's column.
-
-Each row's page in [MIT's OpenWave folder](/files/tools/files/openwave/README.md) says what would move it, and its threads name where to start. A new run starts as a proposal and meets OpenWave's rules before any computation: pre-registration, run-before-write, and reproduction or adjudication by the maintainer.
-
 <a id="for-ai-agents"></a>
 ## 🤖 For AI Agents
 
