@@ -13,7 +13,7 @@ Where the structure meets measured numbers, the scorecard is mixed. With the ele
 
 ---
 
-## [Yang-Mills](files/yang-mills.md)
+## 📗 [Yang-Mills](files/yang-mills.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/ym-hero.png?raw=true" width="98%" alt="Left: flat space and the full quantum theory, the Prize, open; the finite curved space S³/2I, linearized, where the gap falls out of the shape. Middle: the first coexact level at each of the three vacua, above the curvature floor at 2/R²: trivial and standard at 4/R², and the Galois vacuum past four empty levels at 36/R². Right: curvature bounds every physical gauge fluctuation, so a gap exists; three isolated vacua, which MIT identifies with the three generations; the split is 9 times in eigenvalue and 3 times in frequency, and R is known only to order of magnitude"></p>
 
@@ -25,7 +25,7 @@ Where the structure meets measured numbers, the scorecard is mixed. With the ele
 
 ---
 
-## [Mass Spectrum](files/mass-spectrum.md)
+## 📗 [Mass Spectrum](files/mass-spectrum.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/ms-hero.png?raw=true" width="97%" alt="Left: each mass from four pieces multiplied, the floor from the measured Λ, the seat on the Kostant sunflower, the elevator for McKay distance, and the torsion dial by vacuum; eight seats in three vacua give 24 ranked entries. Middle: the 24 entries on a logarithmic mass axis from 1 meV to 1 TeV, with the dead zone shaded, above the measured leptons and quarks, with the electron setting the scale. Right: exact, the torsion values as closed forms, the eight basic ones reproduced by an independent method; no evidence yet, five of eight within a factor of 3 but shuffled torsions do as well 69% of the time; the tension, run backwards the masses miss the vacuum reference 3.8- to 13.4-fold"></p>
 
@@ -39,7 +39,7 @@ With the electron setting the scale, entries land within a factor of 3 of five o
 
 ---
 
-## [Fine Structure](files/fine-structure.md)
+## 📗 [Fine Structure](files/fine-structure.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/fs-hero.png?raw=true" width="91%" alt="Left: alpha = C(13/60) Omega^(-1/60) = 0.00733, measured 0.00730, within 0.4%: position 13 on the 60-position bosonic grid, one grid step down the hierarchy behind Lambda. Middle: the grid ladder, the carrier's grid against the target's grid: EM at 0.4%, strong via 17 at 1.5%, weak via 17 at 0.3% with a twist not derived, and the vacant fourth pairing, the statistics-crossing one, with a gaugino coupling's structure. Right: of 7,200 similar combinations, 9 land this close, about as many as chance gives; within MIT's own rules, only one does"></p>
 
@@ -51,7 +51,7 @@ With the electron setting the scale, entries land within a factor of 3 of five o
 
 ---
 
-## [The Waltz](files/the-waltz.md)
+## 📗 [The Waltz](files/the-waltz.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/wz-hero.png?raw=true" width="91%" alt="Left: the two partners, space S³, continuous, and the 120-domain, discrete, joined by gravity, with G the exchange rate; G stays measured, and quantizing either side into the other's kind removes something. Middle: Λ_top = 2/R² times 3/2 gives Λ_ref = 3/R² for the vacuum alone, the 3 from Gauss and the 1/2 from de Sitter, while two masses attract through 8πG with no 3/2. Right: the depth stack, n = 1 edge, n = 2 surface, n = 3 space at 10^-183; detectors couple at n = 1 and 2, and space couples through gravity only, dark matter, its mapping to the measured one open"></p>
 
@@ -63,7 +63,7 @@ With the electron setting the scale, entries land within a factor of 3 of five o
 
 ---
 
-## [The Mirror](files/the-mirror.md)
+## 📗 [The Mirror](files/the-mirror.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/mr-hero.png?raw=true" width="88%" alt="Left: S³/2I reads the arithmetic with arbitrary precision: its torsion gives exactly L-values on the primes 2, 3 and 5, and one eta invariant contains zeta itself. Middle: in a stated class a theorem finds one construction that isolates zeta, and it says nothing about where the zeros lie; natural routes to pinning a zero stop at a wall of four obstructions, coincidence, encoding degeneracy, framework mismatch and character completeness. Right: one curvature, Ric = 2/R² > 0, does two jobs, a floor under the gauge field and the −1 shift behind the coincidence obstruction; and no natural map joins the grid to s"></p>
 
