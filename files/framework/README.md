@@ -865,7 +865,7 @@ The exams are thin by design. The phase-clock relation is read through correlate
 
 >**📗 [Early Galaxies](../cosmos/files/early-galaxies.md):** early massive galaxies in a static geometry, and the abundance test in full.
 
->**📗 [Euclid DR1 Showdown](../cosmos/files/euclid-dr1.md):** the pre-registration card and the framework's falsification test.
+>**📒 [Euclid DR1 Showdown](../cosmos/files/euclid-dr1.md):** the pre-registration card and the framework's falsification test.
 
 [↑ Table of Contents](#table-of-contents)
 
