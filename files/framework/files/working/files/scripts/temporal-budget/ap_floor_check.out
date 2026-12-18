@@ -1,0 +1,15 @@
+ap_floor_check.py: the Alcock-Paczynski floor of temporal-budget.md, section XI.A
+[PASS] 1 step 1: E_s^2 = E_0^2 [1 + k(s) g(u)] and E_s^2 - E_0^2 = (1 - O_L) s^2 (u^3 - u)/(1 - s^2); exact at 40 rational (u, O_L), u in [1, 5], O_L in [0, 0.99], x 6 values of s^2 in [0, 0.81]
+[PASS] 2 step 2: the quotient rule gives dg/du = (1 - O_L) [2 (1 - O_L) u^3 + 3 O_L u^2 - O_L]/E_0^4; the bracket is 2 at u = 1, its derivative is positive, and dg/du > 0 at every point
+[PASS] 3 step 3: R(g2) - R(g1) = (k2 - k1)(g2 - g1)/((1 + k1 g1)(1 + k1 g2)), positive for k2 > k1 >= 0 and g2 > g1 >= 0; exact at 9 pairs of pairs
+[PASS] 4 the corollary: E^2 = 1 + O_m (K - 1) with K = (u^3 - s0^2 u)/(1 - s0^2), K(1) = 1, K >= 1 and dK/du = (3u^2 - s0^2)/(1 - s0^2) > 0; exact at the same points
+[PASS] 5 the exact form: b1 = 3 alpha - beta, b2 = 3 alpha, b3 = alpha; s0^2 = 3 (1 - b1/b2) and O_L = 1 - alpha + beta return the inputs; beta z/(alpha (u^3 - 1)) = s0^2/(u^2 + u + 1) <= s0^2/3
+[PASS] 6 floating point, Simpson with 800 intervals: F_AP rises along s0 = 0, 0.05, ..., 0.95 (O_L = 0.60, 0.685, 0.75; z = 0.1 to 3), smallest relative step 3.43e-05; and along O_m = 0.20, ..., 0.40 (s0 = 0, 0.1, 0.2, 0.5), smallest step 0.00113; step 4's integral form matches F2 - F1 below 1e-12; dF/dz = 1 + F dlnE/dz below 1e-6; E_s/E_0 and E_0 (E_s/E_0 - 1) rise on z = 0 to 3
+       floor at s0 = 0.2 over s0 = 0: smallest relative gap 0.00057 over the 27 (O_L, z) points
+[PASS] arm turns its check red: 1 with a positive (1+z)^1 coefficient, a wall fluid's sign
+[PASS] arm turns its check red: 2 with O_L = 1, where g vanishes
+[PASS] arm turns its check red: 3 with k1 and k2 swapped
+[PASS] arm turns its check red: 4 with the kernel's s0^2 term of the wrong sign
+[PASS] arm turns its check red: 5 with b1 = 3 alpha + beta
+[PASS] arm turns its check red: 6 with s0 = 0 against itself at a uniformly larger H, which leaves F_AP unchanged
+ALL PASS

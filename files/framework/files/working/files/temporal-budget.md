@@ -7,10 +7,10 @@
 
 **Type:** Program
 **State:** Active
-**Status (2026-11-17):** Established at model level: Model D+Λ fits joint Pantheon+ and DESI DR2 BAO at Δχ² = +0.11 vs flat ΛCDM at equal parameter count. Deriving the clock exponent from the postulate without GR is the open target. In general relativity's own register, in the matter-only comparison, the clock ratio equals Λ_ref/Ric(ν,ν) in every dimension, and of the seed's three carries off (3, 2) only the normal Ricci curvature gives it on the whole family (§II's note); whether the two 3/2's are one object natively stays open; a common source in the action both bridges wait on is a candidate route (INFERRED).
+**Status (2026-12-18):** Established at model level: Model D+Λ fits joint Pantheon+ and DESI DR2 BAO at Δχ² = +0.11 vs flat ΛCDM at equal parameter count. On the radiation-free flat effective distances its D_M/D_H lies above flat ΛCDM's at Ω_m = 1 − Ω_Λ for every s₀ > 0 and z > 0, and a larger Ω_m raises it at fixed s₀ (§XI.A, DERIVED). Deriving the clock exponent from the postulate without GR is the open target. In general relativity's own register, in the matter-only comparison, the clock ratio equals Λ_ref/Ric(ν,ν) in every dimension, and of the seed's three carries off (3, 2) only the normal Ricci curvature gives it on the whole family (§II's note); whether the two 3/2's are one object natively stays open; a common source in the action both bridges wait on is a candidate route (INFERRED).
 **Summary:** The temporal budget Ψ²+S²=1 and the Waltz clock as the distance model's engine; the identity whose §VII FORCED clock-exponent line the half-power program targets.
 **Gated by:** `gate:clock-exponent-derivation`, `gate:amplitude-stress-tensor-dictionary`
-**Inputs:** the spatial budget $`u_0^2 + J^2 = 1`$, the postulate, Pantheon+ and DESI DR2 BAO (Λcos paper)
+**Inputs:** the spatial budget $`u_0^2 + J^2 = 1`$, the postulate, Pantheon+ and DESI DR2 BAO (Λcos paper), the flat effective distances ([Dark Energy](../../../../cosmos/files/dark-energy.md#the-static-baseline) §II), `scripts/temporal-budget/ap_floor_check.py`
 
 >[![The Phantom Mirage](https://img.youtube.com/vi/23IxzJDo3pM/mqdefault.jpg)](https://www.youtube.com/watch?v=23IxzJDo3pM)
 >
@@ -325,6 +325,28 @@ At $`s_0 = 0.19`$: $`\quad H^2/H_0^2 = 0.327(1+z)^3 - 0.012(1+z) + 0.685`$
 | 2.0 | 3.246 | 3.078 | 3.032 | +7.1% | +1.5% |
 
 **Signed direction.** $`H_\text{MIT}(z) > H_\text{ΛCDM}(z)`$ at all $`z > 0`$ for any $`s_0 > 0`$, with the gap growing monotonically with redshift. The prediction is not "different from ΛCDM": it is **larger than ΛCDM's $`H(z)`$ by a specific, computable amount**. The $`(1+z)^1`$ coefficient is forced negative by the budget identity, not a free sign; the leading driver of the larger-<i>H(z)</i> prediction is the budget-dressed $`(1+z)^3`$ coefficient, with the negative $`(1+z)^1`$ a subleading partial compensation.
+
+<a id="ap-floor"></a>
+**The Alcock-Paczyński floor (DERIVED).** Signed direction concerns $`H`$ itself. The ratio $`D_M/D_H`$, which BAO's anisotropy measures free of $`H_0`$ and $`r_d`$, has a signed departure of its own. On the flat effective distances, $`D_M = (c/H_0)\int_0^z dz'/E(z')`$ and $`D_H = c/H`$ with $`E = H/H_0`$, a description adopted rather than derived ([Dark Energy](../../../../cosmos/files/dark-energy.md#the-static-baseline) §II), write $`F_\text{AP}(z) = D_M/D_H = E(z)\int_0^z dz'/E(z')`$ for §III's $`H(z)`$, which carries no radiation term. For $`0 \le \Omega_\Lambda < 1`$ and $`0 \le s_1 < s_2 < 1`$, $`F_\text{AP}(z;\, s_2) > F_\text{AP}(z;\, s_1)`$ at every $`z > 0`$. At $`s_1 = 0`$ this is a floor: for every $`s_0 > 0`$, Model D+Λ's $`D_M/D_H`$ lies above flat ΛCDM's at $`\Omega_m = 1 - \Omega_\Lambda`$, with equality only at $`s_0 = 0`$. With $`u = 1 + z`$:
+
+1. **Factor.** $`E_s^2 = E_0^2\,[1 + k(s)\,g(u)]`$, with $`E_0^2 = (1-\Omega_\Lambda)u^3 + \Omega_\Lambda`$, $`k(s) = s^2/(1-s^2)`$ and $`g = (1-\Omega_\Lambda)(u^3 - u)/E_0^2`$.
+2. **$`g`$ rises.** $`g(1) = 0`$ and $`dg/du = (1-\Omega_\Lambda)\,[2(1-\Omega_\Lambda)u^3 + 3\Omega_\Lambda u^2 - \Omega_\Lambda]/E_0^4`$. The bracket is 2 at $`u = 1`$, and its derivative, $`6(1-\Omega_\Lambda)u^2 + 6\Omega_\Lambda u`$, is positive, so $`g`$ rises strictly.
+3. **The ratio rises.** $`k`$ rises on $`[0, 1)`$, so $`k_2 = k(s_2) > k_1 = k(s_1)`$. With $`R(g) = (1 + k_2 g)/(1 + k_1 g)`$ and $`g_i = g(u_i)`$ at $`u_2 > u_1`$, $`R(g_2) - R(g_1) = (k_2 - k_1)(g_2 - g_1)/[(1 + k_1 g_1)(1 + k_1 g_2)] > 0`$, so $`q = E_{s_2}/E_{s_1} = \sqrt{R(g)}`$ rises strictly with $`z`$.
+4. **The distance ratio.** For any two positive rates whose ratio $`q = E_2/E_1`$ rises strictly on $`[0, z]`$, with $`F_i = E_i\int_0^z dz'/E_i`$, $`F_2(z) - F_1(z) = E_1(z)\int_0^z [q(z)/q(z') - 1]\,dz'/E_1(z') > 0`$.
+
+Step 1 is dark-energy's $`X(z)`$ identity regrouped, $`E_s^2 - E_0^2 = (1-\Omega_\Lambda)\,s^2(u^3 - u)/(1-s^2)`$ ([Dark Energy](../../../../cosmos/files/dark-energy.md) §III), and it gives Signed direction's first clause. Step 3 at $`s_1 = 0`$ proves its gap clause: the ratio $`q = E_s/E_0`$ rises with $`z`$, and so does the difference $`E_0(q - 1)`$, a product of two factors that are positive and rising for $`z > 0`$. The floor needs that rise and not the gap's sign alone: a uniformly larger $`H`$ would leave $`F_\text{AP}`$ unchanged.
+
+**The corollary (DERIVED).** At fixed $`s_0`$, $`F_\text{AP}`$ rises strictly with $`\Omega_m = 1 - \Omega_\Lambda`$. With dark-energy's kernel $`K = (u^3 - s_0^2 u)/(1 - s_0^2)`$ (its §II), $`E^2 = 1 + \Omega_m(K - 1)`$, where $`K(1) = 1`$ and $`dK/du = (3u^2 - s_0^2)/(1 - s_0^2) > 0`$, so steps 3 and 4 apply with $`\Omega_m`$ for $`k`$ and $`K - 1`$ for $`g`$. A larger $`s_0`$ and a larger $`\Omega_m`$ both raise $`D_M/D_H`$, so the floor tests $`s_0`$ at a fixed $`\Omega_\Lambda`$ only: against flat ΛCDM with $`\Omega_m`$ free, the same rise can come from a larger $`\Omega_m`$.
+
+**Exact data separate the two (DERIVED).** Regrouped, §III's $`H(z)`$ reads
+
+```math
+E^2(z) = 1 + \alpha\left[(1+z)^3 - 1\right] - \beta z, \qquad \alpha = \frac{1-\Omega_\Lambda}{1-s_0^2}, \qquad \beta = \alpha s_0^2 ,
+```
+
+so flat ΛCDM is $`\beta = 0`$ with $`\Omega_m = \alpha`$. Differentiating $`F_\text{AP} = E\int_0^z dz'/E`$ gives $`dF_\text{AP}/dz = 1 + F_\text{AP}\,d\ln E/dz`$, so an exact $`F_\text{AP}`$ on an interval fixes $`E`$ up to a constant factor, which $`E(0) = 1`$ removes, since $`E^2`$ is the cubic $`1 + b_1 z + b_2 z^2 + b_3 z^3`$ with $`b_1 = 3\alpha - \beta`$, $`b_2 = 3\alpha`$ and $`b_3 = \alpha`$. So $`E`$ fixes $`s_0^2 = \beta/\alpha = 3(1 - b_1/b_2)`$ and $`\Omega_\Lambda = 1 - \alpha + \beta`$. The corollary's trade is near, not exact: against flat ΛCDM at $`\Omega_m = \alpha`$, the model's $`E^2`$ differs only by the $`-\beta z`$ term, a fraction $`s_0^2/(u^2 + u + 1) \le s_0^2/3`$ of the matter term $`\alpha(u^3 - 1)`$.
+
+[`ap_floor_check.py`](scripts/temporal-budget/ap_floor_check.py) needs only Python's standard library, and its record [`ap_floor_check.out`](scripts/temporal-budget/ap_floor_check.out) reproduces byte for byte from it. It checks steps 1 to 3, the corollary's form and the exact form's coefficients in rational arithmetic, and the monotonicities, step 4 and the gap clause on a grid in floating point; the theorem rests on the proof above.
 
 **Discriminating bins.** At $`s_0 = 0.389`$, the MIT gap exceeds 5% at $`z > 1`$, comfortably above the per-bin sensitivity expected of the full DR1 clustering products ($`\sim 1-2\%`$). At $`s_0 = 0.19`$, the gap is $`\sim 1-1.5\%`$ at $`z > 1`$, marginal at that precision, requiring correlated multi-bin analysis. The $`z > 1`$ bins carry the most discriminating power in both cases.
 
