@@ -15,7 +15,7 @@ The 120-element group that forms the space leaves an empty stretch in its vibrat
 
 ---
 
-## [Cosmological Constant](files/cosmological-constant.md)
+## 📗 [Cosmological Constant](files/cosmological-constant.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/cc-hero.png?raw=true" width="100%" alt="The Möbius surface, unbent in the sphere of radius R and drawn one dimension down, has its first positive level at 2/R². Gauss multiplies by 3 to the space's curvature 6/R², and de Sitter divides by 2 to the vacuum reference 3/R²; identifying that with the observed Λ is open. Still missing: the radius with an error budget of its own, and the energy and pressure the static space's modes carry. Inset: a static sphere filled with any fluid of positive density has ΛR² below 3"></p>
 
@@ -27,7 +27,7 @@ The 120-element group that forms the space leaves an empty stretch in its vibrat
 
 ---
 
-## [CMB Anomalies](files/cmb-anomalies.md)
+## 📗 [CMB Anomalies](files/cmb-anomalies.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/cmb-hero.png?raw=true" width="96%" alt="On S³/2I the even shells from N = 2 to 10 carry no invariant, the first at N = 12; the radius R, read from other routes, sets the scale, and a projection to the sky, not yet derived, carries the shells to the largest angles. There the low-ℓ deficit is read as the gap and the low quadrupole sits inside it; odd over even stays open; the alignment is not this topology's"></p>
 
@@ -39,7 +39,7 @@ The 120-element group that forms the space leaves an empty stretch in its vibrat
 
 ---
 
-## [Dark Energy](files/dark-energy.md)
+## 📗 [Dark Energy](files/dark-energy.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/de-hero.png?raw=true" width="93%" alt="Left: on the wave S = sin(t/2) what moves is the observer's phase s0; the vacuum stays fixed. Middle: the exact relation's w stays above −1 at every redshift, while a CPL fit to the same distances crosses −1, shown at the demonstration phase s0 = 0.389; at the phases the data allow the effect is about a tenth of DESI's and drifts the other way. Right: the terms of H²(z), with the phase clock's small negative (1+z)¹ term, which none of the standard ingredients makes"></p>
 
@@ -51,7 +51,7 @@ The 120-element group that forms the space leaves an empty stretch in its vibrat
 
 ---
 
-## [Early Galaxies](files/early-galaxies.md)
+## 📗 [Early Galaxies](files/early-galaxies.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/eg-hero.png?raw=true" width="96%" alt="Left: the phase coefficient C(Θ) = 2 sin²(πΘ) with a0 seated at 13/120 and cH at 34/120, two seats on the same edge taken to share one normalization, so a0/cH = 0.184 against a measured 0.183. Middle: the ratio holds at every epoch, so a0(z)/a0(0) = H(z)/H0 rises to 20.5 times the local value at z = 10, where JWST finds its early galaxies, against the flat line of constant a0 in standard MOND. Right: a0 times 20.5 gives effective gravity times 4.5, collapse about 2.1 times faster, and star-formation efficiency from about 1 or more down to about 0.5, upper bounds against constant-a0 MOND"></p>
 
@@ -63,7 +63,7 @@ The 120-element group that forms the space leaves an empty stretch in its vibrat
 
 ---
 
-## [Hubble Tension](files/hubble-tension.md)
+## 📗 [Hubble Tension](files/hubble-tension.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/ht-hero.png?raw=true" width="89%" alt="Left: the 120-position grid as a ring, with two seats on one well. Middle: the phase coefficient near the H0 well, every other position filled; the CMB's 67.4 sits at the bare well, 34/120, and the local ladder's 73.04 two positions over, at 36/120, a step of +8.4%, since MIT assigns light-borne measurements every other position. Right: matched after the fact; the galactic switch proposed to produce it failed, pre-registered and tested against SPARC rotation curves; open, the cause and what selects the step and its direction"></p>
 
@@ -75,7 +75,7 @@ The 120-element group that forms the space leaves an empty stretch in its vibrat
 
 ---
 
-## [Black Holes](files/black-hole.md)
+## 📗 [Black Holes](files/black-hole.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/bh-hero.png?raw=true" width="88%" alt="Left: a node on a standing string, still there with zero displacement. Middle: the sampling amplitude C falling to zero at the horizon r_s, with the slope there carrying the 1/M of Hawking's temperature and the inside marked not modeled; the reading falls to zero, the wave goes on. Right: derived, the first zero for an observer hovering outside; conjectured, the second zero, the local scale hierarchy collapsing too; open, whether the information comes back out in Hawking radiation"></p>
 
@@ -87,7 +87,7 @@ The 120-element group that forms the space leaves an empty stretch in its vibrat
 
 ---
 
-## [Euclid DR1: A Pre-Registered Contender Showdown](files/euclid-dr1.md)
+## 📒 [Euclid DR1: A Pre-Registered Contender Showdown](files/euclid-dr1.md)
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/eu-hero.png?raw=true" width="95%" alt="The card's timeline: locked on 5 June 2026 with five predictions against four rivals, each failure line drawn in advance; version 2 on 25 September 2026 gave Rows I and IV their scoring rules and rewrote Row II's threshold, before any DR1 data; DR1-Foundation on 12 November 2026 can score Row IV, massive early galaxies, which MIT loses if they fall short at 2σ of the most ΛCDM allows, and so far the evidence points that way; the full DR1, tentatively 16 June 2027, reads Rows I, II, III and V; DR2 in June 2029 takes Row II without a lensing law and Row V's stronger test. Four of the five read one Hubble-rate relation, so passing them confirms one idea, not four"></p>
 
