@@ -637,7 +637,7 @@ Confinement is usually told as a story about energy: the cost keeps climbing unt
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/fw-mckay-gaps.png?raw=true" width="90%" alt="The affine E8 McKay graph of 2I with each irreducible representation R0 to R8 labeled by its McKay distance from R0; the adjoints of the three vacua are open circles: R0 and R3 = Sym2 Q first appear at level m = 2, a gap of 4/R_Lambda^2, and R4 = Sym2 Q prime at distance 6 first appears at m = 6, a gap of 36/R_Lambda^2"></p>
 
-Why three, and not two or seven? Because the space has exactly three ways to hold a flat field still, with no path from one to another. Flat $`\text{SU}(2)`$ connections on $`S^3/2I`$ are classified by conjugacy classes of homomorphisms $`2I \to \text{SU}(2)`$, and exactly three exist: the trivial map, the standard connection $`Q`$, and its Galois conjugate $`Q'`$. Each is isolated ($`H^1 = 0`$), with no continuous moduli and no Goldstone mode bridging the families.
+Why three, and not two or seven? Because the space has exactly three ways to hold a flat field still, with no path through flat connections from one to another. Flat $`\text{SU}(2)`$ connections on $`S^3/2I`$ are classified by conjugacy classes of homomorphisms $`2I \to \text{SU}(2)`$, and exactly three exist: the trivial map, the standard connection $`Q`$, and its Galois conjugate $`Q'`$. Each is isolated ($`H^1 = 0`$), with no continuous moduli and no Goldstone mode bridging the families.
 
 | Vacuum | Coexact gap | Source |
 |---|---|---|

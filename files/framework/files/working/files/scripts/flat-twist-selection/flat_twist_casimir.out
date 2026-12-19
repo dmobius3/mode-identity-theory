@@ -1,0 +1,34 @@
+python 3.13.13, numpy 2.5.0
+group  space    |H1|  scalar: least dE  fermion: least dE  fermion ground sector(s)
+Z1     S^3         1  no twisted sector
+Z2     L(2,1)      2         +0.125000          +0.000000  2: untwisted, order 2
+Z3     L(3,1)      3         +0.222222          -0.055556  2: order 3 (complex), order 3 (complex)
+Z4     L(4,1)      4         +0.312500          -0.250000  1: order 2
+Z5     L(5,1)      5         +0.400000          -0.500000  2: order 5 (complex), order 5 (complex)
+Z6     L(6,1)      6         +0.486111          -1.000000  1: order 2
+Z7     L(7,1)      7         +0.571429          -1.571429  2: order 7 (complex), order 7 (complex)
+Z8     L(8,1)      8         +0.656250          -2.500000  1: order 2
+Z9     L(9,1)      9         +0.740741          -3.518519  2: order 9 (complex), order 9 (complex)
+Z10    L(10,1)    10         +0.825000          -5.000000  1: order 2
+Z11    L(11,1)    11         +0.909091          -6.590909  2: order 11 (complex), order 11 (complex)
+Z12    L(12,1)    12         +0.993056          -8.750000  1: order 2
+Dic2   prism       4         +0.500000          -0.250000  3: order 2, order 2, order 2
+Dic3   prism       4         +0.500000          -0.625000  2: order 4 (complex), order 4 (complex)
+Dic4   prism       4         +0.500000          -1.375000  2: order 2, order 2
+Dic5   prism       4         +0.500000          -2.625000  2: order 4 (complex), order 4 (complex)
+Dic6   prism       4         +0.500000          -4.500000  2: order 2, order 2
+Dic7   prism       4         +0.500000          -7.125000  2: order 4 (complex), order 4 (complex)
+Dic8   prism       4         +0.500000         -10.625000  2: order 2, order 2
+Dic9   prism       4         +0.500000         -15.125000  2: order 4 (complex), order 4 (complex)
+Dic10  prism       4         +0.500000         -20.750000  2: order 2, order 2
+2T     S^3/2T      3         +1.111111          -0.777778  2: order 3 (complex), order 3 (complex)
+2O     S^3/2O      2         +1.750000          -1.375000  1: order 2
+2I     S^3/2I      1  no twisted sector
+
+C1 closed form and Hurwitz zeta agree for every group and sector: ok  (largest difference 2.8e-14)
+C2 scalar: the untwisted sector is strictly lowest on every row: ok
+C3 fermion: every twisted sector strictly lower, the two tied on RP^3: ok
+C4 conjugate sectors equal, no imaginary part: ok
+C5 S^3 anchors: scalar 0.008333333 (1/120); fermion multiplicities match 2(k+1)(k+2); fermion energy 0.017708333 (17/960 = 0.017708333): ok
+
+5 of 5 checks ok

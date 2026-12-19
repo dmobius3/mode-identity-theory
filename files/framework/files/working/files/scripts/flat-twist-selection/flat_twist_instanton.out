@@ -1,0 +1,14 @@
+python 3.13.13, numpy 2.5.0
+I1 pullback by left multiplication equals A, for both 2I generators: ok  (max deviation 8.3e-17)
+I2 F = (+1)*F to 2.0e+00; F = (-1)*F to 4.9e-14; required sign -1: ok
+I3 density radial (spread 4.2e-15); c2 on R^4 = +1.000000000000; on the quotient c2/120 = +0.008333: ok
+I4 end holonomies: ok
+   s (order 6): tr hol(r->0) = 2.00000000, tr hol(r->inf) = 1.00000002, target 1.00000000
+   t (order 10): tr hol(r->0) = 2.00000000, tr hol(r->inf) = 1.61803400, target 1.61803399
+I5 Helle's equation (2-Q)H = alpha - beta on R(2I), minimal actual H: ok
+   (theta, Q): k = 1, k/120 = 0.008333, |Gamma'| = 2, 2k/|Gamma'| = 1
+   (Q, Q'): k = 48, k/120 = 0.400000, |Gamma'| = 24, 2k/|Gamma'| = 4
+   (Q', Q): k = 72, k/120 = 0.600000, |Gamma'| = 48, 2k/|Gamma'| = 3
+   (theta, Q'): k = 49, k/120 = 0.408333  (not adjacent: sum of the two edges)
+
+5 of 5 checks ok

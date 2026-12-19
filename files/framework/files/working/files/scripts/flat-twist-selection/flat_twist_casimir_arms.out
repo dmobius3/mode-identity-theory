@@ -1,0 +1,5 @@
+python 3.13.13, numpy 2.5.0
+arm no-minus-I    RED as planned  (C1; the -I term dropped from the closed form)
+arm fermion-sign  RED as planned  (C3; the fermion zero-point energy given the scalar's sign)
+arm pairing       RED as planned  (C5; the fermion |eigenvalue|s swapped between V_{a+1} and V_{a-1})
+3 of 3 arms red for their named reason

@@ -1,0 +1,9 @@
+python 3.13.13, numpy 2.5.0
+arm expected-total  RED as planned  (2I:total; a wrong hand prediction for 2I's total)
+arm generator       RED as planned  (2T:order; 2T's second generator swapped for (1+i)/sqrt2, which generates 2O)
+arm det-test        RED as planned  (2T:irr; the determinant-one filter dropped, so complex 2-dim irreducibles count)
+arm spin-count      RED as planned  (Z3:spin; spin structures counted as |H1| instead of real characters)
+arm stabilizer      RED as planned  (Z4:red_su2; every nontrivial reducible connection given stabilizer U(1))
+arm level           RED as planned  (Z2:levels; V_{a+1}'s character used in place of V_a's)
+arm selection       RED as planned  (S2; S2 tested with one spin structure instead of H1 = 0)
+7 of 7 arms red for their named reason

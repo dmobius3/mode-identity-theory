@@ -300,6 +300,14 @@ Technical gaps with specific paths forward.
 
 ---
 
+### [The Flat Twist and the Selection of 2I](files/flat-twist-selection.md)
+
+**Conditional selection (2026-12-19):** On a spherical three-manifold, the absence of any flat U(1) twist, $`H_1 = 0`$, has five equivalent faces: no nontrivial flat U(1) connection, one line bundle, one spin<sup>c</sup> structure, no torsion flux sectors, and every nontrivial flat SU(2) vacuum irreducible. With the nontrivial fundamental group that the carrier supplies under the ruling of 2026-10-02, it holds only on $`S^3/2I`$ (classical). The open link is a ground in MIT for the condition. Two candidate requirements equivalent to it, a connected configuration space for every dynamical gauge field with a connected structure group, a U(1) among them, and the irreducibility of every nontrivial flat SU(2) vacuum, are MOTIVATED at most. Also derived: a finite-action instanton of charge 1/120 joins the trivial vacuum to $`Q`$ and cannot reach $`Q'`$, and the free photon vacuum is $`\lvert H_1\rvert`$-fold degenerate, while charged matter can split the sectors' vacuum energies at one loop. Derived in the literature: instantons also join $`Q`$ to $`Q'`$, at relative charge 2/5 one way and 3/5 the other.
+
+**Inputs:** [The Projective Carrier](files/projective-carrier.md) §II, [its decision records](files/carrier-decisions.md) (1f), [The Slot Degree Sectors](files/slot-degree-sectors.md), [Coexact gap](../bedrock/files/coexact-gap.md) §4.4, [flat-twist-selection/](files/scripts/flat-twist-selection/).
+
+---
+
 **Coupling and scaling exponents.** Each is a distinct single-principle-derivation gap on a gauge or scaling exponent; the load-bearing number stays in place.
 
 - **dist/30 Hierarchy Exponent:** The McKay elevator's denominator is the Coxeter number $`h(E_8) = 30`$, stated on [the mass spectrum](../../../spectrum/files/mass-spectrum.md) page and not derived; a single-principle derivation is open. *Deps:* McKay correspondence, $`E_8`$ Coxeter number.
