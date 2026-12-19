@@ -1,0 +1,8 @@
+unplanted run: 6 of 6 checks ok
+arm one-curl: red for Y5 (S^3 anchor by Hurwitz zeta)
+arm fundamental: red for Y1 (first levels)
+arm no-galois: red for Y1 (Galois conjugate)
+arm scalar-image: red for Y3 (closed form against Hurwitz zeta)
+arm pi-term: red for Y5 (RP^3 anchor by the closed form)
+arm su3-drop: red for Y6 (the R3 and R4 sectors share R7)
+6 of 6 arms red for their named reason

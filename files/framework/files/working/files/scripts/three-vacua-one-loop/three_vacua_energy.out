@@ -1,0 +1,21 @@
+Y1 ok: second doublet in the table is the Galois conjugate True; ad Q and ad Q' are three-dimensional irreducibles True; first levels m = 2, 2, 6
+   N_triv(m), m = 2..12: [9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 33]
+   N_Q(m), m = 2..12: [1, 0, 5, 0, 0, 0, 0, 0, 9, 0, 24]
+   N_Q'(m), m = 2..12: [0, 0, 0, 0, 5, 0, 9, 0, 9, 0, 13]
+   classes of 2I (size, trace t, image term f, chi_ad for triv, Q, Q'):
+      1  t = +2.000000  f = (g = 1: 11/60)  chi_ad = +3.000000, +3.000000, +3.000000
+     12  t = +1.618034  f = -16.944272  chi_ad = +3.000000, +1.618034, -0.618034
+     20  t = +1.000000  f = +0.000000  chi_ad = +3.000000, +0.000000, +0.000000
+     12  t = +0.618034  f = +0.800000  chi_ad = +3.000000, -0.618034, +1.618034
+     30  t = +0.000000  f = +1.000000  chi_ad = +3.000000, -1.000000, -1.000000
+     12  t = -0.618034  f = +0.944272  chi_ad = +3.000000, -0.618034, +1.618034
+     20  t = -1.000000  f = +0.888889  chi_ad = +3.000000, +0.000000, +0.000000
+     12  t = -1.618034  f = +0.800000  chi_ad = +3.000000, +1.618034, -0.618034
+      1  t = -2.000000  f = +0.750000  chi_ad = +3.000000, +3.000000, +3.000000
+Y2 ok: closed form E R = triv -349/225 (-1.551111), Q -221/150 (-1.473333), Q' 79/150 (0.526667); (E_Q' - E_Q) R = 2, against Q's lowest level m = 2, of multiplicity 1: equal True
+Y3 ok: Hurwitz zeta E R = triv -349/225, Q -221/150, Q' 79/150; equal to the closed form
+Y4 ok: class averages (a, b, c) equal across vacua True (1/20, 0, -1/20); cutoff limits of 2(E - E_triv)R, eps = 0.02 to 0.00125 with four Richardson steps: Q within 1e-6 of 7/45 True (last step below 1e-6 True), Q' within 1e-6 of 187/45 True (last step below 1e-6 True)
+Y5 ok: Maxwell anchors (closed, Hurwitz, expected): S3 11/120, 11/120, 11/120; RP3 7/30, 7/30, 7/30; 2I -349/675, -349/675, -349/675
+Y6 ok: SU(3) sectors, closed form equal to Hurwitz zeta True; untwisted E R = -2792/675; untwisted minus twisted: Q+1 107/120, Q'+1 -613/120, R3 -41/15, R4 -71/15; (R4) - (R3) = 2, equal to (E_Q' - E_Q) R True
+   differences: E_Q - E_triv = 7/90 / R, E_Q' - E_triv = 187/90 / R, E_Q' - E_Q = 2 / R
+6 of 6 checks ok

@@ -343,6 +343,16 @@ Closed: executed computations and derivations with their outcomes in hand.
 
 ---
 
+### [The Three Vacua at One Loop](files/three-vacua-one-loop.md)
+
+**Result (2026-12-19):** At one loop, with zeta regularization, pure SU(2) Yang–Mills theory on $`\mathbb{R} \times S^3/2I`$ has vacuum energies $`E_{\mathrm{triv}} R = -349/225`$, $`E_Q R = -221/150`$ and $`E_{Q'} R = 79/150`$ in its three flat vacua. The trivial vacuum lies lowest, $`Q`$ lies $`7/(90R)`$ above it, and $`Q'`$ lies exactly $`2/R`$ above $`Q`$, at the first oscillator excitation of $`Q`$. The differences do not depend on the scheme. The method is in print, from Dowker and Jadhav in 1989, and the SU(2) values were not located in any text read. The result holds at weak coupling and for the gauge field alone, mixing is not settled, and no generation assignment follows from it.
+
+**Inputs:** [The Flat Twist and the Selection of 2I](files/flat-twist-selection.md) §VIII, §IX; [Coexact gap](../bedrock/files/coexact-gap.md) §3.2, Proposition 3.1; [Yang–Mills](../../../spectrum/files/yang-mills.md) §II, §III; [The Slot Relation](files/slot-relation.md) §VI, R4; [three_vacua_energy.py](files/scripts/three-vacua-one-loop/three_vacua_energy.py).
+
+**Parent:** [The Flat Twist and the Selection of 2I](files/flat-twist-selection.md)
+
+---
+
 ### [The First Self-Intersection Width](files/self-intersection-width.md)
 
 **Result (2026-11-10):** The width at which the unbent conic carrier's image in $`S^3/2I`$ first meets itself, as a function of the carrier's pose, and its maximum over poses. It is the least, over the 31 icosahedral axes, of an explicit entry width, and at every pose it is at most $`\tfrac12\arctan(3 - \sqrt5)\,R \approx 0.326\,R`$, with equality exactly at 30 double lunes, each the lift of the narrower conic band of the projective carrier's Proposition 3.2 for an adjacent three-fold and five-fold pair of axes. The bound's proof uses two axes, seven comparisons certified in interval arithmetic and an exact computation at the extremal pose. It selects no pose and caps no width, since the carrier's physical domain is $`\mathbb{RP}^3`$ by ruling, and its symmetry strata are not classified.

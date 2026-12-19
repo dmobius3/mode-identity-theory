@@ -223,7 +223,7 @@ The Dirac field has twice this. Every twisted sector lies strictly lower, except
 
 Both sums depend on $`\chi`$ only through $`\mathrm{Re}\,\chi`$, so $`E(\chi) = E(\bar\chi)`$ exactly, for both fields. The formulas are checked two independent ways on every row of § III's table, by closed-form Abel sums and by Hurwitz zeta, and they reproduce the $`S^3`$ values 1/240 per real scalar and 17/960 per two-component fermion (C1 to C5).
 
-**The general fact is old.** Isham's abstract states that twisted fields' regularized vacuum self-energies differ from the untwisted ones [Ish78]. The slot relation's record cites the $`\mathcal N = 4`$ result that the supersymmetric Casimir energy on $`S^3/\Gamma`$ does not depend on the holonomy, and notes that in general $`\mathcal N = 1`$ theories a nontrivial holonomy costs energy, shown for $`S^3/Z_k`$; the same entry reports that the $`\mathcal N = 1`$ or non-supersymmetric computation on $`S^3/2I`$ was not located ([The Slot Relation](slot-relation.md#vi-checks-of-a-frozen-relation), § VI, R4). The method of images used here extends to the SU(2) holonomy sectors: for a field in a representation $`V`$ of SU(2), with holonomy $`\rho`$, replace the factor $`1 - \mathrm{Re}\,\chi(\gamma)`$ by $`\dim V - \mathrm{Re}\,\chi_V(\rho(\gamma))`$, where $`\chi_V`$ is the character of $`V`$. That computation is not done here.
+**The general fact is old.** Isham's abstract states that twisted fields' regularized vacuum self-energies differ from the untwisted ones [Ish78]. The slot relation's record cites the $`\mathcal N = 4`$ result that the supersymmetric Casimir energy on $`S^3/\Gamma`$ does not depend on the holonomy, and notes that in general $`\mathcal N = 1`$ theories a nontrivial holonomy costs energy, shown for $`S^3/Z_k`$; the same entry reports that the $`\mathcal N = 1`$ or non-supersymmetric computation on $`S^3/2I`$ was not located ([The Slot Relation](slot-relation.md#vi-checks-of-a-frozen-relation), § VI, R4). The method of images used here extends to the SU(2) holonomy sectors: for a field in a representation $`V`$ of SU(2), with holonomy $`\rho`$, replace the factor $`1 - \mathrm{Re}\,\chi(\gamma)`$ by $`\dim V - \mathrm{Re}\,\chi_V(\rho(\gamma))`$, where $`\chi_V`$ is the character of $`V`$. That computation is not done here; [The Three Vacua at One Loop](three-vacua-one-loop.md) does it for the pure gauge field at one loop.
 
 **Consequence.** With charged matter, at one loop, the vacuum count is fixed by the energetics of the charged content, as in Hosotani's mechanism (§ IV), and no longer tracks $`H_1`$. A unique vacuum then selects nothing: with charged scalars it holds on every single-action $`S^3/\Gamma`$, and with charged fermions it fails on $`S^3/2T`$ and holds on $`S^3/2O`$. "The photon vacuum is unique" survives only as the free-field form of R1 (§ VI).
 
@@ -233,7 +233,7 @@ Both sums depend on $`\chi`$ only through $`\mathrm{Re}\,\chi`$, so $`E(\chi) = 
 2. The ruling's status. The scope inherits an adopted ruling (§ V).
 3. The U(1) field and the photon's domain (§ V).
 4. The quantum contribution of the instantons connecting the three vacua (§ VIII). It bears on the generations reading, not on the selection.
-5. The vacuum energies of the SU(2) holonomy sectors (§ IX).
+5. The vacuum energies of the SU(2) holonomy sectors (§ IX), beyond the pure gauge field at one loop, which [The Three Vacua at One Loop](three-vacua-one-loop.md) computes.
 
 ## XI. Search report
 
