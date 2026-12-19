@@ -202,7 +202,7 @@ PUBLIC = {  # canonical page -> {section anchor: links into this page that its r
     "files/framework/README.md": {"one-shape": 2, "surface": 1, "the-two-seams": 1},
     "files/spectrum/files/the-waltz.md": {"i-the-two-partners": 1},
     "files/spectrum/files/mass-spectrum.md": {"5-the-vertex-and-the-twist": 1},
-    "files/framework/files/bedrock/README.md": {"postulate-bridge": 1},
+    "files/framework/files/bedrock/README.md": {"-postulate-bridge": 1},  # GitHub's id for the heading "📒 Postulate Bridge"
 }
 
 
