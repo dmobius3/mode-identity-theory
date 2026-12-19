@@ -1,0 +1,6 @@
+unplanted run: 6 of 6 checks ok
+arm fundamental: Y7 red (the adjoint replaced by the fundamental)
+arm no-right: Y12 red (the (m + 1) right-factor term dropped, on the order-10 law)
+arm no-right: Y7 red (the (m + 1) right-factor term dropped)
+arm path: Y8 red (the coframe structure constants doubled, so lam = 1 is not flat)
+4 of 4 arms red for their named reason
