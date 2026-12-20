@@ -18,6 +18,7 @@ Around 300 BC, Euclid proved that only five regular solids close perfectly in or
 **one shape, one wave, and the rest is accounting.**
 
 >At its core, MIT is a research program in topology, spectral geometry, and representation theory. The [framework](/files/framework/) lays out the theory's structure, with mathematical foundations in [bedrock](/files/framework/files/bedrock/), frontier research in [dynamics](/files/framework/files/dynamics/), and open questions in [working](/files/framework/files/working/). Its physical interpretations span [cosmos](/files/cosmos/) and [spectrum](/files/spectrum/), while reference and interactive materials are gathered in [tools](/files/tools/). Testing takes place on [OpenWave](/files/tools/files/openwave/), an independent computational platform. The [contributing](/CONTRIBUTING.md) page shows how you can help investigate the theory's biggest open problems.
+
 ---
 
 **💬 Frequently Asked Questions**
@@ -33,6 +34,12 @@ Around 300 BC, Euclid proved that only five regular solids close perfectly in or
 
 ***How did it begin?*** 
 - In this framework, the Big Bang was not the creation of space. Our closed spatial domain was already here. What began was the measurable history of the wave: a standing wave at maximum amplitude that evolves toward greater realization. The early universe was therefore not a smaller version of today's space, but the same underlying domain viewed at an earlier phase of the cycle. A useful analogy is a three-dimensional cymatic pattern gradually coming into definition as energy moves through it.
+
+---
+
+>[![Interactive NotebookLM](/files/assets/notebooklm-banner-aligned.svg)](https://notebook.google.com/notebook/510d4424-8462-44fe-9c96-25a0aedd71d1)
+>
+>**[Gemini Notebook](https://notebook.google.com/notebook/510d4424-8462-44fe-9c96-25a0aedd71d1)**: a NotebookLM grounded in the framework; ask it anything, or hear the audio overview.
 
 ---
 
@@ -279,12 +286,6 @@ The familiar factor $3/2$ belongs only to the vacuum side of the theory. Its num
 | [↗](/files/cosmos/files/euclid-dr1.md#iii-w_texteffz-trajectory) $`w_\text{eff}(z)`$ trajectory | $`> -1`$ at every $`z`$ | ΛCDM: $`-1`$; dynamical fits: either side | below $`-1`$ at $`\geq 2\sigma`$ |
 | [↗](/files/cosmos/files/euclid-dr1.md#iv-stellar-mass-function-at-z-gtrsim-10) Stellar mass function at $`z \gtrsim 10`$ | massive early galaxies persist | ΛCDM's ceiling at full star-formation efficiency | they fall short of that ceiling at $`\geq 2\sigma`$ |
 | [↗](/files/cosmos/files/euclid-dr1.md#v-1z1-coefficient-in-h2z) $`(1+z)^1`$ coefficient in $`H^2(z)`$ | negative, $`\lvert\beta\rvert < 0.0095`$ | ΛCDM: zero | positive at $`\geq 2\sigma`$, or off the fitted $`s_0`$ |
-
----
-
->[![Interactive NotebookLM](/files/assets/notebooklm-banner-aligned.svg)](https://notebook.google.com/notebook/510d4424-8462-44fe-9c96-25a0aedd71d1)
->
->**[Gemini Notebook](https://notebook.google.com/notebook/510d4424-8462-44fe-9c96-25a0aedd71d1)**: a NotebookLM grounded in the framework; ask it anything, or hear the audio overview.
 
 ---
 
