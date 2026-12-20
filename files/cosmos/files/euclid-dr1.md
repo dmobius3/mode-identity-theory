@@ -222,6 +222,8 @@ This is the distinctive signature row. The phase-clock $`H^2(z)`$ form contains 
 
 *Cosmographic-translation note added 2026-09-03.* **The same term has a standard cosmographic face.** For $`E^2(z) = A(1+z)^3 - \beta(1+z) + \Omega_\Lambda`$ the present jerk is $`j_0 = 1 + \beta`$, so this row's negative $`(1+z)^1`$ coefficient is the statement $`j_0 > 1`$, against $`j_0 = 1`$ exactly for ΛCDM. It is a translation for the cosmography literature, not a second test and not a second bet: the row's own bound $`\lvert\beta\rvert < 0.012`$ puts $`\lvert j_0 - 1\rvert`$ far inside the uncertainty of current $`j_0`$ determinations, which is of order unity. Nothing is scored on it.
 
+*Note added 2026-12-20.* The joint SN+BAO fit this card quotes was rerun on DESI's released DR2 BAO likelihood ([Λcos v2.1.0](https://github.com/dmobius3/lambda-cos/releases/tag/v2.1.0), commit `41a7ed0`): its 95% bound moved from $`s_0 < 0.19`$ to $`s_0 < 0.171`$ and its posterior median from 0.076 to 0.067. The card's text keeps its numbers; at the corrected fit they read as follows. Row V: $`\lvert\beta\rvert < 0.012`$, in the Prediction Summary, in §V and in the cosmographic note above, is $`\lvert\beta\rvert < 0.0095`$; the registered sign and falsifier stand. Row I's scoring entry of 2026-09-21: the fiducial-matter residual is 1.0% at $`z = 0.9`$ and 4.0% at $`z = 1.8`$ at the median, and 6.9% and 26.5% at the bound; the entry's argument is unchanged. The section after Update 1: the predicted rise of $`a_0`$ over the HI sample's range, $`H(z)/H_0 - 1`$, is 4.6 per cent at the median 0.067, as at 0.076.
+
 ---
 
 ## :musical_score: Scoreboard

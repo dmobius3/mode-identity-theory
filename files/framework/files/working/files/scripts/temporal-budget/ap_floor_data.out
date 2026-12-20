@@ -1,0 +1,23 @@
+ap_floor_data.py: DESI DR2 against the Alcock-Paczynski floor of temporal-budget.md, section XI.A
+[PASS] 1 the data: A's two files match their SHA-256, 13 values, a symmetric positive-definite covariance; flat LCDM on A: Omega_m 0.2975 +- 0.0086, chi2 10.27, against eq. (17)'s 0.2975 +- 0.0086
+[PASS] 2 at O_L = 0.685: every set's best s0 is 0, each limit lies in (0.10, 0.35) and at or below its noise-free value
+       six D_M/D_H ratios          best s0 0.000, limit s0 < 0.237; noise-free data at s0 = 0 would give 0.307; s0 = 0 at O_L = 0.685 costs Delta chi2 0.81 against flat LCDM's best (Omega_m 0.2988)
+       with the full-shape Lya AP  best s0 0.000, limit s0 < 0.253; noise-free data at s0 = 0 would give 0.260; s0 = 0 at O_L = 0.685 costs Delta chi2 0.01 against flat LCDM's best (Omega_m 0.3134)
+       13 BAO values               best s0 0.000, limit s0 < 0.132; noise-free data at s0 = 0 would give 0.219; s0 = 0 at O_L = 0.685 costs Delta chi2 3.88 against flat LCDM's best (Omega_m 0.2975)
+[PASS] 3 the separation of s0 from 0 at O_L = 0.685: under 1 sigma on every set at s0 = 0.171, and refitting O_m removes over 80% of every separation
+       s0 = 0.067: six D_M/D_H ratios 0.07 sigma at O_m = 1 - O_L, 0.01 refitted; with the full-shape Lya AP 0.11 sigma at O_m = 1 - O_L, 0.01 refitted; 13 BAO values 0.15 sigma at O_m = 1 - O_L, 0.01 refitted
+       s0 = 0.171: six D_M/D_H ratios 0.49 sigma at O_m = 1 - O_L, 0.03 refitted; with the full-shape Lya AP 0.70 sigma at O_m = 1 - O_L, 0.05 refitted; 13 BAO values 0.99 sigma at O_m = 1 - O_L, 0.06 refitted
+[PASS] 4 at O_L = 0.696 and 0.691 no set has a lower limit on s0; on the 0.001 grid one first appears above 0.700 and at or below 0.715
+       O_L = 0.696: six D_M/D_H ratios best 0.000, Delta chi2 of s0 = 0 0.00, lower limit none, upper 0.281; with the full-shape Lya AP best 0.176, Delta chi2 of s0 = 0 0.54, lower limit none, upper 0.311; 13 BAO values best 0.000, Delta chi2 of s0 = 0 0.00, lower limit none, upper 0.174
+       O_L = 0.691: six D_M/D_H ratios best 0.000, Delta chi2 of s0 = 0 0.00, lower limit none, upper 0.259; with the full-shape Lya AP best 0.122, Delta chi2 of s0 = 0 0.13, lower limit none, upper 0.286; 13 BAO values best 0.000, Delta chi2 of s0 = 0 0.00, lower limit none, upper 0.151
+       first O_L on the 0.001 grid with a lower limit: 0.708 (with the full-shape Lya AP)
+[PASS] 5 the forecasts at O_m = 1 - O_L: share under 0.6% and gaps of 0.8% to 1.3% at s0 = 0.171; at s0 = 0.15 the gap in H is 1.2 to 1.9 sigma per 0.5% bin and the (1+z)^1 term alone under 0.5 sigma; refitting O_m removes over 90% of the 13-value separation
+       s0 = 0.171: the (1+z)^1 term's share of H^2 at z = 1 0.582%; H_MIT/H_LCDM - 1 at O_m = 1 - O_L: z = 1.0: 0.88%, z = 1.5: 1.10%, z = 2.0: 1.23%
+       s0 = 0.15, 0.5% per bin: z = 0.9: gap in H 1.26 sigma, the (1+z)^1 term alone 0.48 sigma; z = 1.2: gap in H 1.51 sigma, the (1+z)^1 term alone 0.39 sigma; z = 1.5: gap in H 1.69 sigma, the (1+z)^1 term alone 0.32 sigma; z = 1.8: gap in H 1.82 sigma, the (1+z)^1 term alone 0.26 sigma
+       13 values at 0.5% each, uncorrelated, amplitude profiled, s0 = 0.15: 1.78 sigma at O_m = 1 - O_L, 0.11 sigma refitted (Omega_m 0.3220)
+[PASS] arm turns its check red: 1 with D_M and D_H exchanged in A
+[PASS] arm turns its check red: 2 at O_L = 0.715, where the full-shape set's best s0 leaves 0
+[PASS] arm turns its check red: 3 with O_m held at 1 - O_L in the refit
+[PASS] arm turns its check red: 4 at O_L = 0.715 in place of the compressed-prior values
+[PASS] arm turns its check red: 5 with the (1+z)^1 term at its whole share of H^2 rather than half
+ALL PASS

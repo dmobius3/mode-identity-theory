@@ -88,13 +88,13 @@ This is the paper's central prediction. $`a_0`$ is not a fundamental constant; i
 
 ### The Boost
 
-Using the phase-clock $`H(z)`$ from the static baseline, with $`\Omega_\Lambda = 0.685`$ and $`s_0 < 0.19`$:
+Using the phase-clock $`H(z)`$ from the static baseline, with $`\Omega_\Lambda = 0.685`$ and $`s_0 < 0.171`$:
 
 ```math
 \frac{H^2(z)}{H_0^2} = \frac{1 - \Omega_\Lambda}{1 - s_0^2}(1+z)^3 - \frac{(1 - \Omega_\Lambda)\,s_0^2}{1 - s_0^2}(1+z) + \Omega_\Lambda
 ```
 
-At $`z = 10`$, $`(1+z)^3 = 1331`$. The matter term dominates: $`\frac{1-\Omega_\Lambda}{1-s_0^2}(1+z)^3`$ contributes about 419 as $`s_0 \to 0`$ and about 435 at the $`s_0`$ bound, while the $`(1+z)^1`$ correction subtracts about 0.1 even at the bound. The result barely depends on $`s_0`$, rising from 20.5 as $`s_0 \to 0`$ to about 20.9 at the bound:
+At $`z = 10`$, $`(1+z)^3 = 1331`$. The matter term dominates: $`\frac{1-\Omega_\Lambda}{1-s_0^2}(1+z)^3`$ contributes about 419 as $`s_0 \to 0`$ and about 432 at the $`s_0`$ bound, while the $`(1+z)^1`$ correction subtracts about 0.1 even at the bound. The result barely depends on $`s_0`$, rising from 20.5 as $`s_0 \to 0`$ to about 20.8 at the bound:
 
 ```math
 \frac{H(z{=}10)}{H_0} \approx \sqrt{420} \approx 20.5

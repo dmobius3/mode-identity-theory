@@ -17,14 +17,14 @@ The cosmos is a finite, static three-sphere $`S^3`$. The standing wave $`\Psi = 
 
 where $`\Omega_\Lambda = 0.685`$ is held fixed as the fiducial vacuum-fraction anchor, matching the ΛCDM/Planck-scale normalization rather than derived from topology here, and $`s_0 = \sin(t_{\text{now}}/2)`$ is the single phase parameter. Here $`\Omega_\Lambda`$ is the vacuum density fraction $`f_\Lambda \approx 0.685`$ in the conventional ΛCDM sense, distinct from the MIT hierarchy $`\Omega_\Lambda = (R_\Lambda/\ell_P)^2`$ used in the scaling-law and mass pages. Under the fixed fiducial-matter split, the diagnostic effective equation of state satisfies $`w_{\text{eff}}(z) > -1`$ for all $`z \geq 0`$ at any $`s_0 > 0`$, and equals $`-1`$ at $`s_0 = 0`$. The stronger, decomposition-independent statement is that the underlying $`H(z)`$ is fixed and introduces no independent phantom fluid; whether the residual reads as phantom depends on what is subtracted as matter (§III).
 
-Fitting CPL, BA, and JBP templates to MIT noise-free distances produces apparent phantom crossings from this non-phantom relation, showing that these three commonly-used two-parameter templates can manufacture the artifact. At data-allowed $`s_0`$ the induced CPL distortion is about a tenth of DESI's reported amplitude and opposite in sign for $`w_a`$ (+0.29 vs −0.86): this establishes the mechanism, not that DESI's signal is primarily template bias. Joint MCMC fits to Pantheon+ (1701 SNe) and DESI DR2 BAO (13 data points) yield $`\Delta\chi^2 = +0.11`$ relative to flat ΛCDM at the same parameter count, with $`s_0 < 0.19`$ (95% CL). The model predicts a $`(1+z)^1`$ term in $`H^2(z)`$, a distinctive signature absent from the four canonical FLRW components: negative at any $`s_0 > 0`$, and zero in the ΛCDM limit $`s_0 = 0`$, which the data still allow. Whether next-generation BAO surveys can detect it depends on the phase $`s_0`$, and Euclid's DR1 BAO is marginal for it (§VI).
+Fitting CPL, BA, and JBP templates to MIT noise-free distances produces apparent phantom crossings from this non-phantom relation, showing that these three commonly-used two-parameter templates can manufacture the artifact. At data-allowed $`s_0`$ the induced CPL distortion is about a tenth of DESI's reported amplitude and opposite in sign for $`w_a`$ (+0.25 vs −0.86): this establishes the mechanism, not that DESI's signal is primarily template bias. Joint MCMC fits to Pantheon+ (1701 SNe) and DESI DR2 BAO (13 data points) yield $`\Delta\chi^2 = +0.32`$ relative to flat ΛCDM at the same parameter count, with $`s_0 < 0.171`$ (95% CL). The model predicts a $`(1+z)^1`$ term in $`H^2(z)`$, a distinctive signature absent from the four canonical FLRW components: negative at any $`s_0 > 0`$, and zero in the ΛCDM limit $`s_0 = 0`$, which the data still allow. Whether next-generation BAO surveys can detect it depends on the phase $`s_0`$, and Euclid's DR1 BAO is marginal for it (§VI).
 
 **Pantheon+ & DESI DR2 BAO**
 
 | Quantity | Value |
 |---|---|
-| $`\Delta\chi^2`$ vs ΛCDM (SN+BAO) | +0.11 (same $`k`$) |
-| Phase parameter | $`s_0 < 0.19`$ (95% CL) |
+| $`\Delta\chi^2`$ vs ΛCDM (SN+BAO) | +0.32 (same $`k`$) |
+| Phase parameter | $`s_0 < 0.171`$ (95% CL) |
 | Phantom crossing | none in $`H(z)`$; $`w_\text{eff}(z) > -1`$ for all $`z \geq 0`$ under the fiducial split for $`s_0 > 0`$ (proven), and $`w_\text{eff} = -1`$ at $`s_0 = 0`$ |
 | Distinctive signature | $`(1+z)^1`$ term in $`H^2(z)`$, negative for $`s_0 > 0`$ |
 
@@ -42,7 +42,7 @@ MIT sharpens this question. The Möbius spectral problem has first positive eige
 
 ### The Static Baseline
 
-<p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/de-redshift-phase-ratio.png?raw=true" width="80%" alt="Redshift as a ratio of phase positions: on the wave S = sin(t/2) the observer sits at s0 and light from z = 1 and z = 3 was emitted at s0/2 and s0/4, so 1 + z = s0/S; shown at the 95% bound s0 = 0.19, with an inset of the whole first half-lap"></p>
+<p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/de-redshift-phase-ratio.png?raw=true" width="80%" alt="Redshift as a ratio of phase positions: on the wave S = sin(t/2) the observer sits at s0 and light from z = 1 and z = 3 was emitted at s0/2 and s0/4, so 1 + z = s0/S; shown at the 95% bound s0 = 0.171, with an inset of the whole first half-lap"></p>
 
 The cosmos is a finite, static three-sphere; what the data sees is a flat-FLRW cosmology, the spatial curvature a static boundary condition rather than a Friedmann term, so the apparent $`\Omega_K`$ is zero. That flat effective description is adopted, not derived: the projection that would carry the closed static sphere to flat effective slices is an open problem ([the stress-tensor bridge](../../framework/files/working/files/stress-tensor-bridge.md#vi-first-results-the-pinned-target)). Light would see closed, round slices instead if its carrier obeyed a linear, local wave law on the static domain, of order at most five, equivariant under the domain's transitive symmetry and with a real scalar principal symbol, and the effective metric metricized its cone with the domain's symmetry ([the propagation theorem](../../framework/files/working/files/propagation-theorem.md#v-bearing-on-the-bridge)); flat slices therefore need a carrier outside that class, a representative that gives up the symmetry on an open patch, or no such metricization. The sphere's curvature radius enters as the de Sitter scale $`R_\Lambda = \sqrt{3/\Lambda} \approx 5.38`$ Gpc, read back from the observed $`\Lambda`$ and so circular as a derivation. Two routes reach $`R`$ independently of that circle: the coupling ($`\alpha`$) route lands near 6.1 Gpc with $`\alpha`$ read at zero momentum transfer, and the particle mass spectrum gives an order-of-magnitude reading of about 10.5 to 20 Gpc, depending on the assigned pair read, between 1.7 and 3.2 times the coupling-route radius. Closing that gap is the open [R problem](../../framework/files/working/files/r-problem.md). The Möbius surface forces the wave to flip sign halfway around, giving the standing wave $`\Psi = \cos(t/2)`$ with a full phase period of $`4\pi`$ (a duration in Gyr requires the still-open phase-to-clock map). The quantity $`S = \sin(t/2)`$ is the realization amplitude of the model, the bounded fraction of the wave expressed as resolvable modes at phase $`t`$; turning it into a matter density or $`T_{\mu\nu}`$ is an open step. It starts at 0 and grows to 1.
 
@@ -68,7 +68,7 @@ For a power-law clock $`dt/d\tau = S^n`$, the requirement that the non-vacuum se
 \frac{dt}{d\tau} = S^{-1/2}
 ```
 
-This is the Waltz clock. At early times $`S \ll 1`$, the clock $`dt/d\tau \propto S^{-1/2}`$ makes $`H \propto S^{-3/2} \propto (1+z)^{3/2}`$, which squares to the familiar matter-density scaling. The exponent is a 3/2, the ratio of matter dilution to the Friedmann square root; identifying that with the face/edge stabilizer ratio of the icosahedral group native to $`S^3`$ ($`|2I| = 120`$) is a conjectured correspondence, not derived. Integer alternatives ($`n = 0, -1, +1`$) produce $`(1+z)^1`$, $`(1+z)^2`$, and $`(1+z)^0`$ scalings respectively; all three are ruled out at $`\Delta\chi^2 \geq 218.7`$ against the joint Pantheon+ and DESI DR2 BAO dataset (Appendix A of the companion analysis).
+This is the Waltz clock. At early times $`S \ll 1`$, the clock $`dt/d\tau \propto S^{-1/2}`$ makes $`H \propto S^{-3/2} \propto (1+z)^{3/2}`$, which squares to the familiar matter-density scaling. The exponent is a 3/2, the ratio of matter dilution to the Friedmann square root; identifying that with the face/edge stabilizer ratio of the icosahedral group native to $`S^3`$ ($`|2I| = 120`$) is a conjectured correspondence, not derived. Integer alternatives ($`n = 0, -1, +1`$) produce $`(1+z)^1`$, $`(1+z)^2`$, and $`(1+z)^0`$ scalings respectively; all three are ruled out at $`\Delta\chi^2 \geq 239.2`$ against the joint Pantheon+ and DESI DR2 BAO dataset (Appendix A of the companion analysis).
 
 ### The Hubble Rate
 
@@ -110,7 +110,7 @@ Its coefficient $`-\beta = -(1-\Omega_\Lambda)\,s_0^2/(1-s_0^2)`$ is strictly ne
 
 ## III. $`w_\text{eff}(z) > -1`$ at All Redshifts (Fiducial Split)
 
-<p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/de-two-splits.png?raw=true" width="65%" alt="One H(z) read two ways at s0 = 0.19: subtracting the fiducial matter term leaves w_eff above -1 and rising, subtracting the dressed matter term leaves it below -1"></p>
+<p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/de-two-splits.png?raw=true" width="65%" alt="One H(z) read two ways at s0 = 0.171: subtracting the fiducial matter term leaves w_eff above -1 and rising, subtracting the dressed matter term leaves it below -1"></p>
 
 To define a diagnostic effective dark energy equation of state, we adopt the fiducial-matter split: deviations from the fiducial matter scaling are assigned to the effective dark-energy sector, using $`\Omega_m = 1 - \Omega_\Lambda = 0.315`$ (the fiducial matter fraction, independent of $`s_0`$).
 
@@ -161,7 +161,7 @@ Whether you see phantom behavior depends on what you subtract as "matter." The d
 
 To test whether standard $`w(z)`$ parameterizations produce apparent phantom crossings from phase-clock distances, we generate noise-free BAO observables (comoving distance $`D_M`$, Hubble distance $`D_H`$, and volume-averaged distance $`D_V`$, all scaled by the sound horizon $`r_d`$) from the MIT $`H(z)`$ at the seven DESI DR2 effective redshifts ($`z = 0.295, 0.510, 0.706, 0.934, 1.321, 1.484, 2.330`$), using $`H_0 = 67.4`$ km/s/Mpc and $`r_d = 147.1`$ Mpc. We then fit four $`w(z)`$ parameterizations to these mock observables using the published DESI covariance structure, with $`\Omega_m = 0.315`$ held fixed to isolate the effect of the $`w(z)`$ parameterization.
 
-The four parameterizations are CPL, Barboza-Alcaniz (BA), Jassal-Bagla-Padmanabhan (JBP), and a three-parameter polynomial in $`(1-a)`$. Each is a standard fitting form used in the DESI extended analysis. The mock exercise uses $`s_0 = 0.389`$ to maximize visibility of the effect; this is the Pantheon+-only value, above the joint SN+BAO constraint $`s_0 < 0.19`$ (§V), so the figure shows a distortion roughly twice what current data permit. The threshold scan below tracks the effect down into the data-allowed range, where it shrinks. The template bias mechanism operates at any $`s_0 > 0`$.
+The four parameterizations are CPL, Barboza-Alcaniz (BA), Jassal-Bagla-Padmanabhan (JBP), and a three-parameter polynomial in $`(1-a)`$. Each is a standard fitting form used in the DESI extended analysis. The mock exercise uses $`s_0 = 0.389`$ to maximize visibility of the effect; this is the Pantheon+-only value, above the joint SN+BAO constraint $`s_0 < 0.171`$ (§V), so the figure shows a distortion roughly twice what current data permit. The threshold scan below tracks the effect down into the data-allowed range, where it shrinks. The template bias mechanism operates at any $`s_0 > 0`$.
 
 ### Results
 
@@ -169,18 +169,18 @@ Three of four parameterizations produce phantom crossings from input that satisf
 
 | Parameterization | Best-fit parameters | $`\chi^2`$ | Crosses $`w = -1`$? |
 |---|---|---|---|
-| CPL: $`w_0 + w_a(1-a)`$ | $`w_0 = -1.045`$, $`w_a = 0.925`$ | 1.31 | Yes |
-| BA: $`w_0 + w_a\frac{a(1-a)}{a^2-2a+2}`$ | $`w_0 = -1.200`$, $`w_a = 2.654`$ | 11.48 | Yes |
-| JBP: $`w_0 + w_a\,a(1-a)`$ | $`w_0 = -1.167`$, $`w_a = 2.197`$ | 7.21 | Yes |
-| Polynomial (3-param) | $`w_0 = -0.918`$, $`w_1 = -0.213`$, $`w_2 = 1.739`$ | 0.004 | No |
+| CPL: $`w_0 + w_a(1-a)`$ | $`w_0 = -1.046`$, $`w_a = 0.937`$ | 1.31 | Yes |
+| BA: $`w_0 + w_a\frac{a(1-a)}{a^2-2a+2}`$ | $`w_0 = -1.223`$, $`w_a = 2.869`$ | 12.82 | Yes |
+| JBP: $`w_0 + w_a\,a(1-a)`$ | $`w_0 = -1.182`$, $`w_a = 2.323`$ | 7.73 | Yes |
+| Polynomial (3-param) | $`w_0 = -0.918`$, $`w_1 = -0.214`$, $`w_2 = 1.740`$ | 0.004 | No |
 
-<img src="https://img1.wsimg.com/isteam/ip/21cc2ac0-6dc4-4b19-93ef-6a7079ac9d3c/Screenshot%202026-06-24%20at%208.25.31%E2%80%AFPM.png/:/rs=w:2560,h:1648" width="100%" alt="Dark-energy equation of state w(z): the framework Lambda-cos curve stays above the phantom divide w = -1 at all z, while the CPL, BA, and JBP two-parameter templates dip below -1 near z = 0 and diverge at high z, and the three-parameter polynomial tracks the framework without crossing.">
+<img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/de-template-bias.png?raw=true" width="100%" alt="Dark-energy equation of state w(z): the framework Lambda-cos curve stays above the phantom divide w = -1 at all z, while the CPL, BA, and JBP two-parameter templates dip below -1 near z = 0 and diverge at high z, and the three-parameter polynomial tracks the framework without crossing.">
 
 *The diagnostic $`w(z)`$ from a non-phantom truth. The framework's exact relation (Λcos, solid) stays above the phantom divide $`w = -1`$ at every redshift, while the two-parameter CPL, BA, and JBP templates fit to the same distances dip below $`-1`$ near $`z = 0`$ and diverge at high $`z`$. Only the three-parameter polynomial tracks the truth without a spurious crossing.*
 
 The polynomial, with one additional free parameter, fits the phase-clock distances to $`\chi^2 \approx 0`$ and does not produce a phantom crossing. The apparent crossing in the two-parameter forms is purely a basis-restriction artifact: the effect arises from projecting the curvature of the MIT distance-redshift relation onto a restricted two-parameter basis, absorbing the residual into phantom-crossing parameter values.
 
-CPL carries the sharp form of the argument: it fits well ($`\chi^2 = 1.31`$) yet still produces a crossing, so a good-fitting template manufactures the artifact. BA and JBP have $`5.5\times`$ to $`8.8\times`$ larger $`\chi^2`$ ($`11.5`$ and $`7.2`$ against CPL's $`1.31`$), so part of their crossing may instead reflect a form that does not capture the underlying shape at all, a weaker point.
+CPL carries the sharp form of the argument: it fits well ($`\chi^2 = 1.31`$) yet still produces a crossing, so a good-fitting template manufactures the artifact. BA and JBP have $`5.9\times`$ to $`9.8\times`$ larger $`\chi^2`$ ($`12.8`$ and $`7.7`$ against CPL's $`1.31`$), so part of their crossing may instead reflect a form that does not capture the underlying shape at all, a weaker point.
 
 ### Threshold Scan
 
@@ -188,17 +188,17 @@ To determine the amplitude of the template bias at data-allowed values of $`s_0`
 
 | $`s_0`$ | $`w_0`$ | $`w_a`$ | $`w_0`$ deviation from -1 |
 |---|---|---|---|
-| 0.01 | -1.00007 | +0.001 | $`7 \times 10^{-5}`$ |
-| 0.06 | -1.003 | +0.030 | 0.003 |
-| 0.18 | -1.022 | +0.261 | 0.022 |
-| 0.39 | -1.044 | +0.928 | 0.044 |
+| 0.01 | -1.00008 | +0.001 | $`8 \times 10^{-5}`$ |
+| 0.06 | -1.003 | +0.032 | 0.003 |
+| 0.17 | -1.021 | +0.245 | 0.021 |
+| 0.39 | -1.046 | +0.940 | 0.046 |
 | DESI DR2 (BAO+CMB+SN) | -0.75 | -0.86 | 0.25 |
 
 The crossing occurs at every sampled value in $`s_0 \in [0.01, 0.40]`$. At the largest $`s_0`$ still allowed by data, the template-induced crossing is real but tiny: about a tenth of what DESI reports.
 
 ### Comparison with the DESI Best Fit
 
-The DESI DR2 CPL best fit for the BAO+CMB+SN combination reports $`w_0 \approx -0.75`$ and $`w_a \approx -0.86`$. The phase-clock-induced distortion at data-allowed $`s_0`$ differs in both amplitude ($`|w_0 + 1| = 0.02`$ vs 0.25, a factor of ~10) and sign ($`w_a = +0.29`$ vs -0.86).
+The DESI DR2 CPL best fit for the BAO+CMB+SN combination reports $`w_0 \approx -0.75`$ and $`w_a \approx -0.86`$. The phase-clock-induced distortion at data-allowed $`s_0`$ differs in both amplitude ($`|w_0 + 1| = 0.02`$ vs 0.25, a factor of ~10) and sign ($`w_a = +0.25`$ vs -0.86).
 
 The template bias mechanism is demonstrated for these three templates: a non-phantom $`H(z)`$ produces apparent phantom crossings under CPL, BA, and JBP. The phase-clock model at its current constraint does not reproduce the DESI best-fit parameters quantitatively. Bridging the amplitude gap would require either a larger bounded deformation ($`s_0 \gtrsim 0.4`$, ruled out by current data) or a different functional form for the effective dark-energy sector.
 
@@ -214,51 +214,55 @@ MCMC sampling uses an affine-invariant ensemble sampler (32 walkers, 5000 steps,
 
 | | Flat ΛCDM | MIT |
 |---|---|---|
-| Primary parameter (posterior median) | $`\Omega_m = 0.312`$ [0.304, 0.321] | $`s_0 = 0.076`$ [0.023, 0.143] |
-| $`H_0 r_d`$ (km/s) | 10043 [9977, 10111] | 10008 [9972, 10040] |
-| $`M_B`$ | -19.355 [-19.360, -19.350] | -19.353 [-19.357, -19.350] |
-| $`\chi^2_\text{min}`$ | 1772.5 | 1772.6 |
-| $`\chi^2_\text{SN}`$ / $`\chi^2_\text{BAO}`$ | 1759.9 / 12.6 | 1759.0 / 13.5 |
+| Primary parameter (posterior median) | $`\Omega_m = 0.311`$ [0.303, 0.319] | $`s_0 = 0.067`$ [0.021, 0.130] |
+| $`H_0 r_d`$ (km/s) | 10050 [9986, 10117] | 10005 [9970, 10037] |
+| $`M_B`$ | -19.355 [-19.360, -19.351] | -19.353 [-19.357, -19.350] |
+| $`\chi^2_\text{min}`$ | 1772.9 | 1773.2 |
+| $`\chi^2_\text{SN}`$ / $`\chi^2_\text{BAO}`$ | 1760.5 / 12.4 | 1759.0 / 14.2 |
 
 The phase-clock best-fit sits at $`s_0 = 0.001`$ (the numerical prior floor; the analytic ΛCDM limit is $`s_0 = 0`$). The 95th percentile gives:
 
 ```math
-s_0 < 0.19 \quad (95\%\ \text{CL, flat prior})
+s_0 < 0.171 \quad (95\%\ \text{CL, flat prior})
 ```
 
-$`\Delta\chi^2 = +0.11`$ at equal parameter count: no preference for either model. The two distance-redshift relations are indistinguishable at current precision.
+$`\Delta\chi^2 = +0.32`$ at equal parameter count: no preference for either model. The two distance-redshift relations are indistinguishable at current precision.
 
 ### Robustness
 
-**Prior sensitivity.** The 95% upper limit ranges from 0.12 (log-flat prior) to 0.21 (flat in $`s_0^2`$). The constraint is prior-sensitive in detail but data-driven in character: all priors yield $`s_0 \ll 1`$.
+**Prior sensitivity.** The 95% upper limit ranges from 0.107 (log-flat prior) to 0.198 (flat in $`s_0^2`$). The constraint is prior-sensitive in detail but data-driven in character: all priors yield $`s_0 \ll 1`$.
 
-**$`\Omega_\Lambda`$ sensitivity.** The qualitative fit conclusion, no preference over ΛCDM, is stable across $`\Omega_\Lambda = 0.68`$–0.715, with the best $`\Delta\chi^2`$ near $`\Omega_\Lambda = 0.69`$. The inferred $`s_0`$, however, is materially correlated with the fixed vacuum anchor: at the CMB-preferred $`\Omega_\Lambda = 0.715`$ the preferred deformation shifts to $`s_0 \simeq 0.288`$ and the model is mildly disfavored ($`\Delta\chi^2 = +2.38`$). The scan shows smooth dependence on $`\Omega_\Lambda`$, not independence.
+**$`\Omega_\Lambda`$ sensitivity.** The qualitative fit conclusion, no preference over ΛCDM, is stable across $`\Omega_\Lambda = 0.68`$–0.715, with the best $`\Delta\chi^2`$ near $`\Omega_\Lambda = 0.69`$. The inferred $`s_0`$, however, is materially correlated with the fixed vacuum anchor: at $`\Omega_\Lambda = 0.715`$ the preferred deformation shifts to $`s_0 \simeq 0.277`$ and the model is mildly disfavored ($`\Delta\chi^2 = +2.32`$). The scan shows smooth dependence on $`\Omega_\Lambda`$, not independence.
 
-**CMB distance priors.** Adding compressed Planck 2018 distance priors (summary constraints on the distance to the CMB, not the full Planck likelihood) and freeing $`\Omega_\Lambda`$ gives a four-parameter fit indistinguishable from non-flat ΛCDM ($`\Delta\chi^2 = +0.28`$ at equal parameter count).
+**CMB distance priors.** Adding compressed Planck 2018 distance priors (summary constraints on the distance to the CMB, not the full Planck likelihood) and freeing $`\Omega_\Lambda`$ gives a four-parameter fit that reaches flat ΛCDM's $`\chi^2`$ and no lower: $`s_0`$ stays at its floor. Holding $`\Omega_\Lambda = 0.685`$ instead costs $`\Delta\chi^2 \approx +8`$ against flat ΛCDM in that setup, driven by the BAO sector. At the same parameter count non-flat ΛCDM fits better, through a small curvature: by $`\Delta\chi^2 = 5.1`$ with the priors derived in base ΛCDM ($`\Omega_k \approx 0.003`$, close to DESI DR2's DESI+CMB value), and by 1.0 with the priors derived in ΛCDM+$`\Omega_k`$. Compressed priors depend on the model they are derived in, so this is a conditional, background-level check, not a full CMB likelihood.
 
-**Low-redshift supernovae.** The Pantheon+ compilation used here contains 111 light curves at $`z < 0.01`$, a range commonly excluded in supernova cosmology analyses because peculiar-velocity systematics dominate. Applying the same $`z > 0.01`$ cut leaves the result unchanged in character: with 1590 SNe the best fit remains at the ΛCDM limit ($`s_0 = 0.001`$), and compared on the same profile-likelihood estimator the cut tightens the 95% upper limit from $`s_0 < 0.177`$ to $`s_0 < 0.149`$. The very-low-redshift subset was therefore not driving the deformation. The model remains statistically indistinguishable from ΛCDM under the cut ($`\Delta\chi^2 = +1.34`$ at equal parameter count against flat ΛCDM, within the fixed-$`\Omega_\Lambda`$ sensitivity reported above), and a harsher $`z > 0.1`$ stress cut (960 SNe) gives the same picture ($`\Delta\chi^2 = +1.90`$, best fit again at the ΛCDM limit).
+**Low-redshift supernovae.** The Pantheon+ compilation used here contains 111 light curves at $`z < 0.01`$, a range commonly excluded in supernova cosmology analyses because peculiar-velocity systematics dominate. Applying the same $`z > 0.01`$ cut leaves the result unchanged in character: with 1590 SNe the best fit remains at the ΛCDM limit ($`s_0 = 0.001`$), and compared on the same profile-likelihood estimator the cut tightens the 95% upper limit from $`s_0 < 0.162`$ to $`s_0 < 0.140`$. The very-low-redshift subset was therefore not driving the deformation. The model remains statistically indistinguishable from ΛCDM under the cut ($`\Delta\chi^2 = +1.85`$ at equal parameter count against flat ΛCDM, within the fixed-$`\Omega_\Lambda`$ sensitivity reported above), and a harsher $`z > 0.1`$ stress cut (960 SNe) gives the same picture ($`\Delta\chi^2 = +2.50`$, best fit again at the ΛCDM limit).
 
-**Growth of structure.** Under the standard GR linear-growth equation with the modified background $`H(z)`$ (Einstein equations unchanged; no phase-clock-derived perturbation theory yet), the model is consistent with current growth data: fitting DESI DR1 ShapeFit+BAO ($`f\sigma_8`$ at six tracer effective redshifts) gives $`\Delta\chi^2_\text{RSD} < 0.3`$ relative to flat ΛCDM across the data-allowed $`s_0`$ range. The $`(1+z)^1`$ correction enters growth only through $`H(z)`$, with no perturbation-level clustering parameter. (Full solve: [temporal-budget §XI.C](../../framework/files/working/files/temporal-budget.md).)
+**Growth of structure.** Under the standard GR linear-growth equation with the modified background $`H(z)`$ (Einstein equations unchanged; no phase-clock-derived perturbation theory yet), the model is consistent with current growth data: fitting DESI DR1 ShapeFit+BAO ($`f\sigma_8`$ at six tracer effective redshifts) gives $`\Delta\chi^2_\text{RSD} < 0.3`$ relative to flat ΛCDM at the posterior median and the 95% upper limit. The $`(1+z)^1`$ correction enters growth only through $`H(z)`$, with no perturbation-level clustering parameter. (Full solve: [temporal-budget §XI.C](../../framework/files/working/files/temporal-budget.md).)
 
 ### Context: wCDM
 
-A constant-<i>w</i> model (wCDM, 4 free parameters) fitted to the same SN+BAO dataset yields $`w = -0.855`$ [-0.89, -0.82] with $`\Delta\text{AIC} = -11.0`$ relative to ΛCDM. *The data favour some departure from $`w = -1`$, but do not require a phantom crossing.* The question is whether that departure is a constant shift toward $`w > -1`$ (as wCDM captures) or a phantom crossing (as CPL captures). The phase-clock model, for which $`w_\text{eff} > -1`$ at all redshifts, is consistent with the wCDM direction but at data-allowed $`s_0`$ the departure is too small to produce a detectable signal. The wCDM preference identifies a real tension with ΛCDM that the phase-clock at current constraints does not resolve. Whether that tension is a statistical fluctuation or a hint of additional structure will be clarified by Euclid.
+A constant-<i>w</i> model (wCDM, 4 free parameters) fitted to the same SN+BAO dataset yields $`w = -0.854`$ [-0.89, -0.82] with $`\Delta\text{AIC} = -11.6`$ relative to ΛCDM. *The data favour some departure from $`w = -1`$, but do not require a phantom crossing.* The question is whether that departure is a constant shift toward $`w > -1`$ (as wCDM captures) or a phantom crossing (as CPL captures). The phase-clock model, for which $`w_\text{eff} > -1`$ at all redshifts, is consistent with the wCDM direction but at data-allowed $`s_0`$ the departure is too small to produce a detectable signal. The wCDM preference identifies a real tension with ΛCDM that the phase-clock at current constraints does not resolve. Whether that tension is a statistical fluctuation or a hint of additional structure will be clarified by Euclid.
 
 *Note added 2026-11-28; the fits above are unchanged.* The sixth version of the framework's paper ([Zenodo](https://doi.org/10.5281/zenodo.18729503), p. 15) registered a secondary prediction, "w(z) curvature", falsified if "Linear CPL preferred over cosine modulation" at $`\Delta\text{AIC} > 4`$. Its model, the standing wave's imprint crossing $`w_\text{eff} = -1`$ near $`z \approx 0.66`$ at a phase taken from the ΛCDM age (p. 10), is not carried by the phase clock fitted here. The printed test can still be bounded for the clock as it stands, by nesting on this page's SN+BAO data. CPL contains constant <i>w</i>, so $`\chi^2_\text{CPL} \le \chi^2_\text{wCDM}`$. wCDM's $`\Delta\text{AIC} = -11.0`$ against ΛCDM, with one more parameter, is $`\Delta\chi^2 = -13.0`$, and the clock sits at $`\Delta\chi^2 = +0.11`$ with ΛCDM's three parameters, so with CPL's two more parameters $`\text{AIC}_\text{CPL} - \text{AIC}_\text{clock} \le -13.0 - 0.11 + 4 \approx -9.1`$. The printed condition, CPL preferred by more than 4, is therefore met at face value. This bounds a CPL fit and is not one, and it does not score the sixth version's own model, which is not the clock. It is the tension the [claim ledger](../../framework/files/working/files/claim-ledger.md#null-results-recorded-failures-the-credibility-core) records as a disconfirmation.
+
+*Note added 2026-12-20.* The companion analysis replaced its DESI DR2 BAO covariance, whose within-bin correlations matched no DESI source, with DESI's released likelihood and reran every fit ([Λcos v2.1.0](https://github.com/dmobius3/lambda-cos/releases/tag/v2.1.0), commit `41a7ed0`). The numbers on this page are the corrected ones. The joint fit's $`\Delta\chi^2`$ moved from +0.11 to +0.32 and the 95% bound from $`s_0 < 0.19`$ to $`s_0 < 0.171`$, with the best fit still on the ΛCDM floor. The CMB comparison now uses the sound horizon at last scattering and curvature in all of non-flat ΛCDM's distances, and with them non-flat ΛCDM fits better (above). On the corrected fits the 11-28 note's bound is $`-13.6 - 0.32 + 4 \approx -9.9`$, so its condition is still met.
 
 ## VI. Predictions and Falsification
 
 ### The $`(1+z)^1`$ Signature
 
-The joint SN+BAO fit constrains $`|\beta| < 0.012`$ at 95% CL (from $`s_0 < 0.19`$ with $`\Omega_m = 0.315`$). The predicted fractional contribution to $`H^2(z)`$ at $`z = 1`$ is:
+The joint SN+BAO fit constrains $`|\beta| < 0.0095`$ at 95% CL (from $`s_0 < 0.171`$ with $`\Omega_m = 0.315`$). The predicted fractional contribution to $`H^2(z)`$ at $`z = 1`$ is:
 
 ```math
-\frac{|\beta|(1+z)}{E^2(z)} < 0.8\% \quad (95\%\ \text{CL at}\ z = 1)
+\frac{|\beta|(1+z)}{E^2(z)} < 0.6\% \quad (95\%\ \text{CL at}\ z = 1)
 ```
 
-This is below the precision of current BAO measurements (DESI DR2: ~2–3% per bin in $`D_H/r_d`$) but potentially within reach of the next generation. Euclid spectroscopic BAO ($`z = 0.9`$–1.8, four redshift bins) is forecast at 1–2% per bin, marginal for detection; that measurement is a higher-level science product and arrives with the full DR1 release in mid 2027, not with the November 2026 DR1-Foundation release, which carries raw data, calibrated images, catalogues and spectra but no cosmology-derived products. The discriminating regime is DESI full-survey and Euclid DR2 at ~0.5% per bin, where the $`(1+z)^1`$ signature reaches approximately 1.5σ per bin for $`s_0 \sim 0.15`$, with correlated bins improving aggregate sensitivity.
+This is below the precision of current BAO measurements (DESI DR2: ~2–3% per bin in $`D_H/r_d`$) but potentially within reach of the next generation. Euclid spectroscopic BAO ($`z = 0.9`$–1.8, four redshift bins) is forecast at 1–2% per bin, marginal for detection; that measurement is a higher-level science product and arrives with the full DR1 release in mid 2027, not with the November 2026 DR1-Foundation release, which carries raw data, calibrated images, catalogues and spectra but no cosmology-derived products. The discriminating regime is DESI full-survey and Euclid DR2 at ~0.5% per bin. There, at $`s_0 \sim 0.15`$ with $`\Omega_m`$ held at $`1 - \Omega_\Lambda`$ and $`H_0 r_d`$ fixed, the phase-clock $`H(z)`$ departs from flat ΛCDM's by about 1.3σ to 1.8σ per bin across $`z = 0.9`$ to 1.8, mostly through the dressed $`(1+z)^3`$ coefficient; the $`(1+z)^1`$ term alone gives 0.26σ to 0.48σ. Combining bins can improve sensitivity, but the gain depends on their covariance. Refitting $`\Omega_m`$ absorbs most of the departure: 13 uncorrelated BAO values at 0.5% each, with $`H_0 r_d`$ profiled, separate $`s_0 = 0.15`$ from zero at 1.78σ with $`\Omega_m`$ fixed and at 0.11σ refitted ([temporal-budget §XI.A](../../framework/files/working/files/temporal-budget.md#ap-floor)).
 
 A statistically significant detection of a negative $`(1+z)^1`$ component in $`H^2(z)`$ would constitute evidence for a non-standard contribution to the distance-redshift relation. A domain-wall fluid ($`w = -2/3`$) produces the same scaling, and at the level of the homogeneous background the two are algebraically degenerate: with flat closure and the vacuum fraction free, the clock's $`\alpha`$ and $`-\beta`$ map one to one onto a wall model's matter and wall densities, so expansion data separate them only by the coefficient's sign. The tie of $`-\beta(s_0)`$ to the clock is structural, and its nonpositive sign and admitted range constrain the correspondence without establishing a distinct physical origin.
+
+**The anisotropy ratio.** BAO's $`D_M/D_H`$, which needs neither $`H_0`$ nor $`r_d`$, departs with a sign of its own: in the flat effective description it lies above flat ΛCDM's at $`\Omega_m = 1 - \Omega_\Lambda`$ for every $`s_0 > 0`$, and a larger $`\Omega_m`$ raises it as well. Its signed floor is a fixed-$`\Omega_\Lambda`$ prediction (proved in [temporal-budget §XI.A](../../framework/files/working/files/temporal-budget.md#ap-floor)); with $`\Omega_\Lambda`$ free, current AP measurements have very little power to distinguish the two parameters. On DESI DR2's anisotropic measurements at the fiducial anchor the best $`s_0`$ is 0, and $`s_0 = 0.171`$ departs from zero by under 1σ, from a fit at fixed $`\Omega_\Lambda`$ in the same section.
 
 ### Falsification Criteria
 

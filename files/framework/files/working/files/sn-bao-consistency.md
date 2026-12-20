@@ -352,6 +352,8 @@ $`J`$'s $`s_0`$ range runs from the floor to 0.3544, at $`q = 46.912`$, as at qu
 - **Verdict:** registered Mixed; the run gives Mixed.
 - **The supernova-only $`s_0`$ under the cut,** registered OPEN, is 0.239. The region within 1 of its minimum runs from the floor to 0.345.
 
+**Note (2026-12-20), on the corrected BAO input.** Λcos replaced its DESI DR2 BAO covariance with DESI's released likelihood and reran its fits ([v2.1.0](https://github.com/dmobius3/lambda-cos/releases/tag/v2.1.0), commit `41a7ed0`). The registered instrument and generator, rerun on the corrected files, are recorded in Λcos's [`results/corrected_input/sn_bao_consistency/`](https://github.com/dmobius3/lambda-cos/tree/v2.1.0/results/corrected_input/sn_bao_consistency). It is not a re-grade: the Verdict above stands as registered. The run's design gate was bound to a local design commit holding the corrected pins, and its commits are on no remote. It gives the same Verdict, Mixed. The all row stays at MILD TENSION, its graded $`p`$ 0.014578 at (0.35, profiled), against the registered 0.016588 at (0.4, profiled); the cut row stays CONSISTENT, 0.41235 against 0.41269. $`T`$ is unchanged in every row, to within $`4.6 \times 10^{-13}`$. On the corrected BAO pair $`J`$'s top falls from 0.3544 to 0.3381, so the frozen lattice rule drops its 0.4 point. The all row's $`p`$ moves in three steps: 0.016588 registered, 0.014537 with the registered mock sets graded on the corrected lattice, and 0.014578 corrected.
+
 ## Sources
 
 - D. Brout et al., "The Pantheon+ Analysis: Cosmological Constraints", Astrophys. J. 938, 110 (2022), [doi:10.3847/1538-4357/ac8e04](https://doi.org/10.3847/1538-4357/ac8e04), [arXiv:2202.04077](https://arxiv.org/abs/2202.04077).

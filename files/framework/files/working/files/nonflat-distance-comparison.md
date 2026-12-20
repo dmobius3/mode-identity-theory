@@ -303,6 +303,8 @@ What remains, in order:
 
 - **The bound.** It came out at 3.41, looser than the expected 3.72. This is the same small lean toward closure that puts the minimum inside.
 
+**Note (2026-12-20), on the corrected BAO input.** Λcos replaced its DESI DR2 BAO covariance with DESI's released likelihood and reran its fits ([v2.1.0](https://github.com/dmobius3/lambda-cos/releases/tag/v2.1.0), commit `41a7ed0`). The registered instrument, rerun on the corrected files with its pins set to them, is recorded in Λcos's [`results/corrected_input/closed_distance/`](https://github.com/dmobius3/lambda-cos/tree/v2.1.0/results/corrected_input/closed_distance). It is not a re-grade: the Verdict above stands as registered. The run's G6b gate was bound to a local copy of this registration, naming a local candidate commit and tag, and its commits are on no remote. On the corrected input the data's lean toward closure nearly vanishes: the preference, $`\chi^2_\text{flat} - \min_\zeta \chi^2`$, falls from 0.098 to 0.000115. That is a statement about the lean, not a demonstration of flatness. The minimum is still interior, above the $`10^{-6}`$ cut, and closure is still not preferred against the bar of 9. All three grades are unchanged, and $`\Delta\chi^2`$ rises in every cell: A from 135.6 and 97.3 to 140.9 and 102.0, C from 14.2 and 9.93 to 16.4 and 11.86, B from 0.62 and 0.36 to 1.31 and 0.94. The region tightens from $`\zeta \ge 3.410`$ to $`\zeta \ge 3.695`$, so $`\Omega_0 R \ge 16.4`$ Gpc at the anchor's $`H_0`$.
+
 ## Sources
 
 - D. Brout et al., "The Pantheon+ Analysis: Cosmological Constraints", Astrophys. J. 938, 110 (2022), [doi:10.3847/1538-4357/ac8e04](https://doi.org/10.3847/1538-4357/ac8e04).

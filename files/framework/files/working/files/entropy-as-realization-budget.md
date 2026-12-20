@@ -112,7 +112,7 @@ The honest claim is the left column: realization entropy starts low because the 
 
 ## VI. The turnaround is a sub-budget feature
 
-$`S = \sin(t/2)`$ peaks at $`t = \pi`$ and returns to $`0`$ at the $`t = 2\pi`$ turnaround, so the realization entropy $`\Sigma(S)`$ rises to a maximum at full realization and then falls. This is a reversal of the realization sub-budget, not of the second law. The dominant ledger is gravitational, and gravitational entropy rides straight through the turnaround: black holes stay formed, clumping does not un-clump, so total entropy keeps climbing. The reversal is a real and unusual prediction about the realization sector alone, and it costs nothing observationally: the present sits at $`t_\text{now} < 0.38`$ rad on the joint SN+BAO fit, far inside the rising branch ($`S_\text{now} < 0.19`$ at 95% CL, posterior median 0.076, under a fifth of the way to full realization).
+$`S = \sin(t/2)`$ peaks at $`t = \pi`$ and returns to $`0`$ at the $`t = 2\pi`$ turnaround, so the realization entropy $`\Sigma(S)`$ rises to a maximum at full realization and then falls. This is a reversal of the realization sub-budget, not of the second law. The dominant ledger is gravitational, and gravitational entropy rides straight through the turnaround: black holes stay formed, clumping does not un-clump, so total entropy keeps climbing. The reversal is a real and unusual prediction about the realization sector alone, and it costs nothing observationally: the present sits at $`t_\text{now} < 0.344`$ rad on the joint SN+BAO fit, far inside the rising branch ($`S_\text{now} < 0.171`$ at 95% CL, posterior median 0.067, under a fifth of the way to full realization).
 
 ---
 

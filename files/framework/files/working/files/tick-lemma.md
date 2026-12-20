@@ -121,10 +121,10 @@ Everything else in the chain is the regraded Lemma (proved from bookkeeping prem
 
 | $`\epsilon`$ | $`dt/d\tau`$ | Identity | Status |
 |---|---|---|---|
-| $`-3/2`$ | $`S^{+1}`$ | Model C | dead, $`+7276.6`$ |
-| $`-1/2`$ | $`S^{0}`$ | Model A | dead, $`+218.7`$ |
-| $`0`$ | $`S^{-1/2}`$ | Model D, the symmetric kernel | alive, $`+0.11`$ |
-| $`+1/2`$ | $`S^{-1}`$ | Model B | dead, $`+1821.9`$ |
+| $`-3/2`$ | $`S^{+1}`$ | Model C | dead, $`+7938.1`$ |
+| $`-1/2`$ | $`S^{0}`$ | Model A | dead, $`+239.2`$ |
+| $`0`$ | $`S^{-1/2}`$ | Model D, the symmetric kernel | alive, $`+0.32`$ |
+| $`+1/2`$ | $`S^{-1}`$ | Model B | dead, $`+2118.8`$ |
 | $`+1`$ | $`S^{-3/2}`$ | the completing fit registered at gate (i) | dead, $`+6395.5`$ |
 
 The discrete family was a kernel-asymmetry scan all along, and the walls at $`\epsilon = \pm 1/2`$ already bracket $`\epsilon`$ near zero. One continuous fit turns the bracket into a posterior. The full specification is now frozen as its own registration, [The Clock-Asymmetry Fit](clock-asymmetry-fit.md): data, priors, two tiers, the meaningful-measurement bar (a merely-includes-zero posterior is non-falsification, not measurement), the four-row verdict table, and the registered expectation ($`\epsilon`$ consistent with zero, forecast half-widths $`\approx 0.012`$ above and $`0.034`$ below). That fit has since run. Executed 2026-07-05 from the lambda-cos tag `eps-family-v1.0` with results in commit `6e95fed`, it discharged the registered $`S^{-3/2}`$ point as its $`\epsilon = +1`$ slice, one session paying both debts. Row 3 fired: $`\epsilon = 0`$ excluded at 95% in both tiers at $`\hat\epsilon = -0.106`$, P2 challenged, and the diagnostics then marked the dial contaminated; the §VII ledger line carries the resulting two-part status. One caution for later sweeps: the registration's own verdict table keeps $`\epsilon = +1`$ as *expected dead*, because that is the forecast frozen before execution, so that cell and the executed value in the table above are meant to differ.
