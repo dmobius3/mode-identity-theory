@@ -29,7 +29,7 @@ Check it yourself. Nothing below is a demonstration: each page runs the framewor
 
 >[![TOE-Share](/files/assets/toe-share-banner-navy.svg)](https://theoryofeverything.ai/author/b-shatto)
 >
->**[TOE-Share](https://theoryofeverything.ai/author/b-shatto)**: independent AI review. Each deposited paper is read and scored on its own terms; the assessments are gathered on the author profile and carried into the Publication Registry.
+>**[TOE-Share](https://theoryofeverything.ai/author/b-shatto)**: an AI peer review platform for scientific work. It scores the rigor of a paper or framework and publishes the report.
 
 >[![OpenWave](/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
 >
