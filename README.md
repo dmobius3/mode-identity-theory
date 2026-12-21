@@ -37,12 +37,6 @@ Around 300 BC, Euclid proved that only five regular solids close perfectly in or
 
 ---
 
->[![Interactive NotebookLM](/files/assets/notebooklm-banner-aligned.svg)](https://notebook.google.com/notebook/510d4424-8462-44fe-9c96-25a0aedd71d1)
->
->**[Gemini Notebook](https://notebook.google.com/notebook/510d4424-8462-44fe-9c96-25a0aedd71d1)** is an interactive notebook grounded in the framework; ask it anything, or hear the audio overview.
-
----
-
 >[![Topology before Matter](https://img.youtube.com/vi/ANzQhGGzoAk/mqdefault.jpg)](https://www.youtube.com/watch?v=ANzQhGGzoAk)
 >
 >*Video: [Topology before Matter](https://www.youtube.com/watch?v=ANzQhGGzoAk)*
@@ -286,6 +280,12 @@ The familiar factor $3/2$ belongs only to the vacuum side of the theory. Its num
 | [↗](/files/cosmos/files/euclid-dr1.md#iii-w_texteffz-trajectory) $`w_\text{eff}(z)`$ trajectory | $`> -1`$ at every $`z`$ | ΛCDM: $`-1`$; dynamical fits: either side | below $`-1`$ at $`\geq 2\sigma`$ |
 | [↗](/files/cosmos/files/euclid-dr1.md#iv-stellar-mass-function-at-z-gtrsim-10) Stellar mass function at $`z \gtrsim 10`$ | massive early galaxies persist | ΛCDM's ceiling at full star-formation efficiency | they fall short of that ceiling at $`\geq 2\sigma`$ |
 | [↗](/files/cosmos/files/euclid-dr1.md#v-1z1-coefficient-in-h2z) $`(1+z)^1`$ coefficient in $`H^2(z)`$ | negative, $`\lvert\beta\rvert < 0.0095`$ | ΛCDM: zero | positive at $`\geq 2\sigma`$, or off the fitted $`s_0`$ |
+
+---
+
+>[![Interactive NotebookLM](/files/assets/notebooklm-banner-aligned.svg)](https://notebook.google.com/notebook/510d4424-8462-44fe-9c96-25a0aedd71d1)
+>
+>**[Gemini Notebook](https://notebook.google.com/notebook/510d4424-8462-44fe-9c96-25a0aedd71d1)** is an interactive notebook grounded in the framework; ask it anything, or hear the audio overview.
 
 ---
 
