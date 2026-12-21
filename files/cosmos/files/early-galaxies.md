@@ -141,7 +141,7 @@ This is an inversion of standard assumptions, where $`\Lambda`$ is often treated
 
 The companion paper (*Phantom Dark Energy: Template Artifact in Static Space*) shows that the underlying $`H(z)`$ introduces no independent phantom fluid, and that restricted two-parameter templates can manufacture an apparent crossing from it. This paper predicts that $`a_0`$ evolves with $`H(z)`$; carried into collapse through the deep-MOND relation, conditionally, the evolution roughly halves the implied star-formation efficiency of the JWST galaxies, on an upper-bound estimate taken against constant-$`a_0`$ MOND (§III). Together, the two cornerstones embody the static universe from opposite sides: one observable constant, one evolving, both measured from the same standing wave.
 
-Observations of both quantities at high redshift provide complementary tests. A universe where $`\Lambda`$ evolves and $`a_0`$ stays constant would falsify MIT. The converse does not confirm it: a rising $`a_0`$ also follows from other evolving-scale models and from ΛCDM simulations, so the discriminating content is the locked form and the exponent structure, not the direction of the climb.
+Observations of both quantities at high redshift provide complementary tests. A universe where $`\Lambda`$ evolves and $`a_0`$ stays constant would falsify MIT. The converse does not confirm it: a rising $`a_0`$ also follows from other evolving-scale models and from ΛCDM simulations, so the discriminating tests live in the form and the exponent structure, not in the direction of the climb.
 
 ## V. Falsification
 
@@ -160,7 +160,7 @@ MUSE-DARK III (2026) supplies the first robust intermediate-redshift corroborati
 
 ---
 
-In 1983, Milgrom identified $`a_0`$ as a fundamental acceleration scale. For four decades the coincidence $`a_0 \approx cH_0`$ has had no settled explanation. MIT reads both as edge modes, with the ratio set by where they sit on the standing wave, and predicts that $`a_0`$ evolves with $`H(z)`$.
+In 1983, Milgrom identified $`a_0`$ as a fundamental acceleration scale. For four decades the coincidence $`a_0 \approx cH_0`$ has had no settled explanation. MIT reads both as edge modes, with the ratio set by where they sit on the standing wave, and so predicts the evolution with $`H(z)`$ that the coincidence has long suggested ([Update 1](early-galaxies-update1.md#3-direction-corroborated-but-non-discriminating) §3).
 
 *Read this way, the galaxies found too early were formed under a stronger tide.*
 
