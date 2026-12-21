@@ -102,6 +102,10 @@ The Temporal Budget's note of 2026-11-17 compares the clock's 3/2 with the Gauss
 
 Two results the null results did not carry. The postulate bridge's Tier 1 analysis of 2026-11-16 found the golden-class reading of the holonomy tail NEGATIVE in the limit and OPEN beyond it; its row follows the staged route's, whose route leaves that holonomy outside. The mass spectrum retired its eta sign gate on 2026-11-21, a retirement the color and isospin row already records; its row follows the McKay propagator correction's, and it is counted once. Restated grades also met their homes: the executive read's α match, Λ_ref and mass count, Cycle 7's factor in Λ_ref, the distortion row, the coexact gap and the slot relation.
 
+## Currency pass (2026-12-20)
+
+Early Galaxies Update 1 recorded the published constraint at z ≈ 2 it had not carried: Genzel et al.'s six rotation curves (2017) under Milgrom's criterion (2017), which the framework's a₀(z) fails at face value on all six. The page grades it a tension dominated by systematics, not a falsification, for the reasons it gives. The a₀(z = 2) row's status records it; no other entry changes.
+
 ## The two cycles that matter
 
 Most of the calibration loops below are benign (definitions, or self-flagged consistency radii). Two are the framework's real internal tensions and deserve to be stated starkly:
@@ -166,7 +170,7 @@ The phase-clock channels are grouped under one parent: they are independent *tes
 |---|---|---|---|---|
 | **Phase-clock relation (parent)**: one standing wave on S¹ produces H(z), a₀(z), w_eff(z), d_L(z) | n/a | s₀ is the only DoF; functional form fixed | s₀, Ω_Λ | see channels |
 | ↳ a₀(z) mass/aperture-independent √E(z) = 1.74 at z=2 (lensing) | conditional forecast: the lensing channel needs a relativistic completion the framework has not supplied (euclid-dr1 row II note, 2026-07-18); direction corroborated ~30σ by MUSE-DARK III, non-discriminating | a₀(0) input; lensing calib; the completion itself | H(z), a₀(0) | M_dyn/M_b mass-dependent (ΛCDM 0.76–1.13) ≥2σ, scored only under that completion; near-term weight is a matched-systematics BTFR comparison at z ≈ 2.3 |
-| ↳ a₀(z=2) ≈ 3× local | awaiting hi-z rot curves | Ω_Λ/s₀ upstream | H(z) | a₀ ≈ a₀(0) at z≈2, ≥2σ |
+| ↳ a₀(z=2) ≈ 3× local | face-value tension: under Milgrom 2017's criterion it exceeds all six of Genzel's NFW-conditional 95 % bounds, rotation curves at z = 0.85–2.38; graded systematics-dominated, not a falsification, since the canonical falsifier counts matched systematics (early-galaxies §V; early-galaxies-update1 §5, 2026-12-20); matched-systematics curves awaited | Ω_Λ/s₀ upstream | H(z) | a₀ ≈ a₀(0) at z≈2, ≥2σ |
 | ↳ negative (1+z)¹ coeff β at s₀ > 0 (zero at s₀ = 0, which the data allow), \|β\| < 0.0095 | awaiting next-gen BAO; sign firm for s₀ > 0, magnitude sub-detectable | magnitude rides fitted s₀ | s₀ | β > 0 at ≥2σ, or magnitude ≠ fitted s₀ |
 | ↳ w_eff(z) > −1 (no phantom crossing) | **demote: convention-dependent, not an observable** | fiducial-vs-dressed split sets it | split choice | crossing persists across all reconstructions ≥2σ |
 | Λ epoch-independence / Ω_DE(z) flat across DR1 bins | awaiting full DR1 (mid 2027); **scoring rule set 2026-09-21**, before any DR1 data, because the June threshold left the matter subtraction open (euclid-dr1 §I note) | the matter subtraction, now closed by a two-arm rule (two looks raise the false-fail rate, up to 2×); the fiducial arm's residual rises with s₀, the signal the (1+z)¹ row reads | Λ_ref = 3/R² (web); s₀ in the fiducial arm | either binned reconstruction in the DR1 BAO bins (matter fixed at the fiducial fraction, or fitted) varies ≥2σ |
