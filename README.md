@@ -39,7 +39,7 @@ Around 300 BC, Euclid proved that only five regular solids close perfectly in or
 
 >[![Interactive NotebookLM](/files/assets/notebooklm-banner-aligned.svg)](https://notebook.google.com/notebook/510d4424-8462-44fe-9c96-25a0aedd71d1)
 >
->**[Gemini Notebook](https://notebook.google.com/notebook/510d4424-8462-44fe-9c96-25a0aedd71d1)**: an interactive notebook grounded in the framework; ask it anything, or hear the audio overview.
+>**[Gemini Notebook](https://notebook.google.com/notebook/510d4424-8462-44fe-9c96-25a0aedd71d1)** is an interactive notebook grounded in the framework; ask it anything, or hear the audio overview.
 
 ---
 
