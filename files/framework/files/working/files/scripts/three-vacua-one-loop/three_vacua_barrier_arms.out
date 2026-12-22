@@ -1,0 +1,7 @@
+unplanted run: 4 of 4 checks ok
+arm quadratic: Y13 red (the commutator term of F doubled, so M = 1 is not flat)
+arm quadratic: Y14 red (the same defect, which moves the pass and the critical points)
+arm beta: Y15 red (the one-loop coefficient 22/3 halved)
+arm charge: Y15 red (the instanton number 1/120 taken as 1/60)
+arm well: Y16 red (the double well's potential doubled)
+5 of 5 arms red for their named reason

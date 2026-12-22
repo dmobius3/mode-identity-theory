@@ -1,0 +1,14 @@
+Y13 E(M) = (K/3)|M - cof M|^2: True; path E/K = lam**2*(lam - 1)**2; top = pi**2/(40*g2)/R = (3/8) S/R
+Y14 lowest pass: E >= K/16 on |M| = sqrt(3)/2, with equality at M = 1/2: True
+   critical points: identities: True; |x| for p > 0: [1/2, 1], p < 0: []; Newton: 9 points, as predicted: True (0 of 400 starts not converged)
+   omega^2 R^2, with multiplicity: M = 0: {4: 9}; M = 1/2: {-2: 1, 10: 5, 0: 3}; M = 1: {4: 1, 16: 5, 0: 3}; N_triv(2) = 9, N_Q(2), N_Q(4) = 1, 5
+   zero-point energy of the homogeneous modes alone: 9/R at the trivial vacuum, 1/R + 5(2/R) = 11/R at Q
+Y15 exp(-S) = (R Lam)^(11/180) on S^3/2I, (11/3) on RP^3, (22/3) on S^3; each factor of ten in exp(-S) is 10^16.36 in R Lam; S = 1 is R Lam = 10^-7.11
+Y16 anchors: (E_0 - 1)/kap = -2.0375 at kap = 0.004; splitting over its leading form 0.938, 0.905 at kap = 0.010, 0.015; grids agree to 1e-6
+   splitting of the ground pair = 7/90: g^2 = 0.1388, S = 4.74, R Lam = 10^-33.7
+   mean of the ground pair = top: g^2 = 0.2816, S = 2.34, R Lam = 10^-16.6
+Y13: ok
+Y14: ok
+Y15: ok
+Y16: ok
+4 of 4 checks ok
