@@ -1,0 +1,14 @@
+Y17 S^3, against hep-lat/9608101: vacuum -17.725000 (eq. (88): -17.725); pole over V_cl off 11/6 by under 1e-7; kappa_0 = 0.056626474 (0.056626474); sphaleron -1.63518 (Table 1: -1.63517)
+   S^3/2I: -10.5511111 at c = 0, that is E_triv - 9; -12.4733333 at Q, that is E_Q - 11
+Y18 V_1(c) - V_1(0) = -0.1520 |c|^2 + 0.0168 det c + ...; held-out error under 5e-4 for |c| up to 5.2; -0.4706 at the top, -1.9222 at Q (7/90 - 2 = -1.9222)
+   kinetic term: changes by under 3e-4 along the path; lowest squared frequency of any other mode over 260 points: 71
+Y19 wells by themselves: E = 9 and 9 + 0.0778 (7/90 = 0.0778) at f = 0; slopes in f -0.3421 at the trivial vacuum, -0.2345 at Q, difference 0.1076
+   ground state's weight on the side of Q: 0.1 at g^2 = 0.098, 0.5 at g^2 = 0.173; its energy reaches the top at g^2 = 0.306
+   the first excited state's energy reaches the top at g^2 = 0.16; weight nearer to c = +2, where there is no vacuum, at the three couplings: 0.01, 0.12, 0.39
+   weight at g^2 = 0.08, 0.12, 0.16, 0.20, 0.25, 0.30: 0.02, 0.26, 0.46, 0.57, 0.65, 0.71
+   S = pi^2/(15 g^2) there: 6.7, 3.8, 2.2; R Lam by section VII's running: 10^-48, 10^-27, 10^-15; ground energies in two bases agree to 1e-3
+   a factor of two in the scale at which g^2 is defined moves them by 0.6, 1.1, 2.0 percent, by one-loop running
+Y17: ok
+Y18: ok
+Y19: ok
+3 of 3 checks ok

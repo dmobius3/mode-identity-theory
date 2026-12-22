@@ -1,0 +1,10 @@
+unplanted run: 4 of 4 checks ok
+arm sign: Y20 red (Clebsch-Gordan signs read from a component below rounding)
+arm jacobian: Y20 red ((d ln J)^2 left out at Q)
+arm ghost: Y20 red (the ln J'' term left out for the light modes)
+arm kinetic: Y21 red (the one-loop kinetic term left out of the dimensionally regularized shifts on 2T)
+arm longitudinal: Y22 red (the ln J'' term left out)
+arm coulomb: Y22 red (the Coulomb term doubled)
+arm cubic: Y22 red (the cubic term raised by one percent)
+arm soft: Y22 red (the linear term of regulator 4 taken as if its scalar lines were cut like its transverse ones)
+8 of 8 arms red for their named reason

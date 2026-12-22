@@ -1,0 +1,16 @@
+Y20 couplings complete to 1e-10 on 2T, 2O, 2I; light modes only: 0.0000000000 at the trivial vacuum, -0.5000000000 at Q (0.0000 and -0.5000 with no gauge fixing); RP^3: Q and the trivial vacuum agree to 1e-10
+Y21 regulator 1: (4 alpha + beta)|Gamma| on 2T, 2O, 2I from the trivial vacuum -2.740, -2.740, -2.740; from Q -2.740, -2.741, -2.739; alpha |Gamma| -0.333, -0.333, -0.333; coefficient of lam^2: 0.6667
+Y21 regulator 2: (4 alpha + beta)|Gamma| on 2T, 2O, 2I from the trivial vacuum -2.719, -2.719, -2.719; from Q -2.719, -2.717, -2.729; alpha |Gamma| -0.337, -0.338, -0.337; coefficient of lam^2: 1.0000
+Y21 regulator 3: (4 alpha + beta)|Gamma| on 2T, 2O, 2I from the trivial vacuum -2.719, -2.719, -2.719; from Q -2.720, -2.709, -2.729; alpha |Gamma| -0.337, -0.338, -0.337; coefficient of lam^2: 0.3333
+Y21 regulator 4: (4 alpha + beta)|Gamma| on 2T, 2O, 2I from the trivial vacuum -2.407, -2.407, -2.407; from Q -2.406, -2.405, -2.388; alpha |Gamma| -0.258, -0.258, -0.259; coefficient of lam^2: 0.7083
+Y22 order f of E_Q - E_triv on S^3/2I: 0.1022, from 0.1001 to 0.1043 over 60 fits (2O: 0.204, 0.198 to 0.210; 2T: 0.251, 0.240 to 0.261); largest residual under 1e-6
+   by regulator: 1: 0.1021 to 0.1025; 2: 0.1017 to 0.1023; 1 and 2: 0.1020 to 0.1024; 3: 0.1001 to 0.1043; 4: 0.1019 to 0.1025
+   linear term left free: -0.313, -0.407, -0.251, -0.298; by hand -0.313, -0.406, -0.250, -0.299
+   in g^2: 0.621 g^2, from 0.609 to 0.634
+Y23 the nine-mode problem has 0.1076, so k = -0.005; g^2 for weights 0.1 and 0.5 and for the top: 0.098, 0.173, 0.306 without k, 0.098, 0.172, 0.308 with k
+   a term of +5 |k| f or -5 |k| f peaked at the top moves them by -0.000, -0.001, +0.029 or +0.000, +0.001, -0.022
+Y20: ok
+Y21: ok
+Y22: ok
+Y23: ok
+4 of 4 checks ok

@@ -1,0 +1,7 @@
+unplanted run: 3 of 3 checks ok
+arm spin: Y17 red (the coupling 6 of the vector operator taken as 5.9)
+arm regulator: Y17 red (the regulator's finite part dropped)
+arm shell: Y17 red (the l = 6 modes left out)
+arm invariant: Y18 red (det c left out of the fit)
+arm tree: Y19 red (V_1 left out of the nine-mode problem)
+5 of 5 arms red for their named reason
