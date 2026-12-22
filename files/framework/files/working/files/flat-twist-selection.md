@@ -248,11 +248,13 @@ Searches of INSPIRE, Crossref and the web on 2026-12-18 and 2026-12-19 paired th
 - Dowker and Banach [DB78], metadata only;
 - Dowker [Dow09], spectral functions for twisted forms on homogeneous Clifford–Klein factors of $`S^3`$, abstract only;
 - the nLab page "cosmic electromagnetism" [nLab], a wiki page and not peer reviewed, which treats flat fields with holonomy on tori and lens spaces, with the Freed–Moore–Segal uncertainty as a possible probe, and has no Poincaré sphere and no selection;
-- a 2026 preprint on $`S^3/2I`$ [Kee26], read through its Zenodo description only;
+- a 2026 preprint on $`S^3/2I`$ [Kee26], which reads particle content from the cohomology of $`S^3`$ and the scalar spectrum of the quotient, takes the space from companion papers, and has no flat connection;
 - a 2026 preprint on flat connections and their monodromy as probes of a flat compact topology, worked for the cubic 3-torus [Dav26], read through its Zenodo description, with no spherical space and no selection;
 - two further hits, read through their arXiv abstracts: the spinor bundles of the closed homogeneous and isotropic universe [Sha07], and axioms of topological electromagnetism [Del05].
 
-One later addition, found on 2026-12-22 and not by the searches above: [Anb26], a preprint of November 2026 on SU(N) gauge theory on $`\mathbb{RP}^3`$ and the other lens spaces (§ IV, § VII, § VIII). It does not treat $`S^3/2I`$, and it selects no topology.
+Two later additions, found on 2026-12-22 and not by the searches above:
+- [Anb26], a preprint of November 2026 on SU(N) gauge theory on $`\mathbb{RP}^3`$ and the other lens spaces (§ IV, § VII, § VIII). It does not treat $`S^3/2I`$, and it selects no topology.
+- [Kee26b], a preprint of June 2026 from the same programme as [Kee26], which builds $`S^3/2I`$ from the icosahedral group. It lists $`H_1 = 0`$ as a property of the space that follows from perfectness, not as a requirement, and it states that, with its frustration conjecture set aside, no link in its chain carries a selection principle.
 
 No peer-reviewed work was located that requires physical space to have $`H_1 = 0`$, or that uses flat U(1) sectors to select a cosmic topology. That is a search result, not a proof of novelty.
 
@@ -272,7 +274,8 @@ No peer-reviewed work was located that requires physical space to have $`H_1 = 0
 - **[Hos83]** Y. Hosotani, "Dynamical mass generation by compact extra dimensions", *Phys. Lett. B* **126** (1983) 309–313, doi:[10.1016/0370-2693(83)90170-3](https://doi.org/10.1016/0370-2693(83)90170-3). Abstract only.
 - **[Hos89]** Y. Hosotani, "Dynamics of nonintegrable phases and gauge symmetry breaking", *Ann. Phys.* **190** (1989) 233, doi:[10.1016/0003-4916(89)90015-8](https://doi.org/10.1016/0003-4916(89)90015-8). Abstract only.
 - **[Ish78]** C. J. Isham, "Twisted quantum fields in a curved space-time", *Proc. R. Soc. Lond. A* **362** (1978) 383–404, doi:[10.1098/rspa.1978.0140](https://doi.org/10.1098/rspa.1978.0140). Abstract only.
-- **[Kee26]** C. Keeble, "Spectral Geometry of the Poincaré Homology Sphere: Particle Structure, Gauge Symmetry, and the Proton–Electron Mass Ratio from S³/2I", Zenodo preprint (2026), doi:[10.5281/zenodo.18817873](https://doi.org/10.5281/zenodo.18817873). Description only.
+- **[Kee26]** C. Keeble, "Spectral Geometry of the Poincaré Homology Sphere: Particle Structure, Gauge Symmetry, and the Proton–Electron Mass Ratio from S³/2I", Zenodo preprint (2026), version 4.0, doi:[10.5281/zenodo.20682288](https://doi.org/10.5281/zenodo.20682288). Read whole.
+- **[Kee26b]** C. Keeble, "Can the Universe Grow Through Self-Reference?", Zenodo preprint (2026), version 3.13, doi:[10.5281/zenodo.20632522](https://doi.org/10.5281/zenodo.20632522). Read in the body: abstract, § 8 to § 10.
 - **[MPT]** M. Marcolli, E. Pierpaoli and K. Teh, "The spectral action and cosmic topology", *Commun. Math. Phys.* **304** (2011) 125, doi:[10.1007/s00220-011-1211-3](https://doi.org/10.1007/s00220-011-1211-3). Abstract only.
 - **[nLab]** nLab, "cosmic electromagnetism", [ncatlab.org/nlab/show/cosmic+electromagnetism](https://ncatlab.org/nlab/show/cosmic+electromagnetism), revised 2024-06-07. Whole page.
 - **[Sha07]** R. Sharipov, "On the spinor structure of the homogeneous and isotropic universe in closed model", arXiv:[0708.1171](https://arxiv.org/abs/0708.1171) (2007). Abstract only.
