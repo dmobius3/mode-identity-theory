@@ -233,7 +233,7 @@ Both sums depend on $`\chi`$ only through $`\mathrm{Re}\,\chi`$, so $`E(\chi) = 
 
 ## X. What stays open
 
-1. A ground in MIT for R1, or for R4 in its broad reading (§ VI). The interacting-theory reading of R1 is the nearest candidate; it is interpretive and assumes no dynamical monopoles (F3).
+1. A ground in MIT for R1, or for R4 in its broad reading (§ VI). The interacting-theory reading of R1 is the nearest candidate; it is interpretive and assumes no dynamical monopoles (F3). The question is tracked in [Issue #34](https://github.com/dmobius3/mode-identity-theory/issues/34).
 2. The ruling's status. The scope inherits an adopted ruling (§ V).
 3. The U(1) field and the photon's domain (§ V).
 4. The quantum contribution of the instantons connecting the three vacua (§ VIII). It bears on the generations reading, not on the selection.
