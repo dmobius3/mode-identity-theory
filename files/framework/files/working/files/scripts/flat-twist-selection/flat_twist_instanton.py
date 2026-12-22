@@ -28,6 +28,20 @@ f = r^2/(r^2 + rho^2), and it has no dtau component. Checked:
       multiplicities of H (Proposition 4.12) is 2, 24, 48, and 2k/|Gamma'| is 1, 4, 3,
       Helle's edge labels 1 and (3|4) (Proposition 4.25). The nonempty moduli spaces
       themselves are Helle's (Theorem 4.1, Proposition 4.16), not checked here.
+  I6  Chern-Simons shifts by a real character (section IV, the theta = pi item). Helle's
+      equation with alpha = 2 (trivial) and beta = 2 chi gives the shift k/|Gamma| mod 1,
+      which is 0 or 1/2; at 1/2 the center symmetry anticommutes with time reversal at
+      theta = pi (M. M. Anber, arXiv:2611.21743). Two tests: on S^3/Z_n, n = 2 to 12, the
+      solution for chi^m + chi^-m equals m^2/n mod 1 for every m, the known lens-space
+      value; and on every row of the table the shifts equal hand values. By hand: n/4 on
+      L(n,1), n even; on the prism space of order 4n, 0 for the character with cyclic
+      kernel of order 2n and, for n even, (2 - n)/4 for the other two (on the affine D
+      diagram, with a the multiplicity of the trivial representation in H, dim H is
+      4n(a - 1) and 4na - n(n + 2)); 1/2 on S^3/2O (on the affine E7 diagram dim H is
+      48a - 72); no such character on S^3/2T, S^3/2I
+  I7  the pullback to RP^3 along the 60-sheeted covering of S^3/2I: charge 60 c2/120 = 1/2,
+      equal mod 1 to I6's shift on RP^3, and, along the loop from x to -x, holonomy the
+      identity as r -> 0 and -I as r -> infinity
 
 Usage:   python3 -I -B flat_twist_instanton.py   (from this folder, or give its path)
 Planted defects (run by the builder; no need to rerun):   ... --arms
@@ -35,6 +49,7 @@ Planted defects (run by the builder; no need to rerun):   ... --arms
 import math
 import os
 import sys
+from fractions import Fraction
 
 import numpy as np
 
@@ -122,6 +137,8 @@ def holonomy(x, g, r, defects, steps=400):
     u = x / np.linalg.norm(x)
     w = coords(g @ quat(u))
     v = w - (w @ u) * u
+    if np.linalg.norm(v) < 1e-9:     # g = -1: every half great circle joins x to -x; take one
+        v = coords(quat(u) @ E[1])
     v /= np.linalg.norm(v)
     th = math.acos(max(-1.0, min(1.0, w @ u)))
 
@@ -219,8 +236,49 @@ def run(defects=(), out=print):
     for (a, b), (k, gp, lab, _) in sol.items():
         extra = "  (not adjacent: sum of the two edges)" if gp is None else f", |Gamma'| = {gp}, 2k/|Gamma'| = {lab}"
         out(f"   ({a}, {b}): k = {k}, k/120 = {k / 120:.6f}{extra}")
+    # I6 Chern-Simons shifts by real characters
+    lens_bad, n_lens = [], 0
+    for n in range(2, 13):
+        gens = [g for gid, _, g, _ in cp.groups() if gid == f"Z{n}"][0]
+        for m in range(n):
+            k = relative_charge(gens, lambda T, G: 2 * cos_char(T, G, n, m))
+            n_lens += 1
+            want = Fraction(m if "lens" in defects else m * m, n) % 1
+            if k != want:
+                lens_bad.append((n, m))
+    want_shift = {"2T": [], "2O": [Fraction(1, 2)], "2I": []}
+    for n in range(2, 13):
+        want_shift[f"Z{n}"] = [Fraction(n, 4) % 1] if n % 2 == 0 else []
+    for n in range(2, 11):
+        s = Fraction(2 - n, 4) % 1
+        want_shift[f"Dic{n}"] = sorted([Fraction(0), s, s]) if n % 2 == 0 else [Fraction(0)]
+    if "center" in defects:
+        want_shift["2O"] = [Fraction(0)]
+    got, names = {}, {}
+    for gid, name, gens, order in cp.groups():
+        if gid == "Z1":
+            continue
+        got[gid] = center_shifts(gens)
+        names[gid] = name if name != "prism" else f"prism {order}"
+    half = [names[g] for g in got if Fraction(1, 2) in got[g]]
+    ok = not lens_bad and got == want_shift
+    fails += [] if ok else ["I6"]
+    out(f"I6 shifts by real characters: {'ok' if ok else 'FAIL'}  ({n_lens} lens values m^2/n, {len(lens_bad)} off; "
+        f"{len(got)} rows, {sum(got[g] != want_shift[g] for g in got)} off)")
+    out(f"   shift 1/2 on: {', '.join(half)}")
+
+    # I7 pullback to RP^3
+    sheets = 120 if "cover" in defects else 60
+    charge = sheets * c2 / 120
+    small, large = (holonomy(x0, -np.eye(2, dtype=complex), r, defects) for r in (1e-4, 1e4))
+    eye = np.eye(2)
+    ok = (abs(abs(charge) - 0.5) < 1e-10 and got["Z2"] == [Fraction(1, 2)]
+          and np.abs(small - eye).max() < 1e-6 and np.abs(large + eye).max() < 1e-6)
+    fails += [] if ok else ["I7"]
+    out(f"I7 pullback to RP^3: charge {charge:+.12f}; tr hol(r->0) = {np.trace(small).real:.8f}, "
+        f"tr hol(r->inf) = {np.trace(large).real:.8f}, target -2: {'ok' if ok else 'FAIL'}")
     out("")
-    out("5 of 5 checks ok" if not fails else f"FAILED: {', '.join(fails)}")
+    out("7 of 7 checks ok" if not fails else f"FAILED: {', '.join(fails)}")
     return fails
 
 
@@ -263,11 +321,51 @@ def helle(defects=()):
     return out
 
 
+def cos_char(T, G, n, m):
+    """Re chi^m on Z_n's classes, with chi the generator's eigenvalue character."""
+    ang = np.array([np.angle(G[i][0, 0]) for i in T["reps"]])
+    return np.cos(m * ang)
+
+
+def relative_charge(gens, beta):
+    """k/|Gamma| mod 1 with (2 - Q)H = 2 - beta in R(Gamma); beta gives a character on T's classes."""
+    G = cp.close(gens)
+    T = cp.characters(G)
+    sizes, chars, r, n = T["sizes"], T["chars"], len(T["chars"]), T["n"]
+    chi_q = np.array([np.trace(G[i]) for i in T["reps"]])
+
+    def mult(f):
+        m = np.array([np.sum(sizes * f * np.conj(c)) / n for c in chars])
+        assert np.abs(m - np.rint(m.real)).max() < 1e-6, "not a virtual character"
+        return np.rint(m.real).astype(int)
+
+    cart = 2 * np.eye(r, dtype=int) - np.array([mult(chi_q * c) for c in chars])
+    d = np.array(T["degs"])
+    triv = [i for i in range(r) if np.abs(chars[i] - 1).max() < 1e-6][0]
+    rhs = mult(2 * np.ones(r) - beta(T, G))
+    keep = [i for i in range(r) if i != triv]   # the kernel is spanned by d, and d[triv] = 1
+    h = np.zeros(r, dtype=int)
+    h[keep] = np.rint(np.linalg.solve(cart[np.ix_(keep, keep)].T.astype(float), rhs[keep].astype(float))).astype(int)
+    assert (cart.T @ h == rhs).all(), "no integral solution"
+    return Fraction(int(h @ d), n) % 1
+
+
+def center_shifts(gens):
+    """The shifts k/|Gamma| mod 1 from the trivial connection to chi + chi, over the nontrivial real chi."""
+    T = cp.characters(cp.close(gens))
+    real = [c.real for c, d in zip(T["chars"], T["degs"])
+            if d == 1 and np.abs(c.imag).max() < 1e-6 and np.abs(c - 1).max() > 1e-6]
+    return sorted(relative_charge(gens, lambda T, G, c=c: 2 * c) for c in real)
+
+
 ARMS = [  # (planted defect, the check that must go red, the reason)
     ("right-form", "I1", "A = Im(x conj(dx))/(|x|^2+rho^2), which left multiplication conjugates"),
     ("duality", "I2", "self-duality required, the opposite of the sign that holds in this orientation"),
     ("galois", "I4", "the r -> infinity trace on t compared with the Galois conjugate's 1 - phi"),
     ("direction", "I5", "the (Q, Q') minimum solved with alpha and beta exchanged, which gives 72"),
+    ("lens", "I6", "the lens values taken as m/n in place of m^2/n"),
+    ("center", "I6", "the shift on S^3/2O taken as 0"),
+    ("cover", "I7", "the pullback taken along 120 sheets, the covering by S^3"),
 ]
 
 if __name__ == "__main__":

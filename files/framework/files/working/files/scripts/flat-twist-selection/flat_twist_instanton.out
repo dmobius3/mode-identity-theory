@@ -10,5 +10,8 @@ I5 Helle's equation (2-Q)H = alpha - beta on R(2I), minimal actual H: ok
    (Q, Q'): k = 48, k/120 = 0.400000, |Gamma'| = 24, 2k/|Gamma'| = 4
    (Q', Q): k = 72, k/120 = 0.600000, |Gamma'| = 48, 2k/|Gamma'| = 3
    (theta, Q'): k = 49, k/120 = 0.408333  (not adjacent: sum of the two edges)
+I6 shifts by real characters: ok  (77 lens values m^2/n, 0 off; 23 rows, 0 off)
+   shift 1/2 on: L(2,1), L(6,1), L(10,1), prism 16, prism 32, S^3/2O
+I7 pullback to RP^3: charge +0.500000000000; tr hol(r->0) = 2.00000000, tr hol(r->inf) = -2.00000000, target -2: ok
 
-5 of 5 checks ok
+7 of 7 checks ok

@@ -3,4 +3,7 @@ arm right-form  RED as planned  (I1; A = Im(x conj(dx))/(|x|^2+rho^2), which lef
 arm duality     RED as planned  (I2; self-duality required, the opposite of the sign that holds in this orientation)
 arm galois      RED as planned  (I4; the r -> infinity trace on t compared with the Galois conjugate's 1 - phi)
 arm direction   RED as planned  (I5; the (Q, Q') minimum solved with alpha and beta exchanged, which gives 72)
-4 of 4 arms red for their named reason
+arm lens        RED as planned  (I6; the lens values taken as m/n in place of m^2/n)
+arm center      RED as planned  (I6; the shift on S^3/2O taken as 0)
+arm cover       RED as planned  (I7; the pullback taken along 120 sheets, the covering by S^3)
+7 of 7 arms red for their named reason
