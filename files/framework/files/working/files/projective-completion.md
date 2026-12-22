@@ -5,12 +5,12 @@
 
 # The Projective Completion: Temporal Phase and Multimode Realization
 
-**Type:** Note
-**State:** Open
-**Status (2026-12-01):** Parked research direction; no execution authorized. The geometric completion is already part of the adopted projective carrier. Its proposed role as the common surface of a multimode realization, the physical status of its temporal interface, and the connection to the slot dynamics are open. The calculations below are preliminary deductions or established results, with their hypotheses stated. The new deductions have not entered a formal research adjudication. No ruling, frozen term, existing result, or M8 action is amended by this page.
-**Summary:** Whether a closed projective vacuum surface with a Möbius temporal interface can carry full spectral realization and collective slot dynamics.
-**Inputs:** `projective-carrier.md`, `carrier-decisions.md` (1b, 1c and 1g), `postulate-bridge.md`, `carrier-edge-regimes.md`, `first-positive-transfer.md`, `scaling-law-uniqueness.md`, `self-intersection-width.md`, `../../bedrock/files/first-eigenvalue.md`, `../../bedrock/files/surviving-ray.md`, `../../dynamics/files/standing-wave-branches.md`, `scripts/projective-completion/`.
-**Parent:** `projective-carrier.md`
+**Type:** Note  
+**State:** Open  
+**Status (2026-12-01):** Parked research direction; no execution authorized. The geometric completion is already part of the adopted projective carrier. Its proposed role as the common surface of a multimode realization, the physical status of its temporal interface, and the connection to the slot dynamics are open. The calculations below are preliminary deductions or established results, with their hypotheses stated. The new deductions have not entered a formal research adjudication. No ruling, frozen term, existing result, or M8 action is amended by this page.  
+**Summary:** Whether a closed projective vacuum surface with a Möbius temporal interface can carry full spectral realization and collective slot dynamics.  
+**Inputs:** `projective-carrier.md`, `carrier-decisions.md` (1b, 1c and 1g), `postulate-bridge.md`, `carrier-edge-regimes.md`, `first-positive-transfer.md`, `scaling-law-uniqueness.md`, `self-intersection-width.md`, `../../bedrock/files/first-eigenvalue.md`, `../../bedrock/files/surviving-ray.md`, `../../dynamics/files/standing-wave-branches.md`, `scripts/projective-completion/`.  
+**Parent:** `projective-carrier.md`  
 **Related:** [The Postulate Bridge](postulate-bridge.md), [First Eigenvalue](../../bedrock/files/first-eigenvalue.md), [Surviving Ray](../../bedrock/files/surviving-ray.md), [Standing-Wave Branches](../../dynamics/files/standing-wave-branches.md), [The Carrier's Edge Regimes](carrier-edge-regimes.md), [The First-Positive Transfer Run](first-positive-transfer.md), [The Scaling Law as a Separated Measurement Form](scaling-law-uniqueness.md).
 
 ## I. The question

@@ -5,13 +5,13 @@
 
 # The η-gatekeeper: $`Q`$ versus $`Q'`$ on $`S^3/2I`$
 
-**Type:** Test
-**State:** Closed
-**Verdict:** Positive
-**Status (2026-12-15):** Step 1 closed: the boundary spectral asymmetry $`\rho_{\mathrm{ad}Q'} - \rho_{\mathrm{ad}Q} = -8/5`$ is nonzero and Galois-sourced, so the gate opens; Steps 2 to 4 have since run, and the staged route closed as a route-specific split (Step 4, part two). A section added 2026-12-15 tabulates η and ρ for all nine irreducible flat bundles, with the curl sign of each one's lowest coexact level.
-**Summary:** Computes the odd-signature rho-invariant difference between the Galois-conjugate flat connections Q and Q' on S³/2I, the Step-1 gate the bridge must clear, and the eta and rho of all nine irreducible flat bundles.
-**Inputs:** `../../bedrock/files/galois-pair.md`, `../../bedrock/files/coexact-gap.md`, BHKK (arXiv:math/9908020)
-**Parent:** `postulate-bridge.md`
+**Type:** Test  
+**State:** Closed  
+**Verdict:** Positive  
+**Status (2026-12-15):** Step 1 closed: the boundary spectral asymmetry $`\rho_{\mathrm{ad}Q'} - \rho_{\mathrm{ad}Q} = -8/5`$ is nonzero and Galois-sourced, so the gate opens; Steps 2 to 4 have since run, and the staged route closed as a route-specific split (Step 4, part two). A section added 2026-12-15 tabulates η and ρ for all nine irreducible flat bundles, with the curl sign of each one's lowest coexact level.  
+**Summary:** Computes the odd-signature rho-invariant difference between the Galois-conjugate flat connections Q and Q' on S³/2I, the Step-1 gate the bridge must clear, and the eta and rho of all nine irreducible flat bundles.  
+**Inputs:** `../../bedrock/files/galois-pair.md`, `../../bedrock/files/coexact-gap.md`, BHKK (arXiv:math/9908020)  
+**Parent:** `postulate-bridge.md`  
 **Frozen:** 2026-07-01 the convention block (the rho normalization, fixed before computing)
 
 Step 1 of the postulate-bridge staged plan, closed; gate open. The boundary rho difference is $`8/5`$ in magnitude, nonzero and Galois-sourced. Step 2 fixes the orientation: on the resolution boundary, $`\rho_{\mathrm{ad}Q'}-\rho_{\mathrm{ad}Q}=-8/5`$, and the magnitude $`73/15`$ of $`\rho_{\mathrm{ad}Q}`$ is now anchored in print (BHKK); see [Step 2](step2-analytic-setup.md). The interior classes are computed in [Step 3](step3-interior-classes.md); the coupling question is resolved in [Step 4](step4-coupling.md) (route-specific split: gauge dictionary proved, Möbius channel decoupled).

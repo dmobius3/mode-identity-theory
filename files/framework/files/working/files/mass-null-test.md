@@ -5,12 +5,12 @@
 
 # The Torsion Null Test
 
-**Type:** Test
-**State:** Closed
-**Verdict:** Uninformative
-**Status (2026-07-28):** v1.1 executed (p_A = 0.690): randomly reassigning the 24 torsion factors across the fixed quantum-number slots reproduces or exceeds the observed ×3 coverage in 69% of draws, so the proximity count is uninformative about the specific torsion values. The structural outputs and outliers carry the weight.
-**Summary:** A pre-registered null test asking whether the mass scorecard's within-×3 hit rate carries information about where the specific torsion values sit, or is density.
-**Inputs:** the mass formula and 24-entry table (mass-spectrum §II-III), the torsion tables, the Coxeter-Galois gate and stabilizer decompositions
+**Type:** Test  
+**State:** Closed  
+**Verdict:** Uninformative  
+**Status (2026-07-28):** v1.1 executed (p_A = 0.690): randomly reassigning the 24 torsion factors across the fixed quantum-number slots reproduces or exceeds the observed ×3 coverage in 69% of draws, so the proximity count is uninformative about the specific torsion values. The structural outputs and outliers carry the weight.  
+**Summary:** A pre-registered null test asking whether the mass scorecard's within-×3 hit rate carries information about where the specific torsion values sit, or is density.  
+**Inputs:** the mass formula and 24-entry table (mass-spectrum §II-III), the torsion tables, the Coxeter-Galois gate and stabilizer decompositions  
 **Frozen:** 2026-07-11 the v1.0 design and 2026-07-28 the v1.1 registration, each frozen before its run
 
 v1.0 EXECUTED (2026-07-11, Results below); **v1.1 EXECUTED (2026-07-28: registered §IX, run §X, $`p_A = 0.690`$, uninformative band)** against the corrected torsion table. The v1.0 record (§I-§VIII and its Results) is the frozen history of the pre-correction run and is not edited; v1.1 changes the inputs only and retains the statistic, the four nulls, the scoring rule, the seed, and the decision bands verbatim.

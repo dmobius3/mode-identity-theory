@@ -5,13 +5,13 @@
 
 # The Nonflat Distance Comparison
 
-**Type:** Test
-**State:** Closed
-**Verdict:** Negative
-**Status (2026-10-11):** Run once from the tag. Verdict Negative: A (6.13 Gpc) EXCLUDED, C (10.5 Gpc) DISFAVORED and B (19.7 Gpc) NOT EXCLUDED, each the same in both scale rows. The data's own region is $`\Omega_0 R \ge 15.2`$ Gpc at the anchor's $`H_0`$ (14.0 at SH0ES's), and closure is not preferred.
-**Summary:** The SN+BAO comparison the stress-tensor bridge owes a closed effective metric: the fitted D+Λ rate with the closed transverse distance $`D_M = R\sin(\chi/R)`$, scored against Pantheon+ and DESI DR2 BAO at the radius readings on record.
-**Inputs:** `propagation-theorem.md`, `r-problem.md`, `claim-ledger.md`, `r-from-mass-spectrum.md`, `molien-step-two.md`, `temporal-budget.md`, `redshift-and-cooling.md`, the Λcos Model D+Λ pipeline
-**Parent:** `stress-tensor-bridge.md`
+**Type:** Test  
+**State:** Closed  
+**Verdict:** Negative  
+**Status (2026-10-11):** Run once from the tag. Verdict Negative: A (6.13 Gpc) EXCLUDED, C (10.5 Gpc) DISFAVORED and B (19.7 Gpc) NOT EXCLUDED, each the same in both scale rows. The data's own region is $`\Omega_0 R \ge 15.2`$ Gpc at the anchor's $`H_0`$ (14.0 at SH0ES's), and closure is not preferred.  
+**Summary:** The SN+BAO comparison the stress-tensor bridge owes a closed effective metric: the fitted D+Λ rate with the closed transverse distance $`D_M = R\sin(\chi/R)`$, scored against Pantheon+ and DESI DR2 BAO at the radius readings on record.  
+**Inputs:** `propagation-theorem.md`, `r-problem.md`, `claim-ledger.md`, `r-from-mass-spectrum.md`, `molien-step-two.md`, `temporal-budget.md`, `redshift-and-cooling.md`, the Λcos Model D+Λ pipeline  
+**Parent:** `stress-tensor-bridge.md`  
 **Frozen:** 2026-10-11 this contract, its gate table and tolerances, the forecast and the pins (frozen before any run)
 
 REGISTRATION, frozen 2026-10-11 before any run. This page registers the comparison [the stress-tensor bridge](stress-tensor-bridge.md)'s §VI asks for: "accepting a closed effective metric would require the SN+BAO comparison rerun with the nonflat distance relation". It tests the closed alternative that [the propagation theorem](propagation-theorem.md) derives for one case, not the framework's adopted flat dictionary. The instrument runs in the Λcos pipeline, from the tag `closed-distance-v1.0`. This page holds the registration, the adjudication and the record (ruled 2026-10-10). The run happens once, and its results land in one Λcos results commit and in this page's Results.

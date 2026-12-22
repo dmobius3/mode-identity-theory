@@ -5,10 +5,10 @@
 
 # Variational Score-to-Sample Program
 
-**Type:** Program
-**State:** Open
-**Status (2026-09-27):** WORKING / MOTIVATED, parked. The first clock arm has run, recorded at `variational-clock-arm.md`: in the class of §11 the lapse equation is solved and the variation selects no level, since the potential's level sets the lapse, so the independent route fails and the half power returns only as R-HALF's operator realization, below the promotion bar. The program is parked on what that leaves, why the potential carries amplitude weight (§16): no search is run, the §13 arms stay closed behind the clock gate, and a standing admission bar governs any later proposal. The pre-registered PASS/FAIL stands unchanged. A scope note in §3 records the ruling of 2026-09-27.
-**Summary:** Frames the dynamics problem as a variational principle for the global score-to-sample relation; the program page for the variational reading, which works the exponent derivation rather than waiting on it.
+**Type:** Program  
+**State:** Open  
+**Status (2026-09-27):** WORKING / MOTIVATED, parked. The first clock arm has run, recorded at `variational-clock-arm.md`: in the class of §11 the lapse equation is solved and the variation selects no level, since the potential's level sets the lapse, so the independent route fails and the half power returns only as R-HALF's operator realization, below the promotion bar. The program is parked on what that leaves, why the potential carries amplitude weight (§16): no search is run, the §13 arms stay closed behind the clock gate, and a standing admission bar governs any later proposal. The pre-registered PASS/FAIL stands unchanged. A scope note in §3 records the ruling of 2026-09-27.  
+**Summary:** Frames the dynamics problem as a variational principle for the global score-to-sample relation; the program page for the variational reading, which works the exponent derivation rather than waiting on it.  
 **Inputs:** `postulate-bridge.md`, `temporal-budget.md`, `friedmann-as-output.md`, `stress-tensor-bridge.md`, the engine (chronon, sign flip, Hubble clock)
 
 WORKING / MOTIVATED. Ledger effect: none. Engine effect: none. The first clock arm has run, recorded at [The Variational Clock Arm](variational-clock-arm.md): in the class of §11 the lapse equation is solved and the variation selects no level, so the independent route fails and the half power returns only as R-HALF's operator realization. The program is parked on the question that leaves, why the potential carries amplitude weight, under a standing admission bar (§16). No functional outside that class is fixed. The page fixes the corpus conventions any candidate must respect, states the two-level action architecture, names the one bounded computation, and pre-registered its PASS and FAIL conditions before the run. This is the working program behind the variational reading recorded on the [postulate bridge](postulate-bridge.md).

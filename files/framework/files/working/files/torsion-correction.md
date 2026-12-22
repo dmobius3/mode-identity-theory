@@ -5,10 +5,10 @@
 
 # The Half-Integer Torsion Correction
 
-**Type:** Result
-**State:** Closed
-**Status (2026-10-03):** Applied 2026-07-28: the four half-integer torsion singles were the coexact-only truncation; the corrected Ray-Singer values revised twelve of the twenty-four products. The McKay propagator question this correction reopened has since closed negative on the corrected table (see mckay-propagator-correction).
-**Summary:** Corrects the four half-integer torsion values on the mass-spectrum table from their coexact-only truncation to the full Ray-Singer closed forms.
+**Type:** Result  
+**State:** Closed  
+**Status (2026-10-03):** Applied 2026-07-28: the four half-integer torsion singles were the coexact-only truncation; the corrected Ray-Singer values revised twelve of the twenty-four products. The McKay propagator question this correction reopened has since closed negative on the corrected table (see mckay-propagator-correction).  
+**Summary:** Corrects the four half-integer torsion values on the mass-spectrum table from their coexact-only truncation to the full Ray-Singer closed forms.  
 **Inputs:** mass-spectrum §4 torsion tables and §III ledger, `mckay-propagator-correction.md`, the registered `mass-null-v1.1` rerun
 
 APPLIED (2026-07-28). The four half-integer torsion singles on [mass-spectrum](../../../../spectrum/files/mass-spectrum.md) were the coexact-only quantity; the full Ray-Singer values carry exact closed forms. 12 of the 24 table entries revised; headline 5-of-8 recomputed to 5 compatible / 4 adjudicated. Verification artifact: [`torsion-correction.test.py`](scripts/torsion-correction.test.py): 13 gates with stable ids, a mutation registry whose meta-guard enforces that the set of mutation targets equals the set of gate ids AND that every declared defect turns its gate red (14 mutations, all red; a gate added without a mutation fails the suite by construction).

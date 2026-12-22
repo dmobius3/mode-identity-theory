@@ -5,11 +5,11 @@
 
 # The Volume Cap
 
-**Type:** Result
-**State:** Closed
-**Status (2026-10-11):** Derived under a declared convention, checked by one script. A point map from a flat ball into $`S^3/2I`$ that is locally Lipschitz, injective almost everywhere and never compresses volume needs the ball's volume to be at most the domain's. With the ball in today's comoving lengths and the domain at radius $`\Omega_0 R`$, that caps the ball's radius at $`(\pi/80)^{1/3}\,\Omega_0 R \approx 0.3399\,\Omega_0 R`$, and at $`(3\pi/2)^{1/3}\,\Omega_0 R \approx 1.6765\,\Omega_0 R`$ on the cover $`S^3`$. The flat dictionary's ball out to $`z = 2.33`$, of radius 5.77 Gpc at the anchor's $`H_0`$ and 5.32 Gpc at SH0ES's, exceeds the quotient's cap at the readings A (6.13 Gpc) and C (10.5 Gpc) in both rows, and fits at B (19.7 Gpc). For maps in the class, $`\Omega_0 R \ge 16.96`$ Gpc at the anchor's $`H_0`$ and 15.64 Gpc at SH0ES's. The convention is declared, not derived, and covers point maps only: the field-to-field projection the bridge seeks does not inherit the cap.
-**Summary:** How large a flat ball can sit point by point in the static domain without overlapping itself or compressing volume, and what that says at the radius readings on record. The second target the stress-tensor bridge named in its §X.
-**Inputs:** `stress-tensor-bridge.md` (§VI, §X), `nonflat-distance-comparison.md` (§0, §2, Results), `missing-spatial-projection.md` (§III, §IV), `propagation-theorem.md` (§I), `scripts/volume-cap/volume_cap_check.py`
+**Type:** Result  
+**State:** Closed  
+**Status (2026-10-11):** Derived under a declared convention, checked by one script. A point map from a flat ball into $`S^3/2I`$ that is locally Lipschitz, injective almost everywhere and never compresses volume needs the ball's volume to be at most the domain's. With the ball in today's comoving lengths and the domain at radius $`\Omega_0 R`$, that caps the ball's radius at $`(\pi/80)^{1/3}\,\Omega_0 R \approx 0.3399\,\Omega_0 R`$, and at $`(3\pi/2)^{1/3}\,\Omega_0 R \approx 1.6765\,\Omega_0 R`$ on the cover $`S^3`$. The flat dictionary's ball out to $`z = 2.33`$, of radius 5.77 Gpc at the anchor's $`H_0`$ and 5.32 Gpc at SH0ES's, exceeds the quotient's cap at the readings A (6.13 Gpc) and C (10.5 Gpc) in both rows, and fits at B (19.7 Gpc). For maps in the class, $`\Omega_0 R \ge 16.96`$ Gpc at the anchor's $`H_0`$ and 15.64 Gpc at SH0ES's. The convention is declared, not derived, and covers point maps only: the field-to-field projection the bridge seeks does not inherit the cap.  
+**Summary:** How large a flat ball can sit point by point in the static domain without overlapping itself or compressing volume, and what that says at the radius readings on record. The second target the stress-tensor bridge named in its §X.  
+**Inputs:** `stress-tensor-bridge.md` (§VI, §X), `nonflat-distance-comparison.md` (§0, §2, Results), `missing-spatial-projection.md` (§III, §IV), `propagation-theorem.md` (§I), `scripts/volume-cap/volume_cap_check.py`  
 **Parent:** `stress-tensor-bridge.md`
 
 ---

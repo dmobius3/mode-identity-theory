@@ -5,10 +5,10 @@
 
 # Energy as Resolution Amplitude
 
-**Type:** Note
-**State:** Active
-**Status (2026-09-02):** MOTIVATED, not derived. The reading is permitted by the framework; five promotion steps are named and unwalked.
-**Summary:** A candidate reading of E²=(mc²)²+(pc)² as the Pythagorean theorem on the mode decomposition of the sampling operation.
+**Type:** Note  
+**State:** Active  
+**Status (2026-09-02):** MOTIVATED, not derived. The reading is permitted by the framework; five promotion steps are named and unwalked.  
+**Summary:** A candidate reading of E²=(mc²)²+(pc)² as the Pythagorean theorem on the mode decomposition of the sampling operation.  
 **Inputs:** the standing wave $`\Psi = \cos(t/2)`$, the fermion mass formula ([engine](../../../README.md#the-mass-formula)), The Waltz §§V-VI
 
 A candidate MIT reading of $`E^2 = (mc^2)^2 + (pc)^2`$. The framework appears to permit it; the derivation steps are specific and unwalked.

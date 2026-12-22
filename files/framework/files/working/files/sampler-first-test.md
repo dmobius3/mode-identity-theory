@@ -5,11 +5,11 @@
 
 # The sampler's first test: does the readout resolve sixty labels?
 
-**Type:** Test
-**State:** Closed
-**Verdict:** Negative
-**Status (2026-09-27):** Closed negative twice over: no antipodally-invariant one-boundary surface exists, and equivariance makes the scalar readout identical across all 120 deck translates. The transverse-not-restrictive structural result survives for this class; a scope note in §10 places the ruled carrier outside it.
-**Summary:** Tests whether the Möbius sampler realizes the 120→60 halving geometrically; the first test of the sampler reading.
+**Type:** Test  
+**State:** Closed  
+**Verdict:** Negative  
+**Status (2026-09-27):** Closed negative twice over: no antipodally-invariant one-boundary surface exists, and equivariance makes the scalar readout identical across all 120 deck translates. The transverse-not-restrictive structural result survives for this class; a scope note in §10 places the ruled carrier outside it.  
+**Summary:** Tests whether the Möbius sampler realizes the 120→60 halving geometrically; the first test of the sampler reading.  
 **Parent:** `postulate-bridge.md`
 
 Run, closed negative, doubly. The first test of the [sampler reading](postulate-bridge.md) is resolved: the sampler does not realize the $`120 \to 60`$ halving geometrically, and it fails for two independent reasons. The geometric one is elementary. No embedded compact surface in $`S^3`$ with a single boundary circle is invariant under the antipodal map (§7), so the deck element $`-1`$ never stabilizes an admissible band, $`\lvert S\rvert`$ is forced odd, and the target $`\lvert S\rvert = 2`$ is unreachable for every boundary. On a generic boundary circle $`S`$ is trivial outright and all $`120`$ lifts stay distinct. The obstruction does not depend on the boundary being a great circle, so no change of boundary curve rescues it. The second reason is independent and would have applied even had the geometry cooperated: equivariance makes the transverse sampler's scalar intensity profile identical on all $`120`$ deck translates (§8), so no invariant scalar readout distinguishes lifts at any stabilizer size, which also corrects the proxy used in §4. What survives untouched is the structural result: the natural Möbius sampler is transverse, not restrictive (§§1-2), since the pullback $`f^*E_\tau`$ is canonically trivial and only the one-sided normal direction carries the twist. Also recorded: the naive form of the intensity question is unfalsifiable, passing even for the zero operator (§3). Group facts verified exactly in [sampler-first-test.test.py](scripts/sampler-first-test.test.py). Step 3, operator separation under the sixty-lift hypothesis, is not run, its necessary geometric condition having failed.

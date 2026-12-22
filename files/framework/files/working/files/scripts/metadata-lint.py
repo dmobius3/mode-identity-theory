@@ -13,6 +13,8 @@ FAIL conditions:
   - a Parent that does not resolve to an existing .md
   - State: Superseded without a resolving `Superseded by:`
   - a surviving legacy `**Dependencies:**` field after migration
+  - a header field, other than the last, whose line does not end in two spaces: GitHub
+    joins it to the next field in one paragraph (2026-12-22)
   - duplicate gate IDs in the registry
   - (final audit only, when nothing is pending) a registered gate shared across
     fewer than 2 distinct programs -- satellites of a referencing page do not count
@@ -27,7 +29,7 @@ INFO conditions (worth a human glance, no research-control claim):
   - mid-migration, a gate not yet shared across 2 distinct programs (becomes the
     FAIL above once migration is complete)
 
-A synthetic fixture asserts the propagation WARN branch can fire.
+Synthetic fixtures assert that the propagation WARN and the line-break FAIL can fire.
 Pages without a metadata header yet are reported as PENDING, not failed, so the
 lint is usable mid-migration.
 
@@ -114,6 +116,15 @@ def parse_registry(text):
     return gates
 
 
+def missing_breaks(text):
+    """Header fields, other than the last, whose line does not end in two spaces.
+    The header runs from its Type line to the first blank line."""
+    lines = text.split('\n')
+    i = next((k for k, l in enumerate(lines) if l.startswith('**Type:**')), len(lines))
+    j = next((k for k in range(i, len(lines)) if not lines[k].strip()), len(lines))
+    return [l.split(':**')[0].lstrip('*') for l in lines[i:j - 1] if not l.endswith('  ')]
+
+
 def parse_header(text):
     """Return the metadata fields from a page's header block, or None if absent."""
     if '**Type:**' not in text[:1500]:
@@ -145,6 +156,8 @@ def check_page(fn, registry):
         return 'PENDING'   # not migrated yet; legacy Dependencies is expected, not a failure
     if re.search(r'^\*\*Dependencies:\*\*', text, re.M):
         fails.append(f'{tag}: legacy **Dependencies:** field survives after migration')
+    for name in missing_breaks(text):
+        fails.append(f'{tag}: {name} line does not end in two spaces, so the next field runs on')
     if h['Type'] not in TYPES:
         fails.append(f'{tag}: unknown Type {h["Type"]!r}')
     if h['State'] not in STATES:
@@ -192,6 +205,12 @@ def warn_fixture():
     return fired
 
 
+def break_fixture():
+    """Prove the line-break FAIL can fire, and only on the field that lacks its break."""
+    good = '**Type:** Note  \n**State:** Open  \n**Parent:** `x.md`\n\nbody\n'
+    return missing_breaks(good) == [] and missing_breaks(good.replace('Open  ', 'Open')) == ['State']
+
+
 def main():
     reg_text = open(README, encoding='utf-8').read()
     registry = parse_registry(reg_text)
@@ -235,6 +254,10 @@ def main():
           f"{'PASS' if warn_fixture() else 'FAIL'}")
     if not warn_fixture():
         fails.append('WARN fixture did not fire')
+    print(f"fixture: line-break FAIL fires on a synthetic header: "
+          f"{'PASS' if break_fixture() else 'FAIL'}")
+    if not break_fixture():
+        fails.append('line-break fixture did not fire')
 
     print(f"\n{len(fails)} FAIL, {len(warns)} WARN, {len(infos)} INFO")
     for f in fails:

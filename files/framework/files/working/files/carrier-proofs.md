@@ -5,11 +5,11 @@
 
 # The Projective Carrier: Supporting Proofs
 
-**Type:** Result
-**State:** Closed
-**Status (2026-10-01):** Derived. The proofs of Propositions 4.1, 4.2, 6 and 7 of The Projective Carrier, each under a copy of its statement, with the remarks that followed three of them. Among bands of Proposition 3's class with a connected smooth locus only the conic bands have a rigid tilt as a Friedrichs mode (4.1). Under the Friedrichs realization the exact $`2/R^2`$, kept as the simple first positive level, does not force geodesic laps, since near every conic band suitably chosen moves of one lap off its line within the plane, away from the pinch, keep it (4.2). With the edge fixed, the bowtie at the cone point is locally area-minimizing: a competitor that re-maps the band only within a small ball about it has strictly more area unless it covers the carrier's image there exactly once (6). Coupled to changes elsewhere, no continuous finite-piecewise-smooth carrier-class competitor with the edge fixed as parametrized has less area than the conic band, and one ties only by covering it once (7).
-**Summary:** The proofs of four propositions of The Projective Carrier, moved from that page without change, each under a copy of its statement.
-**Inputs:** `projective-carrier.md` (§VI, Propositions 4.1 and 4.2; §IX, Propositions 6 and 7)
+**Type:** Result  
+**State:** Closed  
+**Status (2026-10-01):** Derived. The proofs of Propositions 4.1, 4.2, 6 and 7 of The Projective Carrier, each under a copy of its statement, with the remarks that followed three of them. Among bands of Proposition 3's class with a connected smooth locus only the conic bands have a rigid tilt as a Friedrichs mode (4.1). Under the Friedrichs realization the exact $`2/R^2`$, kept as the simple first positive level, does not force geodesic laps, since near every conic band suitably chosen moves of one lap off its line within the plane, away from the pinch, keep it (4.2). With the edge fixed, the bowtie at the cone point is locally area-minimizing: a competitor that re-maps the band only within a small ball about it has strictly more area unless it covers the carrier's image there exactly once (6). Coupled to changes elsewhere, no continuous finite-piecewise-smooth carrier-class competitor with the edge fixed as parametrized has less area than the conic band, and one ties only by covering it once (7).  
+**Summary:** The proofs of four propositions of The Projective Carrier, moved from that page without change, each under a copy of its statement.  
+**Inputs:** `projective-carrier.md` (§VI, Propositions 4.1 and 4.2; §IX, Propositions 6 and 7)  
 **Parent:** `projective-carrier.md`
 
 ---

@@ -5,11 +5,11 @@
 
 # The Temporal Budget Identity
 
-**Type:** Program
-**State:** Active
-**Status (2026-12-20):** Established at model level: Model D+Λ fits joint Pantheon+ and DESI DR2 BAO at Δχ² = +0.32 vs flat ΛCDM at equal parameter count. On the radiation-free flat effective distances its D_M/D_H lies above flat ΛCDM's at Ω_m = 1 − Ω_Λ for every s₀ > 0 and z > 0, and a larger Ω_m raises it at fixed s₀ (§XI.A, DERIVED); on DESI DR2 at Ω_Λ = 0.685 it is under 1σ at s₀ = 0.171 (§XI.A, INFERRED). Deriving the clock exponent from the postulate without GR is the open target. In general relativity's own register, in the matter-only comparison, the clock ratio equals Λ_ref/Ric(ν,ν) in every dimension, and of the seed's three carries off (3, 2) only the normal Ricci curvature gives it on the whole family (§II's note); whether the two 3/2's are one object natively stays open; a common source in the action both bridges wait on is a candidate route (INFERRED).
-**Summary:** The temporal budget Ψ²+S²=1 and the Waltz clock as the distance model's engine; the identity whose §VII FORCED clock-exponent line the half-power program targets.
-**Gated by:** `gate:clock-exponent-derivation`, `gate:amplitude-stress-tensor-dictionary`
+**Type:** Program  
+**State:** Active  
+**Status (2026-12-20):** Established at model level: Model D+Λ fits joint Pantheon+ and DESI DR2 BAO at Δχ² = +0.32 vs flat ΛCDM at equal parameter count. On the radiation-free flat effective distances its D_M/D_H lies above flat ΛCDM's at Ω_m = 1 − Ω_Λ for every s₀ > 0 and z > 0, and a larger Ω_m raises it at fixed s₀ (§XI.A, DERIVED); on DESI DR2 at Ω_Λ = 0.685 it is under 1σ at s₀ = 0.171 (§XI.A, INFERRED). Deriving the clock exponent from the postulate without GR is the open target. In general relativity's own register, in the matter-only comparison, the clock ratio equals Λ_ref/Ric(ν,ν) in every dimension, and of the seed's three carries off (3, 2) only the normal Ricci curvature gives it on the whole family (§II's note); whether the two 3/2's are one object natively stays open; a common source in the action both bridges wait on is a candidate route (INFERRED).  
+**Summary:** The temporal budget Ψ²+S²=1 and the Waltz clock as the distance model's engine; the identity whose §VII FORCED clock-exponent line the half-power program targets.  
+**Gated by:** `gate:clock-exponent-derivation`, `gate:amplitude-stress-tensor-dictionary`  
 **Inputs:** the spatial budget $`u_0^2 + J^2 = 1`$, the postulate, Pantheon+ and DESI DR2 BAO (Λcos paper), the flat effective distances ([Dark Energy](../../../../cosmos/files/dark-energy.md#the-static-baseline) §II), `scripts/temporal-budget/ap_floor_check.py`, `scripts/temporal-budget/ap_floor_data.py`
 
 >[![The Phantom Mirage](https://img.youtube.com/vi/23IxzJDo3pM/mqdefault.jpg)](https://www.youtube.com/watch?v=23IxzJDo3pM)

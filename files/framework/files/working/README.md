@@ -15,17 +15,19 @@ Research-in-progress across the framework. Organized by status: an orienting map
 <summary><b>Every working page carries a research-status header</b>: the schema (click to expand). The sections below are a <em>view</em> of these values; the pages own them. Live example: <a href="files/h0-bimodality-test.md"><code>h0-bimodality-test.md</code></a> (a Test, with its Verdict and Frozen lines). Checked by <a href="files/scripts/metadata-lint.py"><code>scripts/metadata-lint.py</code></a>.</summary>
 
 ```markdown
-**Type:** Map | Program | Test | Result | Note
-**State:** Open | Active | Blocked | Waiting | Closed | Reopened | Superseded
-**Verdict:** Positive | Negative | Mixed | Inconclusive | Uninformative
-**Status (YYYY-MM-DD):** ...
-**Summary:** ...
-**Gated by:** `gate:...`
-**Inputs:** `page.md`, ...
-**Parent:** `page.md`
-**Frozen:** DATE surface; DATE surface
+**Type:** Map | Program | Test | Result | Note  
+**State:** Open | Active | Blocked | Waiting | Closed | Reopened | Superseded  
+**Verdict:** Positive | Negative | Mixed | Inconclusive | Uninformative  
+**Status (YYYY-MM-DD):** ...  
+**Summary:** ...  
+**Gated by:** `gate:...`  
+**Inputs:** `page.md`, ...  
+**Parent:** `page.md`  
+**Frozen:** DATE surface; DATE surface  
 **Superseded by:** `page.md`
 ```
+
+Each field's line except the last ends in two spaces, so that GitHub starts the next field on its own line; the lint checks it.
 
 Field semantics, load-bearing:
 

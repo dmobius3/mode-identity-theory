@@ -5,12 +5,12 @@
 
 # McKay Propagator Correction to the Fermion Mass Formula
 
-**Type:** Test
-**State:** Closed
-**Verdict:** Negative
-**Status (2026-10-03):** Negative. The registered re-test of the literal $`\Pi_T`$ path product failed in both directions on the corrected table ([result](#retest-result)); the page's other complete parameter-free forms fail the same grade, adjudicated after the run, and its remaining forms need a coefficient or undefined weights, so no parameter-free propagator form defined on this page survives. d and τ stand as two overshoots, with no common mechanism claimed, and a new mechanism would reopen the question. Resolved as a negative result on the pre-correction mass table (2026-06-06); reopened 2026-07-28 by the half-integer torsion correction, which revised twelve of the twenty-four products. Charm remains unplaced.
-**Summary:** Tests whether a parameter-free McKay-propagator or branch-point correction accounts for the high-McKay-distance mass residuals.
-**Inputs:** the fermion mass formula, C_geom and torsion tables, the Coxeter-Galois gate, the McKay graph for 2I, the maintained scorecard (`../../../../spectrum/files/mass-spectrum.md`), `scripts/mass-null-inputs.json` (the frozen v1.1 inputs), `scripts/mckay-propagator-retest/`
+**Type:** Test  
+**State:** Closed  
+**Verdict:** Negative  
+**Status (2026-10-03):** Negative. The registered re-test of the literal $`\Pi_T`$ path product failed in both directions on the corrected table ([result](#retest-result)); the page's other complete parameter-free forms fail the same grade, adjudicated after the run, and its remaining forms need a coefficient or undefined weights, so no parameter-free propagator form defined on this page survives. d and τ stand as two overshoots, with no common mechanism claimed, and a new mechanism would reopen the question. Resolved as a negative result on the pre-correction mass table (2026-06-06); reopened 2026-07-28 by the half-integer torsion correction, which revised twelve of the twenty-four products. Charm remains unplaced.  
+**Summary:** Tests whether a parameter-free McKay-propagator or branch-point correction accounts for the high-McKay-distance mass residuals.  
+**Inputs:** the fermion mass formula, C_geom and torsion tables, the Coxeter-Galois gate, the McKay graph for 2I, the maintained scorecard (`../../../../spectrum/files/mass-spectrum.md`), `scripts/mass-null-inputs.json` (the frozen v1.1 inputs), `scripts/mckay-propagator-retest/`  
 **Frozen:** 2026-06-06 the original negative result and its residual/correlation tables; 2026-10-03 the literal $`\Pi_T`$ registration, before its run, that run's record and the record of the forms adjudicated after it
 
 RESOLVED as a negative result on the pre-correction mass table (2026-06-06); **REOPENED 2026-07-28** by the half-integer torsion correction (see the update below). The 2026-06 finding was that the propagator/branch-point correction is eliminated by the signed-residual test, the high-distance residual being scatter rather than a correctable distance trend, with down and tau as two separate standing anomalies missing in opposite directions. That residual landscape no longer obtains: on the corrected table both are overshoots. Everything from the Result section down is preserved unedited as the 2026-06 record. **Closed 2026-10-03:** the literal $`\Pi_T`$ re-test, [registered below](#registration), ran once against the corrected table and failed in both directions ([result](#retest-result)).

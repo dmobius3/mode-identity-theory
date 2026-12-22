@@ -5,11 +5,11 @@
 
 # The Variational Clock Arm
 
-**Type:** Result
-**State:** Closed
-**Status (2026-09-23):** Run and scored against the parent's pre-registered terms. In the class the parent's §11 names, a quadratic kinetic term with the lapse equation a genuine constraint, the lapse exponent is half the level difference between the kinetic and potential terms, and the standing wave solves the constrained variation at every potential level, so the variation selects nothing. Independent route: FAIL, since the Rayleigh oscillator's own potential gives N = 1. Operator realization of R-HALF: obtained with the amplitude-level potential, but it does not satisfy the promotion bar, and gate (iii) is not met on any of the three pre-named second consequences.
-**Summary:** The variational program's first clock arm, run in the reparametrization-invariant class with a quadratic kinetic term: what the lapse variation decides, and what it leaves to the choice of levels.
-**Inputs:** `variational-score-to-sample.md` §4, §7, §11, §14, `friedmann-as-output.md` §II, §III, `tick-lemma.md` §III, `half-power-involution.md`, `clock-asymmetry-fit.md`, `scripts/variational-clock-arm/clock_arm_check.py`
+**Type:** Result  
+**State:** Closed  
+**Status (2026-09-23):** Run and scored against the parent's pre-registered terms. In the class the parent's §11 names, a quadratic kinetic term with the lapse equation a genuine constraint, the lapse exponent is half the level difference between the kinetic and potential terms, and the standing wave solves the constrained variation at every potential level, so the variation selects nothing. Independent route: FAIL, since the Rayleigh oscillator's own potential gives N = 1. Operator realization of R-HALF: obtained with the amplitude-level potential, but it does not satisfy the promotion bar, and gate (iii) is not met on any of the three pre-named second consequences.  
+**Summary:** The variational program's first clock arm, run in the reparametrization-invariant class with a quadratic kinetic term: what the lapse variation decides, and what it leaves to the choice of levels.  
+**Inputs:** `variational-score-to-sample.md` §4, §7, §11, §14, `friedmann-as-output.md` §II, §III, `tick-lemma.md` §III, `half-power-involution.md`, `clock-asymmetry-fit.md`, `scripts/variational-clock-arm/clock_arm_check.py`  
 **Parent:** `variational-score-to-sample.md`
 
 ---

@@ -5,11 +5,11 @@
 
 # Phase Field Coherence Scale Predictions Across the SPARC Galaxy Sample
 
-**Type:** Test
-**State:** Closed
-**Verdict:** Negative
-**Status (2026-05-19):** The registered predictions are not borne out by SPARC: the transition tracks baryonic mass, not L_f, and the closure identity does not hold. L_f is not the galactic coherence radius. The lattice arithmetic is untouched.
-**Summary:** A pre-registered test of whether L_f = v_c²/a₀ behaves as a galactic coherence radius across the quality-filtered SPARC sample.
+**Type:** Test  
+**State:** Closed  
+**Verdict:** Negative  
+**Status (2026-05-19):** The registered predictions are not borne out by SPARC: the transition tracks baryonic mass, not L_f, and the closure identity does not hold. L_f is not the galactic coherence radius. The lattice arithmetic is untouched.  
+**Summary:** A pre-registered test of whether L_f = v_c²/a₀ behaves as a galactic coherence radius across the quality-filtered SPARC sample.  
 **Frozen:** 2026-05-19 the pre-registered predictions, acceptance criteria, and null models (tag v1.0-preregistration, DOI 10.5281/zenodo.20271702)
 
 Analysis complete (2026-05-19). The registered predictions are not borne out by SPARC; see the Result section. Pre-registration and pipeline: github.com/dmobius3/phase-field, tag `v1.0-preregistration`, DOI 10.5281/zenodo.20271702.

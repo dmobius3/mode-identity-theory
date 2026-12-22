@@ -5,9 +5,9 @@
 
 # Fibonacci Wells: Forcing Worksheet
 
-**Type:** Note
-**State:** Open
-**Status (2026-09-23):** Structurally reduced, not derived. The wells are reframed as the additive continuation of the icosahedral branch orders on the locked 120-grid. The variational route to DERIVED was tested across eight boundary-mode functionals (Lemma 8 already rules out a bulk one) and failed, so the residual most likely reads as structural rather than variational.
+**Type:** Note  
+**State:** Open  
+**Status (2026-09-23):** Structurally reduced, not derived. The wells are reframed as the additive continuation of the icosahedral branch orders on the locked 120-grid. The variational route to DERIVED was tested across eight boundary-mode functionals (Lemma 8 already rules out a bulk one) and failed, so the residual most likely reads as structural rather than variational.  
 **Summary:** The worksheet tracking why the realized sampling wells land at {13, 21, 34, 55} on the 120-grid.
 
 *Working note. Tracks the well-placement problem: where it stands, what has been ruled out, and the one residual that remains. Workbench voice (status tags, raw numbers); the public [framework page](../../../README.md) now carries the relationship-level version of this framing (recurrence + lcm seam + the open residual), with the detailed status and the probe log kept here.*
