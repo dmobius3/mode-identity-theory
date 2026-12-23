@@ -5,11 +5,16 @@
 
 # The Shell-to-Radius Transfers
 
-**Type:** Result  
-**State:** Closed  
-**Status (2026-09-15):** Complete as a classification, checked by one script. When a transfer may move a shell's power between wavenumbers and between shells, positivity, SU(2)-covariance, reality and normalization give each shell a probability measure over wavenumber and pair sum, and leave its radial profile free: any placement, any width, any mixing of shells at one wavenumber. P1's radial rule, shell N at k_N = √(N(N+2))/R, is selected by three further conditions. Carrying the S³ Laplacian to the flat one forces it exactly. The flat limit recovers it as N grows. Locality selects it at every N: matching a shell's correlations around the observer fixes its mean squared wavenumber at N(N+2)/R², no positive flat spectrum matches them to fourth order, and the profile with no width comes closest. A width acts first on the phases the ratio table's per-multipole structure carries, not on where the first shell lands.  
-**Summary:** What linearity, positivity and SU(2)-covariance allow when a map from the Molien source covariance to a flat power may redistribute it in wavenumber, what puts each shell back at k_N, and what a width would do to the ratio table.  
-**Inputs:** `directional-transfers.md` §II, `molien-p1-bridge.md` §V, `molien-ratio-table.md` §6, §8, `scripts/molien-ratio-table-runs/run-2/result_report.txt`, `scripts/radial-transfer/radial_check.py`  
+**Type:** Result
+
+**State:** Closed
+
+**Status (2026-09-15):** Complete as a classification, checked by one script. When a transfer may move a shell's power between wavenumbers and between shells, positivity, SU(2)-covariance, reality and normalization give each shell a probability measure over wavenumber and pair sum, and leave its radial profile free: any placement, any width, any mixing of shells at one wavenumber. P1's radial rule, shell N at k_N = √(N(N+2))/R, is selected by three further conditions. Carrying the S³ Laplacian to the flat one forces it exactly. The flat limit recovers it as N grows. Locality selects it at every N: matching a shell's correlations around the observer fixes its mean squared wavenumber at N(N+2)/R², no positive flat spectrum matches them to fourth order, and the profile with no width comes closest. A width acts first on the phases the ratio table's per-multipole structure carries, not on where the first shell lands.
+
+**Summary:** What linearity, positivity and SU(2)-covariance allow when a map from the Molien source covariance to a flat power may redistribute it in wavenumber, what puts each shell back at k_N, and what a width would do to the ratio table.
+
+**Inputs:** `directional-transfers.md` §II, `molien-p1-bridge.md` §V, `molien-ratio-table.md` §6, §8, `scripts/molien-ratio-table-runs/run-2/result_report.txt`, `scripts/radial-transfer/radial_check.py`
+
 **Parent:** `stress-tensor-bridge.md`
 
 ---

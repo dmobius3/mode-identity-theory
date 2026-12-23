@@ -5,13 +5,20 @@
 
 # The Molien Shells, Step Two: A Preregistered Low-ℓ Test
 
-**Type:** Test  
-**State:** Closed  
-**Verdict:** Uninformative  
-**Status (2026-09-14):** Closed Uninformative. Both runs stopped at G1b, CAMB 2.0.4's reproduction of Planck's baseline spectrum, before any P1 quantity was computed; run 2 followed erratum E1. Both runs and the erratum are recorded below, followed by three notes from after the close: on the gap between CAMB releases that survives E1; on the transfer run's grid rule, which could not have been met, its mechanism corrected after it; and on the covariance route §0 points to, which now runs to parity alone.  
-**Summary:** A preregistered retrospective test of the P1 spectral-transfer prescription: the Molien shell spectrum of S³/2I, at the coupling and electron-muon radii, scored against ΛCDM on the Planck low-ℓ temperature likelihood.  
-**Inputs:** `molien-shells.md`, `scripts/molien-shells.test.py`, `scripts/molien-step-two/shell_weights_check.py`, `scripts/molien-step-two/sw_estimate.py`, `scripts/molien-step-two/isw_estimate.py`, `scripts/molien-step-two/self_test.py`, `scripts/molien-step-two/environment.json`, `scripts/molien-step-two/provenance.json`, `scripts/molien-step-two/commander_support.json`, `r-problem.md`, `claim-ledger.md`, `r-from-mass-spectrum.md`, `../../../../cosmos/files/cmb-anomalies.md` §I and §IV-VII  
-**Parent:** `molien-shells.md`  
+**Type:** Test
+
+**State:** Closed
+
+**Verdict:** Uninformative
+
+**Status (2026-09-14):** Closed Uninformative. Both runs stopped at G1b, CAMB 2.0.4's reproduction of Planck's baseline spectrum, before any P1 quantity was computed; run 2 followed erratum E1. Both runs and the erratum are recorded below, followed by three notes from after the close: on the gap between CAMB releases that survives E1; on the transfer run's grid rule, which could not have been met, its mechanism corrected after it; and on the covariance route §0 points to, which now runs to parity alone.
+
+**Summary:** A preregistered retrospective test of the P1 spectral-transfer prescription: the Molien shell spectrum of S³/2I, at the coupling and electron-muon radii, scored against ΛCDM on the Planck low-ℓ temperature likelihood.
+
+**Inputs:** `molien-shells.md`, `scripts/molien-shells.test.py`, `scripts/molien-step-two/shell_weights_check.py`, `scripts/molien-step-two/sw_estimate.py`, `scripts/molien-step-two/isw_estimate.py`, `scripts/molien-step-two/self_test.py`, `scripts/molien-step-two/environment.json`, `scripts/molien-step-two/provenance.json`, `scripts/molien-step-two/commander_support.json`, `r-problem.md`, `claim-ledger.md`, `r-from-mass-spectrum.md`, `../../../../cosmos/files/cmb-anomalies.md` §I and §IV-VII
+
+**Parent:** `molien-shells.md`
+
 **Frozen:** 2026-09-13 this contract; the step-two script and its SHA-256 (`scripts/molien-step-two/step_two_run.py`, 14401450d8b486c5c9f726f483f59804dbe9983593e1054b84dc087cdf483cac); `environment.json`, `provenance.json`, `commander_support.json`, `self_test.py` and `self_test.out`; `step_two_tests.py` and `step_two_tests.out`; and `freeze_manifest.json`, which lists the SHA-256 of every other file in the packet folder, sixteen in all: the eight named here and, each with its output, `fetch_inputs.py`, the pre-freeze estimates `sw_estimate.py` and `isw_estimate.py`, and the weight check `shell_weights_check.py` (the manifest's own SHA-256 is 013b0addb23c973ab9a5073224f9d40b8a2010e69b41a849098c92775602559f); all committed together at the freeze commit; in `environment.json` and `self_test.out` the machine-local path prefixes are written `<step_two>` and `<miniforge base>`, and the unredacted originals are kept locally; erratum E1 (2026-09-13) replaces the runner, the suite and its record, and the manifest, with their SHA-256 in the record below
 
 Frozen 2026-09-13, with every freeze pin applied. At the freeze the step-two pipeline had not run, and the likelihood had been evaluated on nothing but the Commander file's own test vector. Three things happened before the freeze, all declared here: the two crude, theory-only estimates of the predicted spectrum (§8), the Commander file's self-test, run to qualify the likelihood code (§3), and one reviewer's comparison of those estimates with the likelihood's support table (§8). The contract was committed with its packet, [scripts/molien-step-two](scripts/molien-step-two/) (the step-two script, its tests, the qualification and download records, the pre-freeze estimates and the freeze manifest), before anything else touched the low-ℓ likelihood; the Planck inputs are pinned there by hash, not committed. The text below is the contract as frozen, so its §9 is the checklist the freeze completed. From here it changes only by dated, appended errata: each run and each erratum is recorded after the sources, under [Record and errata](#record-and-errata).

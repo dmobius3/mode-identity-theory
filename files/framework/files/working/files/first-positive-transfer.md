@@ -5,11 +5,16 @@
 
 # The First-Positive Transfer Run
 
-**Type:** Result  
-**State:** Closed  
-**Status (2026-09-29):** Run blind against terms frozen before it, and reviewed. On the conic band $`M(W)`$ neither registered sampler, value or transverse, carries the output of any of the eighteen ambient blocks run into the band's first-positive eigenspace, in either class of output, under any registered cone condition, at any registered placement or width; the lowest blocks settle this at every pose and width without numerics. Condition 1 of the scaling law therefore carries the first-positive projection as an adopted premise, as registered before the run, and nothing is falsified. The run's spectral step at $`\delta_0 = R`$, corrected in review for one missed level, and a theorem the review adds for every $`\delta_0`$ show that under the same cone-trace matching the untwisted problem has no level at $`2/R^2`$ below the critical width, so with the premise, uniformity fails for untwisted blocks read under that rule.  
-**Summary:** Condition 1's first transfer computation: how much of each ambient block's sampled output reaches the conic band's first positive mode, run blind on the projective placement.  
-**Inputs:** `scaling-law-uniqueness.md` (Step C's reduction), `projective-carrier.md` (§II, the two classes of output), `../../bedrock/files/first-eigenvalue.md` (the band and its operator), `scripts/first-positive-transfer/`  
+**Type:** Result
+
+**State:** Closed
+
+**Status (2026-09-29):** Run blind against terms frozen before it, and reviewed. On the conic band $`M(W)`$ neither registered sampler, value or transverse, carries the output of any of the eighteen ambient blocks run into the band's first-positive eigenspace, in either class of output, under any registered cone condition, at any registered placement or width; the lowest blocks settle this at every pose and width without numerics. Condition 1 of the scaling law therefore carries the first-positive projection as an adopted premise, as registered before the run, and nothing is falsified. The run's spectral step at $`\delta_0 = R`$, corrected in review for one missed level, and a theorem the review adds for every $`\delta_0`$ show that under the same cone-trace matching the untwisted problem has no level at $`2/R^2`$ below the critical width, so with the premise, uniformity fails for untwisted blocks read under that rule.
+
+**Summary:** Condition 1's first transfer computation: how much of each ambient block's sampled output reaches the conic band's first positive mode, run blind on the projective placement.
+
+**Inputs:** `scaling-law-uniqueness.md` (Step C's reduction), `projective-carrier.md` (§II, the two classes of output), `../../bedrock/files/first-eigenvalue.md` (the band and its operator), `scripts/first-positive-transfer/`
+
 **Parent:** `scaling-law-uniqueness.md`
 
 ---

@@ -5,13 +5,20 @@
 
 # The SN-BAO Consistency Test
 
-**Type:** Test  
-**State:** Closed  
-**Verdict:** Mixed  
-**Status (2026-11-18):** Run once from the design commit `e3ef4e5`. Verdict Mixed, as registered: the all row MILD TENSION (graded $`p`$ 0.0166) and the cut row CONSISTENT (0.4127), so the pull is sensitive to including the light curves below $`z = 0.01`$; the rows are nested, and their difference is not itself tested. Under the cut the supernovae alone prefer $`s_0 = 0.239`$.  
-**Summary:** Whether one common $`s_0`$ in Model D+Λ describes both the Pantheon+ supernovae and DESI DR2 BAO: the parameter goodness-of-fit $`T`$, graded by a sampled approximation to the largest $`p`$ over the BAO data's own confidence set, plus the set's miss probability, on all 1701 light curves and on the 1590 with $`z_\text{HD} > 0.01`$.  
-**Inputs:** `temporal-budget.md`, `clock-asymmetry-fit.md`, `nonflat-distance-comparison.md`, `dark-energy.md`, the Λcos Model D+Λ pipeline  
-**Parent:** `temporal-budget.md`  
+**Type:** Test
+
+**State:** Closed
+
+**Verdict:** Mixed
+
+**Status (2026-11-18):** Run once from the design commit `e3ef4e5`. Verdict Mixed, as registered: the all row MILD TENSION (graded $`p`$ 0.0166) and the cut row CONSISTENT (0.4127), so the pull is sensitive to including the light curves below $`z = 0.01`$; the rows are nested, and their difference is not itself tested. Under the cut the supernovae alone prefer $`s_0 = 0.239`$.
+
+**Summary:** Whether one common $`s_0`$ in Model D+Λ describes both the Pantheon+ supernovae and DESI DR2 BAO: the parameter goodness-of-fit $`T`$, graded by a sampled approximation to the largest $`p`$ over the BAO data's own confidence set, plus the set's miss probability, on all 1701 light curves and on the 1590 with $`z_\text{HD} > 0.01`$.
+
+**Inputs:** `temporal-budget.md`, `clock-asymmetry-fit.md`, `nonflat-distance-comparison.md`, `dark-energy.md`, the Λcos Model D+Λ pipeline
+
+**Parent:** `temporal-budget.md`
+
 **Frozen:** 2026-11-18 this contract, its gate table and tolerances, the frozen thresholds and the pins (frozen before any run)
 
 REGISTRATION, frozen 2026-11-18 before any run. This page registers the test [the Temporal Budget](temporal-budget.md)'s §X asks for: "Pantheon+ alone accommodates $`s_0 \sim 0.4`$; BAO pulls toward zero. Whether this reflects a real tension (different aspects of the $`H(z)`$ trajectory constraining $`s_0`$ differently) or simply the expected tightening from complementary data needs investigation." The instrument runs in the Λcos pipeline, from the design commit `e3ef4e5` of the branch `sn-bao-consistency`. This page holds the registration and, after the run, its record. The run happens once, and its results land in one Λcos results commit and in this page's Results.

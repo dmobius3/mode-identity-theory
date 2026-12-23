@@ -5,10 +5,14 @@
 
 # The Plato Twist
 
-**Type:** Note  
-**State:** Open  
-**Status (2026-09-27):** The value is accounted for geometrically: the spin lift of the Levi-Civita holonomy around the shortest closed geodesic of S³/2I has half-trace cos(π/10), where the flat 2I holonomy gives cos(π/5). Why the weak coupling carries the factor, at the first power, and alone, is underived and not being worked. A scope note in §IV records the ruling of 2026-09-27.  
-**Summary:** Where the weak coupling's cos(π/10) correction occurs in the geometry of S³/2I, which nearby constructions fail, and what a derivation of its insertion into the coupling would have to settle.  
+**Type:** Note
+
+**State:** Open
+
+**Status (2026-09-27):** The value is accounted for geometrically: the spin lift of the Levi-Civita holonomy around the shortest closed geodesic of S³/2I has half-trace cos(π/10), where the flat 2I holonomy gives cos(π/5). Why the weak coupling carries the factor, at the first power, and alone, is underived and not being worked. A scope note in §IV records the ruling of 2026-09-27.
+
+**Summary:** Where the weak coupling's cos(π/10) correction occurs in the geometry of S³/2I, which nearby constructions fail, and what a derivation of its insertion into the coupling would have to settle.
+
 **Inputs:** `../../../../spectrum/files/fine-structure.md` §V, `scripts/plato-twist.test.py`
 
 The weak row of the gauge ladder carries one multiplicative correction, $`\cos(\pi/10) \approx 0.951`$, the Plato twist. This note records where that number occurs in the geometry and what is still missing before it belongs to a derivation. In short: the number is a geometrically fixed invariant of the shortest geodesic class of the dodecahedral space; why that class, and why the number enters $`\alpha_W`$, are open.

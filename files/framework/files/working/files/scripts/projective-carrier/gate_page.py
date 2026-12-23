@@ -312,7 +312,7 @@ def checks(fam, ctx):
     r["P1 hygiene on each of the four pages: no em-dash, bare dollar, math in link text or unit attribution"] = (not bad, bad)
     lines = t.split("\n")
     i = lines.index("# The Projective Carrier")
-    got = [l for l in lines[i + 1:i + 12] if l.startswith("**")]
+    got = [l for l in lines[i + 1:i + 16] if l.startswith("**")]
     order = len(got) == len(HEADER) and all(re.match(h, g) for g, h in zip(got, HEADER))
     lint_ok, lint_info = lint(t)
     r["P2 header in schema order, Frozen included; metadata-lint 0 FAIL 0 WARN"] = (order and lint_ok, (got[:2], lint_info))
@@ -495,7 +495,7 @@ def checks(fam, ctx):
     bad = []
     for key, title in TITLES.items():
         ls = fam[key].split("\n")
-        got = [l for l in ls[ls.index(title) + 1:ls.index(title) + 10] if l.startswith("**")] if title in ls else []
+        got = [l for l in ls[ls.index(title) + 1:ls.index(title) + 14] if l.startswith("**")] if title in ls else []
         if len(got) != len(HEADER) - 1 or not all(re.match(h, g) for g, h in zip(got, HEADER[:-1])):
             bad.append((key, [g[:14] for g in got]))
     r["P20 each new page's header is in schema order: Type, State, Status, Summary, Inputs, Parent"] = (not bad, bad)
@@ -663,7 +663,7 @@ def main():
         ("P18", "a statement's copy cut short on the proofs page", on("proofs", "\n\nSo under the Friedrichs realization the exact $`2/R^2`$, kept as the first positive level, forces a singular point that carries the twist (Corollary 2.1) but not geodesic laps.", ""), ctx),
         ("P19", "the inventory's Parent", on("inventory", "**Parent:** `projective-carrier.md`", "**Parent:** `postulate-bridge.md`"), ctx),
         ("P19", "the page's links to the proofs page", dict(fam, page=re.sub(r"\]\(carrier-proofs\.md[^)]*\)", "](lipschitz-comparison.md)", t)), ctx),
-        ("P20", "the proofs page's header", on("proofs", "**Type:** Result  \n**State:** Closed", "**State:** Closed  \n**Type:** Result"), ctx),
+        ("P20", "the proofs page's header", on("proofs", "**Type:** Result\n\n**State:** Closed", "**State:** Closed\n\n**Type:** Result"), ctx),
         ("P20", "the inventory's header", dict(fam, inventory=re.sub(r"\n\*\*Inputs:\*\*[^\n]*", "", fam["inventory"], count=1)), ctx),
         ("P1", "the decisions", more("decisions", "\n" + EM + "\n"), ctx),
         ("P3", "the decisions", on("decisions", "scaling-law-uniqueness.md#linear-readout-two-routes-and-a-no-go", "scaling-law-uniqueness.md#linear-readout-two-roads"), ctx),
@@ -676,7 +676,7 @@ def main():
         ("P10", "the decisions", more("decisions", '\n[Route 1](postulate-bridge.md#route-1) "The dance runs on two distinct seams"\n'), ctx),
         ("P15", "section XI's link", on("page", "are on [The Projective Carrier: Decision Records](carrier-decisions.md), moved there", "are on The Projective Carrier: Decision Records, moved there"), ctx),
         ("P19", "the decisions page's Parent", on("decisions", "**Parent:** `projective-carrier.md`", "**Parent:** `postulate-bridge.md`"), ctx),
-        ("P20", "the decisions page's header", on("decisions", "**Type:** Result  \n**State:** Open", "**State:** Open  \n**Type:** Result"), ctx),
+        ("P20", "the decisions page's header", on("decisions", "**Type:** Result\n\n**State:** Open", "**State:** Open\n\n**Type:** Result"), ctx),
         ("P21", "a lead-in reworded in its row", on("page", "| Decided 2026-09-29: Friedrichs in both sectors. Note", "| Decided 2026-09-29: Friedrichs in the twisted sector. Note"), ctx),
         ("P21", "a label without its reading tags", on("page", "| 1d. The sampler (A, A\u2032) |", "| 1d. The sampler |"), ctx),
         ("P21", "a dated note dropped from its row", on("page", ". Note (2026-10-05), on Proposition 8 |", " |"), ctx),

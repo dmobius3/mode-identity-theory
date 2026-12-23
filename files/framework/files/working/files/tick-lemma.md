@@ -5,12 +5,18 @@
 
 # The Tick Lemma
 
-**Type:** Result  
-**State:** Closed  
-**Status (2026-07-05):** Gate (ii) of the half-power clock closes conditionally on the §VII premise ledger; the computation returns S^{3/2}dt. The ε measurement later diagnosed the dial contaminated (see clock-asymmetry-fit); P2 stands as supported-by-reduction, not derived.  
-**Summary:** Derives the interface tick measure as the geometric mean of the two ledger measures, dμ_tick = S^{3/2}dt, conditionally on its §VII premise ledger (P1 definitional with motivated support; P2 supported by reduction and empirically unscored, not derived).  
-**Inputs:** `half-power-involution.md`, the regraded uniqueness lemma, the chronon, `entropy-as-realization-budget.md`  
-**Parent:** `friedmann-as-output.md`  
+**Type:** Result
+
+**State:** Closed
+
+**Status (2026-07-05):** Gate (ii) of the half-power clock closes conditionally on the §VII premise ledger; the computation returns S^{3/2}dt. The ε measurement later diagnosed the dial contaminated (see clock-asymmetry-fit); P2 stands as supported-by-reduction, not derived.
+
+**Summary:** Derives the interface tick measure as the geometric mean of the two ledger measures, dμ_tick = S^{3/2}dt, conditionally on its §VII premise ledger (P1 definitional with motivated support; P2 supported by reduction and empirically unscored, not derived).
+
+**Inputs:** `half-power-involution.md`, the regraded uniqueness lemma, the chronon, `entropy-as-realization-budget.md`
+
+**Parent:** `friedmann-as-output.md`
+
 **Frozen:** 2026-07-05 the tick definition, the disambiguation menu, and the verdict table (posted before computing)
 
 Definition frozen in commit `2485b3d`; computation run in the following commit; premise ledger hardened by the review pass after that; the git history is the audit trail. This is gate (ii) of the [half-power clock](friedmann-as-output.md), the decider, and the computation returns the overlap density: gate (ii) CLOSES, conditionally on the premise ledger of §VII (one act two ledgers; no arrow in the kernel). The review pass regraded the uniqueness lemma onto the framework's own grading, dissolving its one hidden assumption, and gave P2 both a theorem path (the hermiticity chase) and a registered measurement path (the continuous $`\epsilon`$ fit; the discrete model table was its slice scan all along). The budget page's FORCED label is not flipped by this note; scoring moves to the armed channels and review. The definition in §II is built from primitives already in service elsewhere, and the target exponent appears nowhere in it.

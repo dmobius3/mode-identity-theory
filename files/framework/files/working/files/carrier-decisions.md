@@ -5,11 +5,16 @@
 
 # The Projective Carrier: Decision Records
 
-**Type:** Result  
-**State:** Open  
-**Status (2026-12-07):** Six of the seven sub-decisions under The Projective Carrier's ruling of 2026-09-27 are decided: 1a, the formula's gloss for (A) on 2026-09-28 and the anti-periodic condition's reach with 1d on 2026-09-29; 1c on 2026-10-01; 1d, 1e and 1g on 2026-09-29; and 1f on 2026-10-02, the physical layer and the pose. 1b, the realization, is open: the conic band is the leading realization, not shown unique, and its geodesic edge has no framework ground, while the ruling of 2026-09-30 binds the framework's two-lap sentence as topology only. Each decision stands with the record it was made from, and three dated notes follow them, on Proposition 8 (2026-10-05), on the first self-intersection width (2026-11-11) and on the quoted scaling-law sentence (2026-12-07). The ledger records what each of the five readings would gain and owe.  
-**Summary:** The sub-decisions 1a to 1g under The Projective Carrier's ruling of 2026-09-27, each decision with the record it was made from, and the ledger of what each reading would gain and owe, moved from that page's §XI without change.  
-**Inputs:** `projective-carrier.md` (§XI: the ruling of 2026-09-27 and Decision 1 with its five readings), `carrier-inventory.md` (the scope notes the ledger names)  
+**Type:** Result
+
+**State:** Open
+
+**Status (2026-12-07):** Six of the seven sub-decisions under The Projective Carrier's ruling of 2026-09-27 are decided: 1a, the formula's gloss for (A) on 2026-09-28 and the anti-periodic condition's reach with 1d on 2026-09-29; 1c on 2026-10-01; 1d, 1e and 1g on 2026-09-29; and 1f on 2026-10-02, the physical layer and the pose. 1b, the realization, is open: the conic band is the leading realization, not shown unique, and its geodesic edge has no framework ground, while the ruling of 2026-09-30 binds the framework's two-lap sentence as topology only. Each decision stands with the record it was made from, and three dated notes follow them, on Proposition 8 (2026-10-05), on the first self-intersection width (2026-11-11) and on the quoted scaling-law sentence (2026-12-07). The ledger records what each of the five readings would gain and owe.
+
+**Summary:** The sub-decisions 1a to 1g under The Projective Carrier's ruling of 2026-09-27, each decision with the record it was made from, and the ledger of what each reading would gain and owe, moved from that page's §XI without change.
+
+**Inputs:** `projective-carrier.md` (§XI: the ruling of 2026-09-27 and Decision 1 with its five readings), `carrier-inventory.md` (the scope notes the ledger names)
+
 **Parent:** `projective-carrier.md`
 
 ---

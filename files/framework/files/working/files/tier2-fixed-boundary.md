@@ -5,11 +5,16 @@
 
 # The Tier 2 Fixed-Boundary Run
 
-**Type:** Result  
-**State:** Closed  
-**Status (2026-09-23):** Run blind against terms frozen before it, reviewed, and checked against the literature. The specified band, Lawson's Möbius band, has Dirichlet index 2 and nullity 1 under the fixed-boundary area functional: it is unstable. The index was already stated in the literature, by Bernstein and Ketover the day before the freeze. The nullity follows by reflection from Morozov and Penskoi's nullity for Lawson's closed Klein bottle; a standalone statement of it was not located. The review adds that no smooth embedded Möbius band spanning a great circle attains the infimum of area; the infimum's value is open.  
-**Summary:** The postulate bridge's first Tier 2 computation: the Dirichlet Jacobi spectrum of a specified minimal Möbius band bounded by a great circle in $`S^3`$, run blind.  
-**Inputs:** `postulate-bridge.md` (the Tier 2 ground floor), `scripts/tier2-fixed-boundary/`  
+**Type:** Result
+
+**State:** Closed
+
+**Status (2026-09-23):** Run blind against terms frozen before it, reviewed, and checked against the literature. The specified band, Lawson's Möbius band, has Dirichlet index 2 and nullity 1 under the fixed-boundary area functional: it is unstable. The index was already stated in the literature, by Bernstein and Ketover the day before the freeze. The nullity follows by reflection from Morozov and Penskoi's nullity for Lawson's closed Klein bottle; a standalone statement of it was not located. The review adds that no smooth embedded Möbius band spanning a great circle attains the infimum of area; the infimum's value is open.
+
+**Summary:** The postulate bridge's first Tier 2 computation: the Dirichlet Jacobi spectrum of a specified minimal Möbius band bounded by a great circle in $`S^3`$, run blind.
+
+**Inputs:** `postulate-bridge.md` (the Tier 2 ground floor), `scripts/tier2-fixed-boundary/`
+
 **Parent:** `postulate-bridge.md`
 
 ---

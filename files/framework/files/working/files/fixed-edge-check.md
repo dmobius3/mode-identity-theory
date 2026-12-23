@@ -5,11 +5,16 @@
 
 # The Fixed-Edge Stability Check
 
-**Type:** Result  
-**State:** Closed  
-**Status (2026-10-01):** Run blind against terms frozen before it, and reviewed. Reproduced: two blind rooms each derived the reduction to the lune, by its own route, and the lune's Dirichlet spectrum without taking either from the carrier page, and the frozen finite-element cross-check matched $`\alpha_0(\alpha_0 + 1)/R^2`$ at all five widths, with a largest miss of $`3.0 \times 10^{-7}`$ and a largest error estimate of $`1.2 \times 10^{-4}`$, both relative, inside the tolerance of a relative $`10^{-3}`$. Two steps of the rederivation were asserted rather than argued in both rooms, and the check cannot see the seam's twist, which the carrier page already says does not enter. The result counts toward the Tier 2 bar only as the carrier page's fence on it says.  
-**Summary:** The independent check registered with the carrier page's §IX, run blind on OpenWave as M8.14, and scored here against the frozen terms.  
-**Inputs:** `projective-carrier.md` (§IX and its frozen terms), `carrier-edge-regimes.md`  
+**Type:** Result
+
+**State:** Closed
+
+**Status (2026-10-01):** Run blind against terms frozen before it, and reviewed. Reproduced: two blind rooms each derived the reduction to the lune, by its own route, and the lune's Dirichlet spectrum without taking either from the carrier page, and the frozen finite-element cross-check matched $`\alpha_0(\alpha_0 + 1)/R^2`$ at all five widths, with a largest miss of $`3.0 \times 10^{-7}`$ and a largest error estimate of $`1.2 \times 10^{-4}`$, both relative, inside the tolerance of a relative $`10^{-3}`$. Two steps of the rederivation were asserted rather than argued in both rooms, and the check cannot see the seam's twist, which the carrier page already says does not enter. The result counts toward the Tier 2 bar only as the carrier page's fence on it says.
+
+**Summary:** The independent check registered with the carrier page's §IX, run blind on OpenWave as M8.14, and scored here against the frozen terms.
+
+**Inputs:** `projective-carrier.md` (§IX and its frozen terms), `carrier-edge-regimes.md`
+
 **Parent:** `projective-carrier.md`
 
 ---

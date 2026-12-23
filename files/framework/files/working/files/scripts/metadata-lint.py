@@ -13,8 +13,8 @@ FAIL conditions:
   - a Parent that does not resolve to an existing .md
   - State: Superseded without a resolving `Superseded by:`
   - a surviving legacy `**Dependencies:**` field after migration
-  - a header field, other than the last, whose line does not end in two spaces: GitHub
-    joins it to the next field in one paragraph (2026-12-22)
+  - a header field with no blank line after it: GitHub joins it to the next field in
+    one paragraph (2026-12-22)
   - duplicate gate IDs in the registry
   - (final audit only, when nothing is pending) a registered gate shared across
     fewer than 2 distinct programs -- satellites of a referencing page do not count
@@ -29,7 +29,7 @@ INFO conditions (worth a human glance, no research-control claim):
   - mid-migration, a gate not yet shared across 2 distinct programs (becomes the
     FAIL above once migration is complete)
 
-Synthetic fixtures assert that the propagation WARN and the line-break FAIL can fire.
+Synthetic fixtures assert that the propagation WARN and the blank-line FAIL can fire.
 Pages without a metadata header yet are reported as PENDING, not failed, so the
 lint is usable mid-migration.
 
@@ -116,13 +116,23 @@ def parse_registry(text):
     return gates
 
 
-def missing_breaks(text):
-    """Header fields, other than the last, whose line does not end in two spaces.
-    The header runs from its Type line to the first blank line."""
+FIELD_RE = re.compile(r'^\*\*(Type|State|Verdict|Status|Summary|Gated by|Inputs|Parent|'
+                      r'Frozen|Superseded by|Related)\b[^*]*:\*\*')
+
+
+def missing_blanks(text):
+    """Header fields with no blank line after them. The header is the run of field
+    lines from Type down, blank lines between them; the first other line ends it."""
     lines = text.split('\n')
     i = next((k for k, l in enumerate(lines) if l.startswith('**Type:**')), len(lines))
-    j = next((k for k in range(i, len(lines)) if not lines[k].strip()), len(lines))
-    return [l.split(':**')[0].lstrip('*') for l in lines[i:j - 1] if not l.endswith('  ')]
+    found = []
+    for k in range(i, len(lines) - 1):
+        m = FIELD_RE.match(lines[k])
+        if lines[k].strip() and not m:
+            break
+        if m and lines[k + 1].strip():
+            found.append(m.group(1))
+    return found
 
 
 def parse_header(text):
@@ -156,8 +166,8 @@ def check_page(fn, registry):
         return 'PENDING'   # not migrated yet; legacy Dependencies is expected, not a failure
     if re.search(r'^\*\*Dependencies:\*\*', text, re.M):
         fails.append(f'{tag}: legacy **Dependencies:** field survives after migration')
-    for name in missing_breaks(text):
-        fails.append(f'{tag}: {name} line does not end in two spaces, so the next field runs on')
+    for name in missing_blanks(text):
+        fails.append(f'{tag}: no blank line after the {name} field, so the next line runs on')
     if h['Type'] not in TYPES:
         fails.append(f'{tag}: unknown Type {h["Type"]!r}')
     if h['State'] not in STATES:
@@ -205,10 +215,10 @@ def warn_fixture():
     return fired
 
 
-def break_fixture():
-    """Prove the line-break FAIL can fire, and only on the field that lacks its break."""
-    good = '**Type:** Note  \n**State:** Open  \n**Parent:** `x.md`\n\nbody\n'
-    return missing_breaks(good) == [] and missing_breaks(good.replace('Open  ', 'Open')) == ['State']
+def blank_fixture():
+    """Prove the blank-line FAIL can fire, and only on the field that lacks its blank line."""
+    good = '**Type:** Note\n\n**State:** Open\n\n**Parent:** `x.md`\n\nbody\n'
+    return missing_blanks(good) == [] and missing_blanks(good.replace('Open\n\n', 'Open\n')) == ['State']
 
 
 def main():
@@ -254,10 +264,10 @@ def main():
           f"{'PASS' if warn_fixture() else 'FAIL'}")
     if not warn_fixture():
         fails.append('WARN fixture did not fire')
-    print(f"fixture: line-break FAIL fires on a synthetic header: "
-          f"{'PASS' if break_fixture() else 'FAIL'}")
-    if not break_fixture():
-        fails.append('line-break fixture did not fire')
+    print(f"fixture: blank-line FAIL fires on a synthetic header: "
+          f"{'PASS' if blank_fixture() else 'FAIL'}")
+    if not blank_fixture():
+        fails.append('blank-line fixture did not fire')
 
     print(f"\n{len(fails)} FAIL, {len(warns)} WARN, {len(infos)} INFO")
     for f in fails:

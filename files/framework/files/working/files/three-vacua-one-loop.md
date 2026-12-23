@@ -5,12 +5,18 @@
 
 # The Three Vacua at One Loop
 
-**Type:** Result  
-**State:** Closed  
-**Status (2026-12-22):** Derived, except where marked, and checked by five scripts. At one loop, with zeta regularization, pure SU(2) Yang–Mills theory on $`\mathbb{R} \times S^3/2I`$ has vacuum energies $`E_{\mathrm{triv}} R = -349/225`$, $`E_Q R = -221/150`$ and $`E_{Q'} R = 79/150`$ in its three flat vacua (§ V). The trivial vacuum lies lowest, $`Q`$ lies $`7/(90R)`$ above it, and $`Q'`$ lies exactly $`2/R`$ above $`Q`$, at the first oscillator excitation of $`Q`$: one quantum along the classical path from $`Q`$ back to the trivial vacuum, with no isometry or residual gauge symmetry protecting the degeneracy (§ V). The differences do not depend on the scheme (§ VI). A small $`R\,\Lambda_{\mathrm{YM}}`$ suppresses tunneling between the trivial vacuum and $`Q`$ only weakly: with one-loop running the tunneling factor is $`(R\,\Lambda_{\mathrm{YM}})^{11/180}`$ (§ VII). Inferred: at the next order a cutoff and subtraction calculation gives the trivial vacuum still below $`Q`$, by about $`7/90 + 0.62\,g_{\mathrm{YM}}^2`$ in units of $`1/R`$, and in a model of the nine homogeneous modes the ground state's weight shifts gradually between the two, over $`g_{\mathrm{YM}}^2 \approx 0.1`$ to $`0.3`$ (§ V). The method is in print [DJ89], and the SU(2) values were not located in any text read (§ VIII). Not established: control at the coupling of a physical SU(2), the effect of matter, the splitting of $`Q'`$ from that excitation at higher order, mixing, and any reading of these energies as generation data (§ VII).  
-**Summary:** The one-loop vacuum energies of pure SU(2) Yang–Mills theory in the three flat vacua on $`\mathbb{R} \times S^3/2I`$, and what they do not settle.  
-**Inputs:** `flat-twist-selection.md` (§IV, §VIII, §IX, §X), `slot-relation.md` (§IV, §VI R4, §VIII), `../../bedrock/files/coexact-gap.md` (§3.2, Proposition 3.1; §4.4), `../../../../spectrum/files/yang-mills.md` (§II, §III), `scripts/three-vacua-one-loop/`, `scripts/flat-twist-selection/flat_twist_table.py`.  
-**Parent:** `flat-twist-selection.md`  
+**Type:** Result
+
+**State:** Closed
+
+**Status (2026-12-22):** Derived, except where marked, and checked by five scripts. At one loop, with zeta regularization, pure SU(2) Yang–Mills theory on $`\mathbb{R} \times S^3/2I`$ has vacuum energies $`E_{\mathrm{triv}} R = -349/225`$, $`E_Q R = -221/150`$ and $`E_{Q'} R = 79/150`$ in its three flat vacua (§ V). The trivial vacuum lies lowest, $`Q`$ lies $`7/(90R)`$ above it, and $`Q'`$ lies exactly $`2/R`$ above $`Q`$, at the first oscillator excitation of $`Q`$: one quantum along the classical path from $`Q`$ back to the trivial vacuum, with no isometry or residual gauge symmetry protecting the degeneracy (§ V). The differences do not depend on the scheme (§ VI). A small $`R\,\Lambda_{\mathrm{YM}}`$ suppresses tunneling between the trivial vacuum and $`Q`$ only weakly: with one-loop running the tunneling factor is $`(R\,\Lambda_{\mathrm{YM}})^{11/180}`$ (§ VII). Inferred: at the next order a cutoff and subtraction calculation gives the trivial vacuum still below $`Q`$, by about $`7/90 + 0.62\,g_{\mathrm{YM}}^2`$ in units of $`1/R`$, and in a model of the nine homogeneous modes the ground state's weight shifts gradually between the two, over $`g_{\mathrm{YM}}^2 \approx 0.1`$ to $`0.3`$ (§ V). The method is in print [DJ89], and the SU(2) values were not located in any text read (§ VIII). Not established: control at the coupling of a physical SU(2), the effect of matter, the splitting of $`Q'`$ from that excitation at higher order, mixing, and any reading of these energies as generation data (§ VII).
+
+**Summary:** The one-loop vacuum energies of pure SU(2) Yang–Mills theory in the three flat vacua on $`\mathbb{R} \times S^3/2I`$, and what they do not settle.
+
+**Inputs:** `flat-twist-selection.md` (§IV, §VIII, §IX, §X), `slot-relation.md` (§IV, §VI R4, §VIII), `../../bedrock/files/coexact-gap.md` (§3.2, Proposition 3.1; §4.4), `../../../../spectrum/files/yang-mills.md` (§II, §III), `scripts/three-vacua-one-loop/`, `scripts/flat-twist-selection/flat_twist_table.py`.
+
+**Parent:** `flat-twist-selection.md`
+
 **Related:** [Three Generations](../../../README.md#three-generations), [Yang–Mills](../../../../spectrum/files/yang-mills.md), [Coexact Gap](../../bedrock/files/coexact-gap.md), [The Flat Twist and the Selection of 2I](flat-twist-selection.md), [The Slot Relation](slot-relation.md).
 
 ## I. The question

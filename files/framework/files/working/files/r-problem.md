@@ -5,9 +5,12 @@
 
 # The R Problem
 
-**Type:** Map  
-**State:** Active  
-**Status (2026-10-24):** One best-conditioned determination of R, from the coupling route (R ≈ 6.1 Gpc, Λ_ref ~23% low, with α read at q² = 0; read at the Z mass, the same lever puts Λ_ref near 47 Λ_obs), and an independent but much coarser cross-check from the mass spectrum (R ≈ 10.5-20 Gpc). The displaced values are compatible in magnitude with the mass route's known conditioning, but their origin is unresolved. Whether Λ_ref is the physical Λ is the Interface question. R is also not the only thing between the Molien gap and the sky: the spatial projection is a second, separate missing object. The Λ page's coefficient test cannot yet be scored: no route states an uncertainty on R apart from the comparison it would score, and an independent central value is not enough, so a route must bring its own error budget and fix the choices its reading depends on, on grounds independent of this comparison and frozen before the scoring run.  
+**Type:** Map
+
+**State:** Active
+
+**Status (2026-10-24):** One best-conditioned determination of R, from the coupling route (R ≈ 6.1 Gpc, Λ_ref ~23% low, with α read at q² = 0; read at the Z mass, the same lever puts Λ_ref near 47 Λ_obs), and an independent but much coarser cross-check from the mass spectrum (R ≈ 10.5-20 Gpc). The displaced values are compatible in magnitude with the mass route's known conditioning, but their origin is unresolved. Whether Λ_ref is the physical Λ is the Interface question. R is also not the only thing between the Molien gap and the sky: the spatial projection is a second, separate missing object. The Λ page's coefficient test cannot yet be scored: no route states an uncertainty on R apart from the comparison it would score, and an independent central value is not enough, so a route must bring its own error budget and fix the choices its reading depends on, on grounds independent of this comparison and frozen before the scoring run.
+
 **Summary:** The map of every route to an independent curvature radius R and where each stands; it surveys the routes and delegates the mass-route detail without owning it.
 
 One best-conditioned determination, and one independent cross-check at lower resolution. The coupling (α) route pins Ω_Λ, hence R ≈ 6.1 Gpc with α read at q² = 0, returning Λ_ref as a conditional output about 23% below the measured value; the mass-spectrum route spans R ≈ 10.5 to 20 Gpc depending on the assigned pair read. The mass route's displaced values are not resolved evidence either of a conflicting radius or of agreement: its inversion amplifies a few-percent mass-ratio residual by roughly the observed factor in Λ. That makes conditioning a quantitative candidate explanation for the split, not a verdict; the present machinery does not distinguish approximation error from structural mismatch. Whether the reference coefficient is the physical Λ remains the Interface question. This note tracks every route to an independent curvature radius R and where each stands; it sits above the detail in [r-from-mass-spectrum.md](r-from-mass-spectrum.md).

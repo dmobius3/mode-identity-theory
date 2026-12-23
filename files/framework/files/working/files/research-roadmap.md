@@ -5,10 +5,14 @@
 
 # The Research Roadmap: What the Physical Development Waits On
 
-**Type:** Map  
-**State:** Active  
-**Status (2026-12-13):** First version, built from OpenWave's re-read of M8's 31 rows and its four section reads (2026-12-08 to 2026-12-11), with the cells as landed in [#792](https://github.com/openwave-labs/openwave/pull/792) and [#796](https://github.com/openwave-labs/openwave/pull/796). Six directions, each with its assets, restrictions, candidates and a next test. The time arm's successor, M8.20.1, was adjudicated QUALIFIED in R1, R2, R3 and R5 and NOT QUALIFIED in R4 on 2026-12-14 (UTC), in [#797](https://github.com/openwave-labs/openwave/pull/797).  
-**Summary:** What MIT's physical development waits on, by dependency rather than by OpenWave's row order: six research directions, each with the assets it starts from, the restrictions on record, the candidate mechanisms and a next test, pointing to the pages and threads that own the work.  
+**Type:** Map
+
+**State:** Active
+
+**Status (2026-12-13):** First version, built from OpenWave's re-read of M8's 31 rows and its four section reads (2026-12-08 to 2026-12-11), with the cells as landed in [#792](https://github.com/openwave-labs/openwave/pull/792) and [#796](https://github.com/openwave-labs/openwave/pull/796). Six directions, each with its assets, restrictions, candidates and a next test. The time arm's successor, M8.20.1, was adjudicated QUALIFIED in R1, R2, R3 and R5 and NOT QUALIFIED in R4 on 2026-12-14 (UTC), in [#797](https://github.com/openwave-labs/openwave/pull/797).
+
+**Summary:** What MIT's physical development waits on, by dependency rather than by OpenWave's row order: six research directions, each with the assets it starts from, the restrictions on record, the candidate mechanisms and a next test, pointing to the pages and threads that own the work.
+
 **Inputs:** `../../../README.md` (Research Frontier), `../README.md` (Research Gates), `../../../../tools/files/openwave/row/particle-electron.md`, `../../../../tools/files/openwave/row/particle-full-spectrum.md`, `../../../../tools/files/openwave/row/forces.md`, `../../../../tools/files/openwave/row/waves-quantum-emergence.md`, `slot-action.md`, `stress-tensor-bridge.md`, `mobius-ale-bridge.md` §VIII, `r-problem.md`
 
 ---

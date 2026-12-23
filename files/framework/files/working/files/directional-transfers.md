@@ -5,11 +5,16 @@
 
 # The Shell-to-Direction Transfers
 
-**Type:** Result  
-**State:** Closed  
-**Status (2026-09-15):** Complete as a classification, checked by one script. The positive SU(2)-covariant transfers from a shell covariance to a directional power form an (N+1)-parameter cone, which normalization cuts to an N-simplex, with P1's spectral transfer at its barycenter and the Q-symbol transfer at a vertex. On a real field only the pair sums t_m + t_{-m} act, so the physically distinct transfers form an N/2-simplex, in which Q and the antipodal Q are one vertex. Requiring a normalized transfer to preserve the nodal directions of every pure source selects Q exactly, as a theorem; on a real field the same requirement selects the Q class, with the coherent-state convention quotiented out. Requiring it only for the shell's own invariant, the version that can be formulated from the realized source alone below N = 60, does not: the predicted directional pattern keeps 2, 5 and 8 free parameters at N = 12, 20 and 30, enough to reverse the sign of its leading icosahedral multipole, and an explicit second member is exhibited at each. Strong zero preservation is thereby stated exactly as a sufficient axiom for the Q class; absent it, the projection must supply its own point in the family.  
-**Summary:** What linearity, positivity and SU(2)-covariance allow for a map from a Molien shell's source covariance to a power over flat wave-vector directions, what a real field reduces that family to, how much of it reaches the prediction, and which extra condition picks the Q class out of it.  
-**Inputs:** `molien-p1-bridge.md` §II, §V-VI, `molien-shells.md`, `stress-tensor-bridge.md` C7 and R7, `../../bedrock/files/surviving-ray.md` §2.2, §2.3, §3.4, §4.1, §5.7, §5.8, `scripts/directional-transfer/transfer_classification.py`  
+**Type:** Result
+
+**State:** Closed
+
+**Status (2026-09-15):** Complete as a classification, checked by one script. The positive SU(2)-covariant transfers from a shell covariance to a directional power form an (N+1)-parameter cone, which normalization cuts to an N-simplex, with P1's spectral transfer at its barycenter and the Q-symbol transfer at a vertex. On a real field only the pair sums t_m + t_{-m} act, so the physically distinct transfers form an N/2-simplex, in which Q and the antipodal Q are one vertex. Requiring a normalized transfer to preserve the nodal directions of every pure source selects Q exactly, as a theorem; on a real field the same requirement selects the Q class, with the coherent-state convention quotiented out. Requiring it only for the shell's own invariant, the version that can be formulated from the realized source alone below N = 60, does not: the predicted directional pattern keeps 2, 5 and 8 free parameters at N = 12, 20 and 30, enough to reverse the sign of its leading icosahedral multipole, and an explicit second member is exhibited at each. Strong zero preservation is thereby stated exactly as a sufficient axiom for the Q class; absent it, the projection must supply its own point in the family.
+
+**Summary:** What linearity, positivity and SU(2)-covariance allow for a map from a Molien shell's source covariance to a power over flat wave-vector directions, what a real field reduces that family to, how much of it reaches the prediction, and which extra condition picks the Q class out of it.
+
+**Inputs:** `molien-p1-bridge.md` §II, §V-VI, `molien-shells.md`, `stress-tensor-bridge.md` C7 and R7, `../../bedrock/files/surviving-ray.md` §2.2, §2.3, §3.4, §4.1, §5.7, §5.8, `scripts/directional-transfer/transfer_classification.py`
+
 **Parent:** `stress-tensor-bridge.md`
 
 ---
