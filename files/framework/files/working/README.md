@@ -72,7 +72,99 @@ A gate is a *result, not a date*: a hard mathematical or physical prerequisite, 
 Two facts this registry makes visible. Two gates have only parked workers: since 2026-09-23, `gate:variational-independence-bar`, whose worker, [the variational program](files/variational-score-to-sample.md#16-parked), is parked under a standing admission bar while both foundations wait on it; and since 2026-09-24, `gate:amplitude-stress-tensor-dictionary`, whose worker, [the stress-tensor bridge](files/stress-tensor-bridge.md), has parked its construction step. And the Frontier's Calibration-closure problem has no registered gate: the R-determination question that would be one was demoted as a single program's open question, so Calibration closure is tracked by [The R Problem](files/r-problem.md) directly rather than through a gate. The scaling law's factorization was demoted the same way on 2026-09-23: its one registered dependent, the Fibonacci wells, does not need it, and its open step was restated from an algebra statement (`gate:commutant`) to boundary-mode uniformity, tracked on [Scaling Law Uniqueness](files/scaling-law-uniqueness.md) directly. The two-3/2 identity (`gate:three-halves-identity`) was demoted the same way on 2026-11-17: its two registered dependents, [the Temporal Budget Identity](files/temporal-budget.md) and [Friedmann as Output](files/friedmann-as-output.md), need it only as the fence any 3/2 must clear, not to advance, and its native question is tracked on [the Temporal Budget's note](files/temporal-budget.md#two-three-halves) directly.
 
 ---
+<a id="table-of-contents"></a>
+### -Table of Contents-
 
+<table>
+<tr>
+<td valign="top">
+
+**[Maps](#maps)**
+  - Claim Ledger
+  - The R Problem
+  - Calibration Structure
+  - The Budget Map
+  - The Projective Carrier: Scope Inventory
+  - The Research Roadmap
+
+**[Math Foundation](#math-foundation)**
+  - The Postulate Bridge
+  - The Möbius-to-ALE Bridge
+  - The Projective Carrier: Decision Records
+
+**[Physics Foundation](#physics-foundation)**
+  - Variational Score-to-Sample
+  - The Stress-Tensor Bridge
+  - Scaling Law Uniqueness
+  - Friedmann as Output
+  - Temporal Budget Identity
+  - Fibonacci Wells
+  - Cone Point Coherence
+  - Energy as Resolution Amplitude
+  - Redshift and Cooling
+  - Entropy as Realization Budget
+
+**[Open Gaps](#open-gaps)**
+  - Ω_Ψ(Θ): Frozen Derivation Question
+  - Oort Cloud Project
+  - S³/2I and the OPH Carrier
+  - The Molien Shells
+  - The Projective Completion
+  - The Flat Twist and the Selection of 2I
+  - Coupling and scaling exponents
+  - Selection rules
+  - Neutrino sector
+  - Superseded and secondary routes
+
+</td>
+<td valign="top">
+
+**[Results](#results)**
+  - The Three Vacua at One Loop
+  - The First Self-Intersection Width
+  - The Static Domain's Stability
+  - The Fixed Radius at Second Order
+  - The Propagation Theorem
+  - The Volume Cap
+  - The Lipschitz Comparison
+  - The Projective Carrier: Supporting Proofs
+  - The First-Positive Transfer Run
+  - The Carrier's Edge Regimes
+  - The Smoothed-Cone Limit
+  - The Fixed-Edge Stability Check
+  - R from the Particle Mass Spectrum
+  - McKay Propagator Correction
+  - The Variational Clock Arm
+  - The Tier 2 Fixed-Boundary Run
+  - The Molien Shells: The Full-Transfer Ratio Table
+  - The Shell-to-Direction Transfers
+  - The Shell-to-Radius Transfers
+  - The Missing Spatial Projection
+  - The Effective-Metric Floors
+  - The Spatial Carriers
+  - The Molien Shells: The P1 Bridge
+
+**[Data Tests](#data-tests)**
+  - Phase Field Coherence Scale (SPARC)
+  - H₀ Bimodality
+  - Torsion Null Test
+  - The Molien Shells, Step Two
+  - The Nonflat Distance Comparison
+  - The SN-BAO Consistency Test
+
+**[Waiting on External Data](#waiting-on-external-data)**
+  - Neutrino Ladder
+  - Black Hole Node Distribution
+  - Dead Zone
+  - Physical Observation Scale
+  - Next Cycle Initiation
+
+</td>
+</tr>
+</table>
+
+---
+<a id="maps"></a>
 ## :world_map: Maps
 
 Orienting notes that index other work.
@@ -127,8 +219,10 @@ Orienting notes that index other work.
 
 **Inputs:** the [Research Frontier](/files/framework/README.md#research-frontier), the Research Gates above, and OpenWave's four section reads of M8's rows ([Particle: Electron](/files/tools/files/openwave/row/particle-electron.md), [Particle: Full Spectrum](/files/tools/files/openwave/row/particle-full-spectrum.md), [Forces](/files/tools/files/openwave/row/forces.md), [Waves + Quantum Emergence](/files/tools/files/openwave/row/waves-quantum-emergence.md)).
 
----
+[↑ Table of Contents](#table-of-contents)
 
+---
+<a id="math-foundation"></a>
 ## :mountain_snow: Math Foundation
 
 Closing any one of these upgrades everything downstream.
@@ -171,8 +265,10 @@ Where the carrier sits is ruled (2026-09-27) on [The Projective Carrier](files/p
 
 **Parent:** [The Projective Carrier](files/projective-carrier.md)
 
----
+[↑ Table of Contents](#table-of-contents)
 
+---
+<a id="physics-foundation"></a>
 ## :house: Physics Foundation
 
 Closing any one of these upgrades everything downstream.
@@ -263,8 +359,10 @@ Closing any one of these upgrades everything downstream.
 
 **Inputs:** Temporal budget identity, Redshift and Cooling, energy as resolution amplitude, $`S^3/2I`$ Molien shell spectrum.
 
----
+[↑ Table of Contents](#table-of-contents)
 
+---
+<a id="open-gaps"></a>
 ## :mag_right: Open Gaps
 
 Technical gaps with specific paths forward.
@@ -346,8 +444,10 @@ Technical gaps with specific paths forward.
 - **240 Alternative for $`\alpha_s`$:** $`C(17/120) \times \Omega^{-1/240}`$ sits 1% behind the primary formula, with $`240 = 2 \times 120`$; excluded under the image reading of the grid, since no quotient of $`2I`$ has order 240 ([Scaling Law](files/scaling-law-uniqueness.md#ladder-rule-grids)), and it survives only under another reading of 240. *Deps:* grid ladder selection rule, scaling law.
 - **$`L_\text{strip}/L_\text{fund}`$ Ratio:** The factor of 8 has no topological derivation, so this is a dead route to $`R`$, superseded by the coupling (α) route, the best-conditioned determination, with the mass spectrum an independent, lower-resolution cross-check (see [The R Problem](files/r-problem.md)).
 
----
+[↑ Table of Contents](#table-of-contents)
 
+---
+<a id="results"></a>
 ## :white_check_mark: Results
 
 Closed: executed computations and derivations with their outcomes in hand.
@@ -578,8 +678,10 @@ Closed: executed computations and derivations with their outcomes in hand.
 
 **Parent:** [The Molien Shells](files/molien-shells.md)
 
----
+[↑ Table of Contents](#table-of-contents)
 
+---
+<a id="data-tests"></a>
 ## :file_cabinet: Data Tests
 
 Registered and exploratory tests run against public datasets, with verdicts.
@@ -636,8 +738,10 @@ Registered and exploratory tests run against public datasets, with verdicts.
 
 **Result (2026-11-18):** Mixed, as registered. On all 1701 light curves the supernovae's pull grades MILD TENSION, at $`T = 5.887`$ and a graded $`p`$ of 0.0166; on the 1590 with $`z_\text{HD} > 0.01`$ it grades CONSISTENT, at $`T = 0.689`$ and 0.4127, where the supernovae alone prefer $`s_0 = 0.239`$. The pull is sensitive to including the light curves below $`z = 0.01`$; the rows are nested, and their difference is not itself tested.
 
----
+[↑ Table of Contents](#table-of-contents)
 
+---
+<a id="waiting-on-external-data"></a>
 ## :bar_chart: Waiting on External Data
 
 - **Neutrino Ladder:** The $`R_1`$ sector's entries, 0.87, 7.3 and 66.7 meV, sit in ordered qualitative resemblance to the lightest, solar (8.65 meV) and atmospheric (50.1 meV) scales; the solar and atmospheric values are splitting proxies rather than masses, so the rows carry no scorecard weight and no generation assignment is claimed ([mass spectrum](../../../spectrum/files/mass-spectrum.md#the-neutrino-ladder)). As absolute masses the ladder is excluded by the measured splittings; the proxy reading assumes a hierarchical normal ordering and is falsified if the NuFIT global fit or a successor favors the inverted ordering with $`\chi^2_\text{NO} - \chi^2_\text{IO} \geq 9`$. *Deps:* mass formula, the $`R_1`$ sector.
@@ -645,6 +749,8 @@ Registered and exploratory tests run against public datasets, with verdicts.
 - **Dead Zone:** 19 of the 24 mass formula entries carry no adjudicated Standard Model assignment: 3 neutrino-scale proxy rows and 16 with no SM relation ([mass spectrum](../../../spectrum/files/mass-spectrum.md#v-dead-zone-targets-and-exclusions)). Among the 16 are 6 in the dead zone ($`10^{-9}`$ to $`10^{-6}`$ GeV), 1 structural residual by default (rank 16, ~418 MeV), and 1 unassigned up-type address (rank 14, ~31.6 MeV, the up quark's vacated slot); the dead zone is probed by sterile neutrino and warm dark matter searches. *Deps:* mass formula, full assignment table.
 - **Physical Observation Scale:** $`\sqrt{\ell_P \cdot R_\Lambda} \sim 50\,\mu\text{m}`$ places the observer at the cellular scale; the geometric midpoint is derived, but the dimensionless derivation connecting this to biological observation is pending. *Deps:* observer position at $`\sqrt{\Omega}`$, scale hierarchy.
 - **Next Cycle Initiation:** What happens at $`t = 4\pi`$ is outside the current framework; the standing wave completes its period, and whether the cycle repeats, terminates, or transforms is not addressed. *Deps:* none within the current framework.
+
+[↑ Table of Contents](#table-of-contents)
 
 ---
 
