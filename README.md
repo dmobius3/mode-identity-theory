@@ -230,9 +230,9 @@ The familiar factor $3/2$ belongs only to the vacuum side of the theory. Its num
 |---|---|---|---|
 | [↗](/files/cosmos/files/cosmological-constant.md#v-the-open-radius) $`\Lambda_\text{ref}`$ | `anchored (α)` | $`2.2`$ vs $`2.845 \times 10^{-122}`$ (Planck units) | ~23% low; identification open |
 | [↗](/files/cosmos/files/cosmological-constant.md#v-the-open-radius) $`\Lambda_\text{ref}`$ (cross-check) | `anchored (m_μ/m_e)` | $`8.1 \times 10^{-54}`$ vs $`1.089 \times 10^{-52}`$ m⁻² | 13.4× low, a miss |
-| [↗](/files/cosmos/files/dark-energy.md#iii-w_texteffz---1-at-all-redshifts-fiducial-split) $`w_\text{eff}(z)`$ sign | `exact` | $`> -1`$ at every $`z`$ | Euclid DR1 pending |
+| [↗](/files/cosmos/files/dark-energy.md#iii-w_texteffz---1-at-all-redshifts-fiducial-split) $`w_\text{eff}(z)`$ sign | `exact` | $`> -1`$ at every $`z`$ for $`s_0 > 0`$, fiducial split | Euclid DR1 pending |
 | [↗](/files/cosmos/files/dark-energy.md#primary-fit-snbao) $`\Delta\chi^2`$ vs ΛCDM | `anchored (Λ)` | $`+0.32`$ | degenerate with ΛCDM |
-| [↗](/files/cosmos/files/dark-energy.md#the-1z1-term) $`(1+z)^1`$ term | `open` | negative for $`s_0 > 0`$ | next-gen BAO pending |
+| [↗](/files/cosmos/files/dark-energy.md#the-1z1-term) $`(1+z)^1`$ term | `open` | negative for $`s_0 > 0`$ | supernovae and BAO lean positive; next-gen BAO pending |
 | [↗](/files/cosmos/files/cmb-anomalies.md#iv-the-molien-shell-gap) CMB low-ℓ deficit | `open` | Molien gap, $`\ell \approx 24`$ | sky projection not derived |
 | [↗](/files/cosmos/files/hubble-tension.md#the-84-displacement) $`H_0`$ local shift | `open` | $`67.4 \to 73.04`$ (+8.4%) | retrospective; trigger falsified |
 | [↗](/files/cosmos/files/early-galaxies.md#the-ratio-from-the-scaling-law) $`a_0/(cH_0)`$ | `anchor-free` | 0.184 vs 0.183 | within 1% |
@@ -277,9 +277,9 @@ The familiar factor $3/2$ belongs only to the vacuum side of the theory. Its num
 |---|---|---|---|
 | [↗](/files/cosmos/files/euclid-dr1.md#i-lambda-epoch-independence) $`\Lambda`$ epoch-independence | $`\Omega_\text{DE}(z)`$ flat across the DR1 bins | ΛCDM: constant; dynamical dark energy: evolves | either reconstruction varies at $`\geq 2\sigma`$ |
 | [↗](/files/cosmos/files/euclid-dr1.md#ii-a_0z-evolution) $`a_0(z)`$ evolution | ~2.4× local by $`z = 1.5`$ | ΛCDM: no $`a_0`$; MOND: constant | lensing and kinematics both find no rise, at $`\geq 2\sigma`$; needs a lensing law first |
-| [↗](/files/cosmos/files/euclid-dr1.md#iii-w_texteffz-trajectory) $`w_\text{eff}(z)`$ trajectory | $`> -1`$ at every $`z`$ | ΛCDM: $`-1`$; dynamical fits: either side | below $`-1`$ at $`\geq 2\sigma`$ |
+| [↗](/files/cosmos/files/euclid-dr1.md#iii-w_texteffz-trajectory) $`w_\text{eff}(z)`$ trajectory | $`> -1`$ at every $`z`$ for $`s_0 > 0`$, fiducial split | ΛCDM: $`-1`$; dynamical fits: either side | below $`-1`$ at $`\geq 2\sigma`$ |
 | [↗](/files/cosmos/files/euclid-dr1.md#iv-stellar-mass-function-at-z-gtrsim-10) Stellar mass function at $`z \gtrsim 10`$ | massive early galaxies persist | ΛCDM's ceiling at full star-formation efficiency | they fall short of that ceiling at $`\geq 2\sigma`$ |
-| [↗](/files/cosmos/files/euclid-dr1.md#v-1z1-coefficient-in-h2z) $`(1+z)^1`$ coefficient in $`H^2(z)`$ | negative, $`\lvert\beta\rvert < 0.0095`$ | ΛCDM: zero | positive at $`\geq 2\sigma`$, or off the fitted $`s_0`$ |
+| [↗](/files/cosmos/files/euclid-dr1.md#v-1z1-coefficient-in-h2z) $`(1+z)^1`$ coefficient in $`H^2(z)`$ | negative, $`\lvert\beta\rvert < 0.0095`$ at $`\Omega_\Lambda = 0.685`$ | ΛCDM: zero | positive at $`\geq 2\sigma`$, or off the fitted $`s_0`$ |
 
 ---
 
