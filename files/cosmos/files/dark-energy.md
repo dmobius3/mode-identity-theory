@@ -308,7 +308,7 @@ Supernovae and BAO lean toward the positive coefficient that the clock excludes.
 
 Two choices matter. The CMB rows take $`A`$, the coefficient of $`(1+z)^3`$, as the matter density that enters the CMB's shift parameter. Putting $`A + B`$ there instead, which is this page's $`\Omega_m`$ and was the companion code's choice through v2.1.0, gives a small positive coefficient, +0.003 to +0.004, at 1.98σ with the supernovae above $`z = 0.01`$, 1.82σ with the full file and 2.15σ without supernovae. Growth data lower the first row to 1.26σ and the second to 2.64σ if their amplitude comes from the CMB and all of the $`(1+z)^3`$ term clusters; with the amplitude free the first stays at 2.07σ.
 
-These fits share data and cannot be combined. They leave the sign open, with the supernova and BAO distances leaning against the clock. The code and records behind these fits are in the companion repository's [`analysis/`](https://github.com/dmobius3/lambda-cos/tree/v2.2.0/analysis) folder ([Λcos v2.2.0](https://github.com/dmobius3/lambda-cos/releases/tag/v2.2.0), commit `cdf5d0f`).
+These fits share data and cannot be combined. They leave the sign open, with the supernova and BAO distances leaning against the clock. The code and records behind these fits are in the companion repository's [`analysis/`](https://github.com/dmobius3/lambda-cos/tree/v2.3.0/analysis) folder ([Λcos v2.3.0](https://github.com/dmobius3/lambda-cos/releases/tag/v2.3.0), commit `7219663`). Its [`criteria_grid.json`](https://github.com/dmobius3/lambda-cos/blob/v2.3.0/analysis/records/criteria_grid.json) covers all 15 combinations of supernovae, BAO and CMB priors, and holds every significance in the 2026-12-23 note below.
 
 ### Falsification Criteria
 
