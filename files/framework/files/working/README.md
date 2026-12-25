@@ -114,6 +114,7 @@ Two facts this registry makes visible. Two gates have only parked workers: since
   - Coupling and scaling exponents
   - Selection rules
   - Neutrino sector
+  - Questions not yet testable
   - Superseded and secondary routes
 
 </td>
@@ -153,11 +154,10 @@ Two facts this registry makes visible. Two gates have only parked workers: since
   - The SN-BAO Consistency Test
 
 **[Waiting on External Data](#waiting-on-external-data)**
+  - Euclid Row IV
+  - Euclid Rows I, II, III and V
+  - a₀ past z = 2
   - Neutrino Ladder
-  - Black Hole Node Distribution
-  - Dead Zone
-  - Physical Observation Scale
-  - Next Cycle Initiation
 
 </td>
 </tr>
@@ -436,6 +436,15 @@ Technical gaps with specific paths forward.
 **Neutrino sector.**
 
 - **Neutrino Mass Ratios:** $`\mu_\Lambda`$, the neutrino floor, is the mass sector's anchor, not an output of the formula. The ratios ≈4 and ≈22 are observational comparisons, the measured splitting scales over $`\mu_\Lambda`$; the formula's own $`R_1`$ entries, 0.87, 7.3 and 66.7 meV, sit in ordered qualitative resemblance to the three observed scales, with no generation assigned; the ordering is the ladder's falsifiable test, failed if an inverted mass ordering is favored ([mass spectrum](../../../spectrum/files/mass-spectrum.md#the-neutrino-ladder)). *Deps:* mass formula, $`\Lambda`$ eigenvalue.
+
+---
+
+**Questions not yet testable.** Raised by the framework, with something of its own still missing before a measurement could decide them.
+
+- **Dead Zone:** 19 of the 24 mass formula entries carry no adjudicated Standard Model assignment: 3 neutrino-scale proxy rows and 16 with no SM relation ([mass spectrum](../../../spectrum/files/mass-spectrum.md#v-dead-zone-targets-and-exclusions)). Among the 16 are 6 in the dead zone ($`10^{-9}`$ to $`10^{-6}`$ GeV), 1 structural residual by default (rank 16, ~418 MeV), and 1 unassigned up-type address (rank 14, ~31.6 MeV, the up quark's vacated slot); the dead zone is probed by sterile neutrino and warm dark matter searches. *Deps:* mass formula, full assignment table.
+- **Black Hole Node Distribution on Static $`S^3`$:** If $`S^3`$ is static and black holes are topological nodes (the conjectured double zero, $`\Theta \to 0`$ with $`\Omega_\Psi \to 0`$; on the static channel the edge readout has a single zero of reduced order, and the general limit is underdetermined: [the Ω_Ψ derivation](files/omega-h-derivation.md)), their spatial distribution should reflect the symmetry of the 120-cell rather than FLRW comoving evolution; quasar catalogs (Milliquas, SDSS) provide ~900,000 angular positions and redshifts, and the missing piece is the $`z`$-to-$`S^3`$-position map (converting redshift to location on the static 3-sphere without assuming spatial expansion), after which supermassive black hole positions can be tested against 120-cell structure. *Deps:* the missing $`z`$-to-$`S^3`$-position map above, and the $`z`$-to-phase map from the temporal budget.
+- **Physical Observation Scale:** $`\sqrt{\ell_P \cdot R_\Lambda} \sim 50\,\mu\text{m}`$ places the observer at the cellular scale; the geometric midpoint is derived, but the dimensionless derivation connecting this to biological observation is pending. *Deps:* observer position at $`\sqrt{\Omega}`$, scale hierarchy.
+- **Next Cycle Initiation:** What happens at $`t = 4\pi`$ is outside the current framework; the standing wave completes its period, and whether the cycle repeats, terminates, or transforms is not addressed. *Deps:* none within the current framework.
 
 ---
 
@@ -744,11 +753,14 @@ Registered and exploratory tests run against public datasets, with verdicts.
 <a id="waiting-on-external-data"></a>
 ## :bar_chart: Waiting on External Data
 
-- **Neutrino Ladder:** The $`R_1`$ sector's entries, 0.87, 7.3 and 66.7 meV, sit in ordered qualitative resemblance to the lightest, solar (8.65 meV) and atmospheric (50.1 meV) scales; the solar and atmospheric values are splitting proxies rather than masses, so the rows carry no scorecard weight and no generation assignment is claimed ([mass spectrum](../../../spectrum/files/mass-spectrum.md#the-neutrino-ladder)). As absolute masses the ladder is excluded by the measured splittings; the proxy reading assumes a hierarchical normal ordering and is falsified if the NuFIT global fit or a successor favors the inverted ordering with $`\chi^2_\text{NO} - \chi^2_\text{IO} \geq 9`$. *Deps:* mass formula, the $`R_1`$ sector.
-- **Black Hole Node Distribution on Static $`S^3`$:** If $`S^3`$ is static and black holes are topological nodes (the conjectured double zero, $`\Theta \to 0`$ with $`\Omega_\Psi \to 0`$; on the static channel the edge readout has a single zero of reduced order, and the general limit is underdetermined: [the Ω_Ψ derivation](files/omega-h-derivation.md)), their spatial distribution should reflect the symmetry of the 120-cell rather than FLRW comoving evolution; quasar catalogs (Milliquas, SDSS) provide ~900,000 angular positions and redshifts, and the missing piece is the $`z`$-to-$`S^3`$-position map (converting redshift to location on the static 3-sphere without assuming spatial expansion), after which supermassive black hole positions can be tested against 120-cell structure. *Deps:* the missing $`z`$-to-$`S^3`$-position map above, and the $`z`$-to-phase map from the temporal budget.
-- **Dead Zone:** 19 of the 24 mass formula entries carry no adjudicated Standard Model assignment: 3 neutrino-scale proxy rows and 16 with no SM relation ([mass spectrum](../../../spectrum/files/mass-spectrum.md#v-dead-zone-targets-and-exclusions)). Among the 16 are 6 in the dead zone ($`10^{-9}`$ to $`10^{-6}`$ GeV), 1 structural residual by default (rank 16, ~418 MeV), and 1 unassigned up-type address (rank 14, ~31.6 MeV, the up quark's vacated slot); the dead zone is probed by sterile neutrino and warm dark matter searches. *Deps:* mass formula, full assignment table.
-- **Physical Observation Scale:** $`\sqrt{\ell_P \cdot R_\Lambda} \sim 50\,\mu\text{m}`$ places the observer at the cellular scale; the geometric midpoint is derived, but the dimensionless derivation connecting this to biological observation is pending. *Deps:* observer position at $`\sqrt{\Omega}`$, scale hierarchy.
-- **Next Cycle Initiation:** What happens at $`t = 4\pi`$ is outside the current framework; the standing wave completes its period, and whether the cycle repeats, terminates, or transforms is not addressed. *Deps:* none within the current framework.
+An entry belongs here when the measurement is not out yet and a rule already in writing says what it would decide. The page named holds the rule, and this table only points to it. A question that waits on a derivation belongs in [Open Gaps](#open-gaps).
+
+| Tracking | Waiting for | When | Page |
+|---|---|---|---|
+| Euclid Row IV | The first Euclid measurement of massive galaxies at $`z > 10`$ that meets the row's rule | At any time: DR1-Foundation has been public since 12 November 2026 | [Euclid card, §IV](../../../cosmos/files/euclid-dr1.md#iv-stellar-mass-function-at-z-gtrsim-10) |
+| Euclid Rows I, II, III and V | The full DR1. Row II also needs a relativistic completion the framework does not have, and without one it defers to DR2 and outside kinematics | Mid 2027, tentative; the date is on the card's [Timeline](../../../cosmos/files/euclid-dr1.md#timeline) | [Euclid card](../../../cosmos/files/euclid-dr1.md) |
+| $`a_0`$ past $`z = 2`$ | Regular discs with weak enough accelerations, cold gas, and masses good to about 0.10 dex as a group | No date | [The Acceleration Scale Past z = 2](files/a0-high-redshift.md) |
+| Neutrino Ladder | A global fit that settles the neutrino mass ordering. Only an inverted ordering would count, against the reading | No date | [Mass Spectrum, §V](../../../spectrum/files/mass-spectrum.md#the-neutrino-ladder) |
 
 [↑ Table of Contents](#table-of-contents)
 

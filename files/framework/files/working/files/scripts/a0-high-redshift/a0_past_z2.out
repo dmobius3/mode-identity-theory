@@ -1,0 +1,94 @@
+T1  The gap in dex, by redshift and by g/a0(0) at the end of the curve. Brackets: radius for a circular speed of 250 km/s
+    g/a0(0)          z=2     z=2.25  z=2.5   z=3     z=3.5   z=4     z=4.5   z=5     
+    5     (   3 kpc) 0.13    0.15    0.17    0.21    0.25    0.29    0.33    0.36    
+    3     (   6 kpc) 0.19    0.21    0.24    0.29    0.34    0.38    0.43    0.47    
+    2     (   8 kpc) 0.23    0.27    0.30    0.35    0.41    0.46    0.50    0.55    
+    1.5   (  11 kpc) 0.27    0.30    0.33    0.40    0.45    0.51    0.56    0.61    
+    1     (  17 kpc) 0.31    0.35    0.38    0.45    0.51    0.57    0.63    0.68    
+    0.5   (  34 kpc) 0.38    0.42    0.46    0.53    0.60    0.66    0.72    0.77    
+    0.25  (  68 kpc) 0.42    0.47    0.51    0.59    0.66    0.72    0.78    0.84    
+    0.1   ( 169 kpc) 0.45    0.50    0.55    0.63    0.70    0.77    0.83    0.88    
+    far-out limit    0.48    0.53    0.58    0.66    0.73    0.80    0.86    0.92    
+
+T2  The bar: g/a0(0) at the end of the curve must be below this for an expected 3 sigma, cold gas, 5% on each speed.
+    Brackets: radius for a circular speed of 250 km/s, or the most the sample could reach
+    masses to 0.05 dex, 12 discs:  z=2: 0.17 (99 kpc),  z=2.5: 0.66 (26 kpc),  z=3: 1.21 (14 kpc),  z=4: 2.43 (7 kpc),  z=5: 3.77 (4 kpc)
+    masses to 0.05 dex, 40 discs:  z=2: 0.93 (18 kpc),  z=2.5: 1.76 (10 kpc),  z=3: 2.67 (6 kpc),  z=4: 4.64 (4 kpc),  z=5: 6.77 (2 kpc)
+    masses to 0.10 dex, 12 discs:  z=2: never (2.8),  z=2.5: 0.25 (68 kpc),  z=3: 0.65 (26 kpc),  z=4: 1.56 (11 kpc),  z=5: 2.59 (7 kpc)
+    masses to 0.10 dex, 40 discs:  z=2: 0.24 (69 kpc),  z=2.5: 0.76 (22 kpc),  z=3: 1.34 (13 kpc),  z=4: 2.63 (6 kpc),  z=5: 4.05 (4 kpc)
+    masses to 0.15 dex, 12 discs:  z=2: never (2.3),  z=2.5: never (2.8),  z=3: 0.16 (105 kpc),  z=4: 0.79 (21 kpc),  z=5: 1.50 (11 kpc)
+    masses to 0.15 dex, 40 discs:  z=2: never (2.6),  z=2.5: 0.12 (142 kpc),  z=3: 0.47 (36 kpc),  z=4: 1.28 (13 kpc),  z=5: 2.19 (8 kpc)
+    masses to 0.20 dex, 12 discs:  z=2: never (2.0),  z=2.5: never (2.3),  z=3: never (2.7),  z=4: 0.23 (73 kpc),  z=5: 0.72 (24 kpc)
+    masses to 0.20 dex, 40 discs:  z=2: never (2.1),  z=2.5: never (2.5),  z=3: never (2.9),  z=4: 0.47 (36 kpc),  z=5: 1.05 (16 kpc)
+
+T3  KMOS3D (Uebler et al. 2017, arXiv:1703.04321), at its radii (sample medians: 2.5 a0(0) at z = 0.9, 3.5 a0(0) at z = 2.3)
+    the laws are 0.08 dex apart at z = 0.9 and 0.20 at z = 2.3, so 0.12 apart in the change between them
+    2 sigma at z = 2.3 alone needs a total error of 0.10 dex; 2 sigma on the change needs 0.06
+    measured change +0.17 +- 0.06; a0(0) E(z) gives -0.22, a constant a0 gives -0.10
+    the rise alone is 2.7 sigma from none; a mass error drifting by 0.10 dex between the bins takes a0(0) E(z)'s miss to 3.3 sigma
+    a0(0) E(z) misses by 0.39 dex: 6.1 sigma, 2.5 with 0.10 dex more on each bin, independent
+    a constant a0 misses by 0.27 dex: 4.2 sigma, 1.7 with 0.10 dex more on each bin, independent
+
+T4  RC41 past z = 2: g where the curve ends, taking the circular speed at the half-light radius as flat
+    K20_ID9     z = 2.04  curve to 13.5 kpc  g = 1.25 a0(0), 3% of it the correction
+    zC_405501   z = 2.15  curve to 12.0 kpc  g = 0.43 a0(0), 150% of it the correction  neighbour listed
+    SSA22_MD41  z = 2.17  curve to 14.9 kpc  g = 0.65 a0(0), 100% of it the correction
+    BX389       z = 2.18  curve to 11.1 kpc  g = 2.67 a0(0), 27% of it the correction  neighbour listed
+    zC_407302   z = 2.18  curve to  9.6 kpc  g = 2.21 a0(0), 5% of it the correction  neighbour listed
+    GS3_24273   z = 2.19  curve to 16.8 kpc  g = 0.79 a0(0), 7% of it the correction
+    zC_406690   z = 2.20  curve to 10.8 kpc  g = 2.27 a0(0), 41% of it the correction  neighbour listed
+    BX610       z = 2.21  curve to  9.8 kpc  g = 2.95 a0(0), 27% of it the correction
+    K20_ID7     z = 2.23  curve to 13.9 kpc  g = 1.84 a0(0), 28% of it the correction  neighbour queried
+    K20_ID6     z = 2.24  curve to  9.0 kpc  g = 0.79 a0(0), 83% of it the correction  neighbour listed
+    zC_400569   z = 2.24  curve to  8.0 kpc  g = 2.82 a0(0), 16% of it the correction  neighbour listed
+    BX482       z = 2.26  curve to 11.6 kpc  g = 2.00 a0(0), 35% of it the correction  neighbour listed
+    COS4_02672  z = 2.31  curve to 12.6 kpc  g = 0.77 a0(0), 48% of it the correction  neighbour listed
+    D3a_15504   z = 2.38  curve to 14.6 kpc  g = 1.32 a0(0), 52% of it the correction  neighbour listed
+    D3a_6004    z = 2.39  curve to  9.5 kpc  g = 4.90 a0(0), 16% of it the correction  neighbour queried
+    GS4_37124   z = 2.43  curve to 11.2 kpc  g = 1.63 a0(0), 43% of it the correction
+    GS4_42930   z = 2.45  curve to  4.8 kpc  g = 1.66 a0(0), 31% of it the correction
+    11 of 17 reach 10 kpc: 4 with no neighbour in the table, 1 queried, 6 listed; they end at 11 to 17 kpc
+    in 2 of them the correction would take up all of g there or nearly, so the forecast leaves them out: zC_405501, SSA22_MD41
+    medians of the other 9: z = 2.23, g = 1.63 a0(0), 35% of it the correction, the laws 0.29 dex apart
+    expected at the medians, masses to 0.10 dex: 1.4 sigma, 1.8 with endless discs like them
+    one kind of disc at a time, in endless numbers: K20_ID9 2.9, BX389 1.6, GS3_24273 3.5, zC_406690 1.4, K20_ID7 1.9, BX482 1.7, COS4_02672 1.8, D3a_15504 1.5, GS4_37124 1.7
+    at that g the laws are 0.11 dex apart at z = 0.9, so 0.18 apart in the change to z = 2.23
+    the bar at z = 2.23, cold gas, masses to 0.10 dex: 40 discs at 250 km/s need curves to 36 kpc; 12 need 327 kpc
+
+T5  CRISTAL, z = 4.4 to 5.7: rotation speed at the half-light radius taken as flat, turbulence correction added
+    02     z = 5.29  curve to 8.1 kpc  g =   2.1 a0(0), 73% of it the correction, the laws 0.57 dex apart
+    03     z = 5.69  curve to 3.4 kpc  g =   5.8 a0(0), 63% of it the correction, the laws 0.38 dex apart
+    06b    z = 4.56  curve to 4.1 kpc  g =   4.5 a0(0), 73% of it the correction, the laws 0.35 dex apart
+    07a    z = 5.15  curve to 4.2 kpc  g =   2.3 a0(0), 52% of it the correction, the laws 0.53 dex apart
+    08     z = 4.43  curve to 8.8 kpc  g =   2.1 a0(0), 50% of it the correction, the laws 0.49 dex apart
+    09     z = 5.58  curve to 3.7 kpc  g =   8.3 a0(0), 79% of it the correction, the laws 0.30 dex apart
+    10a-E  z = 5.67  curve to 2.9 kpc  g =   5.6 a0(0), 79% of it the correction, the laws 0.38 dex apart
+    11     z = 4.44  curve to 4.3 kpc  g =   8.6 a0(0), 82% of it the correction, the laws 0.23 dex apart
+    12     z = 5.57  curve to 3.9 kpc  g =   1.8 a0(0), 81% of it the correction, the laws 0.62 dex apart
+    15     z = 4.58  curve to 4.1 kpc  g =   6.3 a0(0), 85% of it the correction, the laws 0.29 dex apart
+    19     z = 5.23  curve to 3.9 kpc  g =   3.6 a0(0), 54% of it the correction, the laws 0.45 dex apart
+    20     z = 5.54  curve to 5.2 kpc  g =   1.5 a0(0), 66% of it the correction, the laws 0.66 dex apart
+    23b    z = 4.56  curve to 3.5 kpc  g =   3.6 a0(0), 81% of it the correction, the laws 0.40 dex apart
+    23c    z = 4.57  curve to 3.7 kpc  g =   8.2 a0(0), 88% of it the correction, the laws 0.24 dex apart
+    curves end at 2.9 to 8.8 kpc; the correction is 50% to 88% of g
+    expected from the medians, all 14 discs, masses to 0.10 dex: 1.4 sigma, 1.6 with endless discs like them
+
+T6  The five discs of arXiv:2611.07064: rotation / dispersion is 0.9 to 1.9 at 2.2 scale lengths
+    so the turbulence correction is 55% to 84% of g
+
+T7  A twelve-disc sample that would do at z = 4.5 (250 km/s, 11 kpc), against its shared mass error
+    0.05 dex: 3.9 sigma,  0.10 dex: 3.3 sigma,  0.15 dex: 2.8 sigma,  0.20 dex: 2.3 sigma,  0.23 dex: 2.1 sigma
+
+T8  How the entry condition leans. The disc of T7, its matter held fixed, if the other law sets its speed
+    250 km/s under a constant a0 is 358 km/s under a0(0) E(z), 1.43 times as fast; expected 3.3 sigma from the first speed, 2.5 from the second
+
+T9  Other discs in print past z = 2, from published speeds and radii
+    the disc at z = 3.25: g = 3.4 a0(0), 10% of it the correction, the laws 0.29 dex apart, 0.7 sigma
+    twelve cold discs turning at 300 km/s at z = 2.5 need curves to 97 kpc
+    twelve cold discs turning at 300 km/s at z = 4.5 need curves to 12 kpc
+
+Checks
+  C1  the inverse of the relation returns its input over nine decades: pass
+  C2  the gap goes to log10 E(z) far out and to zero close in: pass
+  C3  12 made-up discs (median g = 1.30 a0(0), z = 2.25): 1.89 sigma counted, 1.92 from the formula: pass
+  C3  20 made-up discs (median g = 1.30 a0(0), z = 2.25): 2.08 sigma counted, 2.13 from the formula: pass
