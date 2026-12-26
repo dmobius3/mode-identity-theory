@@ -121,6 +121,7 @@ Two facts this registry makes visible. Two gates have only parked workers: since
 <td valign="top">
 
 **[Results](#results)**
+  - Flat Connections and Their Spectra
   - The Three Vacua at One Loop
   - The First Self-Intersection Width
   - The Static Domain's Stability
@@ -460,6 +461,16 @@ Technical gaps with specific paths forward.
 ## :white_check_mark: Results
 
 Closed: executed computations and derivations with their outcomes in hand.
+
+---
+
+### [Flat Connections and Their Spectra](files/flat-connection-spectra.md)
+
+**Result (2026-12-26):** What the spectrum of a flat bundle on $`S^3/\Gamma`$ determines, for finite $`\Gamma \subset \mathrm{SU}(2)`$ acting on one side of the round sphere. This answers the question left open in § 5 of the Coexact Gap paper: two irreducible flat unitary connections have the same adjoint coexact spectrum exactly when their adjoint bundles are isomorphic, and the sign of the curl adds nothing. In general the spectrum determines every flat bundle exactly when $`\Gamma`$ is trivial, $`\lbrace \pm I \rbrace`$ or $`2I`$. The paper's gap theorem extends to SU($`N`$): over all $`N \ge 2`$ and all $`\Gamma`$, exactly two flat connections, up to gauge equivalence, have an adjoint coexact gap other than $`4/R^2`$, both on $`S^3/2I`$, with gaps $`36/R^2`$ in SU(2) and $`16/R^2`$ in SU(3). That the sign adds nothing fails when $`\Gamma`$ acts on both sides. The full statements were not located in a search, and four special cases have known sources, which the page credits. It offers no selection principle for $`2I`$, and no MIT claim rests on it.
+
+**Inputs:** [Coexact gap](../bedrock/files/coexact-gap.md) §2, §3.2, Proposition 3.1; §4; §5; [The Three Vacua at One Loop](files/three-vacua-one-loop.md) §VIII; [The η-gatekeeper](files/eta-gatekeeper.md), the nine seats; [flat_connection_spectra.py](files/scripts/flat-connection-spectra/flat_connection_spectra.py).
+
+**Parent:** [Coexact gap](../bedrock/files/coexact-gap.md)
 
 ---
 
