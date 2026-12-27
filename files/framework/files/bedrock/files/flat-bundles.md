@@ -5,6 +5,8 @@
 
 # 🔔 Flat Bundles
 
+<img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/flat_bundles.png?raw=true" width="100%" alt="Flat Bundles">
+
 When does the spectrum of the Laplacian determine a flat unitary bundle over a spherical space form? We show that it determines every such bundle if and only if the space is a sphere, a real projective space, or a quotient by an action of the binary icosahedral group in which the two irreducible representations of rank two of this group occur unequally often. Over every other spherical space form, two different flat bundles share the spectrum of every natural operator on tensor fields. In dimension three we also treat the Dirac operator, and show that irreducible flat connections on a homogeneous quotient with the same adjoint spectrum have isomorphic adjoint bundles, which settles a question from [an earlier paper](coexact-gap.md).
 
 ---
@@ -31,7 +33,7 @@ Let $`2I\subset\mathrm{SU}(2)`$ be the binary icosahedral group, of order $`120`
 
 Condition (iii) says where the obstruction lies. A natural operator sees an element of $`\Gamma`$ only through its class in $`\mathrm O(d+1)`$, while a flat bundle depends on the classes in $`\Gamma`$. When two elements are conjugate in $`\mathrm O(d+1)`$ but not in $`\Gamma`$, there is a flat line bundle on a lens space that covers $`X`$ in two different ways, and its two push-forwards to $`X`$ are not isomorphic but have the same spectrum for every natural operator. An isometry or complex conjugation may still exchange them. So for the last sentence of the theorem we remove their common constituents, which leaves bundles $`B`$ and $`B'`$, and compare $`B\oplus B`$ with $`B\oplus B'`$.
 
-In dimension three the list is $`S^3`$, $`ℝℙ^3`$ and $`S^3/2I`$, the Poincaré homology sphere. For comparison, the untwisted function spectrum determines every spherical three-manifold up to isometry among all of them [Ikeda, Theorem I]. In higher dimensions it need not determine even the fundamental group [CL26].
+In dimension three the list is $`S^3`$, $`ℝℙ^3`$ and $`S^3/2I`$, the Poincaré homology sphere. Figure 3 shows them among the quotients by finite subgroups of $`\mathrm{SU}(2)`$. For comparison, the untwisted function spectrum determines every spherical three-manifold up to isometry among all of them [Ikeda, Theorem I]. In higher dimensions it need not determine even the fundamental group [CL26].
 
 The second theorem is about three-manifolds. Let $`\Gamma\subset\mathrm{SU}(2)`$ act on $`S^3`$ by left translation. We call $`S^3/\Gamma`$ a *homogeneous quotient*. We identify a flat unitary connection on $`S^3/\Gamma`$ with its holonomy representation $`\rho\colon\Gamma\to\mathrm U(N)`$. Its *adjoint bundle* is the flat bundle of trace-free skew-Hermitian endomorphisms of the bundle of $`\rho`$. The *coexact spectrum* is that of the Hodge Laplacian on coexact one-forms, and the *signed curl spectrum* is that of $`\ast\mathrm d`$ on the same forms, both with coefficients in the flat bundle. The paper [Shatto] computes the lowest eigenvalue in the coexact spectrum of the adjoint bundle of an irreducible flat $`\mathrm{SU}(2)`$ connection, and asks whether the whole spectrum separates connections with different adjoint bundles.
 
@@ -123,7 +125,11 @@ Now add the characters of the bundles $`E_s`$ with the weights $`\mathrm e^{-2\p
 
 ### 3.1 The picture
 
-The bundle $`E_s`$ is the push-forward of a flat line bundle along the covering $`S^d/\langle g\rangle\to X`$. An element of $`\mathrm O(d+1)`$ that conjugates $`g`$ to $`g'`$ identifies the lens spaces $`S^d/\langle g\rangle`$ and $`S^d/\langle g'\rangle`$, together with the two line bundles. So $`E_s`$ and $`E'_s`$ are one line bundle on one lens space, pushed down along two coverings of $`X`$. That $`E_s`$ has the spectrum of the line bundle on $`S^d/\langle g\rangle`$ is known, see §1. Here the twists come from two elements that are conjugate in $`\mathrm O(d+1)`$ but not in $`\Gamma`$, and this gives two bundles over one space.
+The bundle $`E_s`$ is the push-forward of a flat line bundle along the covering $`S^d/\langle g\rangle\to X`$. An element of $`\mathrm O(d+1)`$ that conjugates $`g`$ to $`g'`$ identifies the lens spaces $`S^d/\langle g\rangle`$ and $`S^d/\langle g'\rangle`$, together with the two line bundles. So $`E_s`$ and $`E'_s`$ are one line bundle on one lens space, pushed down along two coverings of $`X`$, as in Figure 1(a). That $`E_s`$ has the spectrum of the line bundle on $`S^d/\langle g\rangle`$ is known, see §1. Here the twists come from two elements that are conjugate in $`\mathrm O(d+1)`$ but not in $`\Gamma`$, and this gives two bundles over one space.
+
+<p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/fb-coverings.png?raw=true" width="70%" alt="Left: the lens spaces of g and g' with their line bundles, matched by an isometry, each covering X; the two push-forwards are E_s and E'_s. Right: on the quotient by the binary octahedral group, E_0 and E'_0 as bars of length 12 with the common part A of rank 9, and what is left, B = sigma_3 and B' = epsilon plus sigma_2, shaded"></p>
+
+**Figure 1.** Two coverings, two bundles. (a) An element of $`\mathrm O(d+1)`$ that conjugates $`g`$ to $`g'`$ gives an isometry of the two lens spaces that matches the two line bundles. The triangle does not commute, because that element is not in $`\Gamma`$. The push-forwards to $`X`$ are $`E_s`$ and $`E'_s`$. (b) The second example of §3.2, on $`S^3/2O`$ with $`s=0`$. The length of each box is the rank of the constituent, and the total rank is $`12`$. The shaded parts $`B`$ and $`B'`$ have the same spectrum for every natural operator.
 
 ### 3.2 Three examples of $`B`$ and $`B'`$
 
@@ -137,9 +143,13 @@ Second, let $`2O\subset\mathrm{SU}(2)`$ be the binary octahedral group, of order
 \mathbf 1\oplus\varepsilon\oplus2\sigma_2\oplus\sigma_3\oplus(\varepsilon\otimes\sigma_3).
 ```
 
-So $`B`$ and $`B'`$ are the bundles of $`\sigma_3`$ and $`\varepsilon\oplus\sigma_2`$ over $`S^3/2O`$.
+So $`B`$ and $`B'`$ are the bundles of $`\sigma_3`$ and $`\varepsilon\oplus\sigma_2`$ over $`S^3/2O`$, see Figure 1(b).
 
-Third, let $`2I`$ act on $`S^7`$ by $`Q\oplus Q'`$. Take $`g\in2I`$ with the eigenvalues $`\mathrm e^{\pm\pi\mathrm i/5}`$ on $`Q`$, let $`g'=g^3`$, and let $`s=1`$. Both elements have order $`10`$. On $`Q'`$ the eigenvalues of $`g`$ are $`\mathrm e^{\pm3\pi\mathrm i/5}`$ and those of $`g'`$ are $`\mathrm e^{\pm\pi\mathrm i/5}`$, so $`g`$ and $`g'`$ are conjugate in $`\mathrm O(8)`$. They are not conjugate in $`2I`$, because $`Q`$ takes different traces on them. The two induced representations are the sums of $`\mathrm{Sym}^3Q\oplus\mathrm{Sym}^5Q`$ with $`Q`$ and with $`Q'`$ [DC, §8]. So $`B`$ and $`B'`$ are the bundles of $`Q`$ and $`Q'`$ over $`S^7/2I`$.
+Third, let $`2I`$ act on $`S^7`$ by $`Q\oplus Q'`$. Take $`g\in2I`$ with the eigenvalues $`\mathrm e^{\pm\pi\mathrm i/5}`$ on $`Q`$, let $`g'=g^3`$, and let $`s=1`$. Both elements have order $`10`$. On $`Q'`$ the eigenvalues of $`g`$ are $`\mathrm e^{\pm3\pi\mathrm i/5}`$ and those of $`g'`$ are $`\mathrm e^{\pm\pi\mathrm i/5}`$, so $`g`$ and $`g'`$ are conjugate in $`\mathrm O(8)`$, see Figure 2. They are not conjugate in $`2I`$, because $`Q`$ takes different traces on them. The two induced representations are the sums of $`\mathrm{Sym}^3Q\oplus\mathrm{Sym}^5Q`$ with $`Q`$ and with $`Q'`$ [DC, §8]. So $`B`$ and $`B'`$ are the bundles of $`Q`$ and $`Q'`$ over $`S^7/2I`$.
+
+<p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/fb-eigenvalues.png?raw=true" width="49%" alt="Six unit circles with the eigenvalues of g and of g cubed. On Q they are at 36 and at 108 degrees, on Q' at 108 and at 36 degrees, so they differ; on the sum of Q and Q' both elements have the same four eigenvalues"></p>
+
+**Figure 2.** The eigenvalues of $`g`$ and $`g'=g^3`$ in the third example, on the unit circle, filled dots on $`Q`$ and open dots on $`Q'`$. On $`Q`$ alone, and on $`Q'`$ alone, $`g`$ and $`g'`$ have different eigenvalues. On $`Q\oplus Q'`$ they have the same four. So (iii) of Theorem 1.1 fails when $`2I`$ acts by $`a`$ copies of $`Q\oplus Q'`$, and these quotients of $`S^{8a-1}`$ are not on the list in (iv).
 
 ### 3.3 Two line bundles
 
@@ -307,7 +317,11 @@ We need to know which elements of $`\Gamma`$ of the same trace are not conjugate
 
 **(C5)** In $`2I`$ any two elements of the same trace are conjugate.
 
-So in $`ℤ_n`$, in $`D_n^*`$ with $`n`$ odd, in $`2T`$ and in $`2I`$, two elements of the same trace are conjugate up to inversion.
+So in $`ℤ_n`$, in $`D_n^*`$ with $`n`$ odd, in $`2T`$ and in $`2I`$, two elements of the same trace are conjugate up to inversion. Figure 3 shows the classes.
+
+<p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/fb-traces.png?raw=true" width="63%" alt="Rows for the groups 1, plus or minus 1, 2I, Z5, D3*, 2T, D4* and 2O, with a dot for each conjugacy class at its trace from -2 to 2, and three columns of answers. The first three groups have one class at each trace and three times yes; Z5, D3* and 2T have pairs of open dots and no, yes, no; D4* and 2O have several filled dots at trace 0 and no, no, yes"></p>
+
+**Figure 3.** The conjugacy classes of groups $`\Gamma\subset\mathrm{SU}(2)`$, one dot for each class, at its trace. A filled dot is a class that contains the inverses of its elements, and inversion exchanges the two open dots at one trace. The columns say for $`X=S^3/\Gamma`$ whether the function spectrum determines every flat unitary bundle (Theorem 1.1), whether it determines every flat orthogonal bundle (§5.6), and whether the Dirac spectra of all spin structures determine every flat unitary bundle (Proposition 6.1). The first answer is yes exactly when no trace carries more than one dot, the second when none carries more than one filled dot, and the third when no dot is open. The groups $`ℤ_n`$ with $`n\ge3`$ have the same answers as $`ℤ_5`$, the groups $`D_n^*`$ with $`n`$ odd as $`D_3^*`$, and those with $`n`$ even as $`D_4^*`$.
 
 ### 5.3 The three spectra
 
@@ -376,7 +390,7 @@ Q'=V_7-V_5,\qquad\mathrm{Sym}^2Q'=V_4+V_6-V_8,\qquad Q\otimes Q'=V_8-V_{4}.
 
 ### 5.5 The McKay graph
 
-The McKay graph of $`\Gamma\subset\mathrm{SU}(2)`$ has the irreducible representations of $`\Gamma`$ as its nodes, and $`\dim\mathrm{Hom}_\Gamma(\sigma',ℂ^2\otimes\sigma)`$ edges join $`\sigma`$ to $`\sigma'`$, where $`\Gamma`$ acts on $`ℂ^2`$ through $`\mathrm{SU}(2)`$. For $`\Gamma\ne1`$ it is an affine Dynkin diagram of type $`A`$, $`D`$ or $`E`$, and every such diagram occurs [McKay]. Its eigenvalues are the traces of the conjugacy classes of $`\Gamma`$, one for each class [McKay, Proposition 6], see also [AE, Proposition 2.13]. So $`X`$ hears every flat bundle exactly when the McKay graph of $`\Gamma`$ has no repeated eigenvalue. McKay observed that the eigenspaces are all one-dimensional only for the affine diagrams $`A_0`$, $`A_1`$ and $`E_8`$ [McKay, p. 185]. These are the graphs of $`1`$, which is one node with two loops, of $`\lbrace\pm1\rbrace`$ and of $`2I`$, in agreement with Proposition 5.2(b).
+The McKay graph of $`\Gamma\subset\mathrm{SU}(2)`$ has the irreducible representations of $`\Gamma`$ as its nodes, and $`\dim\mathrm{Hom}_\Gamma(\sigma',ℂ^2\otimes\sigma)`$ edges join $`\sigma`$ to $`\sigma'`$, where $`\Gamma`$ acts on $`ℂ^2`$ through $`\mathrm{SU}(2)`$. For $`\Gamma\ne1`$ it is an affine Dynkin diagram of type $`A`$, $`D`$ or $`E`$, and every such diagram occurs [McKay]. Figure 4 shows those of type $`D`$ and $`E`$. The eigenvalues of the McKay graph are the traces of the conjugacy classes of $`\Gamma`$, one for each class [McKay, Proposition 6], see also [AE, Proposition 2.13]. So $`X`$ hears every flat bundle exactly when the McKay graph of $`\Gamma`$ has no repeated eigenvalue. McKay observed that the eigenspaces are all one-dimensional only for the affine diagrams $`A_0`$, $`A_1`$ and $`E_8`$ [McKay, p. 185]. These are the graphs of $`1`$, which is one node with two loops, of $`\lbrace\pm1\rbrace`$ and of $`2I`$, in agreement with Proposition 5.2(b).
 
 ### 5.6 Real bundles
 
@@ -445,9 +459,13 @@ Let $`\rho`$ be irreducible. Then $`F_\tau(0)=0`$, and $`\Gamma`$ is not cyclic,
 =\dim\mathrm{End}_\Gamma(V_1\otimes\sigma)-\dim\mathrm{End}_\Gamma(\sigma).
 ```
 
-For $`\sigma=\mathbf1`$ this is $`0`$. For $`\sigma=\rho`$ it is the number of neighbours of $`\rho`$ in the McKay graph, less one, because $`V_1\otimes\rho`$ is the sum of the neighbours. So $`F_\tau(2)`$ is that number, less one, and the gap is $`4`$ unless $`\rho`$ is an end node of the graph. The end nodes of affine $`D`$ and affine $`E_6`$ have rank $`1`$. Affine $`E_7`$ has one end node of higher rank, $`\sigma_2`$ on $`2O`$. Its determinant is $`\varepsilon`$, so it is not an $`\mathrm{SU}(2)`$ connection. Affine $`E_8`$ has two, $`Q'`$ and $`\mathrm{Sym}^2Q'`$, and they have determinant $`1`$ because $`2I`$ is perfect. For $`Q'`$ we have $`\tau=\mathrm{Sym}^2Q'`$. By the proof of Proposition 5.2 the restrictions of $`V_0,\ldots,V_5`$ are irreducible and different from $`\mathrm{Sym}^2Q'`$, and $`V_6`$ restricts to $`\mathrm{Sym}^2Q'\oplus(Q\otimes Q')`$. So the least $`m`$ with a multiplicity in (1) is $`6`$, and the gap is $`36`$. For $`\mathrm{Sym}^2Q'`$ we have $`\tau=\mathrm{Sym}^2Q'\oplus\mathrm{Sym}^4Q`$. None of $`V_0,\ldots,V_3`$ has a constituent in common with $`\tau`$, and $`V_4`$ restricts to $`\mathrm{Sym}^4Q`$. So the least $`m`$ with a multiplicity in (1) is $`4`$, and the gap is $`16`$. $`\square`$
+For $`\sigma=\mathbf1`$ this is $`0`$. For $`\sigma=\rho`$ it is the number of neighbours of $`\rho`$ in the McKay graph, less one, because $`V_1\otimes\rho`$ is the sum of the neighbours. So $`F_\tau(2)`$ is that number, less one, and the gap is $`4`$ unless $`\rho`$ is an end node of the graph, see Figure 4. The end nodes of affine $`D`$ and affine $`E_6`$ have rank $`1`$. Affine $`E_7`$ has one end node of higher rank, $`\sigma_2`$ on $`2O`$. Its determinant is $`\varepsilon`$, so it is not an $`\mathrm{SU}(2)`$ connection. Affine $`E_8`$ has two, $`Q'`$ and $`\mathrm{Sym}^2Q'`$, and they have determinant $`1`$ because $`2I`$ is perfect. For $`Q'`$ we have $`\tau=\mathrm{Sym}^2Q'`$. By the proof of Proposition 5.2 the restrictions of $`V_0,\ldots,V_5`$ are irreducible and different from $`\mathrm{Sym}^2Q'`$, and $`V_6`$ restricts to $`\mathrm{Sym}^2Q'\oplus(Q\otimes Q')`$. So the least $`m`$ with a multiplicity in (1) is $`6`$, and the gap is $`36`$. For $`\mathrm{Sym}^2Q'`$ we have $`\tau=\mathrm{Sym}^2Q'\oplus\mathrm{Sym}^4Q`$. None of $`V_0,\ldots,V_3`$ has a constituent in common with $`\tau`$, and $`V_4`$ restricts to $`\mathrm{Sym}^4Q`$. So the least $`m`$ with a multiplicity in (1) is $`4`$, and the gap is $`16`$. $`\square`$
 
 For irreducible $`\mathrm{SU}(2)`$ connections this is [Shatto, Theorem 1.1], and the proof shows why the exception there is the only one: among all affine diagrams of type $`D`$ and $`E`$, $`Q'`$ is the only end node of rank $`2`$ with determinant $`1`$.
+
+<p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/fb-mckay.png?raw=true" width="71%" alt="The McKay graphs of D_n*, 2T, 2O and 2I with the rank at each node and the end nodes shaded. The end nodes of rank more than 1 are sigma_2 on 2O, Sym2 Q' on 2I with the gap 16/R^2 and Q' on 2I with the gap 36/R^2"></p>
+
+**Figure 4.** The McKay graphs of the $`\Gamma\subset\mathrm{SU}(2)`$ that are not cyclic, with the rank of each irreducible representation at its node and the end nodes shaded. An irreducible flat $`\mathrm{SU}(N)`$ connection with $`N\ge2`$ has the adjoint coexact gap $`4/R^2`$ unless it is an end node. Three end nodes have rank more than $`1`$. One of them, $`\sigma_2`$, has determinant $`\varepsilon`$, so it is not an $`\mathrm{SU}(2)`$ connection. The other two, $`\mathrm{Sym}^2Q'`$ and $`Q'`$, are the exceptions in Proposition 7.1, and their gaps are $`16/R^2`$ and $`36/R^2`$.
 
 ### 7.2 Questions left open
 
