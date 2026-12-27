@@ -7,7 +7,7 @@
 
 <img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/postulate_bridge.png?raw=true" width="100%" alt="Bedrock">
 
-The postulate is one line, $`S^1 = \partial(\text{Möbius})`$, $`\text{Möbius} \hookrightarrow \mathbb{RP}^3 = S^3/\{\pm I\}`$, with $`\partial S^3 = \emptyset`$, and it nests three objects: the temporal edge $`S^1`$, the Möbius surface it bounds, which embeds unbent in the central quotient $`\mathbb{RP}^3`$ of $`S^3`$, and the space $`S^3`$ that covers it. The standalone mathematics papers below put operators on two of those objects, the surface and the space, a third reads the arithmetic of the four-dimensional filling that the space-quotient $`S^3/2I`$ bounds, and a fourth finds the one self-interaction that quotient leaves a spin-3 block state with the density interaction. The temporal edge $`S^1`$ is the band's own boundary circle, a boundary datum rather than a separate spectrum.
+The postulate is one line, $`S^1 = \partial(\text{Möbius})`$, $`\text{Möbius} \hookrightarrow \mathbb{RP}^3 = S^3/\{\pm I\}`$, with $`\partial S^3 = \emptyset`$, and it nests three objects: the temporal edge $`S^1`$, the Möbius surface it bounds, which embeds unbent in the central quotient $`\mathbb{RP}^3`$ of $`S^3`$, and the space $`S^3`$ that covers it. Of the five standalone mathematics papers below, the first two put operators on two of those objects, the surface and the space, a third reads the arithmetic of the four-dimensional filling that the space-quotient $`S^3/2I`$ bounds, a fourth asks where the spectrum determines every flat bundle, and a fifth finds the one self-interaction that $`S^3/2I`$ leaves a spin-3 block state with the density interaction. The temporal edge $`S^1`$ is the band's own boundary circle, a boundary datum rather than a separate spectrum.
 
 ---
 
@@ -44,6 +44,21 @@ The postulate is one line, $`S^1 = \partial(\text{Möbius})`$, $`\text{Möbius} 
 >[![Galois Pair](https://img.youtube.com/vi/Jb1nDkJevxs/mqdefault.jpg)](https://www.youtube.com/watch?v=Jb1nDkJevxs)
 >
 >*Video: [The Galois Pair on S³/2I: How E₈ Remembers Boundary Asymmetry](https://www.youtube.com/watch?v=Jb1nDkJevxs)*
+
+---
+
+## 📗 [Flat Bundles](files/flat-bundles.md)
+
+<p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/fb-hero.png?raw=true" width="83%" alt="The conjugacy classes of finite subgroups Γ of SU(2), each a dot at its trace between −2 and 2. For S³, ℝP³ and S³/2I every trace holds one class (1, 2 and 9 classes), and the spectrum determines every flat bundle. For S³/2O, S³/2T, and the examples S³/D₃* and S³/ℤ₃, some trace holds two classes, and two different flat bundles share the spectrum of every natural operator. In every dimension the list is S^d, ℝP^d and the quotients S^d/2I in which Q and Q' occur unequally often"></p>
+
+**The Sound:** Does the spectrum of the Laplacian determine a flat unitary bundle over a spherical space form $`S^d/\Gamma`$? It determines every one exactly when two elements of $`\Gamma`$ that are conjugate in $`\mathrm O(d+1)`$ are already conjugate in $`\Gamma`$. In dimension three that leaves $`S^3`$, $`ℝℙ^3`$ and $`S^3/2I`$; over every other quotient, two different flat bundles share the spectrum of every natural operator on tensor fields. On every $`S^3/\Gamma`$ with $`\Gamma\subset\mathrm{SU}(2)`$, the coexact spectrum still separates the adjoint bundles of irreducible flat connections, which answers the question Coexact Gap left open. The framework is built on the same three spaces: $`S^3`$, the carrier's $`ℝℙ^3`$ and the observable domain $`S^3/2I`$. The theorem describes what is special about $`2I`$; it does not select it.
+
+<!-- video: when it is up, replace the line below with these three, putting the video's ID in for VIDEO_ID (three places) and its YouTube title in for TITLE
+>[![Flat Bundles](https://img.youtube.com/vi/VIDEO_ID/mqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+>
+>*Video: [TITLE](https://www.youtube.com/watch?v=VIDEO_ID)*
+-->
+>*Video: coming soon*
 
 ---
 
