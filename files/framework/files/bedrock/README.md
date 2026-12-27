@@ -41,12 +41,9 @@ The postulate is one line, $`S^1 = \partial(\text{Möbius})`$, $`\text{Möbius} 
 
 **The Sound:** Does the spectrum of the Laplacian determine a flat unitary bundle over a spherical space form $`S^d/\Gamma`$? It determines every one exactly when two elements of $`\Gamma`$ that are conjugate in $`\mathrm O(d+1)`$ are already conjugate in $`\Gamma`$. In dimension three that leaves $`S^3`$, $`ℝℙ^3`$ and $`S^3/2I`$; over every other quotient, two different flat bundles share the spectrum of every natural operator on tensor fields. On every $`S^3/\Gamma`$ with $`\Gamma\subset\mathrm{SU}(2)`$, the coexact spectrum still separates the adjoint bundles of irreducible flat connections, which answers the question Coexact Gap left open. The framework is built on the same three spaces: $`S^3`$, the carrier's $`ℝℙ^3`$ and the observable domain $`S^3/2I`$. The theorem describes what is special about $`2I`$; it does not select it.
 
-<!-- video: when it is up, replace the line below with these three, putting the video's ID in for VIDEO_ID (three places) and its YouTube title in for TITLE
->[![Flat Bundles](https://img.youtube.com/vi/VIDEO_ID/mqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+>[![Flat Bundles](https://img.youtube.com/vi/jYRQcV_7CHE/mqdefault.jpg)](https://www.youtube.com/watch?v=jYRQcV_7CHE)
 >
->*Video: [TITLE](https://www.youtube.com/watch?v=VIDEO_ID)*
--->
->*Video: coming soon*
+>*Video: [Hearing Flat Bundles](https://www.youtube.com/watch?v=jYRQcV_7CHE)*
 
 ---
 
