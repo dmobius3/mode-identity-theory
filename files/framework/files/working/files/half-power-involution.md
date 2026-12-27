@@ -45,6 +45,8 @@ This is not a new structure; it is the same canonical form as the hierarchy reci
 
 *Added 2026-09-25: the verdict stands, and two readings in this record are superseded. The one-wayness of $`\psi \mapsto \lvert\psi\rvert^2`$ holds, but it neither closes the fourth gauge rung nor grounds spin-statistics: both grids use the same intensity readout ([linear readout](scaling-law-uniqueness.md#linear-readout-two-routes-and-a-no-go)), the boson-fermion divide and the grids rest on the central sign's parity on integer- and half-integer-spin representations ([engine](../../../README.md#edges-sort-spin)), and the vacant rung rests on the ladder rule alone ([fine structure](../../../../spectrum/files/fine-structure.md#the-obstruction)). The 120 domain is a resolution, not an amplitude grid, which retires §III's grid label for the amplitude level and removes the premise of §V's first MOTIVATED support, so the second, the intensity weight's holonomy blindness, carries §V's grade alone; §VI's "untouched" refers to the same arguments.*
 
+*Added 2026-12-26: the engine keeps the chronon as a unit of phase, neither a smallest step nor a step of the 120 grid ([engine](../../../README.md#the-chronon)). §III's Count row is then the phase $`t`$ itself, counted in chronons. Its weight $`S^0\,dt`$, the ladder and the verdict are unchanged.*
+
 ---
 
 ## III. The Three Levels and the Clock Ladder

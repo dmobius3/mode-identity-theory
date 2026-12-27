@@ -108,8 +108,7 @@ The observable domain is not that smooth covering space itself but its quotient 
 
 Mode Identity Theory is built upon a specific order of operation. Each step depends on the one before, and nothing later in the sequence exists independently from what came prior.
 
-- Topology sets what is possible.
-- Embedding defines the structure.
+- Topology and its embedding set what is possible.
 - The Cosmic Wave expresses the boundary.
 - Time is phase of the wave.
 - Sampling resolves position in the domain.
@@ -244,7 +243,7 @@ The quotient also filters the scalar harmonics of $`S^3`$, keeping only the $`2I
 
 The full $`2I`$ sampling resolution carries 120 steps, and its central-sign quotient $`2I \to I`$ has 60 elements ($`\lvert I\rvert = 60`$), the count of the 60R grid. Integer-spin representations factor through $`I`$; half-integer ones, the fermions', do not factor through $`I`$, and since $`I`$ is the only nontrivial proper quotient of $`2I`$, every nontrivial irrep acts through exactly $`I`$ or all of $`2I`$. Spinorial roles are assigned the full 120-step resolution. That two resolutions exist is the representation theory; which observable reads on which is a separate step, taken by two rules. Ladder roles go by spin parity, as above; the cosmological observables go by a motivated assignment with no representation-theoretic ground, photon-mediated quantities to 60R and dynamical ones, $`a_0`$ among them, to the full 120. The representation theory under the first rule is derived; neither assignment is.
 
-The grids differ in resolution, not in how they are read. Both use the same readout, the intensity or squared amplitude, and the intensity is even, so it cannot see the central sign in any sector: on a half-integer-spin fiber the central element acts as $`-1`$. Nor is the 120 grid a set of 120 distinguishable readings of deck copies, since the scalar intensity is the same on all 120 translates ([the sampler test](files/working/files/sampler-first-test.md#8-the-second-obstruction-equivariance)); it is the finer phase resolution, whose odd numerators over 120 are the positions 60R lacks, $`a_0`$ at 13/120 among them.
+The grids differ in resolution, not in how they are read. Both use the same readout, the intensity or squared amplitude, and the intensity is even, so it cannot see the central sign in any sector: on a half-integer-spin fiber the central element acts as $`-1`$. Nor is the 120 grid a set of 120 distinguishable readings of deck copies, since the scalar intensity is the same on all 120 translates ([the sampler test](files/working/files/sampler-first-test.md#8-the-second-obstruction-equivariance)); it is the finer resolution, whose odd numerators over 120 are the positions 60R lacks, $`a_0`$ at 13/120 among them.
 
 The quotient and the 60R grid share a count, but the present structure supplies no canonical pointwise map between them. Within $`2I`$ and $`I`$ themselves there is none: both are perfect, so neither has a nontrivial homomorphism onto a cyclic ruler, and neither contains an element of order 120 or 60. Matching their elements to phase positions one by one would take additional structure the framework does not supply.
 
@@ -261,13 +260,15 @@ The 120 is the order of $`2I`$, not a feature of the smooth $`S^3`$ beneath it. 
 
 ### The Chronon
 
-On the framework's 120-step phase resolution, the smallest registrable advance is:
+The chronon is a unit of the wave's phase $`t`$, one 120th of its full $`4\pi`$ period:
 
 ```math
-\Delta t_{\min} = \frac{4\pi}{120} = \frac{\pi}{30}
+\Delta t = \frac{4\pi}{120} = \frac{\pi}{30}
 ```
 
-MIT associates that phase increment with the action step $`\Delta\mathcal{S}_{\min} = \hbar\pi/30`$. Within the 120-step sampling dictionary the increment $`\pi/30`$ is a pure number set by the topology rather than a coordinate choice, and $`\hbar`$ is invariant, so the associated action phase $`\mathcal{S}/\hbar`$ is frame-independent.
+It is not a smallest step. The phase runs continuously, and redshift already tells apart moments closer together than a chronon: if $`s_0 < 0.171`$ ([The Present Epoch](#the-present-epoch)), every source below $`z \approx 0.43`$ lies less than one chronon back. Nor is it a step of the 120 grid. The two share only their count, the order of $`2I`$: a sample falls at a moment $`t`$ and a position $`\Theta`$ ([One Law](#one-law)), the grid divides $`\Theta`$, and the relation between $`t`$ and $`\Theta`$ is not derived.
+
+MIT associates the angle inside the wave, the $`t/2`$ of $`\Psi = \cos(t/2)`$, with an action phase $`\mathcal{S}/\hbar`$. One chronon then converts to an action of $`\hbar\pi/60 = h/120`$, and the full period to one $`h`$. The association is a convention, and it sets no least action.
 
 [↑ Table of Contents](#table-of-contents)
 
@@ -279,7 +280,7 @@ MIT associates that phase increment with the action step $`\Delta\mathcal{S}_{\m
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/one-wave.png?raw=true" width="80%" alt="Ψ = cos(t/2) and its complement S = sin(t/2) over two laps, with the sign flip after one lap, and the two shares on the circle Ψ² + S² = 1"></p>
 
-The domain is static; its temporal edge carries a standing wave, and cosmic time is the observer's phase along it. It opens at full amplitude, holds its selected fundamental mode, and where the observer samples it, matter appears.
+The domain is static; its temporal edge carries a standing wave, and cosmic time is the phase along it. It opens at full amplitude, holds its selected fundamental mode, and where the observer samples it, matter appears.
 
 Anti-periodicity, the initial-maximum condition ($`\Psi(0) = +1`$), and selection of the fundamental temporal mode ($`m = 0`$) together fix:
 
@@ -328,7 +329,7 @@ The stress-tensor bridge carries the arithmetic, including why the native machin
 
 ### The Present Epoch
 
-Two phase parameterizations meet at the present epoch. The engine phase $`\Phi = 4\pi\, T/T_\text{cycle}`$ is linear in the Hubble-clock age $`T`$, with $`\Phi_\text{now}`$ under re-derivation; the budget phase $`t`$, the argument of $`\Psi = \cos(t/2)`$, is nonlinear in it through that same clock, and distance data pin $`s_0 = \sin(t_\text{now}/2) < 0.171`$ (95% CL, with $`\Omega_\Lambda`$ held at 0.685). The mapping $`t(\Phi)`$ between them is still open. The present age is therefore read only after the clock is calibrated, so the familiar 13.8 Gyr is carried over from ΛCDM rather than recovered here; the distance-redshift relation is written in $`t`$, while $`\Phi_\text{now}`$ remains bookkeeping, not an independent cosmological clock. The $`4\pi`$ anti-periodic period is topology-native; the 120-step chronon is the framework's sampling resolution on that period, independent of which parameterization labels it.
+Two phase parameterizations meet at the present epoch. The engine phase $`\Phi = 4\pi\, T/T_\text{cycle}`$ is linear in the Hubble-clock age $`T`$, with $`\Phi_\text{now}`$ under re-derivation; the budget phase $`t`$, the argument of $`\Psi = \cos(t/2)`$, is nonlinear in it through that same clock, and distance data pin $`s_0 = \sin(t_\text{now}/2) < 0.171`$ (95% CL, with $`\Omega_\Lambda`$ held at 0.685). The mapping $`t(\Phi)`$ between them is still open. The present age is therefore read only after the clock is calibrated, so the familiar 13.8 Gyr is carried over from ΛCDM rather than recovered here; the distance-redshift relation is written in $`t`$, while $`\Phi_\text{now}`$ remains bookkeeping, not an independent cosmological clock. The $`4\pi`$ anti-periodic period is topology-native; the chronon is one 120th of that period in either parameterization, though the stretch of time it marks differs between them.
 
 >[![Time](https://img.youtube.com/vi/9N6g-kDgUDc/mqdefault.jpg)](https://www.youtube.com/watch?v=9N6g-kDgUDc)
 >

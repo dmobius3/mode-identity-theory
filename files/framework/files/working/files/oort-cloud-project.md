@@ -41,12 +41,12 @@ Load-bearing, each at its home's grade: where a part rests on a condition, its r
 |------|-----------|--------------|-----------|
 | $`\Psi(t) = \cos(t/2)`$ | Cosmic wave, period $`4\pi`$ | Anti-periodic BC per lap, on the one-lap lift of the orientation-twisting core loop, not on the closed edge; initial maximum $`\Psi(0) = +1`$; fundamental mode $`m = 0`$ | Engine, [One Wave](../../../README.md#one-wave) |
 | $`C(\Theta) = 2\sin^2(\pi\Theta)`$ | Phase operator, fixed within the spectral-boundary class | Anti-periodic BC (the sinusoidal family; for fields the Möbius sign does not reach, the adopted cone rule); isotropy, orthogonality and the boundary node (the member); unit-mean normalization (the 2); the intensity reading is a measurement premise | Engine, [The Phase Operator](../../../README.md#the-phase-operator) |
-| 120-grid | Phase resolution of the observable domain $`S^3/2I`$: the order of $`2I`$, not a feature of the smooth $`S^3`$ | Binary icosahedral group ($`\|2I\| = 120`$); terminality and perfectness both point at $`2I`$, and the theorem folding them into one proof is open | Engine, [The Sampling Grids](../../../README.md#the-sampling-grids) |
+| 120-grid | Resolution of the observable domain $`S^3/2I`$: the order of $`2I`$, not a feature of the smooth $`S^3`$ | Binary icosahedral group ($`\|2I\| = 120`$); terminality and perfectness both point at $`2I`$, and the theorem folding them into one proof is open | Engine, [The Sampling Grids](../../../README.md#the-sampling-grids) |
 | $`\sqrt{\Omega} = 10^{61}`$ | Observer midpoint: the hierarchy's self-dual point, which MIT identifies with the observer scale; why observers sit there is open | UV-IR fixed point on bounded domain; $`\Omega`$ read from an anchor, not derived | Engine, [The Hierarchy and the Observer](../../../README.md#the-hierarchy-and-the-observer) |
 | $`(\sqrt{\Omega})^{-n}`$ | Hierarchy factor | Exact homothety at definite weight $`n`$ (the weight an admissibility condition on the class, not a theorem), read as volume dilution in the $`n`$-manifold | Engine, [The Hierarchy and the Observer](../../../README.md#the-hierarchy-and-the-observer) |
 | 3/2 conversion | Perception geometry: surface-to-venue | Gauss/Ricci lift (the 3), de Sitter vacuum normalization (the 1/2, imported from general relativity), totally geodesic covering band ($`A = 0`$), isotropy | [The Waltz](../../../../spectrum/files/the-waltz.md) |
 | $`\Lambda_\text{ref} = 3/R_\Lambda^2`$ | Vacuum-reference value, not a prediction | Scaling law gives the seed $`\Lambda_\text{top} = 2/R_\Lambda^2`$; the 3/2 lift gives the reference. On the $`\Lambda`$-anchored default it reproduces the measured $`2.845 \times 10^{-122}`$ by construction, since $`R_\Lambda`$ is back-read from $`\Lambda`$; the non-circular $`\alpha`$ route returns it as a conditional output, ~23% low with $`\alpha`$ read at $`q^2 = 0`$ and near $`47\,\Lambda_\text{obs}`$ at the $`Z`$ mass | [The Waltz](../../../../spectrum/files/the-waltz.md) |
-| $`\tau = T/120`$ | Phase step of a mode with period $`T`$: the engine's chronon on the cosmic phase; at other scales a chronon only if the grid nests (Piece B) | 120-grid applied to mode period $`T`$ | Engine, [The Chronon](../../../README.md#the-chronon) |
+| $`\tau = T/120`$ | One 120th of a mode's period $`T`$, a unit: the engine's chronon on the cosmic phase | The grid's count, 120, applied to mode period $`T`$ | Engine, [The Chronon](../../../README.md#the-chronon) |
 | $`\tau_c/\tau_P = \sqrt{\Omega}`$ | Chronon ratio spans $`10^{61}`$, on the cosmic period's provisional 33 Gyr (Joint 2) | Same midpoint, temporal channel | Engine, [The Chronon](../../../README.md#the-chronon) |
 | $`L_f = v_c^2/a_0`$ | Coherence scale (galactic, ~13 kpc). SPARC-falsified as single coherence radius; retained as the tested candidate | The standard MOND transition radius, proposed with the phase-field mechanism as the bound of a phase domain | Engine, [The Phase Field](../../../README.md#the-phase-field) |
 | $`\Delta\Theta_{\min} = 2/120`$ | Minimum bosonic step | 60R resolution, $`\lvert I\rvert = 60`$ | Engine, [The Sampling Grids](../../../README.md#the-sampling-grids) |
@@ -80,7 +80,7 @@ Status: DERIVED as a conditional relation. From the spectral seed, the Gauss lif
 
 ### Joint 2: The 120-grid is scale-free
 
-The grid is group-theoretic, not dimensional. It doesn't know meters or seconds. Applied to any mode with period $`T`$:
+The grid is group-theoretic, not dimensional. It doesn't know meters or seconds. Its count, 120, divides any mode's period $`T`$ into units:
 
 | Scale | $`T`$ | $`\tau = T/120`$ |
 |-------|-----|-----------------|
@@ -89,7 +89,7 @@ The grid is group-theoretic, not dimensional. It doesn't know meters or seconds.
 
 Ratio: $`\tau_c/\tau_P \approx 10^{61} = \sqrt{\Omega}`$. The observer's structural midpoint appears in temporal scaling, not just spatial.
 
-Status: DERIVED that the grid applies to any period, since it is group-theoretic. The cosmic row is provisional: its 33 Gyr converts the $`4\pi`$ period to a duration, which waits on the open phase-to-clock map ([temporal budget](temporal-budget.md#viii-two-phase-parameters) §VIII), and the ratio's $`10^{61}`$ rides on that number. Whether the grid nests at every gravitationally coherent scale is this page's open question (Piece B).
+Status: DERIVED that the grid carries no scale, since it is group-theoretic. Dividing a period by 120 gives a unit, not a step the mode takes ([The Chronon](../../../README.md#the-chronon)). The cosmic row is provisional: its 33 Gyr converts the $`4\pi`$ period to a duration, which waits on the open phase-to-clock map ([temporal budget](temporal-budget.md#viii-two-phase-parameters) §VIII), and the ratio's $`10^{61}`$ rides on that number. Whether the grid nests at every gravitationally coherent scale is this page's open question (Piece B).
 
 A second setting: the Molien series on $`S^3/2I`$ shows $`2I`$ filtering scalar harmonics on the full 3D $`S^3`$, producing a gap in the invariant spectrum that MIT reads as the counterpart of the CMB low-<i>ℓ</i> deficit. The gap is a spectral fact about the quotient and holds independent of cosmology; where it lands on the sky rides on the independently read curvature radius, and reaching a multipole at all takes a spatial projection the framework does not yet derive ([CMB Anomalies](../../../../cosmos/files/cmb-anomalies.md) §IV). The same algebra that sets the 120 domain on the surface operates on the 3D harmonics of the venue, so the filtering is genuinely volumetric rather than confined to the 2D Möbius surface. That much establishes $`2I`$ filtering of the cosmic domain's three-dimensional harmonics. The conic band's two-dimensional first-positive eigenvalue is a separate spectral result, and neither registered sampler carries the ambient spectral blocks' outputs into that mode ([The First-Positive Transfer Run](first-positive-transfer.md)). Whether the grid nests at smaller gravitationally coherent scales stays Piece B's question, and whether the spectrum projects onto the sky is separately open.
 
@@ -227,11 +227,11 @@ Status: DOWNSTREAM, with both topological avenues now closed. The even/odd-ℓ g
 | $`\tau_c = T_{\text{cosmic}}/120`$ | $`\approx 275`$ Myr |
 | Galactic Year (MW orbital period) | $`\approx 225-250`$ Myr |
 
-These are close. If the cosmic chronon is the minimum resolvable phase advance at cosmic scale, and the Milky Way orbits at roughly one chronon per revolution, that suggests the galaxy is operating near one "tick" of cosmic resolution.
+These are close. The chronon is a unit, not a step the cosmic wave takes (Joint 2), so an orbit of about one cosmic chronon does not by itself tie the galaxy to the wave.
 
-If the 120-grid nests (Piece B), the galactic orbital period is the galactic-scale instance of $`\tau = T/120`$ for some appropriate $`T`$. But which $`T`$? And why should $`T_{\text{galactic}}/120 \approx T_{\text{cosmic}}/120`$? That would require $`T_{\text{galactic}} \approx T_{\text{cosmic}}`$, which is not obvious.
+The galactic mode's own period is the Galactic Year (§VI), and one 120th of it is about 2 Myr. What is open is whether nesting (Piece B) predicts $`T_{\text{galactic}} \approx T_{\text{cosmic}}/120`$, one galactic period per cosmic chronon.
 
-Status: OBSERVATION. Intriguing. Possibly coincidence. Requires nested chronon derivation, and rides on the cosmic period's provisional 33 Gyr (Joint 2).
+Status: OBSERVATION. Intriguing. Possibly coincidence. Requires a derivation of that relation, and rides on the cosmic period's provisional 33 Gyr (Joint 2).
 
 ---
 
@@ -257,11 +257,11 @@ The [cone point coherence notes](cone-point-coherence.md) add a ninth gap upstre
 ```
 Cosmic mode (T = 33 Gyr, boundary = R_Λ)
     |
-    |--- 120-grid projects into cosmic chronon (τ_c ≈ 275 Myr)
+    |--- one 120th of the period: the cosmic chronon (τ_c ≈ 275 Myr)
     |
     |--- Galactic mode (T ≈ Galactic Year, boundary = L_g)
     |        |
-    |        |--- 120-grid projects into galactic chronon
+    |        |--- one 120th of the period: the galactic chronon
     |        |
     |        |--- Black holes = nodes (conjectured double zero)
     |        |      Θ → 0 derived, for the exterior stationary congruence

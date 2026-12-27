@@ -7,7 +7,7 @@
 
 <img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/postulate_bridge.png?raw=true" width="100%" alt="Bedrock">
 
-The postulate is one line, $`S^1 = \partial(\text{Möbius})`$, $`\text{Möbius} \hookrightarrow \mathbb{RP}^3 = S^3/\{\pm I\}`$, with $`\partial S^3 = \emptyset`$, and it nests three objects: the temporal edge $`S^1`$, the Möbius surface it bounds, which embeds unbent in the central quotient $`\mathbb{RP}^3`$ of $`S^3`$, and the space $`S^3`$ that covers it. The standalone mathematics papers below put operators on two of those objects, the surface and the space, a third reads the arithmetic of the four-dimensional filling that the space-quotient $`S^3/2I`$ bounds, and a fourth finds the one self-interaction that quotient leaves a spin-3 block state with the density interaction. The temporal edge $`S^1`$ is the boundary datum produced by the embedding, not a separate spectrum.
+The postulate is one line, $`S^1 = \partial(\text{Möbius})`$, $`\text{Möbius} \hookrightarrow \mathbb{RP}^3 = S^3/\{\pm I\}`$, with $`\partial S^3 = \emptyset`$, and it nests three objects: the temporal edge $`S^1`$, the Möbius surface it bounds, which embeds unbent in the central quotient $`\mathbb{RP}^3`$ of $`S^3`$, and the space $`S^3`$ that covers it. The standalone mathematics papers below put operators on two of those objects, the surface and the space, a third reads the arithmetic of the four-dimensional filling that the space-quotient $`S^3/2I`$ bounds, and a fourth finds the one self-interaction that quotient leaves a spin-3 block state with the density interaction. The temporal edge $`S^1`$ is the band's own boundary circle, a boundary datum rather than a separate spectrum.
 
 ---
 

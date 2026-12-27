@@ -13,7 +13,7 @@
 
 **Summary:** A candidate account of the thermodynamic arrow in a static universe: entropy as the spread of the resolution-amplitude budget over realized modes.
 
-**Inputs:** `temporal-budget.md`, `redshift-and-cooling.md`, the 2I Molien shell spectrum, the chronon and the 120-domain
+**Inputs:** `temporal-budget.md`, `redshift-and-cooling.md`, the 2I Molien shell spectrum, the 120-domain
 
 A candidate MIT account of the thermodynamic arrow in a static universe, scoped to the realization sector. The temporal budget already cools the universe without an exterior; this note asks where the entropy increase comes from, and answers it only where it can.
 
@@ -65,7 +65,7 @@ The entropy needs a count, and two counts enter. Keeping them distinct is what m
 W_\text{modes}(S) = \sum_{N \le N_\text{max}(S)} d_N,
 ```
 
-with $`d_N`$ the $`2I`$-invariant degeneracy of shell $`N`$. **The load-bearing, unwalked step is the link $`S \mapsto N_\text{max}(S)`$:** how much realization unlocks which shell. Until it is derived from the 120-domain or the McKay grading (a second candidate ties $`N_\text{max}`$ to phase resolution through the chronon $`\pi/30`$), the growth of the phase space is a candidate, not a theorem. This map is the physics of the page: the structure sets the phase space, which is what keeps the entropy from being a relabeling of $`S`$.
+with $`d_N`$ the $`2I`$-invariant degeneracy of shell $`N`$. **The load-bearing, unwalked step is the link $`S \mapsto N_\text{max}(S)`$:** how much realization unlocks which shell. Until it is derived from the 120-domain or the McKay grading, the growth of the phase space is a candidate, not a theorem. This map is the physics of the page: the structure sets the phase space, which is what keeps the entropy from being a relabeling of $`S`$.
 
 **The entropy counts microstates over that phase space.** Thermodynamic entropy is not the log of the mode count; it is the log of the number of ways the budget's quanta occupy the accessible modes:
 
