@@ -105,7 +105,7 @@ Among the nonabelian groups, only $`2I`$ has no unheard direction. This page doe
 
 ## VI. The gap for every SU(N)
 
-**Theorem 3 (in the proof of the paper's Proposition 7.1).** Let $`\rho`$ be an irreducible flat unitary connection on $`X`$ of rank $`N \ge 2`$. The multiplicity of $`4/R^2`$ in the coexact spectrum of $`\mathrm{ad}\,\rho`$ is the number of McKay neighbours of $`\rho`$, less one.
+**Theorem 3 (in the proof of the paper's Proposition 7.1, which uses the determinant only at the end nodes).** Let $`\rho`$ be an irreducible flat unitary connection on $`X`$ of rank $`N \ge 2`$. The multiplicity of $`4/R^2`$ in the coexact spectrum of $`\mathrm{ad}\,\rho`$ is the number of McKay neighbours of $`\rho`$, less one.
 
 **Corollary (the paper's Proposition 7.1).** Every flat SU($`N`$) connection on $`S^3/\Gamma`$, $`N \ge 2`$, has adjoint coexact gap $`4/R^2`$, except two, up to gauge equivalence, on $`S^3/2I`$: $`Q'`$ in SU(2), with gap $`36/R^2`$, and $`\mathrm{Sym}^2 Q'`$ in SU(3), with gap $`16/R^2`$.
 
@@ -119,7 +119,7 @@ Three remarks (DERIVED; H8):
 
 The paper's § 1 and § 5.5 give the literature on the theorems. The search ran on 2026-12-26, over the web and arXiv. Three special cases have known sources, which the paper does not go into:
 
-- **The octahedral pair.** Equation (10) of [Dow09] implies that $`\sigma_3`$ and $`\varepsilon \oplus \sigma_2`$ are isospectral on $`S^3/2O`$, although he doesn't state it. With his $`3', 1', 2`$ for $`\sigma_3, \varepsilon, \sigma_2`$, it gives $`S(\sigma_3) - S(\varepsilon) - S(\sigma_2) = 2\,S(2; T) - S(2; R)`$ for any additive spectral quantity $`S`$, where the right side refers to twisted lens spaces of orders 8 and 4. That side is zero, because the two terms refer to cyclic subgroups of order 4 that are conjugate in SU(2).
+- **The octahedral pair.** Equation (10) of [Dow09] implies that $`\sigma_3`$ and $`\varepsilon \oplus \sigma_2`$ are isospectral on $`S^3/2O`$, although he doesn't state it. With his $`3', 1', 2`$ for $`\sigma_3, \varepsilon, \sigma_2`$, it gives $`S(\sigma_3) - S(\varepsilon) - S(\sigma_2) = 2\,S(2; T) - S(2; R)`$ for any additive spectral quantity $`S`$, where the right side refers to twisted lens spaces of orders 8 and 4. That side is zero: $`2\,S(2; T)`$ is the quantity for the group $`\langle T^2 \rangle`$, of order 4, and its character with $`T^2 \mapsto -1`$, $`S(2; R)`$ is the same for $`\langle R \rangle`$, and the two groups are conjugate in SU(2).
 - **Line bundles on $`S^3/ℤ_n`$.** Theorem 4.2 of [Lau16] decides, by counting lattice points, when two flat line bundles over cyclic quotients of $`S^3`$ have the same function spectrum.
 - **The number in Theorem 3.** When $`\rho`$ is trivial on $`-I`$, it is also the number of loops at $`\rho`$ in the McKay quiver of the image of $`\Gamma`$ in SO(3), whose arrows are counted by $`V_2`$. [NS17], § 3, draws these quivers. In its pictures the only vertices of rank at least 2 without a loop are $`\sigma_2`$ for the octahedral group and $`\mathrm{Sym}^2 Q'`$ for the icosahedral group, two of the three end nodes of § VI. The count by neighbours in the affine diagram, and the reading as a multiplicity or a gap, were not located.
 
