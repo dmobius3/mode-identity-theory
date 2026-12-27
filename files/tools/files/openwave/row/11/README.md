@@ -18,7 +18,7 @@ exactly 3 charged-lepton minima; ratios 1 : 207 : 3477
 
 ## Game Plan
 
-**Gap:** MIT assigns the three charged leptons to entries of its mass formula ([Mass Spectrum](/files/spectrum/files/mass-spectrum.md)). The electron goes on its vertex-named sector $`R_7`$, as the benchmark that sets the absolute scale, and the muon and tau go to their nearest compatible entries; in MIT's words, "The gates fix the kind; the mass fixes the generation". The formula's ratios, 1 : 198 : 9372 in-platform, miss the tau by 2.7×. MIT records that miss itself, and no recalibration reconciles both ratios. The null test caps the ×3 count as uninformative. Nothing in MIT selects a lepton state.
+**Gap:** MIT assigns the three charged leptons to entries of its mass formula ([Mass Spectrum](/files/spectrum/files/mass-spectrum.md)). The electron goes on its vertex-named sector $`R_7`$, as the benchmark that sets the absolute scale, and the muon and tau go to their nearest compatible entries; in MIT's words, "The gates fix the kind in each channel; the mass fixes the generation". The formula's ratios, 1 : 198 : 9372 in-platform, miss the tau by 2.7×. MIT records that miss itself, and no recalibration reconciles both ratios. The null test caps the ×3 count as uninformative. Nothing in MIT selects a lepton state.
 
 **Depends on:** these pieces.
 

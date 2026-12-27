@@ -540,7 +540,7 @@ A resolved particle address is the pair $`(\rho, \sigma)`$, with $`\rho`$ an irr
 
 ### Faces sort color
 
-Restrict the propagating mode $`\rho \otimes \sigma`$ to the three-fold face stabilizer $`Z_3`$, and it decomposes into trivial characters and conjugate nontrivial character pairs. The trivial channels are the color singlets and the nontrivial pairs the color triplet and anti-triplet channels. The decomposition determines which color channels are available; the full $`(\rho, \sigma)`$ address determines which one a particle occupies. The framework reads color as generation-independent, applying the same channel rule to the full address in each vacuum.
+Restrict the propagating mode $`\rho \otimes \sigma`$ to the three-fold face stabilizer $`Z_3`$, and it decomposes into trivial characters and conjugate nontrivial character pairs. The trivial channels are the color singlets and the nontrivial pairs the color triplet and anti-triplet channels. The decomposition determines which color channels an address has, not which one a particle occupies: twenty-two of the twenty-four addresses have both kinds, and the muon and the strange quark share an address ([Mass Spectrum](../spectrum/files/mass-spectrum.md#iii-the-24-entries), rank 15). The framework reads color as generation-independent, applying the same channel rule to the full address in each vacuum.
 
 ### Edges sort spin
 
