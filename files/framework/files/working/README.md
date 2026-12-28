@@ -468,7 +468,7 @@ Closed: executed computations and derivations with their outcomes in hand.
 
 **Result (2026-12-26):** Companion to the [Flat Bundles](../bedrock/files/flat-bundles.md) paper, which answers the question left open in § 5 of the Coexact Gap paper and proves the theorems this page states. It keeps what the paper leaves out, for finite $`\Gamma \subset \mathrm{SU}(2)`$ acting on one side of the round sphere: a finite number of levels that already decides, the binary dihedral family level by level, the adjoint spectrum as closed walks on the McKay diagram, and a count of what the spectrum of a flat bundle misses, with a pair of flat SU(9) connections on $`S^3/2O`$ whose distinct adjoints have the same spectrum. One script checks all of these, and the theorems the page states, on the groups it covers. It offers no selection principle for $`2I`$, and no MIT claim rests on it.
 
-**Inputs:** [Flat Bundles](../bedrock/files/flat-bundles.md) §3.2, §5, §7.1; [Coexact gap](../bedrock/files/coexact-gap.md) §3, §4; [The Three Vacua at One Loop](files/three-vacua-one-loop.md) §VIII; [The η-gatekeeper](files/eta-gatekeeper.md), the nine seats; [flat_connection_spectra.py](files/scripts/flat-connection-spectra/flat_connection_spectra.py).
+**Inputs:** [Flat Bundles](../bedrock/files/flat-bundles.md) §3.2, §5, §7; [Coexact gap](../bedrock/files/coexact-gap.md) §3, §4; [The Three Vacua at One Loop](files/three-vacua-one-loop.md) §VIII; [The η-gatekeeper](files/eta-gatekeeper.md), the nine seats; [flat_connection_spectra.py](files/scripts/flat-connection-spectra/flat_connection_spectra.py).
 
 **Parent:** [Flat Bundles](../bedrock/files/flat-bundles.md)
 

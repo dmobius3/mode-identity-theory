@@ -9,11 +9,11 @@
 
 **State:** Closed
 
-**Status (2026-12-26):** Derived, and checked by one script. The theorems stated here are proved in the paper [Flat Bundles](../../bedrock/files/flat-bundles.md): what the spectrum of a flat bundle determines (its Proposition 5.1), the answer to the question of Coexact Gap § 5 (Theorem 1.2), the quotients over which the spectrum determines every flat bundle (Theorem 1.1 and Proposition 5.2), and the adjoint coexact gap for SU($`N`$) (Proposition 7.1). This page keeps what the paper leaves out: how many levels decide (§ III), the binary dihedral family level by level and the reading on the McKay diagram (§ IV), a count of what the spectrum misses, with examples (§ V), the full 1-form gap (§ VI), three more credits (§ VII), what stays open (§ VIII), and the script. No MIT claim rests on this page.
+**Status (2026-12-26):** Derived, and checked by one script. The theorems stated here are proved in the paper [Flat Bundles](../../bedrock/files/flat-bundles.md): what the spectrum of a flat bundle determines (its Proposition 5.1), the answer to the question of Coexact Gap § 5 (Theorem 1.2), the quotients over which the spectrum determines every flat bundle (Theorem 1.1 and Proposition 5.2), and the adjoint coexact gap for SU($`N`$) (Proposition 7.1). This page keeps what the paper leaves out: how many levels decide (§ III), the binary dihedral family level by level and the reading on the McKay diagram (§ IV), a count of what the spectrum misses, with examples (§ V), the full 1-form gap (§ VI), three special cases with known sources (§ VII), what stays open (§ VIII), and the script. No MIT claim rests on this page.
 
 **Summary:** Companion to Flat Bundles: finite cutoffs, the binary dihedral family, closed walks on the McKay diagram, and a count of what the spectrum of a flat bundle on $`S^3/\Gamma`$ misses.
 
-**Inputs:** `../../bedrock/files/flat-bundles.md` (§ 3.2, § 5, § 7.1), `../../bedrock/files/coexact-gap.md` (§ 3, § 4), `three-vacua-one-loop.md` (§ VIII, the SU(3) sectors), `eta-gatekeeper.md` (the nine eta invariants on $`S^3/2I`$), `scripts/flat-connection-spectra/`.
+**Inputs:** `../../bedrock/files/flat-bundles.md` (§ 3.2, § 5, § 7), `../../bedrock/files/coexact-gap.md` (§ 3, § 4), `three-vacua-one-loop.md` (§ VIII, the SU(3) sectors), `eta-gatekeeper.md` (the nine eta invariants on $`S^3/2I`$), `scripts/flat-connection-spectra/`.
 
 **Parent:** `../../bedrock/files/flat-bundles.md`
 
@@ -117,7 +117,7 @@ Three remarks (DERIVED; H8):
 
 ## VII. Literature
 
-The paper's § 1 and § 5.5 give the literature on the theorems. The search ran on 2026-12-26, over the web and arXiv. Three special cases have known sources, which the paper does not go into:
+The paper's § 1 and § 5.5 give the literature on the theorems. The search ran on 2026-12-26, over the web and arXiv. Three special cases have known sources, and the paper credits the first:
 
 - **The octahedral pair.** Equation (10) of [Dow09] implies that $`\sigma_3`$ and $`\varepsilon \oplus \sigma_2`$ are isospectral on $`S^3/2O`$, although he doesn't state it. With his $`3', 1', 2`$ for $`\sigma_3, \varepsilon, \sigma_2`$, it gives $`S(\sigma_3) - S(\varepsilon) - S(\sigma_2) = 2\,S(2; T) - S(2; R)`$ for any additive spectral quantity $`S`$, where the right side refers to twisted lens spaces of orders 8 and 4. That side is zero: $`2\,S(2; T)`$ is the quantity for the group $`\langle T^2 \rangle`$, of order 4, and its character with $`T^2 \mapsto -1`$, $`S(2; R)`$ is the same for $`\langle R \rangle`$, and the two groups are conjugate in SU(2).
 - **Line bundles on $`S^3/ℤ_n`$.** Theorem 4.2 of [Lau16] decides, by counting lattice points, when two flat line bundles over cyclic quotients of $`S^3`$ have the same function spectrum.

@@ -31,9 +31,11 @@ Let $`2I\subset\mathrm{SU}(2)`$ be the binary icosahedral group, of order $`120`
 >
 > When these conditions fail, there are two flat unitary bundles over $`X`$ with the same spectrum for every natural operator that no isometry of $`X`$, with or without complex conjugation, takes to one another.
 
-Condition (iii) says where the obstruction lies. A natural operator sees an element of $`\Gamma`$ only through its class in $`\mathrm O(d+1)`$, while a flat bundle depends on the classes in $`\Gamma`$. When two elements are conjugate in $`\mathrm O(d+1)`$ but not in $`\Gamma`$, there is a flat line bundle on a lens space that covers $`X`$ in two different ways, and its two push-forwards to $`X`$ are not isomorphic but have the same spectrum for every natural operator. An isometry or complex conjugation may still exchange them. So for the last sentence of the theorem we remove their common constituents, which leaves bundles $`B`$ and $`B'`$, and compare $`B\oplus B`$ with $`B\oplus B'`$.
+Condition (iii) says where the obstruction lies. A natural operator sees an element of $`\Gamma`$ only through its class in $`\mathrm O(d+1)`$, while a flat bundle depends on the classes in $`\Gamma`$. When two elements are conjugate in $`\mathrm O(d+1)`$ but not in $`\Gamma`$, there is a flat line bundle on a lens space that covers $`X`$ in two different ways, and its two push-forwards to $`X`$ are not isomorphic but have the same spectrum for every natural operator. An isometry or complex conjugation may still exchange them. So for the last sentence of the theorem we remove their common constituents, which leaves bundles $`B`$ and $`B'`$, and compare $`B\oplus B`$ with $`B\oplus B'`$. Counted without multiplicity, $`B\oplus B'`$ has more irreducible constituents than $`B\oplus B`$, and isometries and complex conjugation preserve this number.
 
-In dimension three the list is $`S^3`$, $`ℝℙ^3`$ and $`S^3/2I`$, the Poincaré homology sphere. Figure 3 shows them among the quotients by finite subgroups of $`\mathrm{SU}(2)`$. For comparison, the untwisted function spectrum determines every spherical three-manifold up to isometry among all of them [Ikeda, Theorem I]. In higher dimensions it need not determine even the fundamental group [CL26].
+Condition (iii) is strong. It makes every element of $`\Gamma`$ conjugate to its inverse, and in the end it leaves only the trivial group, $`\lbrace\pm1\rbrace`$ and perfect groups. The only nontrivial perfect group that acts freely on a sphere by isometries is $`2I`$, which is why (iv) names no other group. The actions with equally many copies of $`Q`$ and $`Q'`$ drop out, because there an element of order $`10`$ and its cube have the same eigenvalues and are not conjugate in $`2I`$, see Figure 2.
+
+We say that $`X`$ *hears every flat bundle* when (i) holds. In dimension three the spaces that do are $`S^3`$, $`ℝℙ^3`$ and $`S^3/2I`$, the Poincaré homology sphere. Figure 3 shows them among the quotients by finite subgroups of $`\mathrm{SU}(2)`$. For comparison, the untwisted function spectrum determines every spherical three-manifold up to isometry among all of them [Ikeda, Theorem I]. In higher dimensions it need not determine even the fundamental group [CL26].
 
 The second theorem is about three-manifolds. Let $`\Gamma\subset\mathrm{SU}(2)`$ act on $`S^3`$ by left translation. We call $`S^3/\Gamma`$ a *homogeneous quotient*. We identify a flat unitary connection on $`S^3/\Gamma`$ with its holonomy representation $`\rho\colon\Gamma\to\mathrm U(N)`$. Its *adjoint bundle* is the flat bundle of trace-free skew-Hermitian endomorphisms of the bundle of $`\rho`$. The *coexact spectrum* is that of the Hodge Laplacian on coexact one-forms, and the *signed curl spectrum* is that of $`\ast\mathrm d`$ on the same forms, both with coefficients in the flat bundle. The paper [Shatto] computes the lowest eigenvalue in the coexact spectrum of the adjoint bundle of an irreducible flat $`\mathrm{SU}(2)`$ connection, and asks whether the whole spectrum separates connections with different adjoint bundles.
 
@@ -41,17 +43,21 @@ The second theorem is about three-manifolds. Let $`\Gamma\subset\mathrm{SU}(2)`$
 
 So the coexact spectrum of the adjoint bundle separates irreducible connections with different adjoint bundles, which answers the question of [Shatto]. This covers the binary dihedral groups, which that paper names as the first test.
 
-Theorem 1.1 is about operators that commute with all of $`\mathrm O(d+1)`$. In §4 we add those that use the orientation, such as the curl. When $`d\equiv3\pmod4`$ the list in Theorem 1.1 stays the same, and for every $`d\equiv1\pmod4`$ with $`d\ge5`$ it grows (Proposition 4.1).
-
 In §6 we turn to spinors in dimension three. The Dirac operators of all spin structures determine every flat unitary bundle over $`S^3`$, $`ℝℙ^3`$ and $`S^3/2I`$. They also do so over the quotient by the binary octahedral group and over the quotients by the binary dihedral groups of order divisible by $`8`$, and over no other spherical three-manifold (Proposition 6.1).
+
+In §7 we return to the lowest eigenvalue. On a homogeneous quotient of curvature $`1/R^2`$, the coexact spectrum of the adjoint bundle of a flat $`\mathrm{SU}(N)`$ connection with $`N\ge2`$ begins at $`4/R^2`$, with two exceptions up to gauge equivalence, both on $`S^3/2I`$ (Proposition 7.1).
+
+Theorem 1.1 is about operators that commute with all of $`\mathrm O(d+1)`$. In §8 we add those that use the orientation, such as the curl. When $`d\equiv3\pmod4`$ the list in Theorem 1.1 stays the same, and for every $`d\equiv1\pmod4`$ with $`d\ge5`$ it grows (Proposition 8.1).
 
 ### Related work
 
-Pesce [Pesce95, Pesce96] and Lauret, Miatello and Rossetti [LMR15] pass from the spectra of space forms to their groups. If two quotients of $`S^d`$ have the same spectrum for every natural operator, then their groups have equally many elements in each conjugacy class of $`\mathrm O(d+1)`$ [Pesce95], see [LMR16, §2]. These papers compare the quotients by two groups, without a flat twist. Lauret [Lauret, Example 4.10] finds different flat line bundles with the same function spectrum over one lens space. Gilkey [Gilkey, Theorem 3.6] shows that eta invariants with coefficients in flat bundles detect the class of a flat bundle in the reduced $`K`$-theory of a spherical space form of odd dimension. Sunada [Sunada85] obtains isospectral manifolds from two subgroups of a finite group whose trivial representations induce the same representation. That a flat bundle on a covering has the spectrum of the induced bundle on the base goes back to Ray and Singer, and Dowker notes it for every natural operator [Dowker, §2]. For functions it is [CP, Lemma 3.8.1], which credits it to Sunada [Sunada87, Lemma 1]. On homogeneous quotients of $`S^3`$, Dowker [Dowker] and Dowker and Chang [DC] use it to reduce spectral quantities for every flat twist to those of lens spaces. In negative curvature the answer is different: over a closed negatively curved manifold of dimension at least three with simple length spectrum, the spectrum of the connection Laplacian determines every orthogonal connection on an oriented Euclidean bundle of low enough rank [CL25, Theorem 1.1]. For $`\Gamma\subset\mathrm{SU}(2)`$ the equivalence of (iii) and (iv) was observed by McKay, in the language of affine Dynkin diagrams (§5.5). Beyond that we did not find Theorem 1.1 in the literature.
+Pesce [Pesce95, Pesce96] and Lauret, Miatello and Rossetti [LMR15] pass from the spectra of space forms to their groups. If two quotients of $`S^d`$ have the same spectrum for every natural operator, then their groups have equally many elements in each conjugacy class of $`\mathrm O(d+1)`$ [Pesce95], see [LMR16, §2]. These papers compare the quotients by two groups, without a flat twist. Lauret [Lauret, Example 4.10] finds different flat line bundles with the same function spectrum over one lens space. Gilkey [Gilkey, Theorem 3.6] shows that eta invariants with coefficients in flat bundles detect the class of a flat bundle in the reduced $`K`$-theory of a spherical space form of odd dimension. That class is coarser than the flat bundle itself. Sunada [Sunada85] obtains isospectral manifolds from two subgroups of a finite group whose trivial representations induce the same representation. That a flat bundle on a covering has the spectrum of the induced bundle on the base goes back to Ray and Singer, and Dowker notes it for every natural operator [Dowker, §2]. For functions it is [CP, Lemma 3.8.1], which credits it to Sunada [Sunada87, Lemma 1]. On homogeneous quotients of $`S^3`$, Dowker [Dowker] and Dowker and Chang [DC] use it to reduce spectral quantities for every flat twist to those of lens spaces. For the binary octahedral group $`2O`$, the second example of §3.2 follows from [Dowker, equation (10)] and a relation between two of its lens space terms, although it is not stated there.
+
+In negative curvature the answer is different: over a closed negatively curved manifold of dimension at least three with simple length spectrum, the spectrum of the connection Laplacian determines every orthogonal connection on an oriented Euclidean bundle of low enough rank [CL25, Theorem 1.1]. For $`\Gamma\subset\mathrm{SU}(2)`$ the equivalence of (iii) and (iv) was observed by McKay, in the language of affine Dynkin diagrams (§5.5). Beyond that we did not find Theorem 1.1 in the literature.
 
 ### Contents
 
-Section 2 fixes the setting. Section 3 constructs the pairs of bundles that no natural operator separates. Section 4 proves Theorem 1.1 and treats orientation. Section 5 proves Theorem 1.2 and describes the three-dimensional list in terms of the restriction of representations from $`\mathrm{SU}(2)`$. Section 6 treats spin structures. Section 7 extends the theorem of [Shatto] on the lowest eigenvalue to $`\mathrm{SU}(N)`$, and lists open questions.
+Sections 2 to 4 are about all dimensions: what a natural operator can hear, two bundles that it cannot tell apart, and the proof of Theorem 1.1. Sections 5 to 7 are about dimension three: what the trace of a group element decides, with Theorem 1.2, what spin structures add to it, and the lowest eigenvalue. Section 8 lets the operators use the orientation, and Section 9 lists open questions.
 
 ---
 
@@ -69,13 +75,13 @@ The polynomial $`p_\gamma`$ gives the eigenvalues of $`\gamma`$ with their multi
 
 ### 2.2 Flat bundles
 
-A unitary representation $`\tau\colon\Gamma\to\mathrm U(N)`$, with character $`\chi_\tau`$, gives a flat bundle $`E_\tau`$ over $`X`$. Its sections are the maps $`s\colon S^d\to ℂ^N`$ with $`s(\gamma x)=\tau(\gamma)s(x)`$ for all $`\gamma\in\Gamma`$. Since $`S^d`$ is simply connected, every flat unitary bundle over $`X`$ arises this way, and $`E_\tau\cong E_{\tau'}`$ exactly when $`\tau\cong\tau'`$. Throughout, *isomorphic* means isomorphic as flat bundles, by a parallel isomorphism. A flat bundle is irreducible when its representation is. We say that $`X`$ *hears every flat bundle* when (i) of Theorem 1.1 holds.
+A unitary representation $`\tau\colon\Gamma\to\mathrm U(N)`$, with character $`\chi_\tau`$, gives a flat bundle $`E_\tau`$ over $`X`$. Its sections are the maps $`s\colon S^d\to ℂ^N`$ with $`s(\gamma x)=\tau(\gamma)s(x)`$ for all $`\gamma\in\Gamma`$. Since $`S^d`$ is simply connected, every flat unitary bundle over $`X`$ arises this way, and $`E_\tau\cong E_{\tau'}`$ exactly when $`\tau\cong\tau'`$. Throughout, *isomorphic* means isomorphic as flat bundles, by a parallel isomorphism. A flat bundle is irreducible when its representation is.
 
 ### 2.3 Natural operators
 
 Let $`W`$ be a Hermitian vector bundle over $`S^d`$ on which $`\mathrm O(d+1)`$ acts, and let $`H`$ be a closed $`\mathrm O(d+1)`$-invariant subspace of its square-integrable sections. A *natural operator* is a self-adjoint operator $`D`$ on $`H`$ that commutes with $`\mathrm O(d+1)`$ and has discrete spectrum with finite multiplicities. Twisted by $`E_\tau`$, it acts on the $`\Gamma`$-invariants of $`H\otimes ℂ^N`$. When $`D`$ is a differential operator, this is the operator on $`X`$ with coefficients in $`E_\tau`$, acting on the sections that correspond to these invariants. The Laplacians on functions, on differential forms and on symmetric tensors are examples.
 
-Pesce [Pesce96, Appendix] takes elliptic differential operators on all sections of $`W`$. For odd $`d`$ that excludes $`\ast\mathrm d`$ on differential forms of degree $`(d-1)/2`$, whose kernel is infinite-dimensional. On the coclosed forms of this degree $`\ast\mathrm d`$ has finite multiplicities, and §4 treats it, with $`\mathrm{SO}(d+1)`$ in place of $`\mathrm O(d+1)`$ because it uses the orientation.
+Pesce [Pesce96, Appendix] takes elliptic differential operators on all sections of $`W`$. For odd $`d`$ that excludes $`\ast\mathrm d`$ on differential forms of degree $`(d-1)/2`$, whose kernel is infinite-dimensional. On the coclosed forms of this degree $`\ast\mathrm d`$ has finite multiplicities, and §8 treats it, with $`\mathrm{SO}(d+1)`$ in place of $`\mathrm O(d+1)`$ because it uses the orientation.
 
 A bundle $`W`$ is given by the representation of the stabilizer $`\mathrm O(d)`$ on a fibre. Every irreducible representation of $`\mathrm O(d)`$ occurs in a tensor power of $`ℂ^d`$, so $`W`$ is always a bundle of tensors. Spinors are not among them. Section 6 treats them in dimension three.
 
@@ -101,7 +107,11 @@ Without the twist, the second formula is Ikeda's [Ikeda, Theorem 2.2]. In the fi
 
 ## 3. Two coverings
 
-When two elements of $`\Gamma`$ are conjugate in $`\mathrm O(d+1)`$ but not in $`\Gamma`$, they give two flat bundles over $`X`$ that no natural operator separates.
+This section constructs pairs of flat bundles that no natural operator separates. The easiest pair is a flat line bundle $`L`$ over $`X`$ and its conjugate $`\bar L`$. An orthogonal matrix and its inverse have the same eigenvalues, so by Lemma 2.1 no natural operator tells $`L`$ from $`\bar L`$, and the two are isomorphic only when the character of $`L`$ takes its values in $`\lbrace\pm1\rbrace`$. An element and its inverse are one case of two elements of $`\Gamma`$ that are conjugate in $`\mathrm O(d+1)`$. Whenever two such elements lie in different classes of $`\Gamma`$, they give two different bundles that no natural operator separates.
+
+### 3.1 The construction
+
+Let $`g`$ and $`g'`$ be elements of $`\Gamma`$ that are conjugate in $`\mathrm O(d+1)`$ but not in $`\Gamma`$. An element of $`\mathrm O(d+1)`$ that conjugates $`g`$ to $`g'`$ gives an isometry of the lens spaces $`S^d/\langle g\rangle`$ and $`S^d/\langle g'\rangle`$. It matches the flat line bundles whose characters take the same value at $`g`$ and at $`g'`$. Both lens spaces cover $`X`$. This gives one line bundle on one lens space, and two coverings of $`X`$ along which to push it down, as in Figure 1(a). On representations, the push-forward is induction. That a flat bundle on a covering has the spectrum of its push-forward is known, see §1. Here the two coverings come from two elements that are not conjugate in $`\Gamma`$, and the result is two bundles over one space.
 
 > **Lemma 3.1.** Let $`g`$ and $`g'`$ be elements of $`\Gamma`$ that are conjugate in $`\mathrm O(d+1)`$ but not in $`\Gamma`$, and let $`k`$ be their order. For $`s`$ modulo $`k`$ let $`\chi_s`$ be the character of $`\langle g\rangle`$ with $`\chi_s(g)=\mathrm e^{2\pi\mathrm i s/k}`$, and let $`\chi'_s`$ be the character of $`\langle g'\rangle`$ with $`\chi'_s(g')=\mathrm e^{2\pi\mathrm i s/k}`$. Let $`E_s`$ and $`E'_s`$ be the flat bundles over $`X`$ of the representations of $`\Gamma`$ induced from $`\chi_s`$ and $`\chi'_s`$.
 >
@@ -122,10 +132,6 @@ An element of $`\mathrm O(d+1)`$ that conjugates $`g`$ to $`g'`$ conjugates $`g^
 Now add the characters of the bundles $`E_s`$ with the weights $`\mathrm e^{-2\pi\mathrm i s/k}`$. The sum is induced from the function $`\sum_s\mathrm e^{-2\pi\mathrm i s/k}\chi_s`$ on $`\langle g\rangle`$, which is $`k`$ at $`g`$ and $`0`$ elsewhere. So it is positive on the conjugacy class of $`g`$ in $`\Gamma`$ and zero off that class. The same sum for the bundles $`E'_s`$ is positive on the class of $`g'`$ and zero off it. These are different classes, so the two sums differ, and $`E_s`$ and $`E'_s`$ are not isomorphic for at least one $`s`$.
 
 (b) Take such an $`s`$ and remove the common constituents: $`E_s\cong A\oplus B`$ and $`E'_s\cong A\oplus B'`$, where no irreducible flat bundle is a constituent of both $`B`$ and $`B'`$. Since $`E_s`$ and $`E'_s`$ have the same rank, so do $`B`$ and $`B'`$, and neither is zero. Multiplicities add over direct sums. So $`B`$ and $`B'`$ have the same spectrum for every natural operator, and so do $`B\oplus B`$ and $`B\oplus B'`$. An isometry of $`X`$ lifts to an isometry of $`S^d`$ that normalizes $`\Gamma`$. So isometries of $`X`$ and complex conjugation permute the irreducible flat bundles over $`X`$, and they preserve the number of different irreducible constituents of a flat bundle. This number is larger for $`B\oplus B'`$ than for $`B\oplus B`$. $`\square`$
-
-### 3.1 The picture
-
-The bundle $`E_s`$ is the push-forward of a flat line bundle along the covering $`S^d/\langle g\rangle\to X`$. An element of $`\mathrm O(d+1)`$ that conjugates $`g`$ to $`g'`$ identifies the lens spaces $`S^d/\langle g\rangle`$ and $`S^d/\langle g'\rangle`$, together with the two line bundles. So $`E_s`$ and $`E'_s`$ are one line bundle on one lens space, pushed down along two coverings of $`X`$, as in Figure 1(a). That $`E_s`$ has the spectrum of the line bundle on $`S^d/\langle g\rangle`$ is known, see §1. Here the twists come from two elements that are conjugate in $`\mathrm O(d+1)`$ but not in $`\Gamma`$, and this gives two bundles over one space.
 
 <p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/fb-coverings.png?raw=true" width="70%" alt="Left: the lens spaces of g and g' with their line bundles, matched by an isometry, each covering X; the two push-forwards are E_s and E'_s. Right: on the quotient by the binary octahedral group, E_0 and E'_0 as bars of length 12 with the common part A of rank 9, and what is left, B = sigma_3 and B' = epsilon plus sigma_2, shaded"></p>
 
@@ -167,9 +173,11 @@ Lemma 3.1 and its proof hold for every closed Riemannian manifold with finite fu
 
 ---
 
-## 4. Proof of the main theorem, and orientation
+## 4. Proof of the main theorem
 
-The proof uses three classical facts.
+Section 3 shows that (iii) is necessary. It remains to find the spaces that satisfy it, and to show that they hear every flat bundle. Condition (iii) turns every coincidence of $`p`$ into a conjugacy in $`\Gamma`$, and two coincidences are always available: an element and its inverse, and any two elements of order $`4`$. If the Sylow $`2`$-subgroups of $`\Gamma`$ are cyclic, the first coincidence brings $`\Gamma`$ down to $`1`$ or $`\lbrace\pm1\rbrace`$. Otherwise they are generalized quaternion, and the two coincidences together leave $`\Gamma`$ no linear character but the trivial one, so $`\Gamma`$ is perfect. A nontrivial perfect $`\Gamma`$ is isomorphic to $`2I`$, its action is built from $`Q`$ and $`Q'`$, and (iii) excludes the case in which they occur equally often.
+
+Three classical facts are used on the way, the first for the Sylow subgroups and the other two for the perfect groups.
 
 **(F1)** A finite $`2`$-group with only one element of order $`2`$ is cyclic or generalized quaternion [Brown, Chapter IV, Theorem 4.3], [Conrad, Theorem 4.10].
 
@@ -217,72 +225,17 @@ The group $`H_1(X;ℤ)`$ is the largest abelian quotient of $`\Gamma`$. So by St
 
 The equivalence of (i) and (ii) is about all flat bundles at once. For a single pair of bundles, functions can miss more than other natural operators do. Let $`\zeta=\mathrm e^{2\pi\mathrm i/q}`$ with $`q\ge7`$ odd, let the cyclic group of order $`q`$ act on $`S^3\subset ℂ^2`$ with the generator $`\mathrm{diag}(\zeta,\zeta^2)`$, and let $`\chi_j`$ be its character that sends this generator to $`\zeta^j`$. The flat line bundles of $`\chi_1`$ and $`\chi_2`$ have the same function spectrum [Lauret, Example 4.10]. The coexact one-forms on $`S^3`$ with the lowest eigenvalue, $`4`$, are the contractions of the constant two-forms on $`ℝ^4`$ with the position vector. The group acts on them by the characters $`\chi_j`$ with $`j=0,0,\pm1,\pm3`$. So $`4`$ occurs in the coexact spectrum for $`\chi_1`$ and, since $`q\ge7`$, not for $`\chi_2`$. So no isometry, with or without complex conjugation, takes one bundle to the other. And by Lemma 2.1 the sums of $`\chi_1-\chi_2`$ over the elements that share a polynomial $`p`$ are not all zero, although the function spectra agree. So the functions $`1/p`$ of this group are linearly dependent.
 
-### 4.1 Orientation
-
-We turn to operators that use the orientation. An operator is *natural for* $`\mathrm{SO}(d+1)`$ if it is as in §2, with $`\mathrm{SO}(d+1)`$ in place of $`\mathrm O(d+1)`$. For even $`d`$ every element of $`\Gamma`$ has a real eigenvalue, so its square has the eigenvalue $`1`$ and is $`1`$. Then $`X`$ is $`S^d`$ or $`ℝℙ^d`$, and $`ℝℙ^d`$ is not orientable. For odd $`d`$ an element of $`\mathrm O(d+1)`$ of determinant $`-1`$ has the eigenvalue $`1`$. So $`\Gamma`$ lies in $`\mathrm{SO}(d+1)`$, and these operators descend to $`X`$.
-
-> **Proposition 4.1.** **(a)** Let $`d\equiv3\pmod 4`$. Theorem 1.1 stays true, its last sentence included, with $`\mathrm{SO}(d+1)`$ in place of $`\mathrm O(d+1)`$ in (iii) and in the definition of natural operators.
->
-> **(b)** For every $`d\equiv1\pmod 4`$ with $`d\ge5`$ this fails. Put $`m=(d+1)/2`$, let $`ℤ_3`$ act on $`S^d\subset ℂ^m`$ by scalars, and let $`L`$ be a nontrivial flat line bundle over $`S^d/ℤ_3`$. No two different elements of $`ℤ_3`$ are conjugate in $`\mathrm{SO}(d+1)`$, although $`S^d/ℤ_3`$ is not on the list in (iv). No natural operator separates $`L`$ from $`\bar L`$. The operator $`\mathrm i\ast\mathrm d`$ on coclosed forms of degree $`m-1`$ is natural for $`\mathrm{SO}(d+1)`$. Its lowest positive eigenvalue on $`S^d`$ is $`m`$, and the multiplicities of $`m`$ on $`L`$ and on $`\bar L`$ differ by $`3^{(d-1)/4}`$. The spectrum of this operator and the function spectrum together determine every flat unitary bundle over $`S^d/ℤ_3`$.
->
-> **(c)** Let $`d\equiv1\pmod4`$. The operators natural for $`\mathrm{SO}(d+1)`$ determine every flat unitary bundle over $`X`$ exactly when $`\Gamma`$ is cyclic and no two different elements of $`\Gamma`$ are conjugate in $`\mathrm{SO}(d+1)`$.
-
-For $`d\equiv3\pmod4`$, then, operators natural for $`\mathrm{SO}(d+1)`$ do not change the list. An example is $`\ast\mathrm d`$ on coclosed forms of degree $`(d-1)/2`$, which is the curl in dimension three.
-
-*Proof.* (a) The first formula of Lemma 2.1 and Lemma 3.1 hold with $`\mathrm{SO}(d+1)`$ in place of $`\mathrm O(d+1)`$, by the same proofs. So only the step from (iii) to (iv) has to be looked at again. Its proof used conjugacy in $`\mathrm O(d+1)`$ for three kinds of pairs, and each of them is conjugate in $`\mathrm{SO}(d+1)`$.
-
-*An element $`\gamma`$ of $`\Gamma`$ and its inverse.* Decompose $`ℝ^{d+1}`$ into $`(d+1)/2`$ orthogonal planes that $`\gamma`$ rotates, and reflect each plane in a line. This conjugates $`\gamma`$ to $`\gamma^{-1}`$, and the determinant is $`1`$ because $`(d+1)/2`$ is even. The fact is known [Gongopadhyay, Theorem 3.5].
-
-*The elements $`y`$, $`xy`$ and $`x_0`$ of Step 3.* Step 3 used the conjugacy of elements of order $`4`$ only for these. Conjugation by $`y`$, and by $`xy`$, takes $`x_0`$ to $`x_0^{-1}=-x_0`$. So $`x_0`$ anticommutes with $`y`$ and with $`xy`$. Let $`I`$ and $`J`$ be orthogonal matrices with $`I^2=J^2=-1`$ and $`IJ=-JI`$, and put $`K=(I+J)/\sqrt2`$. Then $`K`$ is skew-symmetric with $`K^2=-1`$, so it is orthogonal with determinant $`1`$, and $`KIK^{-1}=J`$. Hence $`x_0`$ is conjugate in $`\mathrm{SO}(d+1)`$ to $`y`$ and to $`xy`$.
-
-*The elements $`g`$ and $`g^2`$ of Step 4, when $`a=b`$.* Up to conjugation by unit quaternions in each coordinate, which lies in $`\mathrm{SO}(d+1)`$, $`g`$ acts on $`ℝ^{d+1}=ℍ^a\oplus ℍ^a`$ by left multiplication by $`(q,q^2)`$, where $`q`$ is a unit quaternion of order $`5`$. So $`g^2`$ acts by $`(q^2,q^4)`$. Since $`q^4=q^{-1}`$ is conjugate to $`q`$ among the unit quaternions, $`g^2`$ is conjugate to $`(q^2,q)`$. Exchanging the two copies of $`ℍ^a`$ turns this into $`(q,q^2)`$, and the exchange has determinant $`1`$ because $`ℍ^a`$ has even real dimension.
-
-(b) Let $`g`$ be the generator of $`ℤ_3`$ that multiplies $`ℂ^m`$ by $`\omega=\mathrm e^{2\pi\mathrm i/3}`$. A real linear map $`T`$ with $`TgT^{-1}=g^{-1}`$ is antilinear. So $`T`$ is complex conjugation on $`ℂ^m`$ followed by a complex linear map. The first has determinant $`(-1)^m=-1`$, since $`m`$ is odd, and the second has positive real determinant. So $`g`$ and $`g^{-1}`$ are not conjugate in $`\mathrm{SO}(d+1)`$. They have the same $`p`$, so by Lemma 2.1 no natural operator separates $`L`$ from $`\bar L`$.
-
-For $`d\equiv1\pmod4`$ the operator $`\mathrm i\ast\mathrm d`$ is self-adjoint, and on $`S^d`$ its nonzero eigenvalues are $`\pm(m+k)`$ with $`k=0,1,2,\ldots`$ [Bär19, Theorem 5.2]. We describe the eigenforms for $`\pm m`$. Let $`\star`$ be the Hodge star of $`ℝ^{d+1}`$. Since $`m`$ is odd, $`\star^2=-1`$ on $`m`$-forms. Let $`\Lambda_+`$ and $`\Lambda_-`$ be the eigenspaces of $`\star`$ on $`\Lambda^mℂ^{d+1}`$ for the eigenvalues $`\mathrm i`$ and $`-\mathrm i`$, regarded as spaces of constant $`m`$-forms on $`ℝ^{d+1}`$. For a constant $`m`$-form $`\beta`$ let $`\iota_x\beta`$ be its contraction with the position vector, restricted to $`S^d`$. Then $`\mathrm d(\iota_x\beta)`$ is $`m`$ times the restriction of $`\beta`$, and the star on $`S^d`$ takes the restriction of $`\beta`$ to $`\iota_x(\star\beta)`$, up to a sign that depends only on $`d`$. If $`\iota_x\beta=0`$ for every $`x`$, then $`\beta=0`$. An eigenform of $`\mathrm i\ast\mathrm d`$ for a nonzero eigenvalue is coclosed. So $`\iota_x`$ embeds $`\Lambda_+`$ and $`\Lambda_-`$ in the eigenspaces of $`\mathrm i\ast\mathrm d`$ for $`m`$ and $`-m`$, in one order or the other. Each of $`\Lambda_\pm`$ has dimension $`\frac12\binom{2m}m`$, which is the multiplicity of $`\pm m`$ in [Bär19, Theorem 5.2]. So the embeddings are onto. They commute with $`\mathrm{SO}(d+1)`$. The same map in dimension three is in [Bär19, Lemma 5.10].
-
-We compare the characters of $`\Lambda_+`$ and $`\Lambda_-`$ at $`g`$. In the complexification of the $`j`$th coordinate plane of $`ℂ^m`$ let $`f_j`$ and $`\bar f_j`$ be eigenvectors of $`g`$ with the eigenvalues $`\omega`$ and $`\bar\omega`$. The products over $`j=1,\ldots,m`$ of one of $`1`$, $`f_j`$, $`\bar f_j`$ and $`f_j\wedge\bar f_j`$ form a basis of $`\Lambda ℂ^{d+1}`$ that consists of eigenvectors of $`g`$. Up to signs that depend only on the degrees, $`\star`$ is the product of the stars of the $`m`$ planes. The star of a plane multiplies $`f_j`$ and $`\bar f_j`$ by opposite numbers, and it exchanges $`1`$ and $`f_j\wedge\bar f_j`$ up to factors. So $`\star`$ takes a product to a multiple of the one in which $`1`$ and $`f_j\wedge\bar f_j`$ are exchanged for every $`j`$. Only the $`2^m`$ products with $`f_j`$ or $`\bar f_j`$ for every $`j`$ are eigenvectors of $`\star`$. The eigenvalue is $`\pm\mathrm i(-1)^n`$, where $`n`$ is the number of factors $`\bar f_j`$, and the sign is the same for all $`2^m`$ products. The others do not contribute to the trace of $`\star g`$ on $`\Lambda^mℂ^{d+1}`$. This trace is $`\mathrm i`$ times the difference of the two characters at $`g`$. So the difference is
-
-```math
-\pm\sum_{n=0}^m\binom mn(-1)^n\omega^{m-n}\bar\omega^n
-=\pm(\omega-\bar\omega)^m=\pm(\mathrm i\sqrt3)^m.
-```
-
-Let the characters of $`ℤ_3`$ that take $`g`$ to $`\omega`$ and to $`\bar\omega`$ occur $`n_1`$ and $`n_2`$ times in $`\Lambda_+`$. Since $`\star`$ is real, complex conjugation exchanges $`\Lambda_+`$ and $`\Lambda_-`$, and it exchanges the two characters. So they occur $`n_2`$ and $`n_1`$ times in $`\Lambda_-`$, and the trivial character occurs equally often in both. The difference at $`g`$ is therefore $`(n_1-n_2)(\omega-\bar\omega)=(n_1-n_2)\,\mathrm i\sqrt3`$. This gives
-
-```math
-\lvert n_1-n_2\rvert=3^{(m-1)/2}=3^{(d-1)/4}.
-```
-
-By the first formula of Lemma 2.1 the multiplicities of $`m`$ on $`L`$ and on $`\bar L`$ are $`n_1`$ and $`n_2`$ in one order or the other.
-
-For the last sentence, let $`E`$ be a flat unitary bundle over $`S^d/ℤ_3`$. The function spectrum gives the rank of $`E`$, by the pole at $`z=1`$ in Lemma 2.1, and the multiplicity of the trivial bundle in $`E`$, which is that of the eigenvalue $`0`$. So it gives the sum of the multiplicities of $`L`$ and $`\bar L`$. The multiplicity of the eigenvalue $`m`$ then gives each of them, because $`n_1\ne n_2`$.
-
-(c) The first formula of Lemma 2.1 and Lemma 3.1 hold with $`\mathrm{SO}(d+1)`$ in place of $`\mathrm O(d+1)`$. So if two elements of $`\Gamma`$ are conjugate in $`\mathrm{SO}(d+1)`$ but not in $`\Gamma`$, then two different flat bundles have the same spectrum for every operator natural for $`\mathrm{SO}(d+1)`$. Suppose that there are no two such elements. Every irreducible representation of $`\mathrm{SO}(d+1)`$ occurs in the sections of some bundle $`W`$, and the identity on one copy of it is natural for $`\mathrm{SO}(d+1)`$. By Lemma 2.1 the multiplicities for $`E_\tau`$ then give the sum of $`\chi\,\chi_\tau`$ over $`\Gamma`$ for every character $`\chi`$ of $`\mathrm{SO}(d+1)`$. The characters separate the conjugacy classes of $`\mathrm{SO}(d+1)`$ and span an algebra, so these sums determine the sum of $`\chi_\tau`$ over the elements of $`\Gamma`$ in each class of $`\mathrm{SO}(d+1)`$. These elements form one class of $`\Gamma`$, so $`\chi_\tau`$ is determined. When $`\Gamma`$ is cyclic, the condition says that no two different elements of $`\Gamma`$ are conjugate in $`\mathrm{SO}(d+1)`$.
-
-It remains to find, when $`\Gamma`$ is not cyclic, two elements that are conjugate in $`\mathrm{SO}(d+1)`$ but not in $`\Gamma`$. Put $`m=(d+1)/2`$, which is odd. The representation of $`\Gamma`$ on $`ℝ^{d+1}`$ is the real space of a unitary representation on $`ℂ^m`$ [Gilkey, Introduction]. Since $`d\equiv1\pmod4`$, the Sylow subgroups of $`\Gamma`$ are cyclic [CL26, §1]. So $`\Gamma`$ is generated by two elements $`A`$ and $`B`$ with
-
-```math
-A^a=B^n=1,\qquad BAB^{-1}=A^r,
-```
-
-where $`(r-1)n`$ is prime to $`a`$. Let $`e`$ be the order of $`r`$ modulo $`a`$. Then $`e`$ divides $`n`$, and every prime divisor of $`e`$ divides $`q=n/e`$ [CL26, Lemmas 2.1 and 2.2]. We have $`e>1`$, because $`\Gamma`$ is not cyclic. We show that $`B`$ and $`B^{1+q}`$ are such elements.
-
-They are not conjugate in $`\Gamma`$. Since $`r-1`$ is prime to $`a`$, the commutator subgroup of $`\Gamma`$ is $`\langle A\rangle`$, and the quotient is cyclic of order $`n`$, generated by the image of $`B`$. There $`B`$ and $`B^{1+q}`$ have different images, because $`n`$ does not divide $`q`$.
-
-They are conjugate in $`\mathrm U(m)`$, which lies in $`\mathrm{SO}(d+1)`$. The elements $`A`$ and $`B^e`$ commute. Let $`v\in ℂ^m`$ be an eigenvector of both, with $`Av=\alpha v`$ and $`B^ev=\beta v`$. Then $`B^{-j}v`$ is an eigenvector of $`A`$ with the eigenvalue $`\alpha^{r^j}`$. No power of $`A`$ but $`1`$ has the eigenvalue $`1`$, so $`\alpha`$ is a primitive $`a`$th root of unity, and these eigenvalues are different for $`0\le j<e`$. So the vectors $`B^{-j}v`$ with $`0\le j<e`$ span an invariant subspace $`U`$ of rank $`e`$. On $`U`$ we have $`B^e=\beta`$, and $`B`$ permutes $`e`$ independent lines cyclically. So the eigenvalues of $`B`$ on $`U`$ are the $`e`$ different $`e`$th roots of $`\beta`$. In the same way, $`\beta`$ is a primitive $`q`$th root of unity. If $`\mu^e=\beta`$, then $`(\mu^{1+q})^e=\beta^{1+q}=\beta`$. So the map $`\mu\mapsto\mu^{1+q}`$ takes the $`e`$th roots of $`\beta`$ to $`e`$th roots of $`\beta`$. It is injective on them, because they are $`n`$th roots of unity, and $`1+q`$ is prime to $`n`$: every prime divisor of $`n=eq`$ divides $`q`$. Hence $`B`$ and $`B^{1+q}`$ have the same eigenvalues on $`U`$. Since $`ℂ^m`$ is a sum of such subspaces, they are conjugate in $`\mathrm U(m)`$. $`\square`$
-
-For $`d=5`$ the multiplicities of the eigenvalue $`3`$ on $`L`$ and $`\bar L`$ are $`3`$ and $`6`$, in one order or the other. Indeed $`g`$ acts on $`\Lambda^3ℂ^6`$ with the eigenvalues $`1`$, $`\omega`$ and $`\bar\omega`$, of multiplicities $`2`$, $`9`$ and $`9`$, so $`n_1+n_2=9`$.
-
-The condition in (c) depends on more than the group. If $`ℤ_7`$ acts on $`S^5\subset ℂ^3`$ with the weights $`(1,1,1)`$, no two different elements are conjugate in $`\mathrm{SO}(6)`$. With the weights $`(1,2,4)`$, a generator and its square are.
-
 ---
 
 ## 5. Homogeneous quotients in dimension three
 
-### 5.1 Setting
+How much of a flat bundle survives when a natural operator sees only the trace of a group element? In this section that is all it sees. Throughout, $`\Gamma\subset\mathrm{SU}(2)`$ is finite and acts by left translation on $`S^3`$, the group of unit quaternions, and $`X=S^3/\Gamma`$. An element of $`\Gamma`$ of trace $`t`$ has $`p(z)=(1-tz+z^2)^2`$, so two elements of $`\Gamma`$ are conjugate in $`\mathrm O(4)`$ exactly when they have the same trace.
 
-In this section $`\Gamma\subset\mathrm{SU}(2)`$ is finite and acts by left translation on $`S^3`$, the group of unit quaternions, and $`X=S^3/\Gamma`$. An element of $`\Gamma`$ of trace $`t`$ has $`p(z)=(1-tz+z^2)^2`$. So two elements of $`\Gamma`$ are conjugate in $`\mathrm O(4)`$ exactly when they have the same trace. Let $`V_m`$ be the irreducible representation of $`\mathrm{SU}(2)`$ of dimension $`m+1`$, with character $`\chi_m`$. For a unitary representation $`\tau`$ of $`\Gamma`$ and $`m\ge0`$ put
+Proposition 5.1 shows that the function spectrum, the coexact spectrum and the signed curl spectrum of $`E_\tau`$ carry the same information: the sums of $`\chi_\tau`$ over the elements of each trace. The proof of Theorem 1.2 starts from the classes that share a trace, which §5.2 lists and Figure 3 draws, and shows that these sums separate the adjoint bundles of irreducible connections whenever they are not isomorphic. The rest of the section says in two other ways what sets $`S^3`$, $`ℝℙ^3`$ and $`S^3/2I`$ apart, and what changes for real bundles.
+
+### 5.1 Multiplicities
+
+Let $`V_m`$ be the irreducible representation of $`\mathrm{SU}(2)`$ of dimension $`m+1`$, with character $`\chi_m`$. For a unitary representation $`\tau`$ of $`\Gamma`$ and $`m\ge0`$ put
 
 ```math
 F_\tau(m)=\dim\mathrm{Hom}_\Gamma(V_m,\tau)
@@ -324,6 +277,8 @@ So in $`ℤ_n`$, in $`D_n^*`$ with $`n`$ odd, in $`2T`$ and in $`2I`$, two eleme
 **Figure 3.** The conjugacy classes of groups $`\Gamma\subset\mathrm{SU}(2)`$, one dot for each class, at its trace. A filled dot is a class that contains the inverses of its elements, and inversion exchanges the two open dots at one trace. The columns say for $`X=S^3/\Gamma`$ whether the function spectrum determines every flat unitary bundle (Theorem 1.1), whether it determines every flat orthogonal bundle (§5.6), and whether the Dirac spectra of all spin structures determine every flat unitary bundle (Proposition 6.1). The first answer is yes exactly when no trace carries more than one dot, the second when none carries more than one filled dot, and the third when no dot is open. The groups $`ℤ_n`$ with $`n\ge3`$ have the same answers as $`ℤ_5`$, the groups $`D_n^*`$ with $`n`$ odd as $`D_3^*`$, and those with $`n`$ even as $`D_4^*`$.
 
 ### 5.3 The three spectra
+
+We now have three spectra for each flat bundle. One might expect the curl to know more than its square, because it knows a sign, and one-forms to know more than functions. On these quotients all three know the same.
 
 > **Proposition 5.1.** Let $`\Gamma\subset\mathrm{SU}(2)`$ be finite, and let $`\tau`$ and $`\tau'`$ be unitary representations of $`\Gamma`$. The following are equivalent:
 >
@@ -400,9 +355,11 @@ The list in Theorem 1.1 depends on allowing unitary bundles. A flat orthogonal b
 
 ## 6. Spin structures in dimension three
 
-### 6.1 Setting
+The operators so far act on tensors, and they see $`\Gamma`$ only through the orthogonal group. What more can be heard when the action is lifted to the spin group? A spin structure is a choice of such a lift, and two lifts differ by a sign for each element of $`\Gamma`$. On the quotients by $`2O`$ and by $`D_n^*`$ with $`n`$ even, these signs separate the classes that share a trace. They never separate an element from its inverse.
 
-The group $`\mathrm{Spin}(4)=\mathrm{SU}(2)\times\mathrm{SU}(2)`$ acts on the unit quaternions by $`(a,b)\cdot x=axb^{-1}`$. Let $`X=S^3/\Gamma`$ be a spherical three-manifold, so $`\Gamma\subset\mathrm{SO}(4)`$ as in §4. The spin structures on $`X`$ correspond to the homomorphisms $`s\colon\Gamma\to\mathrm{Spin}(4)`$ that lift the inclusion [Bär96, §3]. An operator is *natural for* $`\mathrm{Spin}(4)`$ if it is as in §2, with $`\mathrm{Spin}(4)`$ in place of $`\mathrm O(d+1)`$. On $`X`$ with the spin structure $`s`$ and coefficients in $`E_\tau`$ it acts on the $`\Gamma`$-invariants of $`H\otimes ℂ^N`$, where $`\Gamma`$ acts on $`H`$ through $`s`$. The Dirac operator on spinors is an example. As in Lemma 2.1, the multiplicity of an eigenvalue $`\lambda`$ on $`E_\tau`$ is
+### 6.1 Spin structures as lifts
+
+Let $`X=S^3/\Gamma`$ be a spherical three-manifold. An element of $`\mathrm O(4)`$ of determinant $`-1`$ has the eigenvalue $`1`$, so $`\Gamma\subset\mathrm{SO}(4)`$. The group $`\mathrm{Spin}(4)=\mathrm{SU}(2)\times\mathrm{SU}(2)`$ acts on the unit quaternions by $`(a,b)\cdot x=axb^{-1}`$. The spin structures on $`X`$ correspond to the homomorphisms $`s\colon\Gamma\to\mathrm{Spin}(4)`$ that lift the inclusion [Bär96, §3]. An operator is *natural for* $`\mathrm{Spin}(4)`$ if it is as in §2, with $`\mathrm{Spin}(4)`$ in place of $`\mathrm O(d+1)`$. On $`X`$ with the spin structure $`s`$ and coefficients in $`E_\tau`$ it acts on the $`\Gamma`$-invariants of $`H\otimes ℂ^N`$, where $`\Gamma`$ acts on $`H`$ through $`s`$. The Dirac operator on spinors is an example. As in Lemma 2.1, the multiplicity of an eigenvalue $`\lambda`$ on $`E_\tau`$ is
 
 ```math
 \frac1{\lvert\Gamma\rvert}\sum_{\gamma\in\Gamma}\chi_\lambda(s(\gamma))\,\chi_\tau(\gamma), \qquad (2)
@@ -411,6 +368,8 @@ The group $`\mathrm{Spin}(4)=\mathrm{SU}(2)\times\mathrm{SU}(2)`$ acts on the un
 where $`\chi_\lambda`$ is the character of $`\mathrm{Spin}(4)`$ on the eigenspace of $`\lambda`$ on $`S^3`$.
 
 ### 6.2 The Dirac spectra
+
+The characters of $`\mathrm{Spin}(4)`$ are real, so by (2) an element and its inverse count alike on every spin structure. An element that is not conjugate to its inverse is therefore an obstruction for all of them at once. The next proposition shows that this is the only obstruction, and that it can be read off $`H_1(X;ℤ)`$.
 
 > **Proposition 6.1.** Let $`X=S^3/\Gamma`$ be a spherical three-manifold. The family of twisted Dirac spectra, indexed by the spin structures on $`X`$, determines every flat unitary bundle over $`X`$ if and only if every flat line bundle over $`X`$ is isomorphic to its conjugate, that is, every element of $`H_1(X;ℤ)`$ has order at most $`2`$. These $`X`$ are $`S^3`$, $`ℝℙ^3`$, $`S^3/D_n^*`$ with $`n`$ even, $`S^3/2O`$ and $`S^3/2I`$. Over every other $`X`$ there is a flat line bundle $`L`$, not isomorphic to $`\bar L`$, that no operator natural for $`\mathrm{Spin}(4)`$, on any spin structure, separates from $`\bar L`$.
 
@@ -442,11 +401,9 @@ For $`\Gamma=1`$, $`\lbrace\pm1\rbrace`$ and $`2I`$ the trace alone determines t
 
 ---
 
-## 7. Closing remarks
+## 7. The adjoint gap
 
-### 7.1 The adjoint gap
-
-The bottom of the coexact spectrum of the adjoint bundle can be found for every $`\mathrm{SU}(N)`$. We call it the *adjoint coexact gap*, and we let $`S^3/\Gamma`$ have curvature $`1/R^2`$, which divides the eigenvalues by $`R^2`$.
+The sections before this one ask what the whole spectrum determines. The paper [Shatto] begins with much less, the lowest coexact eigenvalue of the adjoint bundle of an irreducible flat $`\mathrm{SU}(2)`$ connection on a homogeneous quotient $`S^3/\Gamma`$. Here we find this eigenvalue for every flat $`\mathrm{SU}(N)`$ connection with $`N\ge2`$ on such a quotient. We call it the *adjoint coexact gap*, and we let $`S^3/\Gamma`$ have curvature $`1/R^2`$, which divides the eigenvalues by $`R^2`$.
 
 > **Proposition 7.1.** Let $`\Gamma\subset\mathrm{SU}(2)`$ be finite, let $`X=S^3/\Gamma`$ have curvature $`1/R^2`$, and let $`N\ge2`$. Every flat $`\mathrm{SU}(N)`$ connection on $`X`$ has the adjoint coexact gap $`4/R^2`$, except two, up to gauge equivalence, both on $`S^3/2I`$: $`Q'`$ in $`\mathrm{SU}(2)`$, with the gap $`36/R^2`$, and $`\mathrm{Sym}^2Q'`$ in $`\mathrm{SU}(3)`$, with the gap $`16/R^2`$.
 
@@ -467,7 +424,74 @@ For irreducible $`\mathrm{SU}(2)`$ connections this is [Shatto, Theorem 1.1], an
 
 **Figure 4.** The McKay graphs of the $`\Gamma\subset\mathrm{SU}(2)`$ that are not cyclic, with the rank of each irreducible representation at its node and the end nodes shaded. An irreducible flat $`\mathrm{SU}(N)`$ connection with $`N\ge2`$ has the adjoint coexact gap $`4/R^2`$ unless it is an end node. Three end nodes have rank more than $`1`$. One of them, $`\sigma_2`$, has determinant $`\varepsilon`$, so it is not an $`\mathrm{SU}(2)`$ connection. The other two, $`\mathrm{Sym}^2Q'`$ and $`Q'`$, are the exceptions in Proposition 7.1, and their gaps are $`16/R^2`$ and $`36/R^2`$.
 
-### 7.2 Questions left open
+---
+
+## 8. Orientation
+
+We turn to operators that use the orientation. An operator is *natural for* $`\mathrm{SO}(d+1)`$ if it is as in §2, with $`\mathrm{SO}(d+1)`$ in place of $`\mathrm O(d+1)`$. For even $`d`$ every element of $`\Gamma`$ has a real eigenvalue, so its square has the eigenvalue $`1`$ and is $`1`$. Then $`X`$ is $`S^d`$ or $`ℝℙ^d`$, and $`ℝℙ^d`$ is not orientable. For odd $`d`$ an element of $`\mathrm O(d+1)`$ of determinant $`-1`$ has the eigenvalue $`1`$. So $`\Gamma`$ lies in $`\mathrm{SO}(d+1)`$, and these operators descend to $`X`$.
+
+Do they determine more? For $`d\equiv3\pmod4`$ the list of Theorem 1.1 stays the same, and for $`d\equiv1\pmod4`$ it grows. The reason is one determinant. For odd $`d`$ an element of $`\Gamma`$ rotates $`(d+1)/2`$ orthogonal planes, and reflecting each plane in a line conjugates it to its inverse. This map has the determinant $`(-1)^{(d+1)/2}`$. For $`d\equiv3\pmod4`$ that is $`1`$, so an element and its inverse stay conjugate in $`\mathrm{SO}(d+1)`$. So do the other pairs that the proof of Theorem 1.1 uses. For $`d\equiv1\pmod4`$ it is $`-1`$, and the conjugacy can be lost.
+
+> **Proposition 8.1.** **(a)** Let $`d\equiv3\pmod 4`$. Theorem 1.1 stays true, its last sentence included, with $`\mathrm{SO}(d+1)`$ in place of $`\mathrm O(d+1)`$ in (iii) and in the definition of natural operators.
+>
+> **(b)** For every $`d\equiv1\pmod 4`$ with $`d\ge5`$ this fails. Put $`m=(d+1)/2`$, let $`ℤ_3`$ act on $`S^d\subset ℂ^m`$ by scalars, and let $`L`$ be a nontrivial flat line bundle over $`S^d/ℤ_3`$. No two different elements of $`ℤ_3`$ are conjugate in $`\mathrm{SO}(d+1)`$, although $`S^d/ℤ_3`$ is not on the list in (iv). No natural operator separates $`L`$ from $`\bar L`$. The operator $`\mathrm i\ast\mathrm d`$ on coclosed forms of degree $`m-1`$ is natural for $`\mathrm{SO}(d+1)`$. Its lowest positive eigenvalue on $`S^d`$ is $`m`$, and the multiplicities of $`m`$ on $`L`$ and on $`\bar L`$ differ by $`3^{(d-1)/4}`$. The spectrum of this operator and the function spectrum together determine every flat unitary bundle over $`S^d/ℤ_3`$.
+>
+> **(c)** Let $`d\equiv1\pmod4`$. The operators natural for $`\mathrm{SO}(d+1)`$ determine every flat unitary bundle over $`X`$ exactly when $`\Gamma`$ is cyclic and no two different elements of $`\Gamma`$ are conjugate in $`\mathrm{SO}(d+1)`$.
+
+An example of an operator in (a) is $`\ast\mathrm d`$ on coclosed forms of degree $`(d-1)/2`$, which is the curl in dimension three.
+
+*Proof.* (a) The first formula of Lemma 2.1 and Lemma 3.1 hold with $`\mathrm{SO}(d+1)`$ in place of $`\mathrm O(d+1)`$, by the same proofs. So in the proof of Theorem 1.1 only the step from (iii) to (iv) has to be looked at again. It used conjugacy in $`\mathrm O(d+1)`$ for three kinds of pairs, and each of them is conjugate in $`\mathrm{SO}(d+1)`$.
+
+*An element $`\gamma`$ of $`\Gamma`$ and its inverse.* Decompose $`ℝ^{d+1}`$ into $`(d+1)/2`$ orthogonal planes that $`\gamma`$ rotates, and reflect each plane in a line. This conjugates $`\gamma`$ to $`\gamma^{-1}`$, and the determinant is $`1`$ because $`(d+1)/2`$ is even. The fact is known [Gongopadhyay, Theorem 3.5].
+
+*The elements $`y`$, $`xy`$ and $`x_0`$ of Step 3 of that proof.* Step 3 used the conjugacy of elements of order $`4`$ only for these. Conjugation by $`y`$, and by $`xy`$, takes $`x_0`$ to $`x_0^{-1}=-x_0`$. So $`x_0`$ anticommutes with $`y`$ and with $`xy`$. Let $`I`$ and $`J`$ be orthogonal matrices with $`I^2=J^2=-1`$ and $`IJ=-JI`$, and put $`K=(I+J)/\sqrt2`$. Then $`K`$ is skew-symmetric with $`K^2=-1`$, so it is orthogonal with determinant $`1`$, and $`KIK^{-1}=J`$. Hence $`x_0`$ is conjugate in $`\mathrm{SO}(d+1)`$ to $`y`$ and to $`xy`$.
+
+*The elements $`g`$ and $`g^2`$ of Step 4 of that proof, when $`a=b`$.* Up to conjugation by unit quaternions in each coordinate, which lies in $`\mathrm{SO}(d+1)`$, $`g`$ acts on $`ℝ^{d+1}=ℍ^a\oplus ℍ^a`$ by left multiplication by $`(q,q^2)`$, where $`q`$ is a unit quaternion of order $`5`$. So $`g^2`$ acts by $`(q^2,q^4)`$. Since $`q^4=q^{-1}`$ is conjugate to $`q`$ among the unit quaternions, $`g^2`$ is conjugate to $`(q^2,q)`$. Exchanging the two copies of $`ℍ^a`$ turns this into $`(q,q^2)`$, and the exchange has determinant $`1`$ because $`ℍ^a`$ has even real dimension.
+
+(b) Let $`g`$ be the generator of $`ℤ_3`$ that multiplies $`ℂ^m`$ by $`\omega=\mathrm e^{2\pi\mathrm i/3}`$. A real linear map $`T`$ with $`TgT^{-1}=g^{-1}`$ is antilinear. So $`T`$ is complex conjugation on $`ℂ^m`$ followed by a complex linear map. The first has determinant $`(-1)^m=-1`$, since $`m`$ is odd, and the second has positive real determinant. So $`g`$ and $`g^{-1}`$ are not conjugate in $`\mathrm{SO}(d+1)`$. They have the same $`p`$, so by Lemma 2.1 no natural operator separates $`L`$ from $`\bar L`$.
+
+For $`d\equiv1\pmod4`$ the operator $`\mathrm i\ast\mathrm d`$ is self-adjoint, and on $`S^d`$ its nonzero eigenvalues are $`\pm(m+k)`$ with $`k=0,1,2,\ldots`$ [Bär19, Theorem 5.2]. We describe the eigenforms for $`\pm m`$. Let $`\star`$ be the Hodge star of $`ℝ^{d+1}`$. Since $`m`$ is odd, $`\star^2=-1`$ on $`m`$-forms. Let $`\Lambda_+`$ and $`\Lambda_-`$ be the eigenspaces of $`\star`$ on $`\Lambda^mℂ^{d+1}`$ for the eigenvalues $`\mathrm i`$ and $`-\mathrm i`$, regarded as spaces of constant $`m`$-forms on $`ℝ^{d+1}`$. For a constant $`m`$-form $`\beta`$ let $`\iota_x\beta`$ be its contraction with the position vector, restricted to $`S^d`$. Then $`\mathrm d(\iota_x\beta)`$ is $`m`$ times the restriction of $`\beta`$, and the star on $`S^d`$ takes the restriction of $`\beta`$ to $`\iota_x(\star\beta)`$, up to a sign that depends only on $`d`$. If $`\iota_x\beta=0`$ for every $`x`$, then $`\beta=0`$. An eigenform of $`\mathrm i\ast\mathrm d`$ for a nonzero eigenvalue is coclosed. So $`\iota_x`$ embeds $`\Lambda_+`$ and $`\Lambda_-`$ in the eigenspaces of $`\mathrm i\ast\mathrm d`$ for $`m`$ and $`-m`$, in one order or the other. Each of $`\Lambda_\pm`$ has dimension $`\frac12\binom{2m}m`$, which is the multiplicity of $`\pm m`$ in [Bär19, Theorem 5.2]. So the embeddings are onto. They commute with $`\mathrm{SO}(d+1)`$. The same map in dimension three is in [Bär19, Lemma 5.10].
+
+We compare the characters of $`\Lambda_+`$ and $`\Lambda_-`$ at $`g`$. In the complexification of the $`j`$th coordinate plane of $`ℂ^m`$ let $`f_j`$ and $`\bar f_j`$ be eigenvectors of $`g`$ with the eigenvalues $`\omega`$ and $`\bar\omega`$. The products over $`j=1,\ldots,m`$ of one of $`1`$, $`f_j`$, $`\bar f_j`$ and $`f_j\wedge\bar f_j`$ form a basis of $`\Lambda ℂ^{d+1}`$ that consists of eigenvectors of $`g`$. Up to signs that depend only on the degrees, $`\star`$ is the product of the stars of the $`m`$ planes. The star of a plane multiplies $`f_j`$ and $`\bar f_j`$ by opposite numbers, and it exchanges $`1`$ and $`f_j\wedge\bar f_j`$ up to factors. So $`\star`$ takes a product to a multiple of the one in which $`1`$ and $`f_j\wedge\bar f_j`$ are exchanged for every $`j`$. Only the $`2^m`$ products with $`f_j`$ or $`\bar f_j`$ for every $`j`$ are eigenvectors of $`\star`$. The eigenvalue is $`\pm\mathrm i(-1)^n`$, where $`n`$ is the number of factors $`\bar f_j`$, and the sign is the same for all $`2^m`$ products. The others do not contribute to the trace of $`\star g`$ on $`\Lambda^mℂ^{d+1}`$. This trace is $`\mathrm i`$ times the difference of the two characters at $`g`$. So the difference is
+
+```math
+\pm\sum_{n=0}^m\binom mn(-1)^n\omega^{m-n}\bar\omega^n
+=\pm(\omega-\bar\omega)^m=\pm(\mathrm i\sqrt3)^m.
+```
+
+Let the characters of $`ℤ_3`$ that take $`g`$ to $`\omega`$ and to $`\bar\omega`$ occur $`n_1`$ and $`n_2`$ times in $`\Lambda_+`$. Since $`\star`$ is real, complex conjugation exchanges $`\Lambda_+`$ and $`\Lambda_-`$, and it exchanges the two characters. So they occur $`n_2`$ and $`n_1`$ times in $`\Lambda_-`$, and the trivial character occurs equally often in both. The difference at $`g`$ is therefore $`(n_1-n_2)(\omega-\bar\omega)=(n_1-n_2)\,\mathrm i\sqrt3`$. This gives
+
+```math
+\lvert n_1-n_2\rvert=3^{(m-1)/2}=3^{(d-1)/4}.
+```
+
+By the first formula of Lemma 2.1 the multiplicities of $`m`$ on $`L`$ and on $`\bar L`$ are $`n_1`$ and $`n_2`$ in one order or the other.
+
+For the last sentence, let $`E`$ be a flat unitary bundle over $`S^d/ℤ_3`$. The function spectrum gives the rank of $`E`$, by the pole at $`z=1`$ in Lemma 2.1, and the multiplicity of the trivial bundle in $`E`$, which is that of the eigenvalue $`0`$. So it gives the sum of the multiplicities of $`L`$ and $`\bar L`$. The multiplicity of the eigenvalue $`m`$ then gives each of them, because $`n_1\ne n_2`$.
+
+(c) The first formula of Lemma 2.1 and Lemma 3.1 hold with $`\mathrm{SO}(d+1)`$ in place of $`\mathrm O(d+1)`$. So if two elements of $`\Gamma`$ are conjugate in $`\mathrm{SO}(d+1)`$ but not in $`\Gamma`$, then two different flat bundles have the same spectrum for every operator natural for $`\mathrm{SO}(d+1)`$. Suppose that there are no two such elements. Every irreducible representation of $`\mathrm{SO}(d+1)`$ occurs in the sections of some bundle $`W`$, and the identity on one copy of it is natural for $`\mathrm{SO}(d+1)`$. By Lemma 2.1 the multiplicities for $`E_\tau`$ then give the sum of $`\chi\,\chi_\tau`$ over $`\Gamma`$ for every character $`\chi`$ of $`\mathrm{SO}(d+1)`$. The characters separate the conjugacy classes of $`\mathrm{SO}(d+1)`$ and span an algebra, so these sums determine the sum of $`\chi_\tau`$ over the elements of $`\Gamma`$ in each class of $`\mathrm{SO}(d+1)`$. These elements form one class of $`\Gamma`$, so $`\chi_\tau`$ is determined. When $`\Gamma`$ is cyclic, the condition says that no two different elements of $`\Gamma`$ are conjugate in $`\mathrm{SO}(d+1)`$.
+
+It remains to find, when $`\Gamma`$ is not cyclic, two elements that are conjugate in $`\mathrm{SO}(d+1)`$ but not in $`\Gamma`$. Put $`m=(d+1)/2`$, which is odd. The representation of $`\Gamma`$ on $`ℝ^{d+1}`$ is the real space of a unitary representation on $`ℂ^m`$ [Gilkey, Introduction]. Since $`d\equiv1\pmod4`$, the Sylow subgroups of $`\Gamma`$ are cyclic [CL26, §1]. So $`\Gamma`$ is generated by two elements $`A`$ and $`B`$ with
+
+```math
+A^a=B^n=1,\qquad BAB^{-1}=A^r,
+```
+
+where $`(r-1)n`$ is prime to $`a`$. Let $`e`$ be the order of $`r`$ modulo $`a`$. Then $`e`$ divides $`n`$, and every prime divisor of $`e`$ divides $`q=n/e`$ [CL26, Lemmas 2.1 and 2.2]. We have $`e>1`$, because $`\Gamma`$ is not cyclic. We show that $`B`$ and $`B^{1+q}`$ are such elements.
+
+They are not conjugate in $`\Gamma`$. Since $`r-1`$ is prime to $`a`$, the commutator subgroup of $`\Gamma`$ is $`\langle A\rangle`$, and the quotient is cyclic of order $`n`$, generated by the image of $`B`$. There $`B`$ and $`B^{1+q}`$ have different images, because $`n`$ does not divide $`q`$.
+
+They are conjugate in $`\mathrm U(m)`$, which lies in $`\mathrm{SO}(d+1)`$. The elements $`A`$ and $`B^e`$ commute. Let $`v\in ℂ^m`$ be an eigenvector of both, with $`Av=\alpha v`$ and $`B^ev=\beta v`$. Then $`B^{-j}v`$ is an eigenvector of $`A`$ with the eigenvalue $`\alpha^{r^j}`$. No power of $`A`$ but $`1`$ has the eigenvalue $`1`$, so $`\alpha`$ is a primitive $`a`$th root of unity, and these eigenvalues are different for $`0\le j<e`$. So the vectors $`B^{-j}v`$ with $`0\le j<e`$ span an invariant subspace $`U`$ of rank $`e`$. On $`U`$ we have $`B^e=\beta`$, and $`B`$ permutes $`e`$ independent lines cyclically. So the eigenvalues of $`B`$ on $`U`$ are the $`e`$ different $`e`$th roots of $`\beta`$. In the same way, $`\beta`$ is a primitive $`q`$th root of unity. If $`\mu^e=\beta`$, then $`(\mu^{1+q})^e=\beta^{1+q}=\beta`$. So the map $`\mu\mapsto\mu^{1+q}`$ takes the $`e`$th roots of $`\beta`$ to $`e`$th roots of $`\beta`$. It is injective on them, because they are $`n`$th roots of unity, and $`1+q`$ is prime to $`n`$: every prime divisor of $`n=eq`$ divides $`q`$. Hence $`B`$ and $`B^{1+q}`$ have the same eigenvalues on $`U`$. Since $`ℂ^m`$ is a sum of such subspaces, they are conjugate in $`\mathrm U(m)`$. $`\square`$
+
+For $`d=5`$ the multiplicities of the eigenvalue $`3`$ on $`L`$ and $`\bar L`$ are $`3`$ and $`6`$, in one order or the other. Indeed $`g`$ acts on $`\Lambda^3ℂ^6`$ with the eigenvalues $`1`$, $`\omega`$ and $`\bar\omega`$, of multiplicities $`2`$, $`9`$ and $`9`$, so $`n_1+n_2=9`$.
+
+The condition in (c) depends on more than the group. If $`ℤ_7`$ acts on $`S^5\subset ℂ^3`$ with the weights $`(1,1,1)`$, no two different elements are conjugate in $`\mathrm{SO}(6)`$. With the weights $`(1,2,4)`$, a generator and its square are.
+
+---
+
+## 9. Open questions
+
+A natural operator hears a flat bundle only through sums of its character, over elements that it cannot tell apart. Theorem 1.1 says when nothing is lost in these sums, and the list is short. Spin structures make it longer in dimension three, and orientation does when $`d\equiv1\pmod4`$. Three questions are left.
 
 1. In higher dimensions, over which $`X`$ do the Dirac operators of all spin structures determine every flat unitary bundle?
 2. Off the list of Theorem 1.1, which flat bundles do the natural operators still determine? In dimension seven they do not determine a flat line bundle among the flat line bundles, even up to isometries and complex conjugation (Proposition 3.2). Do the natural operators determine an irreducible flat bundle among the irreducible ones, up to isometries and complex conjugation, in dimension three? The function spectrum alone does not. In the example after the proof of Theorem 1.1 it is the same for two flat line bundles that the coexact spectrum separates.
