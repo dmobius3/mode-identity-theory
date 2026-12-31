@@ -53,12 +53,9 @@ The postulate is one line, $`S^1 = \partial(\text{Möbius})`$, $`\text{Möbius} 
 
 **The Exceptions:** Coexact Gap found one flat connection whose gap stands out, $`Q'`$ in $`\mathrm{SU}(2)`$, and Flat Bundles found a second, $`\mathrm{Sym}^2Q'`$ in $`\mathrm{SU}(3)`$. How many are there? Over all spherical three-manifolds and all compact connected gauge groups with a simple Lie algebra there are exactly four, up to coverings: these two, $`\mathrm{Sym}^2Q'`$ again in $`G_2`$, and an $`\mathrm{SO}(3)`$ connection on $`S^3/2O`$. The gap is $`36/R^2`$ for $`Q'`$, $`16/R^2`$ for the other three, and $`4/R^2`$ for every other flat connection. On the quotients $`S^3/\Gamma`$ by left translations the four stand out twice more. In every left-invariant metric their gaps are more than $`\tfrac94`$ times as large as all others, and an instanton that approaches one of them on an ALE end $`ℂ^2/\Gamma`$ has curvature $`O(\lvert z\rvert^{-10})`$ or $`O(\lvert z\rvert^{-8})`$, while no other flat limit guarantees more than $`O(\lvert z\rvert^{-6})`$. Three of the four live on $`S^3/2I`$, the framework's observable domain, where $`Q'`$ is the Galois vacuum. The theorems describe what is special about $`2I`$; they do not select it.
 
-<!-- video: when it is up, replace the line below with these three, putting the video's ID in for VIDEO_ID (three places) and its YouTube title in for TITLE
->[![Exceptional Connections](https://img.youtube.com/vi/VIDEO_ID/mqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+>[![Exceptional Connections](https://img.youtube.com/vi/vISemwJuJnw/mqdefault.jpg)](https://www.youtube.com/watch?v=vISemwJuJnw)
 >
->*Video: [TITLE](https://www.youtube.com/watch?v=VIDEO_ID)*
--->
->*Video: coming soon*
+>*Video: [Exceptional Connections and Instanton Decay](https://www.youtube.com/watch?v=vISemwJuJnw)*
 
 ---
 

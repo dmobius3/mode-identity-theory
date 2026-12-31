@@ -5,6 +5,8 @@
 
 # 💎 Exceptional Connections
 
+<img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/exceptional_connections.png?raw=true" width="100%" alt="Exceptional Connections">
+
 Which flat connections on a spherical three-manifold have a large spectral gap? The gap is the least eigenvalue of d<sup>∗</sup>d on coexact one-forms with values in the adjoint bundle, and we allow all compact connected gauge groups with a simple Lie algebra. For curvature 1/⁠<i>R</i><sup>2</sup> the gap is 4/⁠<i>R</i><sup>2</sup>, except in four cases, where it is 36/⁠<i>R</i><sup>2</sup> or 16/⁠<i>R</i><sup>2</sup>. Three of the four live on the Poincaré homology sphere and its quotients. On the round <i>S</i><sup>3</sup> the left- and the right-invariant one-forms share the least eigenvalue, and only these four have neither in their spectrum. This is a fact about finite groups, and two more results rest on it. On quotients of <i>S</i><sup>3</sup> = SU(2) by finite groups Γ of left translations, the gaps of the four are more than 9/⁠4 times as large as all others in every left-invariant metric. And if an anti-self-dual instanton on an asymptotically locally Euclidean end ℂ<sup>2</sup>/⁠Γ approaches one of the four, its curvature is <i>O</i>(|⁠<i>z</i>|⁠<sup>−10</sup>) or <i>O</i>(|⁠<i>z</i>|⁠<sup>−8</sup>), while for every other flat limit the best exponent is at most 6. The exponents 10 and 8 are attained on some of Kronheimer's complete spaces.
 
 ---
