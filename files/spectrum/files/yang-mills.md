@@ -111,7 +111,7 @@ The lowest coexact level on $`S^3`$ is $`m = 2`$, so every vacuum's gap is at le
 | $`\rho_{\mathrm{std}}`$ | $`\mathrm{Sym}^2 Q = R_3`$ | 2 | 2 | $`4/R^2`$ |
 | $`\rho_{\mathrm{gal}}`$ | $`\mathrm{Sym}^2 Q' = R_4`$ | 6 | 6 | $`36/R^2`$ |
 
-Trivial and standard sit at the $`m = 2`$ baseline; the Galois adjoint clears it and is pushed to $`6^2 = 36`$. The ninefold enhancement is the Galois-over-baseline ratio, $`(6/2)^2 = 9`$, and $`R_4`$ first enters the combined content at $`m = 6`$. These gaps are eigenvalues ($`\omega^2 = \lambda`$, §I), so the lowest linearized mode frequencies are $`\omega = \sqrt{\lambda} = 2/R`$ and $`6/R`$, in units with $`c = 1`$: the ninefold eigenvalue enhancement is a threefold frequency enhancement. The level index is topological (the Galois adjoint sits at graph distance 6); the eigenvalue scale is metric-dependent (the round-metric formula $`\lambda_m = m^2/R^2`$). Vacuum-to-generation assignment is open; the McKay graph fixes which levels first survive in the round coexact tower, $`m = 2, 2, 6`$, and the round metric gives their gap values $`4/R^2`$, $`4/R^2`$, and $`36/R^2`$; any fermion mass ordering read from them is a separate, open question.
+Trivial and standard sit at the $`m = 2`$ baseline; the Galois adjoint clears it and is pushed to $`6^2 = 36`$. The ninefold enhancement is the Galois-over-baseline ratio, $`(6/2)^2 = 9`$, and $`R_4`$ first enters the combined content at $`m = 6`$. These gaps are eigenvalues ($`\omega^2 = \lambda`$, §I), so the lowest linearized mode frequencies are $`\omega = \sqrt{\lambda} = 2/R`$ and $`6/R`$, in units with $`c = 1`$: the ninefold eigenvalue enhancement is a threefold frequency enhancement. The level index belongs to the group (the Galois adjoint sits at graph distance 6); the eigenvalue scale is metric-dependent (the round-metric formula $`\lambda_m = m^2/R^2`$). Vacuum-to-generation assignment is open; the McKay graph fixes which levels first survive in the round coexact tower, $`m = 2, 2, 6`$, and the round metric gives their gap values $`4/R^2`$, $`4/R^2`$, and $`36/R^2`$; any fermion mass ordering read from them is a separate, open question.
 
 ## IV. Three Pillars
 
@@ -125,7 +125,9 @@ The spectral gap result rests on three independent arguments, each verifiable wi
 
 ### What is topological vs metric-dependent
 
-The existence of the gap, the discreteness of vacua, the vanishing $`H^1`$, and the number of filtered levels are all topological. The 9× enhancement ratio and the numerical value of $`\lambda_{\min}`$ are metric-dependent, following from the round-metric eigenvalue formula $`\lambda_m = m^2/R^2`$.
+The existence of the gap, the discreteness of vacua and the vanishing $`H^1`$ are topological: they hold in every metric. The filtered levels belong to the group. They are the same in every left-invariant metric, that is, in every shape that keeps the sphere homogeneous, and in a general metric there are no levels to filter. The 9× enhancement ratio and the numerical value of $`\lambda_{\min}`$ are metric-dependent, following from the round-metric eigenvalue formula $`\lambda_m = m^2/R^2`$.
+
+How far can the ratio move? In a left-invariant metric that is not round, the three gaps come apart and keep their order, trivial below standard below Galois. The Galois gap is then more than 4 and less than 9 times the standard one ([Exceptional Connections](../../framework/files/bedrock/files/exceptional-connections.md), Theorem 1.2 and Lemma 4.2), and more than 9 times the trivial one ([Flat Connections and Their Spectra](../../framework/files/working/files/flat-connection-spectra.md#vi-the-gap-for-every-sun), § VI). So the round value 9 is the largest the first ratio can be and the smallest the second can be. The order needs the symmetry: there are metrics on $`S^3/2I`$ in which the trivial vacuum has the largest of the three gaps, by any factor (Exceptional Connections, Proposition 6.4). Near the round metric the Galois gap stays the largest. If all lengths are within a factor $`c`$ of the round ones, both ratios lie between $`9c^{-12}`$ and $`9c^{12}`$ (its Proposition 6.3), which for $`c = 1.01`$ is 8.0 to 10.1.
 
 ### Connection to MIT
 
@@ -163,7 +165,7 @@ Every prediction is checkable by finite computation.
 
 ---
 
-SU(2) Yang-Mills on the Poincaré Homology Sphere has a positive spectral gap. Positive curvature forces it. Three isolated vacua emerge, which MIT reads as three generations. The McKay correspondence filters the Galois sector through four empty levels, yielding a ninefold enhancement at the distance-6 node of the $`E_8`$ graph. The level gap is topological; the eigenvalues are geometric. The computation reduces to finite group representation theory, standard gauge theory, and Riemannian geometry.
+SU(2) Yang-Mills on the Poincaré Homology Sphere has a positive spectral gap. Positive curvature forces it. Three isolated vacua emerge, which MIT reads as three generations. The McKay correspondence filters the Galois sector through four empty levels, yielding a ninefold enhancement at the distance-6 node of the $`E_8`$ graph. The levels come from the group; the eigenvalues are geometric. The computation reduces to finite group representation theory, standard gauge theory, and Riemannian geometry.
 
 *On curved ground, a gap is easy money.*
 
