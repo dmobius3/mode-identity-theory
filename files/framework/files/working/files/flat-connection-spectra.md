@@ -130,7 +130,7 @@ The $`E_8`$ pair of § IV is Schwenk's ([Sch73], [WY26]); the reading in terms o
 1. Quotients $`S^3/\Gamma`$ with $`\Gamma \subset \mathrm{SO}(4)`$ acting on both sides. By the paper's Theorem 1.1 the spectrum never determines every flat bundle there. Theorem 1 fails there too: the three spectra can carry different information (DERIVED; H9). What each of them determines is open.
    - *The example.* The cyclic group of odd order $`q`$ acts on $`ℂ^2`$ with weights $`(1, 2)`$, and $`\chi_1`$ and $`\chi_2`$ send the generator to $`e^{2\pi i/q}`$ and to its square. The two flat line bundles have the same function spectrum ([Lau16], Example 4.10). For $`q \ge 7`$ their coexact spectra differ (the paper's § 4).
    - *For $`q = 5`$ the coexact spectra agree and the curl spectra don't.* The map $`(z_1, z_2) \mapsto (z_2, \bar z_1)`$ descends to an isometry that reverses orientation and exchanges the two bundles, up to complex conjugation. So the curl signs are opposite, and at level 2 the one nonzero multiplicity sits on opposite signs.
-2. Homogeneous metrics other than the round one, with a flat twist. [HL26] treat the untwisted case, for every left-invariant metric on SU(2) and SO(3).
+2. Homogeneous metrics other than the round one, with a flat twist. [HL26] treat the untwisted case, for every left-invariant metric on SU(2) and SO(3). For $`\Gamma`$ acting by left translations, [Exceptional Connections](../../bedrock/files/exceptional-connections.md) (§ 4) compares the adjoint coexact gaps in every such metric.
 3. Reducible connections on $`S^3/2O`$ and $`S^3/D_n^*`$ with $`n`$ even: a classification of the pairs of distinct, isospectral adjoints that no isometry relates.
 
 ## References

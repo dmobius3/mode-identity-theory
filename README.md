@@ -53,6 +53,7 @@ mode-identity-theory/
     │   │   ├─ first-eigenvalue         ← twisted Möbius Laplacian operator
     │   │   ├─ coexact-gap              ← coexact gap on S³/Γ & the 2I exception
     │   │   ├─ flat-bundles             ← where the spectrum determines every flat bundle
+    │   │   ├─ exceptional-connections  ← the four flat connections with a larger gap
     │   │   ├─ galois-pair              ← E8 filling & the tautological charge
     │   │   └─ surviving-ray            ← spin-3 channel filter & its surviving ray
     │   ├─ dynamics/                  ← how the wave content moves & sources geometry

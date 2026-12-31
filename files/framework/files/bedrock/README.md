@@ -7,7 +7,7 @@
 
 <img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/postulate_bridge.png?raw=true" width="100%" alt="Bedrock">
 
-The postulate is one line, $`S^1 = \partial(\text{Möbius})`$, $`\text{Möbius} \hookrightarrow \mathbb{RP}^3 = S^3/\{\pm I\}`$, with $`\partial S^3 = \emptyset`$, and it nests three objects: the temporal edge $`S^1`$, the Möbius surface it bounds, which embeds unbent in the central quotient $`\mathbb{RP}^3`$ of $`S^3`$, and the space $`S^3`$ that covers it. Of the five standalone mathematics papers below, the first two put operators on two of those objects, the surface and the space, a third asks where the spectrum determines every flat bundle, a fourth reads the arithmetic of the four-dimensional filling that the space-quotient $`S^3/2I`$ bounds, and a fifth finds the one self-interaction that quotient leaves a spin-3 block state with the density interaction. The temporal edge $`S^1`$ is the band's own boundary circle, a boundary datum rather than a separate spectrum.
+The postulate is one line, $`S^1 = \partial(\text{Möbius})`$, $`\text{Möbius} \hookrightarrow \mathbb{RP}^3 = S^3/\{\pm I\}`$, with $`\partial S^3 = \emptyset`$, and it nests three objects: the temporal edge $`S^1`$, the Möbius surface it bounds, which embeds unbent in the central quotient $`\mathbb{RP}^3`$ of $`S^3`$, and the space $`S^3`$ that covers it. Of the six standalone mathematics papers below, the first two put operators on two of those objects, the surface and the space, a third asks where the spectrum determines every flat bundle, a fourth finds the flat connections whose gap stands out, a fifth reads the arithmetic of the four-dimensional filling that the space-quotient $`S^3/2I`$ bounds, and a sixth finds the one self-interaction that quotient leaves a spin-3 block state with the density interaction. The temporal edge $`S^1`$ is the band's own boundary circle, a boundary datum rather than a separate spectrum.
 
 ---
 
@@ -44,6 +44,21 @@ The postulate is one line, $`S^1 = \partial(\text{Möbius})`$, $`\text{Möbius} 
 >[![Flat Bundles](https://img.youtube.com/vi/jYRQcV_7CHE/mqdefault.jpg)](https://www.youtube.com/watch?v=jYRQcV_7CHE)
 >
 >*Video: [Hearing Flat Bundles](https://www.youtube.com/watch?v=jYRQcV_7CHE)*
+
+---
+
+## 📗 [Exceptional Connections](files/exceptional-connections.md)
+
+<p align="center"><img src="https://github.com/dmobius3/mode-identity-theory/blob/main/files/assets/ec-hero.png?raw=true" width="85%" alt="The McKay graphs of 2O and 2I. The number m in a node gives its flat connection the gap m²/R² and the decay |z|^(−m−4). It is 2 at every node with at least two neighbours. At the three shaded ends it is 4 for σ₂ on S³/2O, 4 for Sym²Q' and 6 for Q' on S³/2I. These ends, and Sym²Q' once more in G₂, are the four exceptions: for every Γ and every simple gauge group all other flat connections have the gap 4/R². In each left-invariant metric on S³/Γ the gaps of the four are more than 9/4 times as large as all others. As limits of instantons they make the curvature fade at least like |z|^(−10) for Q' and |z|^(−8) for the other three, and no other flat limit forces more than |z|^(−6)"></p>
+
+**The Exceptions:** Coexact Gap found one flat connection whose gap stands out, $`Q'`$ in $`\mathrm{SU}(2)`$, and Flat Bundles found a second, $`\mathrm{Sym}^2Q'`$ in $`\mathrm{SU}(3)`$. How many are there? Over all spherical three-manifolds and all compact connected gauge groups with a simple Lie algebra there are exactly four, up to coverings: these two, $`\mathrm{Sym}^2Q'`$ again in $`G_2`$, and an $`\mathrm{SO}(3)`$ connection on $`S^3/2O`$. The gap is $`36/R^2`$ for $`Q'`$, $`16/R^2`$ for the other three, and $`4/R^2`$ for every other flat connection. On the quotients $`S^3/\Gamma`$ by left translations the four stand out twice more. In every left-invariant metric their gaps are more than $`\tfrac94`$ times as large as all others, and an instanton that approaches one of them on an ALE end $`ℂ^2/\Gamma`$ has curvature $`O(\lvert z\rvert^{-10})`$ or $`O(\lvert z\rvert^{-8})`$, while no other flat limit guarantees more than $`O(\lvert z\rvert^{-6})`$. Three of the four live on $`S^3/2I`$, the framework's observable domain, where $`Q'`$ is the Galois vacuum. The theorems describe what is special about $`2I`$; they do not select it.
+
+<!-- video: when it is up, replace the line below with these three, putting the video's ID in for VIDEO_ID (three places) and its YouTube title in for TITLE
+>[![Exceptional Connections](https://img.youtube.com/vi/VIDEO_ID/mqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+>
+>*Video: [TITLE](https://www.youtube.com/watch?v=VIDEO_ID)*
+-->
+>*Video: coming soon*
 
 ---
 
