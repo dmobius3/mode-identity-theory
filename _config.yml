@@ -6,3 +6,13 @@ defaults:
       path: ""
     values:
       layout: redirect
+
+# GitHub limits a published site to 1 GB, and the recorded runs hold more than that. The site leaves out the run
+# data, the scripts and their logs, which stay in the repository. In these patterns * also matches folders.
+exclude:
+  - "*.json"
+  - "*.npz"
+  - "*.npy"
+  - "*.py"
+  - "*.out"
+  - "*.log"
