@@ -13,7 +13,7 @@ Check it yourself. Nothing below is a demonstration: each page runs the framewor
 
 >**[The Topology](https://dmobius3.github.io/mode-identity-theory/files/tools/files/topology.html)**: turn the carrier in your hand: an unbent lune on a great sphere of $`S^3`$, whose opposite tips the antipodal map $`-I`$ identifies, making it the Möbius band in $`\mathbb{RP}^3 = S^3/\{\pm I\}`$; its edge and the edge's lift to $`S^3`$; the cone point; the icosahedral symmetry; and the first positive mode, read at the wells.
 
->**[Euclid DR1 Countdown](https://dmobius3.github.io/mode-identity-theory/files/tools/files/euclid-dr1.html)**: the blind test. Every prediction and falsification threshold pre-registered on Zenodo before the data: DR1-Foundation in November 2026, then the cosmology products with the full DR1 in mid 2027.
+>**[Euclid DR1 Countdown](https://dmobius3.github.io/mode-identity-theory/files/tools/files/euclid-dr1.html)**: the blind test. Every prediction and falsification threshold pre-registered on Zenodo before the data: DR1-Foundation, released on 12 November 2026, and the cosmology products, which come with the full DR1 in mid 2027.
 
 ## 🎙️ Podcast
 
